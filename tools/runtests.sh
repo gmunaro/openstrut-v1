@@ -7,8 +7,9 @@
 #                    (src-original/comum) contra os bits gravados no original
 #                    (QB45_T20.saida.bin); passa se a saida for igual a versionada em
 #                    tests/retraducao/QB64_T20.saida.txt.
-#   SEM_DISQUETE     casos de DESENHO e FORMA por tools/roda_retrad.sh num C: montado so com o
-#                    repositorio; passa se as cadeias terminam sem apontar para A:/B: nem avisar copia.
+#   SEM_DISQUETE     SISTRUT (lendo SISTRUT.INI) -> FORMA -> FORMEDCA -> SISTRUT (F2), mais
+#                    DESENHO e FORMA por tools/roda_retrad.sh num C: montado so com o repositorio;
+#                    passa se as cadeias terminam sem A:/B:, erro nem aviso de copia.
 # Uso: tools/runtests.sh [filtro]   ex.: tools/runtests.sh ASSERT, tools/runtests.sh SONDA
 # Exit 0 se todos passaram; exit 1 se algum falhou, nao compilou ou nao havia testes.
 
@@ -106,12 +107,13 @@ if [ -z "$FILTER" ] || [[ SONDA_T20 == *"$(echo "$FILTER" | tr '[:lower:]' '[:up
 fi
 
 # SEM_DISQUETE: a V1 roda de um disco rigido, sem o disquete do original. Compila as familias
-# sistema, desenho e forma e roda dois casos da retraducao com tools/roda_retrad.sh (o mesmo
-# executor dos casos do oraculo), com um C: montado so com o repositorio: SISTRUT\SISTRUT.INI e
-# SISTRUT\EXEC40 de sistrut-game/ e, no caso da forma, a obra de tests/retraducao/forma/obra2.
+# sistema, desenho e forma e roda tres cadeias com tools/roda_retrad.sh num C: montado so com o
+# repositorio (SISTRUT\SISTRUT.INI e SISTRUT\EXEC40 de sistrut-game/):
+#   - SISTRUT (gerenciador real lendo SISTRUT.INI) -> FORMA -> FORMEDCA -> FORMA -> SISTRUT (F2);
+#   - DESENHO (desenho/menu) e FORMA (forma/edita com forma/obra2).
 # Passa se cada cadeia termina ("<EXE>: fim" no log) com telas gravadas e nenhuma tela aponta
-# para os drives A: ou B: nem traz "COPIA ILEGAL" ou "Acesso nao permitido". O pedido
-# "Coloque o Disco de Dados no Drive C:\" e a tela normal do original para o nome da obra.
+# para os drives A: ou B:, mostra erro de operacao/processamento nem traz aviso de copia ilegal.
+# O pedido "Coloque o Disco de Dados no Drive C:\" e a tela normal do original para o nome da obra.
 if [ -z "$FILTER" ] || [[ SEM_DISQUETE == *"$(echo "$FILTER" | tr '[:lower:]' '[:upper:]')"* ]]; then
     total=$((total + 1))
     sq="$STAGE/sem_disquete"
@@ -129,29 +131,43 @@ if [ -z "$FILTER" ] || [[ SEM_DISQUETE == *"$(echo "$FILTER" | tr '[:lower:]' '[
         done
     done
     if [ -z "$sd_fail" ]; then
-        for caso in "DESENHO:desenho/menu:" "FORMA:forma/edita:forma/obra2"; do
-            exe="${caso%%:*}"; resto="${caso#*:}"; suf="${resto%%:*}"; obra="${resto#*:}"
+        printf '%s\n' \
+            "# gerenciador real lendo SISTRUT.INI -> FORMA -> FORMEDCA -> FORMA -> SISTRUT (F2)" \
+            "{ESPERA Configuracao}{TELA m0}F{ENTER}{ESPERA escolha opcao}{TELA f0}" \
+            "2{ESPERA Arquivo de Forma}{TELA f1}E2E{ENTER}{ESPERA Continuo com a edicao}{ENTER}" \
+            "{ESPERA Inicio da reedicao}{ENTER}{ESPERA edesenha|120}{TELA f2}" \
+            "S{ESPERA escolha opcao|120}{F2}{PAUSA 1}{ENTER}{ESPERA Configuracao|60}{TELA m1}" > "$sq/sistrut_forma.txt"
+        for caso in "SISTRUT|$sq/sistrut_forma.txt|forma/obra2" \
+                    "DESENHO|$DIST/tests/retraducao/desenho/menu.sufixo.txt|" \
+                    "FORMA|$DIST/tests/retraducao/forma/edita.sufixo.txt|forma/obra2"; do
+            exe="${caso%%|*}"; resto="${caso#*|}"; rot="${resto%%|*}"; obra="${resto#*|}"
             c="$sq/c_$exe"; saida="$sq/saida_$exe"
             rm -rf "$c"; mkdir -p "$c/SISTRUT/EXEC40" || exit 1
             cp "$DIST/sistrut-game/SISTRUT.INI" "$c/SISTRUT/" || exit 1
             cp "$DIST/sistrut-game"/* "$c/SISTRUT/EXEC40/" || exit 1
             [ -n "$obra" ] && { cp "$DIST/tests/retraducao/$obra"/* "$c/" || exit 1; }
-            bash "$DIST/tools/roda_retrad.sh" "$sq/build" "$exe" "$DIST/tests/retraducao/$suf.sufixo.txt" \
+            bash "$DIST/tools/roda_retrad.sh" "$sq/build" "$exe" "$rot" \
                 "$saida" "$c" 150 > "$sq/$exe.roda.log" 2>&1
             rc=$?
             telas="$(ls "$saida"/telas/*.txt 2>/dev/null | grep -v -c -E '\.(atr|realce)\.txt$')"
             fim="$(tail -1 "$saida/log.txt" 2>/dev/null | tr -d '\r' | grep -c ': fim$')"
-            achados="$(LC_ALL=C grep -l -i -E 'COPIA ILEGAL|Acesso n.{1,2}o permitido|Drive [AB]:|em [AB]:' "$saida"/telas/*.txt | xargs -r -n1 basename | tr '\n' ' ')"
+            achados="$(LC_ALL=C grep -a -l -i -E 'COPIA ILEGAL|Acesso n.{1,2}o permitido|Drive [AB]:|em [AB]:|erro no processamento|Erro de Operacao|Modulo nao encontrado' "$saida"/telas/*.txt | xargs -r -n1 basename | tr '\n' ' ')"
+            extra_ok=1
+            if [ "$exe" = "SISTRUT" ]; then
+                LC_ALL=C grep -a -Fq 'C:\SISTRUT\EXEC40\' "$saida"/telas/*_m0.txt 2>/dev/null && \
+                grep -q 'FORMA: CHAIN .*FORMEDCA\.exe' "$saida/log.txt" 2>/dev/null && \
+                grep -q 'FORMA: RUN .*SISTRUT\.exe' "$saida/log.txt" 2>/dev/null || extra_ok=0
+            fi
             sd_info="$sd_info; $exe $telas telas"
-            if [ "$rc" -ne 0 ] || [ "$telas" -eq 0 ] || [ "$fim" -eq 0 ] || [ -n "$achados" ]; then
+            if [ "$rc" -ne 0 ] || [ "$telas" -eq 0 ] || [ "$fim" -eq 0 ] || [ -n "$achados" ] || [ "$extra_ok" -ne 1 ]; then
                 sd_fail="$sd_fail $exe"
-                sd_rows="$sd_rows"$'\n'"     | $exe: saida $rc, $telas telas, fim no log: $fim, telas com A:/B: ou copia: ${achados:-nenhuma}"
+                sd_rows="$sd_rows"$'\n'"     | $exe: saida $rc, $telas telas, fim no log: $fim, cadeia ok: $extra_ok, telas com problema: ${achados:-nenhuma}"
             fi
         done
     fi
     if [ -z "$sd_fail" ]; then
         pass=$((pass + 1))
-        rows="$rows"$'\n'"PASS SEM_DISQUETE  ${sd_info#; }, sem A:/B: nem aviso de copia"
+        rows="$rows"$'\n'"PASS SEM_DISQUETE  ${sd_info#; }, sem A:/B:, erro nem aviso de copia"
     else
         fail=$((fail + 1))
         rows="$rows"$'\n'"FAIL SEM_DISQUETE (${sd_fail# })"
