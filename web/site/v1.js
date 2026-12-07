@@ -176,6 +176,26 @@
         const j = await r.json();
         return j.map((a) => (a.pasta ? a : { caminho: a.caminho, dados: Uint8Array.from(atob(a.b64), (c) => c.charCodeAt(0)) }));
     }
+    // corrige o SISTRUT.INI de instalacoes anteriores que apontava para C:\ em vez de
+    // C:\SISTRUT\EXEC40\ (causava erro 53 nos .INI, pedido de drive A: e falha no F2)
+    function migraIni(arquivos) {
+        const temIniExec = arquivos.some((a) => !a.pasta && a.caminho === '/C/SISTRUT/EXEC40/LAJE.INI');
+        const temIniRaiz = arquivos.some((a) => !a.pasta && a.caminho === '/C/LAJE.INI');
+        if (!temIniExec || temIniRaiz) return false;
+        let mudou = false;
+        for (const a of arquivos) {
+            if (a.pasta) continue;
+            if (a.caminho !== '/C/SISTRUT/SISTRUT.INI' && a.caminho !== '/C/SISTRUT/EXEC40/SISTRUT.INI') continue;
+            let txt = '';
+            for (let i = 0; i < a.dados.length; i++) txt += String.fromCharCode(a.dados[i]);
+            const novo = txt.replace(/^C:\\=DRIVE IMPLANTACAO(\r?)$/m, 'C:\\SISTRUT\\EXEC40\\=DRIVE IMPLANTACAO$1');
+            if (novo !== txt) {
+                a.dados = Uint8Array.from(novo, (c) => c.charCodeAt(0));
+                mudou = true;
+            }
+        }
+        return mudou;
+    }
     // arquivos correntes: do modulo que esta rodando ou do ultimo que terminou
     function correntes() {
         if (modulo) {
@@ -356,6 +376,7 @@
         const prog = (p.get('prog') || 'SISTRUT').toUpperCase();
         let arquivos = await leObras();
         if (!arquivos) arquivos = await instalacao();
+        else if (migraIni(arquivos)) await gravaObras(persistentes(arquivos));
         let args = [];
         if (prog !== 'SISTRUT') {
             // modulo aberto direto: a tela de entrada do gerenciador vem da semente (tools/troca_semente.py)

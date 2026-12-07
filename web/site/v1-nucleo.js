@@ -130,7 +130,7 @@
                                 const c = '/EXE/' + p + '.exe';
                                 if (!FS.analyzePath(c).exists) FS.writeFile(c, new Uint8Array(0));
                             }
-                            Object.assign(M.ENV, { SISTRUT_C: '/C', TEMP: '/TMP', TMP: '/TMP' }, opcoes.env || {});
+                            Object.assign(M.ENV, { SISTRUT_C: '/C', TEMP: '/TMP', TMP: '/TMP', COMSPEC: 'C:\\COMMAND.COM' }, opcoes.env || {});
                             FS.chdir(cwd0);
                         },
                     ],
