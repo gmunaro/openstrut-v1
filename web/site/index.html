@@ -22,6 +22,7 @@
   #teclado button { min-width: 2.6em; padding: 8px 4px; }
   #entrada { position: absolute; left: -1000px; width: 10px; opacity: 0; }
   footer { padding: 2px 8px; color: #888; font-size: 12px; }
+  footer a { color: #9bd; }
   .painel { position: fixed; inset: 0; background: rgba(0,0,0,.6); display: none; align-items: flex-start; justify-content: center; overflow: auto; z-index: 10; }
   .painel.aberto { display: flex; }
   .caixa { background: #262626; margin: 2vh auto; padding: 12px; border-radius: 6px; max-width: 900px; width: 96vw; }
@@ -58,7 +59,7 @@
   <button id="botaoDigitar">abc</button>
 </div>
 <input id="entrada" autocomplete="off" autocapitalize="off" spellcheck="false">
-<footer>OpenStrut: engenharia reversa independente do SISTRUT 4.0 (1991). As obras ficam gravadas neste navegador. Não use os resultados em projeto real sem conferência de um engenheiro.</footer>
+<footer>Módulos incluídos no 4.0: Laje, Viga (Detalhamento e Plotagem), Armação, Fôrma, Pilar, Configuração e Editor (Pórtico, Grelha, Treliça e Desenho/Plotagem de Laje/Pilar não fazem parte desta versão e dão "Erro de Operacao"). As obras ficam gravadas neste navegador. Engenharia reversa independente do SISTRUT 4.0 (1991). Não use os resultados em projeto real sem conferência de um engenheiro. <a href="https://gmunaro.github.io/openstrut/" target="_blank" rel="noopener">Abrir OpenStrut V2</a></footer>
 
 <div class="painel" id="painelArquivos"><div class="caixa">
   <h2>Arquivos do drive C:</h2>
