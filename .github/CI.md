@@ -4,7 +4,7 @@ Dois workflows em `.github/workflows/`. Os dois rodam os scripts de `tools/` e `
 
 ## build.yml
 
-Compila a OpenStrut V1 (os 28 programas de `src-original/` e o lançador `pacote/lancador/OPENSTRUT.BAS`) com o QB64 PE 4.7.0 e roda os testes que não dependem do original.
+Compila a OpenStrut V1 (os 28 programas de `src-original/`, o lançador `pacote/lancador/OPENSTRUT.BAS` e o tampão `pacote/tampao/TAMPAO.BAS`) com o QB64 PE 4.7.0 e roda os testes que não dependem do original.
 
 Quando roda:
 
@@ -29,7 +29,7 @@ Passos de cada job:
 
 1. Instala o QB64 PE pelo caminho oficial de cada sistema. No Windows extrai o `.7z` da release em `C:\qb64pe\qb64pe`. No Linux instala as dependências apt do `setup_lnx.sh` (e o Xvfb) e roda o `setup_lnx.sh` em `~/qb64pe`. No macOS roda o `setup_osx.command` em `~/qb64pe`. Exporta `QB64_DIR`.
 2. Cache da instalação limpa, com chave `qb64pe-<versão>-<runner>-mac<MACOSX_DEPLOYMENT_TARGET>`, salvo logo depois de instalar. As dependências apt do Linux são instaladas em todo run, porque cada programa é compilado e ligado contra elas.
-3. `bash tools/build.sh`: os 28 programas e o lançador em `build/`, todos `<NOME>.exe` (também no Linux e no macOS: o CHAIN do RT45 procura `<nome>.exe`), mais `build/sistrut-game/`.
+3. `bash tools/build.sh`: os 28 programas, o lançador e as 8 cópias do tampão (PORTICO, GRELHA, TRELICA, DIAGRAMA, LDESENHO, LPLOTA, PDESENHO, PPLOTA) em `build/`, todos `<NOME>.exe` (também no Linux e no macOS: o CHAIN do RT45 procura `<nome>.exe`), mais `build/sistrut-game/`.
 4. `bash tools/fumaca.sh`: roda o `OPENSTRUT.exe` com uma pasta de usuário vazia e um roteiro de teclas (`L{ENTER}`). Confere que o lançador montou a pasta C:, que o gerenciador fez CHAIN para o LAJE e que a tela gravada é o menu do LAJE. No Linux, sob `xvfb-run`.
 5. Testes de `tools/runtests.sh`:
    - a sonda T20 (`tests/retraducao/QB64_T20.BAS`): potências e raízes do RT45 da V1 contra os bits gravados no original (`QB45_T20.saida.bin`); a saída tem de ser igual à versionada (`QB64_T20.saida.txt`, com as 2 diferenças conhecidas). Nos três sistemas (`runtests.sh SONDA` no Linux e no macOS).
@@ -76,7 +76,7 @@ A versão dos pacotes é a tag sem o `v`. Fora de tag é `0.0.0-dev.<número do 
 
 ### O que o usuário instala
 
-O mesmo conteúdo nos três sistemas: os 28 programas, o lançador `OPENSTRUT.exe`, `sistrut-game/` (os `.INI` e as parametrizações da instalação do original), o ícone e o `LEIA-ME.txt` (`pacote/leia-me/`). O atalho abre o lançador, que:
+O mesmo conteúdo nos três sistemas: os 28 programas, o lançador `OPENSTRUT.exe`, os 8 tampões, `sistrut-game/` (os `.INI` e as parametrizações da instalação do original), o ícone e o `LEIA-ME.txt` (`pacote/leia-me/`). O atalho abre o lançador, que:
 
 1. usa como disco C: a pasta `OpenStrut` do usuário (`%USERPROFILE%\OpenStrut`, `~/OpenStrut`), ou a de `SISTRUT_C` se estiver definida;
 2. copia para ela `sistrut-game/` (`C:\SISTRUT\SISTRUT.INI` e `C:\SISTRUT\EXEC40\`), só o que falta, sem sobrescrever a configuração do usuário;

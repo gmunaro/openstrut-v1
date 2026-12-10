@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // pagina.cjs - teste da pagina no Chrome headless (o que o roteiro nao cobre): abrir um modulo
-// pelo menu do SISTRUT (com submodulo e volta por F2), migrar SISTRUT.INI antigo no IndexedDB,
+// pelo menu do SISTRUT (com submodulo e volta por F2), os 8 itens do menu que nao fazem parte do
+// 4.0 (tela do tampao e volta ao menu), migrar SISTRUT.INI antigo no IndexedDB,
 // importar/exportar arquivos, ver a impressora e mandar tecla pelo teclado virtual.
 // Uso: node web/tests/pagina.cjs <pasta do site>
 'use strict';
@@ -11,6 +12,18 @@ const { chromium } = require('playwright-core');
 const { serve, chrome } = require('./comum.cjs');
 
 const dist = process.argv[2];
+// itens do menu do gerenciador que nao fazem parte do 4.0 e as teclas que os escolhem
+// (letra do item; seta para a direita passa ao Diagramas, ao Desenho e a Plotagem)
+const TAMPOES = [
+    ['PORTICO', ['p']],
+    ['GRELHA', ['g']],
+    ['TRELICA', ['t']],
+    ['DIAGRAMA', ['g', 'ArrowRight']],
+    ['LDESENHO', ['l', 'ArrowRight']],
+    ['LPLOTA', ['l', 'ArrowRight', 'ArrowRight']],
+    ['PDESENHO', ['i', 'ArrowRight']],
+    ['PPLOTA', ['i', 'ArrowRight', 'ArrowRight']],
+];
 let falhas = 0;
 const confere = (ok, msg) => {
     console.log((ok ? 'OK     ' : 'FALHOU ') + msg);
@@ -68,6 +81,39 @@ serve(dist).then(async (s) => {
         await p.keyboard.press('F2');
         await esperaModulo(p, 'SISTRUT', 'cinza');
         confere(true, 'F2 volta do LAJE ao SISTRUT sem erro');
+
+        // os 8 itens do menu que nao fazem parte do 4.0: tela do tampao (v1-nucleo.js) e volta ao menu
+        for (const [nome, teclas] of TAMPOES) {
+            const antes = errosConsole.length;
+            try {
+                await p.click('#tela');
+                for (const k of teclas) {
+                    await p.keyboard.press(k);
+                    await p.waitForTimeout(300);
+                }
+                await p.keyboard.press('Enter');
+                await p.waitForFunction(
+                    (nome) => document.getElementById('estado').textContent === nome && (document.getElementById('tela').getAttribute('aria-label') || '').startsWith('Modulo ' + nome + ' '),
+                    nome,
+                    { timeout: 20000 }
+                );
+                const texto = await p.getAttribute('#tela', 'aria-label');
+                const esperado = ['Modulo ' + nome + ' nao incluido no SISTRUT 4.0'].concat(['PORTICO', 'GRELHA', 'TRELICA'].includes(nome) ? ['(era da versao 3.2)'] : [], ['Qualquer tecla volta ao menu']);
+                const preto = await p.evaluate(() => {
+                    const d = document.getElementById('tela').getContext('2d').getImageData(40, 200, 1, 1).data;
+                    return d[0] + d[1] + d[2] === 0;
+                });
+                await p.keyboard.press('x');
+                await esperaModulo(p, 'SISTRUT', 'cinza');
+                const novos = errosConsole.slice(antes);
+                confere(texto === esperado.join('\n') && preto && !novos.length, nome + ': tela "' + esperado.join(' / ') + '" e volta ao menu, sem erro' + (novos.length ? ' (console: ' + novos.join(' / ') + ')' : texto === esperado.join('\n') ? '' : ' (tela: ' + texto + ')'));
+            } catch (e) {
+                const novos = errosConsole.slice(antes);
+                confere(false, nome + ': sem a tela do tampao (' + String(e).split('\n')[0] + ')' + (novos.length ? ' (console: ' + novos.join(' / ') + ')' : ''));
+                await p.reload();
+                await esperaModulo(p, 'SISTRUT', 'cinza');
+            }
+        }
 
         // importar um arquivo na raiz do C:
         const tmp = path.join(os.tmpdir(), 'teste.laj');
@@ -163,7 +209,7 @@ serve(dist).then(async (s) => {
         await p.click('#botaoImpressao');
         confere((await p.textContent('#paginas')).includes('Nada foi impresso'), 'impressora vazia abre');
         const rodape = await p.textContent('footer');
-        confere(rodape.includes('Laje') && rodape.includes('OpenStrut V2'), 'rodape informa modulos do 4.0 e link da V2');
+        confere(rodape.includes('Laje') && rodape.includes('OpenStrut V2') && !rodape.includes('Erro de Operacao'), 'rodape informa modulos do 4.0 e link da V2');
         confere(errosConsole.length === 0, 'sem erro do runtime no console' + (errosConsole.length ? ': ' + errosConsole.join(' / ') : ''));
         confere(erros.length === 0, 'sem erro de JavaScript' + (erros.length ? ': ' + erros.join(' / ') : ''));
     } catch (e) {

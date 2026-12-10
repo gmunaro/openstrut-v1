@@ -8,7 +8,7 @@
 #   OpenStrut V1.app/Contents/
 #     MacOS/OpenStrut-V1      script que copia a V1 para ~/Library/Application
 #                             Support/OpenStrut/V1 e roda o OPENSTRUT.exe de lá
-#     Resources/V1/           os 28 programas, OPENSTRUT.exe e sistrut-game/
+#     Resources/V1/           os 28 programas, OPENSTRUT.exe, os tampões e sistrut-game/
 #     Resources/VERSAO, openstrut-v1.icns; Info.plist
 #   OpenStrut V2 (web).webloc  atalho para a V2 no navegador
 #   Aplicativos -> /Applications, LEIA-ME.txt

@@ -43,6 +43,46 @@
         }
         ctx.putImageData(imagem, 0, 0);
     }
+    // Tela do tampao de um modulo que nao faz parte do 4.0 (v1-nucleo.js, TAMPOES): o texto em
+    // 80x25 (celula de 8x16, cinza sobre preto, como o COLOR 7, 0 do TAMPAO.BAS) e uma tecla
+    // qualquer (fisica, do teclado virtual, ou um toque na tela) volta ao gerenciador; tecla
+    // segurada (repeticao do Enter que escolheu o item) nao conta. O texto vai tambem no
+    // aria-label da tela (leitor de tela e teste).
+    function aoTampao(exe, linhas) {
+        estado.textContent = exe;
+        tela.width = 640;
+        tela.height = 400;
+        imagem = null;
+        ctx.fillStyle = '#000';
+        ctx.fillRect(0, 0, 640, 400);
+        ctx.fillStyle = '#aaa';
+        ctx.font = '16px ui-monospace, Consolas, "Courier New", monospace';
+        ctx.textBaseline = 'top';
+        for (const [r, t] of linhas) {
+            const c0 = Math.floor((80 - t.length) / 2);
+            for (let i = 0; i < t.length; i++) ctx.fillText(t[i], (c0 + i) * 8, (r - 1) * 16, 8);
+        }
+        tela.setAttribute('aria-label', linhas.map((l) => l[1]).join('\n'));
+        if (!$('painelArquivos').classList.contains('aberto')) tela.focus();
+        return new Promise((ok) => {
+            const fim = (e) => {
+                if (e.type === 'pointerdown' && e.currentTarget !== tela && !(e.target.dataset && e.target.dataset.k)) return;
+                if (e.type === 'keydown' && (e.repeat || ['Shift', 'Control', 'Alt', 'Meta', 'CapsLock', 'NumLock'].includes(e.key))) return;
+                e.preventDefault();
+                tela.removeEventListener('keydown', fim);
+                entrada.removeEventListener('keydown', fim);
+                $('teclado').removeEventListener('pointerdown', fim);
+                tela.removeEventListener('pointerdown', fim);
+                tela.removeAttribute('aria-label');
+                ok();
+            };
+            tela.addEventListener('keydown', fim);
+            entrada.addEventListener('keydown', fim);
+            $('teclado').addEventListener('pointerdown', fim);
+            tela.addEventListener('pointerdown', fim);
+        });
+    }
+
     // espaco que sobra para a tela (cabecalho, teclado virtual, rodape)
     function ajustaTela() {
         const resto = document.querySelector('header').offsetHeight + $('teclado').offsetHeight + document.querySelector('footer').offsetHeight + 8;
@@ -345,6 +385,7 @@
             carrega,
             aoQuadro,
             aoSom,
+            aoTampao,
             log: (t) => console.log(t),
             aoModulo: (M, exe) => {
                 modulo = M;
