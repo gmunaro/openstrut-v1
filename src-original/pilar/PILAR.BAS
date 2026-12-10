@@ -2,7 +2,7 @@
 '  PILAR - OpenStrut V1: engenharia reversa independente do SISTRUT 4.0 (1991),
 '  retraduzido do original para QB64 PE. Textos de marca: src-original/marca.json.
 '  Gerado por tools/retraduz.py a partir de dump/PILAR/*.lift.txt (fora do repositorio).
-'  sha256 do EXE original: 3c05487700e3df9591481a13118689c3b78636c8d9561c2eeb0a4ce6af435f62
+'  sha256 do EXE original: 352f823280770d384f96b10965feee81ec7808c99ad88b4e4b81a4fcb73c47aa
 '  Cada comando termina com '@xxxxx = endereco linear do comando no EXE derivado
 '  (prep/, modulos realinhados a 64 KB); os nomes V_/A_xxxx sao enderecos DS:xxxx.
 '  Convencoes: docs/RETRADUCAO.md. Correcoes a mao: tools/retraduz.py CORRECOES e <familia>/correcoes.json.
@@ -12,24 +12,24 @@
 '$INCLUDE: 'COMUM_PILAR.BI'
 
 ' ---- variaveis do PILAR fora do COMMON (DS do programa)
-REDIM SHARED A_168e!(-32768 TO -32768, -32768 TO -32768)   ' matriz dinamica: ainda nao dimensionada
-REDIM SHARED A_16bc!(-32768 TO -32768)   ' matriz dinamica: ainda nao dimensionada
-REDIM SHARED A_16ea!(-32768 TO -32768, -32768 TO -32768, -32768 TO -32768)   ' matriz dinamica: ainda nao dimensionada
-REDIM SHARED A_1718!(-32768 TO -32768, -32768 TO -32768, -32768 TO -32768)   ' matriz dinamica: ainda nao dimensionada
-REDIM SHARED A_1746!(-32768 TO -32768, -32768 TO -32768)   ' matriz dinamica: ainda nao dimensionada
-REDIM SHARED A_1774!(-32768 TO -32768, -32768 TO -32768)   ' matriz dinamica: ainda nao dimensionada
-REDIM SHARED A_17a2!(-32768 TO -32768, -32768 TO -32768)   ' matriz dinamica: ainda nao dimensionada
-REDIM SHARED A_17d0!(-32768 TO -32768, -32768 TO -32768)   ' matriz dinamica: ainda nao dimensionada
-REDIM SHARED A_17fe!(-32768 TO -32768, -32768 TO -32768)   ' matriz dinamica: ainda nao dimensionada
-REDIM SHARED A_182c!(-32768 TO -32768)   ' matriz dinamica: ainda nao dimensionada
-REDIM SHARED A_185a!(-32768 TO -32768, -32768 TO -32768)   ' matriz dinamica: ainda nao dimensionada
-REDIM SHARED A_1888!(-32768 TO -32768, -32768 TO -32768)   ' matriz dinamica: ainda nao dimensionada
-REDIM SHARED A_18b6!(-32768 TO -32768)   ' matriz dinamica: ainda nao dimensionada
-REDIM SHARED A_18e4!(-32768 TO -32768)   ' matriz dinamica: ainda nao dimensionada
-REDIM SHARED A_1912!(-32768 TO -32768, -32768 TO -32768)   ' matriz dinamica: ainda nao dimensionada
-REDIM SHARED A_1940!(-32768 TO -32768, -32768 TO -32768)   ' matriz dinamica: ainda nao dimensionada
-REDIM SHARED A_196e!(-32768 TO -32768)   ' matriz dinamica: ainda nao dimensionada
-REDIM SHARED A_3580!(-32768 TO -32768)   ' matriz dinamica: ainda nao dimensionada
+REDIM SHARED A_169a!(-32768 TO -32768, -32768 TO -32768)   ' matriz dinamica: ainda nao dimensionada
+REDIM SHARED A_16c8!(-32768 TO -32768)   ' matriz dinamica: ainda nao dimensionada
+REDIM SHARED A_16f6!(-32768 TO -32768, -32768 TO -32768, -32768 TO -32768)   ' matriz dinamica: ainda nao dimensionada
+REDIM SHARED A_1724!(-32768 TO -32768, -32768 TO -32768, -32768 TO -32768)   ' matriz dinamica: ainda nao dimensionada
+REDIM SHARED A_1752!(-32768 TO -32768, -32768 TO -32768)   ' matriz dinamica: ainda nao dimensionada
+REDIM SHARED A_1780!(-32768 TO -32768, -32768 TO -32768)   ' matriz dinamica: ainda nao dimensionada
+REDIM SHARED A_17ae!(-32768 TO -32768, -32768 TO -32768)   ' matriz dinamica: ainda nao dimensionada
+REDIM SHARED A_17dc!(-32768 TO -32768, -32768 TO -32768)   ' matriz dinamica: ainda nao dimensionada
+REDIM SHARED A_180a!(-32768 TO -32768, -32768 TO -32768)   ' matriz dinamica: ainda nao dimensionada
+REDIM SHARED A_1838!(-32768 TO -32768)   ' matriz dinamica: ainda nao dimensionada
+REDIM SHARED A_1866!(-32768 TO -32768, -32768 TO -32768)   ' matriz dinamica: ainda nao dimensionada
+REDIM SHARED A_1894!(-32768 TO -32768, -32768 TO -32768)   ' matriz dinamica: ainda nao dimensionada
+REDIM SHARED A_18c2!(-32768 TO -32768)   ' matriz dinamica: ainda nao dimensionada
+REDIM SHARED A_18f0!(-32768 TO -32768)   ' matriz dinamica: ainda nao dimensionada
+REDIM SHARED A_191e!(-32768 TO -32768, -32768 TO -32768)   ' matriz dinamica: ainda nao dimensionada
+REDIM SHARED A_194c!(-32768 TO -32768, -32768 TO -32768)   ' matriz dinamica: ainda nao dimensionada
+REDIM SHARED A_197a!(-32768 TO -32768)   ' matriz dinamica: ainda nao dimensionada
+REDIM SHARED A_3590!(-32768 TO -32768)   ' matriz dinamica: ainda nao dimensionada
 DIM SHARED V_0f8a&
 DIM SHARED V_0f8e!
 DIM SHARED V_0f92$
@@ -308,23 +308,23 @@ DIM SHARED V_1414!
 DIM SHARED V_1418!
 DIM SHARED V_141c!
 DIM SHARED V_1420!
-DIM SHARED V_1424$
+DIM SHARED V_1424!
 DIM SHARED V_1428!
 DIM SHARED V_142c!
-DIM SHARED V_1430!
+DIM SHARED V_1430$
 DIM SHARED V_1434!
 DIM SHARED V_1438!
 DIM SHARED V_143c!
 DIM SHARED V_1440!
 DIM SHARED V_1444!
-DIM SHARED V_1448$
-DIM SHARED V_144c$
+DIM SHARED V_1448!
+DIM SHARED V_144c!
 DIM SHARED V_1450!
 DIM SHARED V_1454$
 DIM SHARED V_1458$
 DIM SHARED V_145c!
-DIM SHARED V_1460!
-DIM SHARED V_1464!
+DIM SHARED V_1460$
+DIM SHARED V_1464$
 DIM SHARED V_1468!
 DIM SHARED V_146c!
 DIM SHARED V_1470!
@@ -359,51 +359,51 @@ DIM SHARED V_14e0!
 DIM SHARED V_14e4!
 DIM SHARED V_14e8!
 DIM SHARED V_14ec!
-DIM SHARED V_14f0$
-DIM SHARED V_14f4$
+DIM SHARED V_14f0!
+DIM SHARED V_14f4!
 DIM SHARED V_14f8!
-DIM SHARED V_14fc!
+DIM SHARED V_14fc$
 DIM SHARED V_1500$
 DIM SHARED V_1504!
 DIM SHARED V_1508!
 DIM SHARED V_150c$
 DIM SHARED V_1510!
 DIM SHARED V_1514!
-DIM SHARED V_1518!
+DIM SHARED V_1518$
 DIM SHARED V_151c!
 DIM SHARED V_1520!
 DIM SHARED V_1524!
 DIM SHARED V_1528!
 DIM SHARED V_152c!
 DIM SHARED V_1530!
-DIM SHARED V_1534$
-DIM SHARED V_1538$
+DIM SHARED V_1534!
+DIM SHARED V_1538!
 DIM SHARED V_153c!
-DIM SHARED V_1540!
+DIM SHARED V_1540$
 DIM SHARED V_1544$
-DIM SHARED V_1548$
+DIM SHARED V_1548!
 DIM SHARED V_154c!
-DIM SHARED V_1550!
+DIM SHARED V_1550$
 DIM SHARED V_1554$
-DIM SHARED V_1558$
+DIM SHARED V_1558!
 DIM SHARED V_155c!
-DIM SHARED V_1560!
+DIM SHARED V_1560$
 DIM SHARED V_1564$
-DIM SHARED V_1568$
+DIM SHARED V_1568!
 DIM SHARED V_156c!
-DIM SHARED V_1570!
+DIM SHARED V_1570$
 DIM SHARED V_1574$
-DIM SHARED V_1578$
+DIM SHARED V_1578!
 DIM SHARED V_157c!
-DIM SHARED V_1586%
-DIM SHARED V_168a$
-DIM SHARED V_199c$
-DIM SHARED V_19a0$
-DIM SHARED V_19a4$
+DIM SHARED V_1580$
+DIM SHARED V_1584$
+DIM SHARED V_1588!
+DIM SHARED V_1592%
+DIM SHARED V_1696$
 DIM SHARED V_19a8$
-DIM SHARED V_19b4!
-DIM SHARED V_19b8!
-DIM SHARED V_19bc!
+DIM SHARED V_19ac$
+DIM SHARED V_19b0$
+DIM SHARED V_19b4$
 DIM SHARED V_19c0!
 DIM SHARED V_19c4!
 DIM SHARED V_19c8!
@@ -413,9 +413,9 @@ DIM SHARED V_19d4!
 DIM SHARED V_19d8!
 DIM SHARED V_19dc!
 DIM SHARED V_19e0!
+DIM SHARED V_19e4!
 DIM SHARED V_19e8!
 DIM SHARED V_19ec!
-DIM SHARED V_19f0!
 DIM SHARED V_19f4!
 DIM SHARED V_19f8!
 DIM SHARED V_19fc!
@@ -423,14 +423,14 @@ DIM SHARED V_1a00!
 DIM SHARED V_1a04!
 DIM SHARED V_1a08!
 DIM SHARED V_1a0c!
+DIM SHARED V_1a10!
 DIM SHARED V_1a14!
 DIM SHARED V_1a18!
-DIM SHARED V_1a1c!
 DIM SHARED V_1a20!
 DIM SHARED V_1a24!
+DIM SHARED V_1a28!
 DIM SHARED V_1a2c!
 DIM SHARED V_1a30!
-DIM SHARED V_1a34!
 DIM SHARED V_1a38!
 DIM SHARED V_1a3c!
 DIM SHARED V_1a40!
@@ -440,12 +440,12 @@ DIM SHARED V_1a4c!
 DIM SHARED V_1a50!
 DIM SHARED V_1a54!
 DIM SHARED V_1a58!
+DIM SHARED V_1a5c!
 DIM SHARED V_1a60!
 DIM SHARED V_1a64!
-DIM SHARED V_1a68!
+DIM SHARED V_1a6c!
+DIM SHARED V_1a70!
 DIM SHARED V_1a74!
-DIM SHARED V_1a78!
-DIM SHARED V_1a7c!
 DIM SHARED V_1a80!
 DIM SHARED V_1a84!
 DIM SHARED V_1a88!
@@ -456,16 +456,19 @@ DIM SHARED V_1a98!
 DIM SHARED V_1a9c!
 DIM SHARED V_1aa0!
 DIM SHARED V_1aa4!
-DIM SHARED V_1ab8!
-DIM SHARED V_1ac0!
+DIM SHARED V_1aa8!
+DIM SHARED V_1aac!
+DIM SHARED V_1ab0!
 DIM SHARED V_1ac4!
-DIM SHARED V_1acc%
-DIM SHARED V_1ace!
+DIM SHARED V_1acc!
+DIM SHARED V_1ad0!
+DIM SHARED V_1ad8%
+DIM SHARED V_1ada!
 DIM SHARED ST_123c!(0 TO 11)   ' matriz estatica em DS:123C (elementos de indice constante sao V_ no lift)
 
 ON ERROR GOTO RT_ERRO_FATAL   ' erro sem tratador do programa: RT_ERRO_SEM_TRATADOR (RT45)
 RT_INICIO "PILAR"
-' ---- M_PILAR @0x10030  (010030_M_PILAR.lift.txt; evidence_id (assembly): ev_756ce6d8abe60c2bd0a37c74e69f446d30bfae9e3d86c7afc0d87a4090d47a29)
+' ---- M_PILAR @0x10030  (010030_M_PILAR.lift.txt; evidence_id (assembly): ev_cde0d5eb040dc84b1ece11e4f47cc10fc8048dabd239a0f96e2bd8acc6a0016f)
 ' @10030 inicio do programa (B$?EVT)
 IF NOT (LEN(V_0dcc$) = 0) THEN GOTO L_101c0   '@10148
 RT_CLEAR   '@1015d (CLEAR zera as variaveis do programa e do COMMON, nao o estado do RT45)
@@ -477,34 +480,34 @@ L_101c0:
 ON ERROR GOTO L_11ed6
 RT_ONERR = &H11ed6   '@101c0
 GOSUB L_11f16   '@101cf
-REDIM A_18b6!(-32768 TO -32768)   '@101dc
-REDIM A_18e4!(-32768 TO -32768)   '@101ea
-REDIM A_1912!(-32768 TO -32768, -32768 TO -32768)   '@101f3
-REDIM A_1940!(-32768 TO -32768, -32768 TO -32768)   '@101fc
-REDIM A_196e!(-32768 TO -32768)   '@10205
-REDIM A_182c!(-32768 TO -32768)   '@1020e
-REDIM A_16bc!(-32768 TO -32768)   '@10217
-REDIM A_18b6!(0 TO 40)   '@10220
-REDIM A_18e4!(0 TO 40)   '@1023d
-REDIM A_1912!(0 TO 40, 0 TO 1)   '@10255
-REDIM A_1940!(0 TO 40, 0 TO 1)   '@10274
-REDIM A_196e!(0 TO 40)   '@10293
-REDIM A_182c!(0 TO 2)   '@102b0
-REDIM A_16bc!(0 TO 6)   '@102cd
+REDIM A_18c2!(-32768 TO -32768)   '@101dc
+REDIM A_18f0!(-32768 TO -32768)   '@101ea
+REDIM A_191e!(-32768 TO -32768, -32768 TO -32768)   '@101f3
+REDIM A_194c!(-32768 TO -32768, -32768 TO -32768)   '@101fc
+REDIM A_197a!(-32768 TO -32768)   '@10205
+REDIM A_1838!(-32768 TO -32768)   '@1020e
+REDIM A_16c8!(-32768 TO -32768)   '@10217
+REDIM A_18c2!(0 TO 40)   '@10220
+REDIM A_18f0!(0 TO 40)   '@1023d
+REDIM A_191e!(0 TO 40, 0 TO 1)   '@10255
+REDIM A_194c!(0 TO 40, 0 TO 1)   '@10274
+REDIM A_197a!(0 TO 40)   '@10293
+REDIM A_1838!(0 TO 2)   '@102b0
+REDIM A_16c8!(0 TO 6)   '@102cd
 CALL S_50042   '@102ef
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-V_0e8a$ = V_168a$   '@102f9
+V_0e8a$ = V_1696$   '@102f9
 IF NOT (LEN(V_0dcc$) > 0) THEN GOTO L_10328   '@1030b
 GOTO L_10760   '@10320
 L_10328:
-V_1a14! = 1.0   '@10328 DS:1af0
+V_1a20! = 1.0   '@10328 DS:1b00
 L_1033e:
-IF NOT (ENVIRON$(RT_CINT%(FX##(V_1a14!))) <> "") THEN GOTO L_103e0   '@1033f DS:1af4
-IF NOT (RT_INSTR%((1), (ENVIRON$(RT_CINT%(FX##(V_1a14!)))), ("COMSPEC")) > 0) THEN GOTO L_103c1   '@1035d DS:1af8
-V_0df0$ = RT_MID$((ENVIRON$(RT_CINT%(FX##(V_1a14!)))), (9), (1))   '@10387
+IF NOT (ENVIRON$(RT_CINT%(FX##(V_1a20!))) <> "") THEN GOTO L_103e0   '@1033f DS:1b04
+IF NOT (RT_INSTR%((1), (ENVIRON$(RT_CINT%(FX##(V_1a20!)))), ("COMSPEC")) > 0) THEN GOTO L_103c1   '@1035d DS:1b08
+V_0df0$ = RT_MID$((ENVIRON$(RT_CINT%(FX##(V_1a20!)))), (9), (1))   '@10387
 GOTO L_103e0   '@103b4
 L_103c1:
-V_1a14! = FX##(V_1a14!) + 1.0   '@103c1 DS:1af0
+V_1a20! = FX##(V_1a20!) + 1.0   '@103c1 DS:1b00
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
 GOTO L_1033e   '@103d7
 L_103e0:
@@ -513,39 +516,39 @@ V_0e08$ = CHR$(27) + CHR$(48)   '@10408
 V_0e0c$ = CHR$(27) + CHR$(78) + CHR$(6)   '@10430
 V_0e10$ = CHR$(27) + CHR$(79)   '@10468
 V_0e00$ = V_0df0$   '@10490
-L_BP0c% = (V_0e00$ = "A")   '@104a2 DS:1b04
-IF NOT ((V_0e00$ = "B" OR L_BP0c%) <> 0) THEN GOTO L_10500   '@104c7 DS:1b0a
-V_0e00$ = V_0e00$ + ":\"   '@104dc DS:1b10
+L_BP0c% = (V_0e00$ = "A")   '@104a2 DS:1b14
+IF NOT ((V_0e00$ = "B" OR L_BP0c%) <> 0) THEN GOTO L_10500   '@104c7 DS:1b1a
+V_0e00$ = V_0e00$ + ":\"   '@104dc DS:1b20
 GOTO L_10521   '@104f8
 L_10500:
-V_0e00$ = V_0e00$ + ":\SISTRUT\EXEC40\"   '@10500 DS:1b16
+V_0e00$ = V_0e00$ + ":\SISTRUT\EXEC40\"   '@10500 DS:1b26
 L_10521:
-V_0dcc$ = "CGA"   '@10521 DS:1b2c
-V_0dd0$ = "LPT1:"   '@10533 DS:1b34
-V_0dd4$ = "COM1:"   '@10545 DS:1b3e
-V_1a0c! = 1.0   '@10557 DS:1af0
-V_199c$ = ""   '@10568 DS:1af4
+V_0dcc$ = "CGA"   '@10521 DS:1b3c
+V_0dd0$ = "LPT1:"   '@10533 DS:1b44
+V_0dd4$ = "COM1:"   '@10545 DS:1b4e
+V_1a18! = 1.0   '@10557 DS:1b00
+V_19a8$ = ""   '@10568 DS:1b04
 L_10580:
-IF NOT (V_1a0c! < 18.0) THEN GOTO L_105ea   '@10581 DS:1b48
-V_199c$ = V_199c$ + CHR$(SCREEN(4, RT_CINT%(FX##(V_1a0c!))))   '@10596
-V_1a0c! = FX##(V_1a0c!) + 1.0   '@105cc DS:1af0
+IF NOT (V_1a18! < 18.0) THEN GOTO L_105ea   '@10581 DS:1b58
+V_19a8$ = V_19a8$ + CHR$(SCREEN(4, RT_CINT%(FX##(V_1a18!))))   '@10596
+V_1a18! = FX##(V_1a18!) + 1.0   '@105cc DS:1b00
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
 GOTO L_10580   '@105e2
 L_105ea:
 ' PROTECAO: verificacao de licenca do original desativada
-V_1a0c! = 1.0   '@10601 DS:1af0
-V_199c$ = ""   '@10612 DS:1af4
+V_1a18! = 1.0   '@10601 DS:1b00
+V_19a8$ = ""   '@10612 DS:1b04
 L_1062a:
-IF NOT (V_1a0c! < 40.0) THEN GOTO L_10694   '@1062b DS:1b62
-V_199c$ = V_199c$ + CHR$(SCREEN(5, RT_CINT%(FX##(V_1a0c!))))   '@10640
-V_1a0c! = FX##(V_1a0c!) + 1.0   '@10676 DS:1af0
+IF NOT (V_1a18! < 40.0) THEN GOTO L_10694   '@1062b DS:1b72
+V_19a8$ = V_19a8$ + CHR$(SCREEN(5, RT_CINT%(FX##(V_1a18!))))   '@10640
+V_1a18! = FX##(V_1a18!) + 1.0   '@10676 DS:1b00
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
 GOTO L_1062a   '@1068c
 L_10694:
-V_0e00$ = RTRIM$(RT_MID2$((V_199c$), (17)))   '@10694
-V_0dcc$ = RT_MID$((V_199c$), (1), (3))   '@106ba
-V_0dd0$ = RT_MID$((V_199c$), (4), (5))   '@106da
-V_0dd4$ = RT_MID$((V_199c$), (10), (5))   '@106fa
+V_0e00$ = RTRIM$(RT_MID2$((V_19a8$), (17)))   '@10694
+V_0dcc$ = RT_MID$((V_19a8$), (1), (3))   '@106ba
+V_0dd0$ = RT_MID$((V_19a8$), (4), (5))   '@106da
+V_0dd4$ = RT_MID$((V_19a8$), (10), (5))   '@106fa
 GOTO L_1075b   '@1071a
 L_10722:
 ' PROTECAO (removido)
@@ -554,171 +557,171 @@ L_10722:
 ' PROTECAO (removido)
 L_1075b:
 L_10760:   ' entrada vinda de 011acb_F_11acb
-V_0dc0! = 15.0   '@10765 DS:1bbc
-V_0dc8! = 1.0   '@10776 DS:1af0
-V_0dc4! = 15.0   '@10787 DS:1bbc
-V_0df4$ = "\"   '@10798 DS:1bc0
-V_0e28! = 20.0   '@107aa DS:1bc6
-V_0e30! = 60.0   '@107bb DS:1bca
-V_0e2c! = 40.0   '@107cc DS:1b62
-V_0e34! = 30.0   '@107dd DS:1bce
-V_0e38! = 40.0   '@107ee DS:1b62
+V_0dc0! = 15.0   '@10765 DS:1bcc
+V_0dc8! = 1.0   '@10776 DS:1b00
+V_0dc4! = 15.0   '@10787 DS:1bcc
+V_0df4$ = "\"   '@10798 DS:1bd0
+V_0e28! = 20.0   '@107aa DS:1bd6
+V_0e30! = 60.0   '@107bb DS:1bda
+V_0e2c! = 40.0   '@107cc DS:1b72
+V_0e34! = 30.0   '@107dd DS:1bde
+V_0e38! = 40.0   '@107ee DS:1b72
 V_0e3c% = 10   '@107ff
-V_0dd8$ = "m"   '@1080a DS:1bd2
-V_0ddc$ = "t"   '@1081c DS:1bd8
-V_0de4! = 1.0   '@1082e DS:1af0
-V_0de8! = 1.0   '@1083f DS:1af0
-V_0de0$ = "t/cm2"   '@10850 DS:1bde
-V_0dec! = 1.0   '@10862 DS:1af0
-V_0e66! = 0.1500000059604644775390625##   '@10873 DS:1be8
-V_0e6a! = 5.0   '@10884 DS:1bec
-V_0e7e$ = "B"   '@10895 DS:1b0a
+V_0dd8$ = "m"   '@1080a DS:1be2
+V_0ddc$ = "t"   '@1081c DS:1be8
+V_0de4! = 1.0   '@1082e DS:1b00
+V_0de8! = 1.0   '@1083f DS:1b00
+V_0de0$ = "t/cm2"   '@10850 DS:1bee
+V_0dec! = 1.0   '@10862 DS:1b00
+V_0e66! = 0.1500000059604644775390625##   '@10873 DS:1bf8
+V_0e6a! = 5.0   '@10884 DS:1bfc
+V_0e7e$ = "B"   '@10895 DS:1b1a
 READ A_0ecc!(0), A_0ecc!(1), A_0ecc!(2), A_0ecc!(3), A_0ecc!(4), A_0ecc!(5), A_0ecc!(6), A_0ecc!(7), A_0ecc!(8), A_0ecc!(9), A_0ecc!(10), A_0ecc!(11), A_0ecc!(12)   '@108ad
 READ A_0efa!(0), A_0efa!(1), A_0efa!(2), A_0efa!(3), A_0efa!(4), A_0efa!(5), A_0efa!(6), A_0efa!(7), A_0efa!(8), A_0efa!(9), A_0efa!(10), A_0efa!(11), A_0efa!(12)   '@109df
-V_0e46! = 0.89999997615814208984375##   '@10b0b DS:1bf0
-V_0e52! = 2.0   '@10b1c DS:1bf4
-V_0e56$ = "S"   '@10b2d DS:1bf8
-V_0e82$ = "I"   '@10b3f DS:1bfe
-V_0e86$ = "S"   '@10b51 DS:1bf8
-V_0e72! = 40.0   '@10b63 DS:1b62
-V_0e76! = 80.0   '@10b74 DS:1c04
-V_0e7a! = 140.0   '@10b85 DS:1c08
-V_0e42! = 0.0   '@10b96 DS:1c0c
-V_0e4a! = 0.949999988079071044921875##   '@10ba7 DS:1c10
-V_0e4e! = 1.10000002384185791015625##   '@10bb8 DS:1c14
-V_0e1c! = 1.39999997615814208984375##   '@10bc9 DS:1c18
-V_0e20! = 1.39999997615814208984375##   '@10bda DS:1c18
-V_0e24! = 1.14999997615814208984375##   '@10beb DS:1c1c
-V_0e5a! = ATN(FX##(1.0#)) * 4.0#   '@10bfc DS:1c20,1c28
-V_0e14$ = "SISTRUT"   '@10c19 DS:1c30
-V_0e18$ = "A:\"   '@10c2b DS:1c3c
+V_0e46! = 0.89999997615814208984375##   '@10b0b DS:1c00
+V_0e52! = 2.0   '@10b1c DS:1c04
+V_0e56$ = "S"   '@10b2d DS:1c08
+V_0e82$ = "I"   '@10b3f DS:1c0e
+V_0e86$ = "S"   '@10b51 DS:1c08
+V_0e72! = 40.0   '@10b63 DS:1b72
+V_0e76! = 80.0   '@10b74 DS:1c14
+V_0e7a! = 140.0   '@10b85 DS:1c18
+V_0e42! = 0.0   '@10b96 DS:1c1c
+V_0e4a! = 0.949999988079071044921875##   '@10ba7 DS:1c20
+V_0e4e! = 1.10000002384185791015625##   '@10bb8 DS:1c24
+V_0e1c! = 1.39999997615814208984375##   '@10bc9 DS:1c28
+V_0e20! = 1.39999997615814208984375##   '@10bda DS:1c28
+V_0e24! = 1.14999997615814208984375##   '@10beb DS:1c2c
+V_0e5a! = ATN(FX##(1.0#)) * 4.0#   '@10bfc DS:1c30,1c38
+V_0e14$ = "SISTRUT"   '@10c19 DS:1c40
+V_0e18$ = "A:\"   '@10c2b DS:1c4c
 ON ERROR GOTO L_11b3b
 RT_ONERR = &H11b3b   '@10c3d
-OPEN RT_ARQ$(V_0e00$ + "PILAR.INI") FOR INPUT AS #1   '@10c4c DS:1bfe,1c44
-LINE INPUT #1, V_199c$   '@10c70 DS:1af4
-V_0df0$ = RT_MID$((V_199c$), (1), (RT_INSTR%((1), (V_199c$), ("=")) - 1))   '@10c93 DS:1c52
-LINE INPUT #1, V_199c$   '@10cbf DS:1af4
-V_0df4$ = RT_MID$((V_199c$), (1), (RT_INSTR%((1), (V_199c$), ("=")) - 1))   '@10ce2 DS:1c52
-IF NOT (RT_MID$((V_0df4$), (1), (1)) <> "\") THEN GOTO L_10d4c   '@10d0e DS:1bc0
-V_0df4$ = "\" + V_0df4$   '@10d30 DS:1bc0
+OPEN RT_ARQ$(V_0e00$ + "PILAR.INI") FOR INPUT AS #1   '@10c4c DS:1c0e,1c54
+LINE INPUT #1, V_19a8$   '@10c70 DS:1b04
+V_0df0$ = RT_MID$((V_19a8$), (1), (RT_INSTR%((1), (V_19a8$), ("=")) - 1))   '@10c93 DS:1c62
+LINE INPUT #1, V_19a8$   '@10cbf DS:1b04
+V_0df4$ = RT_MID$((V_19a8$), (1), (RT_INSTR%((1), (V_19a8$), ("=")) - 1))   '@10ce2 DS:1c62
+IF NOT (RT_MID$((V_0df4$), (1), (1)) <> "\") THEN GOTO L_10d4c   '@10d0e DS:1bd0
+V_0df4$ = "\" + V_0df4$   '@10d30 DS:1bd0
 L_10d4c:
 L_BP0c% = (LEN(V_0df4$) > 1)   '@10d4c
-IF NOT ((RT_RIGHT$((V_0df4$), (1)) <> "\" AND L_BP0c%) <> 0) THEN GOTO L_10da9   '@10d6e DS:1bc0
-V_0df4$ = V_0df4$ + "\"   '@10d8d DS:1bc0
+IF NOT ((RT_RIGHT$((V_0df4$), (1)) <> "\" AND L_BP0c%) <> 0) THEN GOTO L_10da9   '@10d6e DS:1bd0
+V_0df4$ = V_0df4$ + "\"   '@10d8d DS:1bd0
 L_10da9:
-LINE INPUT #1, V_199c$   '@10da9 DS:1af4
-V_0e14$ = RT_MID$((V_199c$), (1), (RT_INSTR%((1), (V_199c$), ("=")) - 1))   '@10dcc DS:1c52
-LINE INPUT #1, V_199c$   '@10df8 DS:1af4
-V_0e18$ = RT_MID$((V_199c$), (1), (RT_INSTR%((1), (V_199c$), ("=")) - 1))   '@10e1b DS:1c52
-LINE INPUT #1, V_199c$   '@10e47 DS:1af4
-IF NOT (VAL(V_199c$) >= 1.0#) THEN GOTO L_10ea8   '@10e6a DS:1c20
-V_0e28! = VAL(V_199c$)   '@10e8e
+LINE INPUT #1, V_19a8$   '@10da9 DS:1b04
+V_0e14$ = RT_MID$((V_19a8$), (1), (RT_INSTR%((1), (V_19a8$), ("=")) - 1))   '@10dcc DS:1c62
+LINE INPUT #1, V_19a8$   '@10df8 DS:1b04
+V_0e18$ = RT_MID$((V_19a8$), (1), (RT_INSTR%((1), (V_19a8$), ("=")) - 1))   '@10e1b DS:1c62
+LINE INPUT #1, V_19a8$   '@10e47 DS:1b04
+IF NOT (VAL(V_19a8$) >= 1.0#) THEN GOTO L_10ea8   '@10e6a DS:1c30
+V_0e28! = VAL(V_19a8$)   '@10e8e
 L_10ea8:
-LINE INPUT #1, V_199c$   '@10ea8 DS:1af4
-IF NOT (VAL(V_199c$) >= 1.0#) THEN GOTO L_10f09   '@10ecb DS:1c20
-V_0e30! = VAL(V_199c$)   '@10eef
+LINE INPUT #1, V_19a8$   '@10ea8 DS:1b04
+IF NOT (VAL(V_19a8$) >= 1.0#) THEN GOTO L_10f09   '@10ecb DS:1c30
+V_0e30! = VAL(V_19a8$)   '@10eef
 L_10f09:
-LINE INPUT #1, V_199c$   '@10f09 DS:1af4
-IF NOT (VAL(V_199c$) >= 1.0#) THEN GOTO L_10f6a   '@10f2c DS:1c20
-V_0e2c! = VAL(V_199c$)   '@10f50
+LINE INPUT #1, V_19a8$   '@10f09 DS:1b04
+IF NOT (VAL(V_19a8$) >= 1.0#) THEN GOTO L_10f6a   '@10f2c DS:1c30
+V_0e2c! = VAL(V_19a8$)   '@10f50
 L_10f6a:
-LINE INPUT #1, V_199c$   '@10f6a DS:1af4
-IF NOT (VAL(V_199c$) >= 1.0#) THEN GOTO L_10fcb   '@10f8d DS:1c20
-V_0e34! = VAL(V_199c$)   '@10fb1
+LINE INPUT #1, V_19a8$   '@10f6a DS:1b04
+IF NOT (VAL(V_19a8$) >= 1.0#) THEN GOTO L_10fcb   '@10f8d DS:1c30
+V_0e34! = VAL(V_19a8$)   '@10fb1
 L_10fcb:
-LINE INPUT #1, V_199c$   '@10fcb DS:1af4
-IF NOT (VAL(V_199c$) >= 1.0#) THEN GOTO L_1102c   '@10fee DS:1c20
-V_0e38! = VAL(V_199c$)   '@11012
+LINE INPUT #1, V_19a8$   '@10fcb DS:1b04
+IF NOT (VAL(V_19a8$) >= 1.0#) THEN GOTO L_1102c   '@10fee DS:1c30
+V_0e38! = VAL(V_19a8$)   '@11012
 L_1102c:
-LINE INPUT #1, V_199c$   '@1102c DS:1af4
-IF NOT (VAL(V_199c$) >= 1.0#) THEN GOTO L_11093   '@1104f DS:1c20
-V_0e3c% = RT_CINT%(FX##(VAL(V_199c$)) - 1.0#)   '@11073 DS:1c58
+LINE INPUT #1, V_19a8$   '@1102c DS:1b04
+IF NOT (VAL(V_19a8$) >= 1.0#) THEN GOTO L_11093   '@1104f DS:1c30
+V_0e3c% = RT_CINT%(FX##(VAL(V_19a8$)) - 1.0#)   '@11073 DS:1c68
 L_11093:
-LINE INPUT #1, V_199c$   '@11093 DS:1af4
-V_0dd8$ = RT_MID$((V_199c$), (1), (RT_INSTR%((1), (V_199c$), ("=")) - 1))   '@110b6 DS:1c52
-LINE INPUT #1, V_199c$   '@110e2 DS:1af4
-V_0ddc$ = RT_MID$((V_199c$), (1), (RT_INSTR%((1), (V_199c$), ("=")) - 1))   '@11105 DS:1c52
-LINE INPUT #1, V_199c$   '@11131 DS:1af4
-V_0de4! = VAL(V_199c$)   '@11154
-LINE INPUT #1, V_199c$   '@1116e DS:1af4
-V_0de8! = VAL(V_199c$)   '@11191
-LINE INPUT #1, V_199c$   '@111ab DS:1af4
-V_0de0$ = RT_MID$((V_199c$), (1), (RT_INSTR%((1), (V_199c$), ("=")) - 1))   '@111ce DS:1c52
-LINE INPUT #1, V_199c$   '@111fa DS:1af4
-V_0dec! = VAL(V_199c$)   '@1121d
-LINE INPUT #1, V_199c$   '@11237 DS:1af4
-V_0e66! = VAL(V_199c$)   '@1125a
-LINE INPUT #1, V_199c$   '@11274 DS:1af4
-V_0e6a! = VAL(V_199c$)   '@11297
-LINE INPUT #1, V_199c$   '@112b1 DS:1af4
-V_0e7e$ = RT_MID$((V_199c$), (1), (RT_INSTR%((1), (V_199c$), ("=")) - 1))   '@112d4 DS:1c52
-LINE INPUT #1, V_199c$   '@11300 DS:1af4
-FOR V_1a18! = 0.0 TO 12.0   '@11323 DS:1af0,1c0c,1c60
-INPUT #1, A_0ecc!(RT_CINT%(FX##(V_1a18!)))   '@11330
+LINE INPUT #1, V_19a8$   '@11093 DS:1b04
+V_0dd8$ = RT_MID$((V_19a8$), (1), (RT_INSTR%((1), (V_19a8$), ("=")) - 1))   '@110b6 DS:1c62
+LINE INPUT #1, V_19a8$   '@110e2 DS:1b04
+V_0ddc$ = RT_MID$((V_19a8$), (1), (RT_INSTR%((1), (V_19a8$), ("=")) - 1))   '@11105 DS:1c62
+LINE INPUT #1, V_19a8$   '@11131 DS:1b04
+V_0de4! = VAL(V_19a8$)   '@11154
+LINE INPUT #1, V_19a8$   '@1116e DS:1b04
+V_0de8! = VAL(V_19a8$)   '@11191
+LINE INPUT #1, V_19a8$   '@111ab DS:1b04
+V_0de0$ = RT_MID$((V_19a8$), (1), (RT_INSTR%((1), (V_19a8$), ("=")) - 1))   '@111ce DS:1c62
+LINE INPUT #1, V_19a8$   '@111fa DS:1b04
+V_0dec! = VAL(V_19a8$)   '@1121d
+LINE INPUT #1, V_19a8$   '@11237 DS:1b04
+V_0e66! = VAL(V_19a8$)   '@1125a
+LINE INPUT #1, V_19a8$   '@11274 DS:1b04
+V_0e6a! = VAL(V_19a8$)   '@11297
+LINE INPUT #1, V_19a8$   '@112b1 DS:1b04
+V_0e7e$ = RT_MID$((V_19a8$), (1), (RT_INSTR%((1), (V_19a8$), ("=")) - 1))   '@112d4 DS:1c62
+LINE INPUT #1, V_19a8$   '@11300 DS:1b04
+FOR V_1a24! = 0.0 TO 12.0   '@11323 DS:1b00,1c1c,1c70
+INPUT #1, A_0ecc!(RT_CINT%(FX##(V_1a24!)))   '@11330
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
-NEXT V_1a18!   '@11361 DS:1af0,1c60
-LINE INPUT #1, V_199c$   '@1138a DS:1af4
-FOR V_1a18! = 0.0 TO 12.0   '@113ad DS:1af0,1c0c,1c60
-INPUT #1, A_0efa!(RT_CINT%(FX##(V_1a18!)))   '@113ba
+NEXT V_1a24!   '@11361 DS:1b00,1c70
+LINE INPUT #1, V_19a8$   '@1138a DS:1b04
+FOR V_1a24! = 0.0 TO 12.0   '@113ad DS:1b00,1c1c,1c70
+INPUT #1, A_0efa!(RT_CINT%(FX##(V_1a24!)))   '@113ba
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
-NEXT V_1a18!   '@113eb DS:1af0,1c60
-LINE INPUT #1, V_199c$   '@11414 DS:1af4
-V_0e46! = VAL(V_199c$)   '@11437
-LINE INPUT #1, V_199c$   '@11451 DS:1af4
-V_0e52! = VAL(V_199c$)   '@11474
-LINE INPUT #1, V_199c$   '@1148e DS:1af4
-V_0e56$ = RT_MID$((V_199c$), (1), (RT_INSTR%((1), (V_199c$), ("=")) - 1))   '@114b1 DS:1c52
-LINE INPUT #1, V_199c$   '@114dd DS:1af4
-V_0e82$ = RT_MID$((V_199c$), (1), (RT_INSTR%((1), (V_199c$), ("=")) - 1))   '@11500 DS:1c52
-LINE INPUT #1, V_199c$   '@1152c DS:1af4
-V_0e86$ = RT_MID$((V_199c$), (1), (RT_INSTR%((1), (V_199c$), ("=")) - 1))   '@1154f DS:1c52
-LINE INPUT #1, V_199c$   '@1157b DS:1af4
-V_0e72! = VAL(V_199c$)   '@1159e
-LINE INPUT #1, V_199c$   '@115b8 DS:1af4
-V_0e76! = VAL(V_199c$)   '@115db
-LINE INPUT #1, V_199c$   '@115f5 DS:1af4
-V_0e7a! = VAL(V_199c$)   '@11618
-LINE INPUT #1, V_199c$   '@11632 DS:1af4
-V_0e42! = VAL(V_199c$)   '@11655
-LINE INPUT #1, V_199c$   '@1166f DS:1af4
-V_0e4a! = VAL(V_199c$)   '@11692
-LINE INPUT #1, V_199c$   '@116ac DS:1af4
-V_0e4e! = VAL(V_199c$)   '@116cf
-LINE INPUT #1, V_199c$   '@116e9 DS:1af4
-V_0e1c! = VAL(V_199c$)   '@1170c
-LINE INPUT #1, V_199c$   '@11726 DS:1af4
-V_0e20! = VAL(V_199c$)   '@11749
-LINE INPUT #1, V_199c$   '@11763 DS:1af4
-V_0e24! = VAL(V_199c$)   '@11786
-LINE INPUT #1, V_199c$   '@117a0 DS:1af4
-V_0e04$ = RT_MID$((V_199c$), (1), (RT_INSTR%((1), (V_199c$), ("=")) - 1))   '@117c3 DS:1c52
-LINE INPUT #1, V_199c$   '@117ef DS:1af4
-V_0e08$ = RT_MID$((V_199c$), (1), (RT_INSTR%((1), (V_199c$), ("=")) - 1))   '@11812 DS:1c52
-LINE INPUT #1, V_199c$   '@1183e DS:1af4
-V_0e0c$ = RT_MID$((V_199c$), (1), (RT_INSTR%((1), (V_199c$), ("=")) - 1))   '@11861 DS:1c52
-LINE INPUT #1, V_199c$   '@1188d DS:1af4
-V_0e10$ = RT_MID$((V_199c$), (1), (RT_INSTR%((1), (V_199c$), ("=")) - 1))   '@118b0 DS:1c52
+NEXT V_1a24!   '@113eb DS:1b00,1c70
+LINE INPUT #1, V_19a8$   '@11414 DS:1b04
+V_0e46! = VAL(V_19a8$)   '@11437
+LINE INPUT #1, V_19a8$   '@11451 DS:1b04
+V_0e52! = VAL(V_19a8$)   '@11474
+LINE INPUT #1, V_19a8$   '@1148e DS:1b04
+V_0e56$ = RT_MID$((V_19a8$), (1), (RT_INSTR%((1), (V_19a8$), ("=")) - 1))   '@114b1 DS:1c62
+LINE INPUT #1, V_19a8$   '@114dd DS:1b04
+V_0e82$ = RT_MID$((V_19a8$), (1), (RT_INSTR%((1), (V_19a8$), ("=")) - 1))   '@11500 DS:1c62
+LINE INPUT #1, V_19a8$   '@1152c DS:1b04
+V_0e86$ = RT_MID$((V_19a8$), (1), (RT_INSTR%((1), (V_19a8$), ("=")) - 1))   '@1154f DS:1c62
+LINE INPUT #1, V_19a8$   '@1157b DS:1b04
+V_0e72! = VAL(V_19a8$)   '@1159e
+LINE INPUT #1, V_19a8$   '@115b8 DS:1b04
+V_0e76! = VAL(V_19a8$)   '@115db
+LINE INPUT #1, V_19a8$   '@115f5 DS:1b04
+V_0e7a! = VAL(V_19a8$)   '@11618
+LINE INPUT #1, V_19a8$   '@11632 DS:1b04
+V_0e42! = VAL(V_19a8$)   '@11655
+LINE INPUT #1, V_19a8$   '@1166f DS:1b04
+V_0e4a! = VAL(V_19a8$)   '@11692
+LINE INPUT #1, V_19a8$   '@116ac DS:1b04
+V_0e4e! = VAL(V_19a8$)   '@116cf
+LINE INPUT #1, V_19a8$   '@116e9 DS:1b04
+V_0e1c! = VAL(V_19a8$)   '@1170c
+LINE INPUT #1, V_19a8$   '@11726 DS:1b04
+V_0e20! = VAL(V_19a8$)   '@11749
+LINE INPUT #1, V_19a8$   '@11763 DS:1b04
+V_0e24! = VAL(V_19a8$)   '@11786
+LINE INPUT #1, V_19a8$   '@117a0 DS:1b04
+V_0e04$ = RT_MID$((V_19a8$), (1), (RT_INSTR%((1), (V_19a8$), ("=")) - 1))   '@117c3 DS:1c62
+LINE INPUT #1, V_19a8$   '@117ef DS:1b04
+V_0e08$ = RT_MID$((V_19a8$), (1), (RT_INSTR%((1), (V_19a8$), ("=")) - 1))   '@11812 DS:1c62
+LINE INPUT #1, V_19a8$   '@1183e DS:1b04
+V_0e0c$ = RT_MID$((V_19a8$), (1), (RT_INSTR%((1), (V_19a8$), ("=")) - 1))   '@11861 DS:1c62
+LINE INPUT #1, V_19a8$   '@1188d DS:1b04
+V_0e10$ = RT_MID$((V_19a8$), (1), (RT_INSTR%((1), (V_19a8$), ("=")) - 1))   '@118b0 DS:1c62
 CLOSE #1   '@118dc
 ON ERROR GOTO L_11ed6
 RT_ONERR = &H11ed6   '@118eb
-V_199c$ = V_0e04$   '@118fa
+V_19a8$ = V_0e04$   '@118fa
 GOSUB L_11bbc   '@1190c
-V_0e04$ = V_19a0$   '@11919
-V_199c$ = V_0e08$   '@1192b
+V_0e04$ = V_19ac$   '@11919
+V_19a8$ = V_0e08$   '@1192b
 GOSUB L_11bbc   '@1193d
-V_0e08$ = V_19a0$   '@1194a
-V_199c$ = V_0e0c$   '@1195c
+V_0e08$ = V_19ac$   '@1194a
+V_19a8$ = V_0e0c$   '@1195c
 GOSUB L_11bbc   '@1196e
-V_0e0c$ = V_19a0$   '@1197b
-V_199c$ = V_0e10$   '@1198d
+V_0e0c$ = V_19ac$   '@1197b
+V_19a8$ = V_0e10$   '@1198d
 GOSUB L_11bbc   '@1199f
-V_0e10$ = V_19a0$   '@119ac
+V_0e10$ = V_19ac$   '@119ac
 L_119c3:   ' entrada vinda de 011acb_F_11acb
 V_0df8$ = V_0df0$   '@119c8
 V_0dfc$ = V_0df4$   '@119da
-L_BP0c% = (V_0df8$ <> "A")   '@119ec DS:1b04
-IF NOT ((V_0df8$ <> "B" AND L_BP0c%) <> 0) THEN GOTO L_11a72   '@11a11 DS:1b0a
-L_BP0c% = (LEN(V_0dfc$) > 1)   '@11a26 DS:1c64
+L_BP0c% = (V_0df8$ <> "A")   '@119ec DS:1b14
+IF NOT ((V_0df8$ <> "B" AND L_BP0c%) <> 0) THEN GOTO L_11a72   '@11a11 DS:1b1a
+L_BP0c% = (LEN(V_0dfc$) > 1)   '@11a26 DS:1c74
 CHDIR RT_ARQ$(V_0df8$ + ":" + RT_LEFT$((V_0dfc$), (LEN(V_0dfc$) + L_BP0c%)))   '@11a53
 L_11a72:
 V_0e5e! = V_0e66!   '@11a72
@@ -729,58 +732,58 @@ PCOPY 0, 1   '@11aa3
 ON ERROR GOTO L_11ed6
 RT_ONERR = &H11ed6   '@11ab4
 GOTO L_11c9b   '@11ac3
-' ---- F_11acb @0x11acb  (011acb_F_11acb.lift.txt; evidence_id (assembly): ev_8c89d9c781c016c8eee4b3752225717513d4e10dca7397d9b2a3d0bbe03a90cb)
+' ---- F_11acb @0x11acb  (011acb_F_11acb.lift.txt; evidence_id (assembly): ev_834340b954de1176a38df10b10aacfd5dc2652512f0f096de6f58f94e095d157)
 L_11ad0:   ' entrada vinda de 010030_M_PILAR
 ON ERROR GOTO L_11ed6
 RT_ONERR = &H11ed6   '@11ad5
-V_0dcc$ = "HER"   '@11ae4 DS:1c6a
-V_0dc0! = 14.0   '@11af6 DS:1c72
-V_0dc8! = 0.0   '@11b07 DS:1c0c
-V_0dc4! = 9.0   '@11b18 DS:1c76
+V_0dcc$ = "HER"   '@11ae4 DS:1c7a
+V_0dc0! = 14.0   '@11af6 DS:1c82
+V_0dc8! = 0.0   '@11b07 DS:1c1c
+V_0dc4! = 9.0   '@11b18 DS:1c86
 RESUME L_11c9b   '@11b29
 L_11b3b:   ' entrada vinda de 010030_M_PILAR
 CLOSE #1   '@11b40
-IF NOT (RT_INSTR%((1), ("CDEF"), (RT_MID$((V_0e00$), (1), (1)))) > 0) THEN GOTO L_11b9b   '@11b4f DS:1c7a
-V_0e00$ = "A:\"   '@11b77 DS:1c3c
+IF NOT (RT_INSTR%((1), ("CDEF"), (RT_MID$((V_0e00$), (1), (1)))) > 0) THEN GOTO L_11b9b   '@11b4f DS:1c8a
+V_0e00$ = "A:\"   '@11b77 DS:1c4c
 RESUME L_10760   '@11b89
 L_11b9b:
 ON ERROR GOTO L_11ed6
 RT_ONERR = &H11ed6   '@11b9b
 RESUME L_119c3   '@11baa
 L_11bbc:   ' sub-rotina (alvo de GOSUB); entrada vinda de 010030_M_PILAR
-V_1a0c! = 0.0   '@11bc1 DS:1c0c
-V_19a0$ = ""   '@11bd2 DS:1af4
+V_1a18! = 0.0   '@11bc1 DS:1c1c
+V_19ac$ = ""   '@11bd2 DS:1b04
 L_11bea:
-IF NOT (RT_INSTR%((RT_CINT%(FX##(V_1a0c!) + 1.0)), (V_199c$), ("(")) > 0) THEN GOTO L_11c8c   '@11beb DS:1af0,1c82
-V_1a0c! = RT_INSTR%((RT_CINT%(FX##(V_1a0c!) + 1.0)), (V_199c$), ("(")) + 1   '@11c0e DS:1af0,1c82
-V_19a0$ = V_19a0$ + CHR$(RT_CINT%(FX##(VAL(RT_MID2$((V_199c$), (RT_CINT%(FX##(V_1a0c!))))))))   '@11c3d
+IF NOT (RT_INSTR%((RT_CINT%(FX##(V_1a18!) + 1.0)), (V_19a8$), ("(")) > 0) THEN GOTO L_11c8c   '@11beb DS:1b00,1c92
+V_1a18! = RT_INSTR%((RT_CINT%(FX##(V_1a18!) + 1.0)), (V_19a8$), ("(")) + 1   '@11c0e DS:1b00,1c92
+V_19ac$ = V_19ac$ + CHR$(RT_CINT%(FX##(VAL(RT_MID2$((V_19a8$), (RT_CINT%(FX##(V_1a18!))))))))   '@11c3d
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
 GOTO L_11bea   '@11c84
 L_11c8c:
 RETURN   '@11c8c
 L_11c9b:   ' entrada vinda de 010030_M_PILAR
-REDIM A_185a!(-32768 TO -32768, -32768 TO -32768)   '@11ca0
-REDIM A_1888!(-32768 TO -32768, -32768 TO -32768)   '@11cae
-REDIM A_16ea!(-32768 TO -32768, -32768 TO -32768, -32768 TO -32768)   '@11cb7
-REDIM A_1718!(-32768 TO -32768, -32768 TO -32768, -32768 TO -32768)   '@11cc0
-REDIM A_168e!(-32768 TO -32768, -32768 TO -32768)   '@11cc9
-REDIM A_1746!(-32768 TO -32768, -32768 TO -32768)   '@11cd2
-REDIM A_1774!(-32768 TO -32768, -32768 TO -32768)   '@11cdb
-REDIM A_17a2!(-32768 TO -32768, -32768 TO -32768)   '@11ce4
-REDIM A_17d0!(-32768 TO -32768, -32768 TO -32768)   '@11ced
-REDIM A_17fe!(-32768 TO -32768, -32768 TO -32768)   '@11cf6
-REDIM A_185a!(0 TO CINT(V_0e28!), 0 TO 8)   '@11cff
-REDIM A_1888!(0 TO CINT(V_0e28!), 0 TO 3)   '@11d2a
-REDIM A_16ea!(0 TO CINT(V_0e28!), 0 TO CINT(V_0e2c!), 0 TO 1)   '@11d55
-REDIM A_1718!(0 TO CINT(V_0e28!), 0 TO CINT(V_0e30!), 0 TO 2)   '@11d8e
-REDIM A_168e!(0 TO CINT(V_0e28!), 0 TO 5)   '@11dc7
-REDIM A_1746!(0 TO CINT(V_0e2c!), 0 TO 1)   '@11df2
-REDIM A_1774!(0 TO CINT(V_0e30!), 0 TO 2)   '@11e1d
-REDIM A_17a2!(0 TO CINT(V_0e2c!), 0 TO 1)   '@11e48
-REDIM A_17d0!(0 TO CINT(V_0e30!), 0 TO 1)   '@11e73
-REDIM A_17fe!(0 TO CINT(V_0e2c!), 0 TO 1)   '@11e9e
+REDIM A_1866!(-32768 TO -32768, -32768 TO -32768)   '@11ca0
+REDIM A_1894!(-32768 TO -32768, -32768 TO -32768)   '@11cae
+REDIM A_16f6!(-32768 TO -32768, -32768 TO -32768, -32768 TO -32768)   '@11cb7
+REDIM A_1724!(-32768 TO -32768, -32768 TO -32768, -32768 TO -32768)   '@11cc0
+REDIM A_169a!(-32768 TO -32768, -32768 TO -32768)   '@11cc9
+REDIM A_1752!(-32768 TO -32768, -32768 TO -32768)   '@11cd2
+REDIM A_1780!(-32768 TO -32768, -32768 TO -32768)   '@11cdb
+REDIM A_17ae!(-32768 TO -32768, -32768 TO -32768)   '@11ce4
+REDIM A_17dc!(-32768 TO -32768, -32768 TO -32768)   '@11ced
+REDIM A_180a!(-32768 TO -32768, -32768 TO -32768)   '@11cf6
+REDIM A_1866!(0 TO CINT(V_0e28!), 0 TO 8)   '@11cff
+REDIM A_1894!(0 TO CINT(V_0e28!), 0 TO 3)   '@11d2a
+REDIM A_16f6!(0 TO CINT(V_0e28!), 0 TO CINT(V_0e2c!), 0 TO 1)   '@11d55
+REDIM A_1724!(0 TO CINT(V_0e28!), 0 TO CINT(V_0e30!), 0 TO 2)   '@11d8e
+REDIM A_169a!(0 TO CINT(V_0e28!), 0 TO 5)   '@11dc7
+REDIM A_1752!(0 TO CINT(V_0e2c!), 0 TO 1)   '@11df2
+REDIM A_1780!(0 TO CINT(V_0e30!), 0 TO 2)   '@11e1d
+REDIM A_17ae!(0 TO CINT(V_0e2c!), 0 TO 1)   '@11e48
+REDIM A_17dc!(0 TO CINT(V_0e30!), 0 TO 1)   '@11e73
+REDIM A_180a!(0 TO CINT(V_0e2c!), 0 TO 1)   '@11e9e
 GOTO L_1232e   '@11ec9
-' ---- F_11ed1 @0x11ed1  (011ed1_F_11ed1.lift.txt; evidence_id (assembly): ev_2f7a05d451388b6affc49e8f63cdc642a9ed4556c946b1a6cf7e776d313a999a)
+' ---- F_11ed1 @0x11ed1  (011ed1_F_11ed1.lift.txt; evidence_id (assembly): ev_4a9851ca1fe029b8c5ff21e4df348d5e2c7854f3abd41671e68bb637dabe9b5e)
 L_11ed6:   ' entrada vinda de 010030_M_PILAR, 011acb_F_11acb, 01232e_FUN_1000_232e
 RESUME L_11eed   '@11edb
 L_11eed:
@@ -788,15 +791,15 @@ GOSUB L_11f16   '@11ef2
 CALL S_1d994   '@11eff
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
 GOTO L_1232e   '@11f09
-' ---- F_11f11 @0x11f11  (011f11_F_11f11.lift.txt; evidence_id (assembly): ev_09d311d6fe1a2b265da4f1e67f7d72e7b397e87796b5da53c7437e301a612151)
+' ---- F_11f11 @0x11f11  (011f11_F_11f11.lift.txt; evidence_id (assembly): ev_9b9fc04649cf1131848c149ea549deb8995552e2fad23793ea3057ae5553c764)
 L_11f16:   ' sub-rotina (alvo de GOSUB); entrada vinda de 010030_M_PILAR, 011ed1_F_11ed1
-FOR V_0f8e! = 1.0 TO 10.0   '@11f1b DS:1af0,1c88
+FOR V_0f8e! = 1.0 TO 10.0   '@11f1b DS:1b00,1c98
 ON KEY(RT_CINT%(FX##(V_0f8e!))) GOSUB L_121bb
 RT_ONKEY RT_CINT%(FX##(V_0f8e!)), 1   '@11f28
 KEY(RT_CINT%(FX##(V_0f8e!))) ON
 RT_KEYESTADO RT_CINT%(FX##(V_0f8e!)), 1   '@11f42
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
-NEXT V_0f8e!   '@11f57 DS:1af0,1c88
+NEXT V_0f8e!   '@11f57 DS:1b00,1c98
 KEY 15, CHR$(12) + CHR$(83)
 RT_KEYDEF 15, CHR$(12) + CHR$(83)   '@11f80
 KEY 16, CHR$(44) + CHR$(83)
@@ -805,13 +808,13 @@ KEY 17, CHR$(76) + CHR$(83)
 RT_KEYDEF 17, CHR$(76) + CHR$(83)   '@11fd0
 KEY 18, CHR$(108) + CHR$(83)
 RT_KEYDEF 18, CHR$(108) + CHR$(83)   '@11ff8
-FOR V_0f8e! = 15.0 TO 18.0   '@12020 DS:1af0,1b48,1bbc
+FOR V_0f8e! = 15.0 TO 18.0   '@12020 DS:1b00,1b58,1bcc
 ON KEY(RT_CINT%(FX##(V_0f8e!))) GOSUB L_121e6
 RT_ONKEY RT_CINT%(FX##(V_0f8e!)), 2   '@1202e
 KEY(RT_CINT%(FX##(V_0f8e!))) ON
 RT_KEYESTADO RT_CINT%(FX##(V_0f8e!)), 1   '@12048
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
-NEXT V_0f8e!   '@1205d DS:1af0,1b48
+NEXT V_0f8e!   '@1205d DS:1b00,1b58
 ON KEY(2) GOSUB L_121e6
 RT_ONKEY 2, 2   '@12086
 KEY(2) ON
@@ -824,13 +827,13 @@ KEY 21, CHR$(96) + CHR$(1)
 RT_KEYDEF 21, CHR$(96) + CHR$(1)   '@120f7
 KEY 22, CHR$(0) + CHR$(1)
 RT_KEYDEF 22, CHR$(0) + CHR$(1)   '@1211f
-FOR V_0f8e! = 19.0 TO 22.0   '@12146 DS:1af0,1c8c,1c90
+FOR V_0f8e! = 19.0 TO 22.0   '@12146 DS:1b00,1c9c,1ca0
 ON KEY(RT_CINT%(FX##(V_0f8e!))) GOSUB L_12300
 RT_ONKEY RT_CINT%(FX##(V_0f8e!)), 3   '@12154
 KEY(RT_CINT%(FX##(V_0f8e!))) ON
 RT_KEYESTADO RT_CINT%(FX##(V_0f8e!)), 1   '@1216e
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
-NEXT V_0f8e!   '@12183 DS:1af0,1c90
+NEXT V_0f8e!   '@12183 DS:1b00,1ca0
 RETURN   '@121ac
 L_121bb:
 BEEP   '@121c0
@@ -841,21 +844,21 @@ RT_SCREEN 0   '@121eb
 RT_VIEWPRINT 1, 25   '@12200
 COLOR 7, 0, 0   '@12212
 RT_CLS 0   '@12236
-PRINT " Aguarde ..."   '@12243 DS:1c94
-PRINT ""   '@12251 DS:1af4
-PRINT " Retorno ao Modulo Gerenciador"   '@1225f DS:1ca4
+PRINT " Aguarde ..."   '@12243 DS:1ca4
+PRINT ""   '@12251 DS:1b04
+PRINT " Retorno ao Modulo Gerenciador"   '@1225f DS:1cb4
 ON ERROR GOTO L_122b0
 RT_ONERR = &H122b0   '@1226d
-RT_RUN RT_MID$((V_0e00$), (1), (LEN(V_0e00$) - 7)) + "SISTRUT"   '@1227c DS:1c30
+RT_RUN RT_MID$((V_0e00$), (1), (LEN(V_0e00$) - 7)) + "SISTRUT"   '@1227c DS:1c40
 L_122b0:
-PRINT " Modulo nao encontrado em "; RT_MID$((V_0e00$), (1), (LEN(V_0e00$) - 7))   '@122b5 DS:1cc6
-PRINT " Termino da Utilizacao do Sistema OpenStrut Obrigado .."   '@122e3 DS:1b80
+PRINT " Modulo nao encontrado em "; RT_MID$((V_0e00$), (1), (LEN(V_0e00$) - 7))   '@122b5 DS:1cd6
+PRINT " Termino da Utilizacao do Sistema OpenStrut Obrigado .."   '@122e3 DS:1b90
 RT_FIM   '@122f1 (END: o QB64 pede tecla no END; RT_FIM fecha como o BRUN45)
 L_12300:
 BEEP   '@12305
 GOSUB L_11f16   '@1230f
 RETURN L_1232e   '@12326
-' ---- FUN_1000_232e @0x1232e  (01232e_FUN_1000_232e.lift.txt; evidence_id (assembly): ev_0e3811de593262ccf501677d9c72008a928edcad56f2fe3b70f62b85c52572f7)
+' ---- FUN_1000_232e @0x1232e  (01232e_FUN_1000_232e.lift.txt; evidence_id (assembly): ev_0f7c657de62ce859b44b663e32d93bd0f428670d38a2ce493794b3c0da46c39f)
 L_1232e:   ' entrada vinda de 011acb_F_11acb, 011ed1_F_11ed1, 011f11_F_11f11, 01376d_F_1376d, 016530_F_16530, 016a69_F_16a69, 01c837_FUN_1000_c837, 01cf6b_FUN_1000_cf6b, 01d05b_F_1d05b, 01d6a7_FUN_1000_d6a7
 RT_SCREEN 0   '@12333
 RT_VIEWPRINT 1, 25   '@12348
@@ -866,120 +869,120 @@ ON ERROR GOTO L_11ed6
 RT_ONERR = &H11ed6   '@123a8
 COLOR 11   '@123b7
 PRINT RT_STRINGC$((80), (219))   '@123cd
-PRINT "   PILARES DE CONCRETO ARMADO"   '@123e5 DS:1ce4
-PRINT "   OpenStrut  eng. reversa independente do"   '@123f3 DS:1d06
-PRINT "   SISTRUT 4.0 (1991), sem vinculo oficial"   '@12401 DS:1d34
-PRINT "   Versao 4.0   "; V_168a$   '@1240f DS:1d62
+PRINT "   PILARES DE CONCRETO ARMADO"   '@123e5 DS:1cf4
+PRINT "   OpenStrut  eng. reversa independente do"   '@123f3 DS:1d16
+PRINT "   SISTRUT 4.0 (1991), sem vinculo oficial"   '@12401 DS:1d44
+PRINT "   Versao 4.0   "; V_1696$   '@1240f DS:1d72
 PRINT RT_STRINGC$((80), (219))   '@12426
 COLOR 7   '@1243e
 LOCATE 8, 20   '@12454
-PRINT "1  -  ";   '@12472 DS:1d76
+PRINT "1  -  ";   '@12472 DS:1d86
 COLOR RT_CINT%(FX##(V_0dc4!))   '@12480
-PRINT "M";   '@1249d DS:1d80
+PRINT "M";   '@1249d DS:1d90
 COLOR 7   '@124ab
-PRINT "ateriais, Concreto Aco"   '@124c1 DS:1d86
+PRINT "ateriais, Concreto Aco"   '@124c1 DS:1d96
 LOCATE 10, 20   '@124cf
-PRINT "2  -  ";   '@124ed DS:1da0
+PRINT "2  -  ";   '@124ed DS:1db0
 COLOR RT_CINT%(FX##(V_0dc4!))   '@124fb
-PRINT "A";   '@12518 DS:1b04
+PRINT "A";   '@12518 DS:1b14
 COLOR 7   '@12526
-PRINT "rquivar Secoes"   '@1253c DS:1daa
+PRINT "rquivar Secoes"   '@1253c DS:1dba
 LOCATE 12, 20   '@1254a
-PRINT "3  -  ";   '@12568 DS:1dbc
+PRINT "3  -  ";   '@12568 DS:1dcc
 COLOR RT_CINT%(FX##(V_0dc4!))   '@12576
-PRINT "P";   '@12593 DS:1dc6
+PRINT "P";   '@12593 DS:1dd6
 COLOR 7   '@125a1
-PRINT "rocessar Calculo das Secoes"   '@125b7 DS:1dcc
+PRINT "rocessar Calculo das Secoes"   '@125b7 DS:1ddc
 LOCATE 14, 20   '@125c5
-PRINT "4  -  ";   '@125e3 DS:1dec
+PRINT "4  -  ";   '@125e3 DS:1dfc
 COLOR RT_CINT%(FX##(V_0dc4!))   '@125f1
-PRINT "L";   '@1260e DS:1df6
+PRINT "L";   '@1260e DS:1e06
 COLOR 7   '@1261c
-PRINT "ista das Secoes Arquivadas"   '@12632 DS:1dfc
+PRINT "ista das Secoes Arquivadas"   '@12632 DS:1e0c
 LOCATE 16, 20   '@12640
-PRINT "5  -  ";   '@1265e DS:1e1a
+PRINT "5  -  ";   '@1265e DS:1e2a
 COLOR RT_CINT%(FX##(V_0dc4!))   '@1266c
-PRINT "C";   '@12689 DS:1e24
+PRINT "C";   '@12689 DS:1e34
 COLOR 7   '@12697
-PRINT "orrecoes dos dados"   '@126ad DS:1e2a
+PRINT "orrecoes dos dados"   '@126ad DS:1e3a
 LOCATE 18, 20   '@126bb
-PRINT "6  -  Verificacao de Pilares pela ";   '@126d9 DS:1e40
+PRINT "6  -  Verificacao de Pilares pela ";   '@126d9 DS:1e50
 COLOR RT_CINT%(FX##(V_0dc4!))   '@126e7
-PRINT "N";   '@12704 DS:1e66
+PRINT "N";   '@12704 DS:1e76
 COLOR 7   '@12712
-PRINT "B1"   '@12728 DS:1e6c
+PRINT "B1"   '@12728 DS:1e7c
 LOCATE 20, 20   '@12736
-PRINT "7  -  ";   '@12754 DS:1e72
+PRINT "7  -  ";   '@12754 DS:1e82
 COLOR RT_CINT%(FX##(V_0dc4!))   '@12762
-PRINT "V";   '@1277f DS:1e7c
+PRINT "V";   '@1277f DS:1e8c
 COLOR 7   '@1278d
-PRINT "isualizar / Alterar Parametrizacoes"   '@127a3 DS:1e82
+PRINT "isualizar / Alterar Parametrizacoes"   '@127a3 DS:1e92
 LOCATE 22, 20   '@127b1
-PRINT "8  -  ";   '@127cf DS:1eaa
+PRINT "8  -  ";   '@127cf DS:1eba
 COLOR RT_CINT%(FX##(V_0dc4!))   '@127dd
-PRINT "E";   '@127fa DS:1eb4
+PRINT "E";   '@127fa DS:1ec4
 COLOR 7   '@12808
-PRINT "dificios de Multiplos andares"   '@1281e DS:1eba
+PRINT "dificios de Multiplos andares"   '@1281e DS:1eca
 LOCATE 24, 60   '@1282c
 COLOR RT_CINT%(FX##(V_0dc0!)), 3   '@1284a
-PRINT " <F2> = Fim "   '@1286f DS:1edc
+PRINT " <F2> = Fim "   '@1286f DS:1eec
 COLOR RT_CINT%(FX##(V_0dc0!)), RT_CINT%(FX##(V_0dc8!))   '@1287d
 L_128ae:
 COLOR RT_CINT%(FX##(V_0dc0!))   '@128b3
 LOCATE 24, 20   '@128d0
-PRINT "escolha opcao ";   '@128ee DS:1eec
+PRINT "escolha opcao ";   '@128ee DS:1efc
 CALL MIXT_07f1_LimpaTeclado   '@128fc
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-V_199c$ = RT_INPUT$(1)   '@12906
+V_19a8$ = RT_INPUT$(1)   '@12906
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-V_1a04! = RT_FRE&("")   '@12922 DS:1af4
+V_1a10! = RT_FRE&("")   '@12922 DS:1b04
 COLOR 7   '@1293c
-V_0f92$ = V_199c$   '@12952
-IF NOT (V_0f92$ <> "1") THEN GOTO L_1299f   '@12964 DS:1efe
-IF NOT (V_0f92$ <> "M") THEN GOTO L_1299f   '@1297b DS:1d80
-IF NOT (V_0f92$ = "m") THEN GOTO L_129af   '@1298d DS:1bd2
+V_0f92$ = V_19a8$   '@12952
+IF NOT (V_0f92$ <> "1") THEN GOTO L_1299f   '@12964 DS:1f0e
+IF NOT (V_0f92$ <> "M") THEN GOTO L_1299f   '@1297b DS:1d90
+IF NOT (V_0f92$ = "m") THEN GOTO L_129af   '@1298d DS:1be2
 L_1299f:
 GOTO L_12bb5   '@1299f
 L_129af:
-IF NOT (V_0f92$ <> "2") THEN GOTO L_129e5   '@129af DS:1f04
-IF NOT (V_0f92$ <> "A") THEN GOTO L_129e5   '@129c1 DS:1b04
-IF NOT (V_0f92$ = "a") THEN GOTO L_129f5   '@129d3 DS:1f0a
+IF NOT (V_0f92$ <> "2") THEN GOTO L_129e5   '@129af DS:1f14
+IF NOT (V_0f92$ <> "A") THEN GOTO L_129e5   '@129c1 DS:1b14
+IF NOT (V_0f92$ = "a") THEN GOTO L_129f5   '@129d3 DS:1f1a
 L_129e5:
 GOTO L_13389   '@129e5
 L_129f5:
-IF NOT (V_0f92$ <> "3") THEN GOTO L_12a2b   '@129f5 DS:1f10
-IF NOT (V_0f92$ <> "P") THEN GOTO L_12a2b   '@12a07 DS:1dc6
-IF NOT (V_0f92$ = "p") THEN GOTO L_12a3b   '@12a19 DS:1f16
+IF NOT (V_0f92$ <> "3") THEN GOTO L_12a2b   '@129f5 DS:1f20
+IF NOT (V_0f92$ <> "P") THEN GOTO L_12a2b   '@12a07 DS:1dd6
+IF NOT (V_0f92$ = "p") THEN GOTO L_12a3b   '@12a19 DS:1f26
 L_12a2b:
 GOTO L_162df   '@12a2b
 L_12a3b:
-IF NOT (V_0f92$ <> "4") THEN GOTO L_12a71   '@12a3b DS:1f1c
-IF NOT (V_0f92$ <> "L") THEN GOTO L_12a71   '@12a4d DS:1df6
-IF NOT (V_0f92$ = "l") THEN GOTO L_12a81   '@12a5f DS:1f22
+IF NOT (V_0f92$ <> "4") THEN GOTO L_12a71   '@12a3b DS:1f2c
+IF NOT (V_0f92$ <> "L") THEN GOTO L_12a71   '@12a4d DS:1e06
+IF NOT (V_0f92$ = "l") THEN GOTO L_12a81   '@12a5f DS:1f32
 L_12a71:
 GOTO L_1cf6b   '@12a71
 L_12a81:
-IF NOT (V_0f92$ <> "5") THEN GOTO L_12ab7   '@12a81 DS:1f28
-IF NOT (V_0f92$ <> "C") THEN GOTO L_12ab7   '@12a93 DS:1e24
-IF NOT (V_0f92$ = "c") THEN GOTO L_12ac7   '@12aa5 DS:1f2e
+IF NOT (V_0f92$ <> "5") THEN GOTO L_12ab7   '@12a81 DS:1f38
+IF NOT (V_0f92$ <> "C") THEN GOTO L_12ab7   '@12a93 DS:1e34
+IF NOT (V_0f92$ = "c") THEN GOTO L_12ac7   '@12aa5 DS:1f3e
 L_12ab7:
 GOTO L_1c5bb   '@12ab7
 L_12ac7:
-IF NOT (V_0f92$ <> "6") THEN GOTO L_12afd   '@12ac7 DS:1f34
-IF NOT (V_0f92$ <> "N") THEN GOTO L_12afd   '@12ad9 DS:1e66
-IF NOT (V_0f92$ = "n") THEN GOTO L_12b0d   '@12aeb DS:1f3a
+IF NOT (V_0f92$ <> "6") THEN GOTO L_12afd   '@12ac7 DS:1f44
+IF NOT (V_0f92$ <> "N") THEN GOTO L_12afd   '@12ad9 DS:1e76
+IF NOT (V_0f92$ = "n") THEN GOTO L_12b0d   '@12aeb DS:1f4a
 L_12afd:
 GOTO L_1d577   '@12afd
 L_12b0d:
-IF NOT (V_0f92$ <> "7") THEN GOTO L_12b43   '@12b0d DS:1f40
-IF NOT (V_0f92$ <> "V") THEN GOTO L_12b43   '@12b1f DS:1e7c
-IF NOT (V_0f92$ = "v") THEN GOTO L_12b53   '@12b31 DS:1f46
+IF NOT (V_0f92$ <> "7") THEN GOTO L_12b43   '@12b0d DS:1f50
+IF NOT (V_0f92$ <> "V") THEN GOTO L_12b43   '@12b1f DS:1e8c
+IF NOT (V_0f92$ = "v") THEN GOTO L_12b53   '@12b31 DS:1f56
 L_12b43:
 GOTO L_1c837   '@12b43
 L_12b53:
-IF NOT (V_0f92$ <> "8") THEN GOTO L_12b89   '@12b53 DS:1f4c
-IF NOT (V_0f92$ <> "E") THEN GOTO L_12b89   '@12b65 DS:1eb4
-IF NOT (V_0f92$ = "e") THEN GOTO L_12b99   '@12b77 DS:1f52
+IF NOT (V_0f92$ <> "8") THEN GOTO L_12b89   '@12b53 DS:1f5c
+IF NOT (V_0f92$ <> "E") THEN GOTO L_12b89   '@12b65 DS:1ec4
+IF NOT (V_0f92$ = "e") THEN GOTO L_12b99   '@12b77 DS:1f62
 L_12b89:
 GOTO L_1d6a7   '@12b89
 L_12b99:
@@ -991,72 +994,72 @@ RT_VIEWPRINT 1, 25   '@12bba
 COLOR RT_CINT%(FX##(V_0dc0!)), RT_CINT%(FX##(V_0dc8!))   '@12bcc
 RT_CLS 2   '@12bf8
 PRINT RT_STRINGC$((80), (205))   '@12c06
-PRINT " Definicao dos Materiais e unidades de trabalho"   '@12c1e DS:1f58
+PRINT " Definicao dos Materiais e unidades de trabalho"   '@12c1e DS:1f68
 PRINT RT_STRINGC$((80), (205))   '@12c2c
-V_1a24! = 1.0   '@12c44 DS:1af0
+V_1a30! = 1.0   '@12c44 DS:1b00
 L_12c5a:   ' sub-rotina (alvo de GOSUB); entrada vinda de 01d05b_F_1d05b
 COLOR 7   '@12c5f
 LOCATE 5, 1   '@12c75
-PRINT " Concreto Fck *";   '@12c90 DS:1f8c
+PRINT " Concreto Fck *";   '@12c90 DS:1f9c
 COLOR RT_CINT%(FX##(V_0dc0!))   '@12c9e
 PRINT LTRIM$(STR$(V_0e66!));   '@12cbb
 COLOR 7   '@12cd9
-PRINT "* "; V_0de0$;   '@12cef DS:1fa0
+PRINT "* "; V_0de0$;   '@12cef DS:1fb0
 CALL MIXT_07f1_LimpaTeclado   '@12d06
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-RT_LINEINPUT " ", V_199c$   '@12d10 DS:1fa6
+RT_LINEINPUT " ", V_19a8$   '@12d10 DS:1fb6
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-IF NOT (LEN(V_199c$) > 0) THEN GOTO L_13076   '@12d2a
-IF NOT (VAL(V_199c$) <= 0.0#) THEN GOTO L_12d75   '@12d3f DS:1fac
+IF NOT (LEN(V_19a8$) > 0) THEN GOTO L_13076   '@12d2a
+IF NOT (VAL(V_19a8$) <= 0.0#) THEN GOTO L_12d75   '@12d3f DS:1fbc
 BEEP   '@12d63
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
 GOTO L_12c5a   '@12d6d
 L_12d75:
-IF NOT (V_1a24! = 1.0) THEN GOTO L_12dc3   '@12d75 DS:1af0
-V_0e66! = VAL(V_199c$)   '@12d90
+IF NOT (V_1a30! = 1.0) THEN GOTO L_12dc3   '@12d75 DS:1b00
+V_0e66! = VAL(V_19a8$)   '@12d90
 V_0e5e! = V_0e66!   '@12daa
 GOTO L_12de2   '@12dbb
 L_12dc3:
-V_0e5e! = VAL(V_199c$)   '@12dc3
+V_0e5e! = VAL(V_19a8$)   '@12dc3
 L_12de2:
 L_12de7:
-IF NOT (V_1a24! = 1.0) THEN GOTO L_1306e   '@12dec DS:1af0
+IF NOT (V_1a30! = 1.0) THEN GOTO L_1306e   '@12dec DS:1b00
 LOCATE 9, 1   '@12e07
-PRINT "  Unidade de grandeza para os valores caracteristicos do Concreto e Aco"   '@12e22 DS:1fb4
-PRINT "  *";   '@12e30 DS:2000
+PRINT "  Unidade de grandeza para os valores caracteristicos do Concreto e Aco"   '@12e22 DS:1fc4
+PRINT "  *";   '@12e30 DS:2010
 COLOR RT_CINT%(FX##(V_0dc0!))   '@12e3e
 PRINT V_0de0$;   '@12e5b
 COLOR 7   '@12e69
 CALL MIXT_07f1_LimpaTeclado   '@12e7f
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-RT_LINEINPUT "* ", V_199c$   '@12e89 DS:1fa0
+RT_LINEINPUT "* ", V_19a8$   '@12e89 DS:1fb0
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-IF NOT (LEN(V_199c$) > 0) THEN GOTO L_12f05   '@12ea3
-IF NOT (VAL(V_199c$) <> 0.0#) THEN GOTO L_12eee   '@12eb8 DS:1fac
+IF NOT (LEN(V_19a8$) > 0) THEN GOTO L_12f05   '@12ea3
+IF NOT (VAL(V_19a8$) <> 0.0#) THEN GOTO L_12eee   '@12eb8 DS:1fbc
 BEEP   '@12edc
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
 GOTO L_12de7   '@12ee6
 L_12eee:
-V_0de0$ = V_199c$   '@12eee
+V_0de0$ = V_19a8$   '@12eee
 L_12f05:
 L_12f0a:
 LOCATE 12, 1   '@12f0f
-PRINT "  Multiplicador de ("; V_0de0$; ") para transformar em Tonelada/Centimetro2"   '@12f2a DS:2008,2020
-PRINT "  *";   '@12f4a DS:2000
+PRINT "  Multiplicador de ("; V_0de0$; ") para transformar em Tonelada/Centimetro2"   '@12f2a DS:2018,2030
+PRINT "  *";   '@12f4a DS:2010
 COLOR RT_CINT%(FX##(V_0dc0!))   '@12f58
 PRINT LTRIM$(STR$(V_0dec!));   '@12f75
 COLOR 7   '@12f93
 CALL MIXT_07f1_LimpaTeclado   '@12fa9
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-RT_LINEINPUT "* ", V_199c$   '@12fb3 DS:1fa0
+RT_LINEINPUT "* ", V_19a8$   '@12fb3 DS:1fb0
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-IF NOT (LEN(V_199c$) > 0) THEN GOTO L_13037   '@12fcd
-IF NOT (VAL(V_199c$) <= 0.0#) THEN GOTO L_13018   '@12fe2 DS:1fac
+IF NOT (LEN(V_19a8$) > 0) THEN GOTO L_13037   '@12fcd
+IF NOT (VAL(V_19a8$) <= 0.0#) THEN GOTO L_13018   '@12fe2 DS:1fbc
 BEEP   '@13006
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
 GOTO L_12f0a   '@13010
 L_13018:
-V_0dec! = VAL(V_199c$)   '@13018
+V_0dec! = VAL(V_19a8$)   '@13018
 L_13037:
 RT_VIEWPRINT 9, 25   '@13037
 RT_CLS 2   '@13049
@@ -1068,27 +1071,27 @@ V_0e5e! = V_0e66!   '@13076
 L_1308c:
 L_13091:
 LOCATE 6, 1   '@13096
-PRINT " Aco      Fyk *";   '@130b1 DS:204e
+PRINT " Aco      Fyk *";   '@130b1 DS:205e
 COLOR RT_CINT%(FX##(V_0dc0!))   '@130bf
 PRINT LTRIM$(STR$(V_0e6a!));   '@130dc
 COLOR 7   '@130fa
-PRINT "* "; V_0de0$;   '@13110 DS:1fa0
+PRINT "* "; V_0de0$;   '@13110 DS:1fb0
 CALL MIXT_07f1_LimpaTeclado   '@13127
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-RT_LINEINPUT " ", V_199c$   '@13131 DS:1fa6
+RT_LINEINPUT " ", V_19a8$   '@13131 DS:1fb6
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-IF NOT (LEN(V_199c$) <> 0) THEN GOTO L_1320b   '@1314b
-IF NOT (VAL(V_199c$) <= 0.0#) THEN GOTO L_13196   '@13160 DS:1fac
+IF NOT (LEN(V_19a8$) <> 0) THEN GOTO L_1320b   '@1314b
+IF NOT (VAL(V_19a8$) <= 0.0#) THEN GOTO L_13196   '@13160 DS:1fbc
 BEEP   '@13184
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
 GOTO L_13091   '@1318e
 L_13196:
-IF NOT (V_1a24! = 1.0) THEN GOTO L_131e4   '@13196 DS:1af0
-V_0e6a! = VAL(V_199c$)   '@131b1
+IF NOT (V_1a30! = 1.0) THEN GOTO L_131e4   '@13196 DS:1b00
+V_0e6a! = VAL(V_19a8$)   '@131b1
 V_0e62! = V_0e6a!   '@131cb
 GOTO L_13203   '@131dc
 L_131e4:
-V_0e62! = VAL(V_199c$)   '@131e4
+V_0e62! = VAL(V_19a8$)   '@131e4
 L_13203:
 GOTO L_13221   '@13203
 L_1320b:
@@ -1096,27 +1099,27 @@ V_0e62! = V_0e6a!   '@1320b
 L_13221:
 L_13226:
 LOCATE 6, 45   '@1322b
-PRINT " Tipo de Aco  A/B *";   '@13249 DS:2062
+PRINT " Tipo de Aco  A/B *";   '@13249 DS:2072
 COLOR RT_CINT%(FX##(V_0dc0!))   '@13257
 PRINT V_0e7e$;   '@13274
 COLOR 7   '@13282
 CALL MIXT_07f1_LimpaTeclado   '@13298
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-RT_LINEINPUT "* ", V_199c$   '@132a2 DS:1fa0
+RT_LINEINPUT "* ", V_19a8$   '@132a2 DS:1fb0
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-IF NOT (LEN(V_199c$) > 0) THEN GOTO L_13346   '@132bc
-L_BP0c% = (UCASE$(V_199c$) <> "A")   '@132d1 DS:1b04
-IF NOT ((UCASE$(V_199c$) <> "B" AND L_BP0c%) <> 0) THEN GOTO L_13329   '@132f8 DS:1b0a
+IF NOT (LEN(V_19a8$) > 0) THEN GOTO L_13346   '@132bc
+L_BP0c% = (UCASE$(V_19a8$) <> "A")   '@132d1 DS:1b14
+IF NOT ((UCASE$(V_19a8$) <> "B" AND L_BP0c%) <> 0) THEN GOTO L_13329   '@132f8 DS:1b1a
 BEEP   '@13317
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
 GOTO L_13226   '@13321
 L_13329:
-V_0e7e$ = UCASE$(V_199c$)   '@13329
+V_0e7e$ = UCASE$(V_19a8$)   '@13329
 L_13346:
-IF NOT (V_1a24! = 2.0) THEN GOTO L_1336b   '@13346 DS:1bf4
+IF NOT (V_1a30! = 2.0) THEN GOTO L_1336b   '@13346 DS:1c04
 RETURN   '@13361
 L_1336b:
-V_19e0! = 1.0   '@1336b DS:1af0
+V_19ec! = 1.0   '@1336b DS:1b00
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
 GOTO L_1232e   '@1337c
 L_13389:
@@ -1124,381 +1127,381 @@ RT_VIEWPRINT 1, 25   '@1338e
 COLOR RT_CINT%(FX##(V_0dc0!)), RT_CINT%(FX##(V_0dc8!))   '@133a0
 RT_CLS 2   '@133cc
 PRINT RT_STRINGC$((80), (205))   '@133da
-PRINT " Arquivo de Secoes para dimensionamento"   '@133f2 DS:207a
-PRINT " Numero maximo de posicoes -"; V_0e28!;   '@13400 DS:20a6
-IF NOT (V_1acc% = 0) THEN GOTO L_13440   '@1341b
-PRINT ""   '@1342a DS:1af4
+PRINT " Arquivo de Secoes para dimensionamento"   '@133f2 DS:208a
+PRINT " Numero maximo de posicoes -"; V_0e28!;   '@13400 DS:20b6
+IF NOT (V_1ad8% = 0) THEN GOTO L_13440   '@1341b
+PRINT ""   '@1342a DS:1b04
 GOTO L_13460   '@13438
 L_13440:
-PRINT "    posicionadas"; V_1acc%; "Secoes"   '@13440 DS:20c6,20da
+PRINT "    posicionadas"; V_1ad8%; "Secoes"   '@13440 DS:20d6,20ea
 L_13460:
 PRINT RT_STRINGC$((80), (205))   '@13460
-V_1a24! = 1.0   '@13478 DS:1af0
+V_1a30! = 1.0   '@13478 DS:1b00
 L_1348e:
 RT_VIEWPRINT 6, 25   '@13493
 RT_CLS 2   '@134a5
 COLOR 7   '@134b3
-PRINT " Posicao *";   '@134c9 DS:20e4
+PRINT " Posicao *";   '@134c9 DS:20f4
 COLOR RT_CINT%(FX##(V_0dc0!))   '@134d7
-PRINT V_1acc% + 1;   '@134f4
+PRINT V_1ad8% + 1;   '@134f4
 COLOR 7   '@13503
-PRINT "*";   '@13519 DS:20f2
+PRINT "*";   '@13519 DS:2102
 CALL MIXT_07f1_LimpaTeclado   '@13527
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-RT_LINEINPUT " ", V_199c$   '@13531 DS:1fa6
+RT_LINEINPUT " ", V_19a8$   '@13531 DS:1fb6
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-V_1a18! = VAL(V_199c$)   '@1354b
-IF NOT (LEN(V_199c$) = 0) THEN GOTO L_1358f   '@13565
-V_1a18! = V_1acc% + 1   '@1357a
+V_1a24! = VAL(V_19a8$)   '@1354b
+IF NOT (LEN(V_19a8$) = 0) THEN GOTO L_1358f   '@13565
+V_1a24! = V_1ad8% + 1   '@1357a
 L_1358f:
-L_BP0c% = (V_1a18! < 1.0)   '@1358f DS:1af0
-IF NOT ((V_1a18! > V_0e28! OR (V_1acc% + 1 < V_1a18! OR (INT(FX##(V_1a18!)) <> FX##(V_1a18!) OR L_BP0c%))) <> 0) THEN GOTO L_1361b   '@135ba
+L_BP0c% = (V_1a24! < 1.0)   '@1358f DS:1b00
+IF NOT ((V_1a24! > V_0e28! OR (V_1ad8% + 1 < V_1a24! OR (INT(FX##(V_1a24!)) <> FX##(V_1a24!) OR L_BP0c%))) <> 0) THEN GOTO L_1361b   '@135ba
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
 GOTO L_1348e   '@13613
 L_1361b:
 L_13620:
 COLOR RT_CINT%(FX##(V_0dc0!)), RT_CINT%(FX##(V_0dc8!))   '@13625
 RT_CLS 2   '@13651
-PRINT " ( POSICAO"; V_1a18!; ")"   '@1365f DS:20f8,2106
-V_19ec! = 1.0   '@13683 DS:1af0
+PRINT " ( POSICAO"; V_1a24!; ")"   '@1365f DS:2108,2116
+V_19f8! = 1.0   '@13683 DS:1b00
 CALL S_4045f   '@13694
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-IF NOT (V_199c$ = "FIM") THEN GOTO L_136bd   '@1369e DS:210c
+IF NOT (V_19a8$ = "FIM") THEN GOTO L_136bd   '@1369e DS:211c
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
 GOTO L_1232e   '@136b5
 L_136bd:
 GOSUB L_13772   '@136bd
-IF NOT (UCASE$(V_199c$) = "N") THEN GOTO L_136ef   '@136ca DS:1e66
+IF NOT (UCASE$(V_19a8$) = "N") THEN GOTO L_136ef   '@136ca DS:1e76
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
 GOTO L_13620   '@136e7
 L_136ef:
 GOSUB L_15455   '@136ef
-IF NOT (V_1acc% < V_1a18!) THEN GOTO L_1372c   '@136fc
-V_1acc% = RT_CINT%(FX##(V_1a18!))   '@1371a
+IF NOT (V_1ad8% < V_1a24!) THEN GOTO L_1372c   '@136fc
+V_1ad8% = RT_CINT%(FX##(V_1a24!))   '@1371a
 L_1372c:
-V_1a18! = FX##(V_1a18!) + 1.0   '@1372c DS:1af0
-IF NOT (V_1a18! = V_0e28!) THEN GOTO L_13765   '@13742
+V_1a24! = FX##(V_1a24!) + 1.0   '@1372c DS:1b00
+IF NOT (V_1a24! = V_0e28!) THEN GOTO L_13765   '@13742
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
 GOTO L_13389   '@1375d
 L_13765:
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
 GOTO L_13620   '@13765
-' ---- F_1376d @0x1376d  (01376d_F_1376d.lift.txt; evidence_id (assembly): ev_edec6bfffd9e07afe4787523ac10d00b9e8a81531f93e5d4a93084162e39308e)
+' ---- F_1376d @0x1376d  (01376d_F_1376d.lift.txt; evidence_id (assembly): ev_6b91fe000193569b5d0c988b0c89c1cedbd24303cce903a25638a233611d54bc)
 L_13772:   ' sub-rotina (alvo de GOSUB); entrada vinda de 01232e_FUN_1000_232e, 01d05b_F_1d05b
-V_19f0! = 30.0   '@13777 DS:1bce
-IF NOT (V_19e8! = 3.0) THEN GOTO L_137b4   '@13788 DS:2114
-V_19f0! = 40.0   '@137a3 DS:1b62
+V_19fc! = 30.0   '@13777 DS:1bde
+IF NOT (V_19f4! = 3.0) THEN GOTO L_137b4   '@13788 DS:2124
+V_19fc! = 40.0   '@137a3 DS:1b72
 L_137b4:
-COLOR RT_CINT%(FX##(V_0dc0!)), RT_CINT%(4.0 * FX##(V_0dc8!))   '@137b4 DS:2118
-LOCATE 7, RT_CINT%(FX##(V_19f0!))   '@137e5
+COLOR RT_CINT%(FX##(V_0dc0!)), RT_CINT%(4.0 * FX##(V_0dc8!))   '@137b4 DS:2128
+LOCATE 7, RT_CINT%(FX##(V_19fc!))   '@137e5
 PRINT CHR$(218); RT_STRINGC$((37), (196)); CHR$(191)   '@1380a
-V_1a14! = 8.0   '@13840 DS:211c
+V_1a20! = 8.0   '@13840 DS:212c
 L_13856:
-LOCATE RT_CINT%(FX##(V_1a14!)), RT_CINT%(FX##(V_19f0!))   '@13856
+LOCATE RT_CINT%(FX##(V_1a20!)), RT_CINT%(FX##(V_19fc!))   '@13856
 COLOR RT_CINT%(FX##(V_0dc0!))   '@13882
 PRINT CHR$(179); RT_STRINGC$((37), (32)); CHR$(179);   '@1389f
 COLOR 0   '@138d5
 PRINT CHR$(219)   '@138ea
-V_1a14! = FX##(V_1a14!) + 1.0   '@138fe DS:1af0
+V_1a20! = FX##(V_1a20!) + 1.0   '@138fe DS:1b00
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
-IF NOT (V_1a14! = 22.0) THEN GOTO L_13856   '@13914 DS:1c90
-LOCATE 22, RT_CINT%(FX##(V_19f0!))   '@1392f
+IF NOT (V_1a20! = 22.0) THEN GOTO L_13856   '@13914 DS:1ca0
+LOCATE 22, RT_CINT%(FX##(V_19fc!))   '@1392f
 COLOR RT_CINT%(FX##(V_0dc0!))   '@13954
 PRINT CHR$(192); RT_STRINGC$((37), (196)); CHR$(217);   '@13971
 COLOR 0   '@139a7
 PRINT CHR$(219)   '@139bc
-LOCATE 23, RT_CINT%(FX##(V_19f0!) + 2.0)   '@139d0 DS:1bf4
+LOCATE 23, RT_CINT%(FX##(V_19fc!) + 2.0)   '@139d0 DS:1c04
 PRINT RT_STRINGC$((38), (219))   '@139fa
 COLOR 7   '@13a12
-LOCATE 9, RT_CINT%(FX##(V_19f0!) + 3.0)   '@13a28 DS:2114
-PRINT "Aguarde .."   '@13a52 DS:2120
+LOCATE 9, RT_CINT%(FX##(V_19fc!) + 3.0)   '@13a28 DS:2124
+PRINT "Aguarde .."   '@13a52 DS:2130
 COLOR RT_CINT%(FX##(V_0dc0!))   '@13a60
-IF NOT (V_19e8! = 3.0 OR V_19e8! = 1.0) THEN GOTO L_140a8   '@13a7d DS:1af0,2114
-V_19f4! = 0.0   '@13abb DS:1c0c
+IF NOT (V_19f4! = 3.0 OR V_19f4! = 1.0) THEN GOTO L_140a8   '@13a7d DS:1b00,2124
+V_1a00! = 0.0   '@13abb DS:1c1c
 CALL S_2552e   '@13acc
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-V_1a48! = 0.0   '@13ad6 DS:1c0c
-V_0f96! = A_17a2!(0, 0)   '@13ae7
-FOR V_1a0c! = 1.0 TO V_0f96!   '@13b08 DS:1af0
-V_1a48! = (FX##(A_17a2!(RT_CINT%(FX##(V_1a0c!)), 0)) - A_17a2!(RT_CINT%(FX##(V_1a0c!) + 1.0), 0)) * (RT_POT##((FX##(A_17a2!(RT_CINT%(FX##(V_1a0c!)), 1))), (3.0)) / 3.0 + RT_POT##((FX##(A_17a2!(RT_CINT%(FX##(V_1a0c!) + 1.0), 1)) - A_17a2!(RT_CINT%(FX##(V_1a0c!)), 1)), (3.0)) / 12.0) + V_1a48!   '@13b10 DS:1af0,1c60,2114
-V_1a48! = (FX##(A_17a2!(RT_CINT%(FX##(V_1a0c!)), 0)) - A_17a2!(RT_CINT%(FX##(V_1a0c!) + 1.0), 0)) * (FX##(A_17a2!(RT_CINT%(FX##(V_1a0c!) + 1.0), 1)) - A_17a2!(RT_CINT%(FX##(V_1a0c!)), 1)) * (RT_POT##(((FX##(A_17a2!(RT_CINT%(FX##(V_1a0c!) + 1.0), 1)) - A_17a2!(RT_CINT%(FX##(V_1a0c!)), 1)) / 3.0 + A_17a2!(RT_CINT%(FX##(V_1a0c!)), 1)), (2.0)) - RT_POT##(((FX##(A_17a2!(RT_CINT%(FX##(V_1a0c!) + 1.0), 1)) - A_17a2!(RT_CINT%(FX##(V_1a0c!)), 1)) / 3.0), (2.0))) / 2.0 + V_1a48!   '@13bec DS:1af0,1bf4,2114
+V_1a54! = 0.0   '@13ad6 DS:1c1c
+V_0f96! = A_17ae!(0, 0)   '@13ae7
+FOR V_1a18! = 1.0 TO V_0f96!   '@13b08 DS:1b00
+V_1a54! = (FX##(A_17ae!(RT_CINT%(FX##(V_1a18!)), 0)) - A_17ae!(RT_CINT%(FX##(V_1a18!) + 1.0), 0)) * (RT_POT##((FX##(A_17ae!(RT_CINT%(FX##(V_1a18!)), 1))), (3.0)) / 3.0 + RT_POT##((FX##(A_17ae!(RT_CINT%(FX##(V_1a18!) + 1.0), 1)) - A_17ae!(RT_CINT%(FX##(V_1a18!)), 1)), (3.0)) / 12.0) + V_1a54!   '@13b10 DS:1b00,1c70,2124
+V_1a54! = (FX##(A_17ae!(RT_CINT%(FX##(V_1a18!)), 0)) - A_17ae!(RT_CINT%(FX##(V_1a18!) + 1.0), 0)) * (FX##(A_17ae!(RT_CINT%(FX##(V_1a18!) + 1.0), 1)) - A_17ae!(RT_CINT%(FX##(V_1a18!)), 1)) * (RT_POT##(((FX##(A_17ae!(RT_CINT%(FX##(V_1a18!) + 1.0), 1)) - A_17ae!(RT_CINT%(FX##(V_1a18!)), 1)) / 3.0 + A_17ae!(RT_CINT%(FX##(V_1a18!)), 1)), (2.0)) - RT_POT##(((FX##(A_17ae!(RT_CINT%(FX##(V_1a18!) + 1.0), 1)) - A_17ae!(RT_CINT%(FX##(V_1a18!)), 1)) / 3.0), (2.0))) / 2.0 + V_1a54!   '@13bec DS:1b00,1c04,2124
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
-NEXT V_1a0c!   '@13d56 DS:1af0
-V_1a48! = ABS(FX##(V_1a48!)) - RT_POT##((FX##(V_19c4!)), (2.0)) * V_19cc!   '@13d82 DS:1bf4
-V_19f4! = 90.0   '@13daf DS:212e
+NEXT V_1a18!   '@13d56 DS:1b00
+V_1a54! = ABS(FX##(V_1a54!)) - RT_POT##((FX##(V_19d0!)), (2.0)) * V_19d8!   '@13d82 DS:1c04
+V_1a00! = 90.0   '@13daf DS:213e
 CALL S_2552e   '@13dc0
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-V_1a4c! = 0.0   '@13dca DS:1c0c
-V_0f9a! = A_17a2!(0, 0)   '@13ddb
-FOR V_1a0c! = 1.0 TO V_0f9a!   '@13dfc DS:1af0
-V_1a4c! = (FX##(A_17a2!(RT_CINT%(FX##(V_1a0c!)), 0)) - A_17a2!(RT_CINT%(FX##(V_1a0c!) + 1.0), 0)) * (RT_POT##((FX##(A_17a2!(RT_CINT%(FX##(V_1a0c!)), 1))), (3.0)) / 3.0 + RT_POT##((FX##(A_17a2!(RT_CINT%(FX##(V_1a0c!) + 1.0), 1)) - A_17a2!(RT_CINT%(FX##(V_1a0c!)), 1)), (3.0)) / 12.0) + V_1a4c!   '@13e04 DS:1af0,1c60,2114
-V_1a4c! = (FX##(A_17a2!(RT_CINT%(FX##(V_1a0c!)), 0)) - A_17a2!(RT_CINT%(FX##(V_1a0c!) + 1.0), 0)) * (FX##(A_17a2!(RT_CINT%(FX##(V_1a0c!) + 1.0), 1)) - A_17a2!(RT_CINT%(FX##(V_1a0c!)), 1)) * (RT_POT##(((FX##(A_17a2!(RT_CINT%(FX##(V_1a0c!) + 1.0), 1)) - A_17a2!(RT_CINT%(FX##(V_1a0c!)), 1)) / 3.0 + A_17a2!(RT_CINT%(FX##(V_1a0c!)), 1)), (2.0)) - RT_POT##(((FX##(A_17a2!(RT_CINT%(FX##(V_1a0c!) + 1.0), 1)) - A_17a2!(RT_CINT%(FX##(V_1a0c!)), 1)) / 3.0), (2.0))) / 2.0 + V_1a4c!   '@13ee0 DS:1af0,1bf4,2114
+V_1a58! = 0.0   '@13dca DS:1c1c
+V_0f9a! = A_17ae!(0, 0)   '@13ddb
+FOR V_1a18! = 1.0 TO V_0f9a!   '@13dfc DS:1b00
+V_1a58! = (FX##(A_17ae!(RT_CINT%(FX##(V_1a18!)), 0)) - A_17ae!(RT_CINT%(FX##(V_1a18!) + 1.0), 0)) * (RT_POT##((FX##(A_17ae!(RT_CINT%(FX##(V_1a18!)), 1))), (3.0)) / 3.0 + RT_POT##((FX##(A_17ae!(RT_CINT%(FX##(V_1a18!) + 1.0), 1)) - A_17ae!(RT_CINT%(FX##(V_1a18!)), 1)), (3.0)) / 12.0) + V_1a58!   '@13e04 DS:1b00,1c70,2124
+V_1a58! = (FX##(A_17ae!(RT_CINT%(FX##(V_1a18!)), 0)) - A_17ae!(RT_CINT%(FX##(V_1a18!) + 1.0), 0)) * (FX##(A_17ae!(RT_CINT%(FX##(V_1a18!) + 1.0), 1)) - A_17ae!(RT_CINT%(FX##(V_1a18!)), 1)) * (RT_POT##(((FX##(A_17ae!(RT_CINT%(FX##(V_1a18!) + 1.0), 1)) - A_17ae!(RT_CINT%(FX##(V_1a18!)), 1)) / 3.0 + A_17ae!(RT_CINT%(FX##(V_1a18!)), 1)), (2.0)) - RT_POT##(((FX##(A_17ae!(RT_CINT%(FX##(V_1a18!) + 1.0), 1)) - A_17ae!(RT_CINT%(FX##(V_1a18!)), 1)) / 3.0), (2.0))) / 2.0 + V_1a58!   '@13ee0 DS:1b00,1c04,2124
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
-NEXT V_1a0c!   '@1404a DS:1af0
-V_1a4c! = ABS(FX##(V_1a4c!)) - RT_POT##((FX##(V_19c4!)), (2.0)) * V_19cc!   '@14076 DS:1bf4
+NEXT V_1a18!   '@1404a DS:1b00
+V_1a58! = ABS(FX##(V_1a58!)) - RT_POT##((FX##(V_19d0!)), (2.0)) * V_19d8!   '@14076 DS:1c04
 L_140a8:
-IF NOT (V_19e8! = 2.0) THEN GOTO L_14136   '@140a8 DS:1bf4
-V_1a48! = (RT_POT##((FX##(A_1746!(1, 0))), (4.0)) - RT_POT##((FX##(A_1746!(1, 1))), (4.0))) * V_0e5a! / 64.0   '@140c3 DS:2118,2132
-V_1a4c! = V_1a48!   '@14120
+IF NOT (V_19f4! = 2.0) THEN GOTO L_14136   '@140a8 DS:1c04
+V_1a54! = (RT_POT##((FX##(A_1752!(1, 0))), (4.0)) - RT_POT##((FX##(A_1752!(1, 1))), (4.0))) * V_0e5a! / 64.0   '@140c3 DS:2128,2142
+V_1a58! = V_1a54!   '@14120
 L_14136:
-LOCATE 9, RT_CINT%(FX##(V_19f0!) + 3.0)   '@14136 DS:2114
-IF NOT (V_19e8! = 1.0) THEN GOTO L_14411   '@14160 DS:1af0
-V_1a54! = A_1746!(3, 1)   '@1417b
-PRINT "B="; A_1746!(3, 0); RT_TAB$(45); ""; "H="; A_1746!(3, 1); RT_TAB$(55); ""; "c'="; V_19f8!   '@1419f DS:1af4,2136,213c,2142
+LOCATE 9, RT_CINT%(FX##(V_19fc!) + 3.0)   '@14136 DS:2124
+IF NOT (V_19f4! = 1.0) THEN GOTO L_14411   '@14160 DS:1b00
+V_1a60! = A_1752!(3, 1)   '@1417b
+PRINT "B="; A_1752!(3, 0); RT_TAB$(45); ""; "H="; A_1752!(3, 1); RT_TAB$(55); ""; "c'="; V_1a04!   '@1419f DS:1b04,2146,214c,2152
 LOCATE 10, 33   '@1422f
-PRINT "Jx ="; RT_SNG!(INT(FX##(V_1a48!))); "cm4"   '@1424d DS:214a,2152
+PRINT "Jx ="; RT_SNG!(INT(FX##(V_1a54!))); "cm4"   '@1424d DS:215a,2162
 LOCATE 11, 33   '@1427f
-PRINT "Jy ="; RT_SNG!(INT(FX##(V_1a4c!))); "cm4"   '@1429d DS:2152,215a
+PRINT "Jy ="; RT_SNG!(INT(FX##(V_1a58!))); "cm4"   '@1429d DS:2162,216a
 LOCATE 12, 33   '@142cf
-PRINT "Barras na borda superior ="; V_1a74!   '@142ed DS:2162
+PRINT "Barras na borda superior ="; V_1a80!   '@142ed DS:2172
 LOCATE 13, 33   '@14308
-PRINT "Barras na borda inferior ="; V_1a78!   '@14326 DS:2180
-IF NOT (V_1a7c! > 0.0) THEN GOTO L_1440c   '@14341 DS:1c0c
+PRINT "Barras na borda inferior ="; V_1a84!   '@14326 DS:2190
+IF NOT (V_1a88! > 0.0) THEN GOTO L_1440c   '@14341 DS:1c1c
 LOCATE 14, 33   '@1435c
-PRINT "Barras nas bordas laterais ="; V_1a7c!   '@1437a DS:219e
+PRINT "Barras nas bordas laterais ="; V_1a88!   '@1437a DS:21ae
 LOCATE 15, 33   '@14395
-PRINT "Posicao da primeira barra ="; V_1a8c!   '@143b3 DS:21be
+PRINT "Posicao da primeira barra ="; V_1a98!   '@143b3 DS:21ce
 LOCATE 16, 33   '@143ce
-PRINT "Posicao da  ultima  barra ="; V_1a90!   '@143ec DS:21de
+PRINT "Posicao da  ultima  barra ="; V_1a9c!   '@143ec DS:21ee
 L_1440c:
 L_14411:
-IF NOT (V_19e8! = 2.0) THEN GOTO L_14793   '@14411 DS:1bf4
-PRINT "Diametro="; A_1746!(1, 0); RT_TAB$(55); ""; "c'="; V_19f8!   '@1442c DS:1af4,2142,21fe
+IF NOT (V_19f4! = 2.0) THEN GOTO L_14793   '@14411 DS:1c04
+PRINT "Diametro="; A_1752!(1, 0); RT_TAB$(55); ""; "c'="; V_1a04!   '@1442c DS:1b04,2152,220e
 LOCATE 10, 33   '@14481
-IF NOT (A_1746!(1, 1) > 0.0) THEN GOTO L_144f5   '@1449f DS:1c0c
-PRINT "Dinterno="; A_1746!(1, 1)   '@144ca DS:220c
+IF NOT (A_1752!(1, 1) > 0.0) THEN GOTO L_144f5   '@1449f DS:1c1c
+PRINT "Dinterno="; A_1752!(1, 1)   '@144ca DS:221c
 L_144f5:
 LOCATE 11, 33   '@144f5
-V_0f8a& = RT_CLNG&((RT_POT##((FX##(A_1746!(1, 0))), (2.0)) - RT_POT##((FX##(A_1746!(1, 1))), (2.0))) * V_0e5a! / 4.0)   '@14513 DS:1bf4,2118
-PRINT "Area ="; V_0f8a&; "cm2"   '@14575 DS:221a,2224
+V_0f8a& = RT_CLNG&((RT_POT##((FX##(A_1752!(1, 0))), (2.0)) - RT_POT##((FX##(A_1752!(1, 1))), (2.0))) * V_0e5a! / 4.0)   '@14513 DS:1c04,2128
+PRINT "Area ="; V_0f8a&; "cm2"   '@14575 DS:222a,2234
 LOCATE 12, 33   '@14599
-V_0f8a& = RT_CLNG&((FX##(A_1746!(1, 0)) + A_1746!(1, 1)) * V_0e5a!)   '@145b7
-PRINT "Perimetro ="; V_0f8a&; "cm"   '@145f9 DS:222c,223c
+V_0f8a& = RT_CLNG&((FX##(A_1752!(1, 0)) + A_1752!(1, 1)) * V_0e5a!)   '@145b7
+PRINT "Perimetro ="; V_0f8a&; "cm"   '@145f9 DS:223c,224c
 LOCATE 13, 33   '@1461d
-PRINT "Jx=Jy ="; RT_SNG!(INT(FX##(V_1a48!))); "cm4"   '@1463b DS:2152,2242
+PRINT "Jx=Jy ="; RT_SNG!(INT(FX##(V_1a54!))); "cm4"   '@1463b DS:2162,2252
 LOCATE 15, 33   '@1466d
-PRINT "Barras internas a secao ="; A_1774!(0, 0)   '@1468b DS:224e
-V_1a1c! = 8.0   '@146b5 DS:211c
-V_199c$ = " Barras"   '@146c6 DS:226c
-V_0f9e! = A_1774!(0, 0)   '@146d8
-FOR V_1a0c! = 1.0 TO V_0f9e!   '@146f9 DS:1af0
-V_1a04! = A_1774!(RT_CINT%(FX##(V_1a0c!)), 0)   '@14700
-V_1a08! = A_1774!(RT_CINT%(FX##(V_1a0c!)), 1)   '@1472a
+PRINT "Barras internas a secao ="; A_1780!(0, 0)   '@1468b DS:225e
+V_1a28! = 8.0   '@146b5 DS:212c
+V_19a8$ = " Barras"   '@146c6 DS:227c
+V_0f9e! = A_1780!(0, 0)   '@146d8
+FOR V_1a18! = 1.0 TO V_0f9e!   '@146f9 DS:1b00
+V_1a10! = A_1780!(RT_CINT%(FX##(V_1a18!)), 0)   '@14700
+V_1a14! = A_1780!(RT_CINT%(FX##(V_1a18!)), 1)   '@1472a
 GOSUB L_14fba   '@14755
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
-NEXT V_1a0c!   '@14762 DS:1af0
+NEXT V_1a18!   '@14762 DS:1b00
 L_14793:
-IF NOT (V_19e8! = 3.0) THEN GOTO L_14cf9   '@14793 DS:2114
-PRINT "Poligonal com"; A_1746!(0, 0); "Vertices"   '@147ae DS:2278,228a
-V_1a04! = 0.0   '@147e1 DS:1c0c
-V_1a08! = 0.0   '@147f2 DS:1c0c
-V_0fa2! = A_1746!(0, 0)   '@14803
-FOR V_1a0c! = 1.0 TO V_0fa2!   '@14824 DS:1af0
-V_1a04! = (FX##(A_1746!(RT_CINT%(FX##(V_1a0c!)), 0)) + A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 0)) * (FX##(A_1746!(RT_CINT%(FX##(V_1a0c!)), 1)) - A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 1)) / 2.0 + V_1a04!   '@1482c DS:1af0,1bf4
-V_1a08! = RT_SQR##(RT_POT##((FX##(A_1746!(RT_CINT%(FX##(V_1a0c!)), 0)) - A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 0)), (2.0)) + RT_POT##((FX##(A_1746!(RT_CINT%(FX##(V_1a0c!)), 1)) - A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 1)), (2.0))) + V_1a08!   '@148c9 DS:1af0,1bf4
+IF NOT (V_19f4! = 3.0) THEN GOTO L_14cf9   '@14793 DS:2124
+PRINT "Poligonal com"; A_1752!(0, 0); "Vertices"   '@147ae DS:2288,229a
+V_1a10! = 0.0   '@147e1 DS:1c1c
+V_1a14! = 0.0   '@147f2 DS:1c1c
+V_0fa2! = A_1752!(0, 0)   '@14803
+FOR V_1a18! = 1.0 TO V_0fa2!   '@14824 DS:1b00
+V_1a10! = (FX##(A_1752!(RT_CINT%(FX##(V_1a18!)), 0)) + A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 0)) * (FX##(A_1752!(RT_CINT%(FX##(V_1a18!)), 1)) - A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 1)) / 2.0 + V_1a10!   '@1482c DS:1b00,1c04
+V_1a14! = RT_SQR##(RT_POT##((FX##(A_1752!(RT_CINT%(FX##(V_1a18!)), 0)) - A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 0)), (2.0)) + RT_POT##((FX##(A_1752!(RT_CINT%(FX##(V_1a18!)), 1)) - A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 1)), (2.0))) + V_1a14!   '@148c9 DS:1b00,1c04
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
-NEXT V_1a0c!   '@1497c DS:1af0
+NEXT V_1a18!   '@1497c DS:1b00
 LOCATE 11, 43   '@149a8
-V_0f8a& = RT_CLNG&(FX##(V_1a04!))   '@149c6
-PRINT "Area ="; V_0f8a&; "cm2"   '@149dc DS:221a,2224
+V_0f8a& = RT_CLNG&(FX##(V_1a10!))   '@149c6
+PRINT "Area ="; V_0f8a&; "cm2"   '@149dc DS:222a,2234
 LOCATE 12, 43   '@14a00
-V_0f8a& = RT_CLNG&(FX##(V_1a08!))   '@14a1e
-PRINT "Perimetro ="; V_0f8a&; "cm"   '@14a34 DS:222c,223c
+V_0f8a& = RT_CLNG&(FX##(V_1a14!))   '@14a1e
+PRINT "Perimetro ="; V_0f8a&; "cm"   '@14a34 DS:223c,224c
 LOCATE 13, 43   '@14a58
-PRINT "Jx ="; RT_SNG!(INT(FX##(V_1a48!))); "cm4"   '@14a76 DS:214a,2152
+PRINT "Jx ="; RT_SNG!(INT(FX##(V_1a54!))); "cm4"   '@14a76 DS:215a,2162
 LOCATE 14, 43   '@14aa8
-PRINT "Jy ="; RT_SNG!(INT(FX##(V_1a4c!))); "cm4"   '@14ac6 DS:2152,215a
+PRINT "Jy ="; RT_SNG!(INT(FX##(V_1a58!))); "cm4"   '@14ac6 DS:2162,216a
 LOCATE 15, 43   '@14af8
-PRINT "Barras internas a secao ="; A_1774!(0, 0)   '@14b16 DS:224e
-V_1a1c! = 1.0   '@14b40 DS:1af0
-V_199c$ = " Poligonal"   '@14b51 DS:2296
-V_0fa6! = A_1746!(0, 0)   '@14b63
-FOR V_1a0c! = 1.0 TO V_0fa6!   '@14b84 DS:1af0
-V_1a04! = A_1746!(RT_CINT%(FX##(V_1a0c!)), 0)   '@14b8c
-V_1a08! = A_1746!(RT_CINT%(FX##(V_1a0c!)), 1)   '@14bb6
+PRINT "Barras internas a secao ="; A_1780!(0, 0)   '@14b16 DS:225e
+V_1a28! = 1.0   '@14b40 DS:1b00
+V_19a8$ = " Poligonal"   '@14b51 DS:22a6
+V_0fa6! = A_1752!(0, 0)   '@14b63
+FOR V_1a18! = 1.0 TO V_0fa6!   '@14b84 DS:1b00
+V_1a10! = A_1752!(RT_CINT%(FX##(V_1a18!)), 0)   '@14b8c
+V_1a14! = A_1752!(RT_CINT%(FX##(V_1a18!)), 1)   '@14bb6
 GOSUB L_14fba   '@14be1
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
-NEXT V_1a0c!   '@14bee DS:1af0
-V_1a1c! = 20.0   '@14c1a DS:1bc6
-V_199c$ = " Barras"   '@14c2b DS:226c
-V_0faa! = A_1774!(0, 0)   '@14c3d
-FOR V_1a0c! = 1.0 TO V_0faa!   '@14c5e DS:1af0
-V_1a04! = A_1774!(RT_CINT%(FX##(V_1a0c!)), 0)   '@14c66
-V_1a08! = A_1774!(RT_CINT%(FX##(V_1a0c!)), 1)   '@14c90
+NEXT V_1a18!   '@14bee DS:1b00
+V_1a28! = 20.0   '@14c1a DS:1bd6
+V_19a8$ = " Barras"   '@14c2b DS:227c
+V_0faa! = A_1780!(0, 0)   '@14c3d
+FOR V_1a18! = 1.0 TO V_0faa!   '@14c5e DS:1b00
+V_1a10! = A_1780!(RT_CINT%(FX##(V_1a18!)), 0)   '@14c66
+V_1a14! = A_1780!(RT_CINT%(FX##(V_1a18!)), 1)   '@14c90
 GOSUB L_14fba   '@14cbb
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
-NEXT V_1a0c!   '@14cc8 DS:1af0
+NEXT V_1a18!   '@14cc8 DS:1b00
 L_14cf9:
-LOCATE 17, RT_CINT%(FX##(V_19f0!) + 3.0)   '@14cf9 DS:2114
-IF NOT (V_19ec! = 1.0) THEN GOTO L_14e6a   '@14d23 DS:1af0
-PRINT "Bitolas utilizadas"; A_182c!(0); A_182c!(1); A_182c!(2)   '@14d3e DS:22a4
-LOCATE 18, RT_CINT%(FX##(V_19f0!) + 3.0)   '@14d9c DS:2114
-PRINT "Linha Neutra ";   '@14dc6 DS:22ba
-V_0fae! = A_16bc!(0)   '@14dd4
-FOR V_1a0c! = 1.0 TO V_0fae!   '@14df4 DS:1af0
-PRINT LTRIM$(STR$(A_16bc!(RT_CINT%(FX##(V_1a0c!))))); "/";   '@14dfc DS:22cc
+LOCATE 17, RT_CINT%(FX##(V_19fc!) + 3.0)   '@14cf9 DS:2124
+IF NOT (V_19f8! = 1.0) THEN GOTO L_14e6a   '@14d23 DS:1b00
+PRINT "Bitolas utilizadas"; A_1838!(0); A_1838!(1); A_1838!(2)   '@14d3e DS:22b4
+LOCATE 18, RT_CINT%(FX##(V_19fc!) + 3.0)   '@14d9c DS:2124
+PRINT "Linha Neutra ";   '@14dc6 DS:22ca
+V_0fae! = A_16c8!(0)   '@14dd4
+FOR V_1a18! = 1.0 TO V_0fae!   '@14df4 DS:1b00
+PRINT LTRIM$(STR$(A_16c8!(RT_CINT%(FX##(V_1a18!))))); "/";   '@14dfc DS:22dc
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
-NEXT V_1a0c!   '@14e39 DS:1af0
+NEXT V_1a18!   '@14e39 DS:1b00
 GOTO L_14f4f   '@14e62
 L_14e6a:
-PRINT "Bitola utilizada"; A_182c!(0);   '@14e6a DS:22d2
-IF NOT (A_182c!(1) <> A_182c!(0)) THEN GOTO L_14ee3   '@14e93
-PRINT A_182c!(1);   '@14ec5
+PRINT "Bitola utilizada"; A_1838!(0);   '@14e6a DS:22e2
+IF NOT (A_1838!(1) <> A_1838!(0)) THEN GOTO L_14ee3   '@14e93
+PRINT A_1838!(1);   '@14ec5
 L_14ee3:
-IF NOT (A_182c!(2) <> A_182c!(0)) THEN GOTO L_14f3c   '@14ee3
-PRINT A_182c!(2);   '@14f1b
+IF NOT (A_1838!(2) <> A_1838!(0)) THEN GOTO L_14f3c   '@14ee3
+PRINT A_1838!(2);   '@14f1b
 L_14f3c:
-PRINT ""   '@14f3c DS:1af4
+PRINT ""   '@14f3c DS:1b04
 L_14f4f:
-LOCATE 20, RT_CINT%(FX##(V_19f0!) + 3.0)   '@14f4f DS:2114
-PRINT "Dados Corretos  N/*S*";   '@14f79 DS:22e6
+LOCATE 20, RT_CINT%(FX##(V_19fc!) + 3.0)   '@14f4f DS:2124
+PRINT "Dados Corretos  N/*S*";   '@14f79 DS:22f6
 CALL MIXT_07f1_LimpaTeclado   '@14f87
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-RT_LINEINPUT " ", V_199c$   '@14f91 DS:1fa6
+RT_LINEINPUT " ", V_19a8$   '@14f91 DS:1fb6
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
 RETURN   '@14fab
 L_14fba:   ' sub-rotina (alvo de GOSUB)
-IF NOT (V_1a0c! = 1.0) THEN GOTO L_150cf   '@14fbf DS:1af0
+IF NOT (V_1a18! = 1.0) THEN GOTO L_150cf   '@14fbf DS:1b00
 COLOR RT_CINT%(FX##(V_0dc0!))   '@14fda
-LOCATE 6, RT_CINT%(FX##(V_1a1c!))   '@14ff7
+LOCATE 6, RT_CINT%(FX##(V_1a28!))   '@14ff7
 PRINT CHR$(218); RT_STRINGC$((16), (196)); CHR$(191)   '@1501c
-LOCATE 7, RT_CINT%(FX##(V_1a1c!))   '@15052
-PRINT CHR$(179); " "; V_199c$; RT_TAB$(RT_CINT%(FX##(V_1a1c!) + 17.0)); ""; CHR$(179)   '@15077 DS:1af4,1fa6,2300
+LOCATE 7, RT_CINT%(FX##(V_1a28!))   '@15052
+PRINT CHR$(179); " "; V_19a8$; RT_TAB$(RT_CINT%(FX##(V_1a28!) + 17.0)); ""; CHR$(179)   '@15077 DS:1b04,1fb6,2310
 L_150cf:
-L_BP0e& = RT_CLNG&(FX##(V_1a0c!)) \ 15&   '@150cf
-LOCATE RT_CINT%(FX##(V_1a0c!) - 15& * ((FX##(V_1a0c!) / 15.0 = RT_CLNG&(FX##(V_1a0c!)) \ 15&) + L_BP0e&) + 7.0#), RT_CINT%(FX##(V_1a1c!))   '@150f9 DS:1bbc,2304
+L_BP0e& = RT_CLNG&(FX##(V_1a18!)) \ 15&   '@150cf
+LOCATE RT_CINT%(FX##(V_1a18!) - 15& * ((FX##(V_1a18!) / 15.0 = RT_CLNG&(FX##(V_1a18!)) \ 15&) + L_BP0e&) + 7.0#), RT_CINT%(FX##(V_1a28!))   '@150f9 DS:1bcc,2314
 COLOR RT_CINT%(FX##(V_0dc0!))   '@15168
 PRINT CHR$(179);   '@15185
 COLOR 14   '@15199
-PRINT USING "###"; RT_PU#(V_1a0c!, "###", 1);   '@151af DS:230c
+PRINT USING "###"; RT_PU#(V_1a18!, "###", 1);   '@151af DS:231c
 COLOR RT_CINT%(FX##(V_0dc0!))   '@151cf
-IF NOT (V_1a08! > 999.0 OR V_1a04! > 999.0) THEN GOTO L_1525f   '@151ec DS:2314
-PRINT USING "(#####,#####)"; RT_PU#(V_1a04!, "(#####,#####)", 1); RT_PU#(V_1a08!, "(#####,#####)", 2);   '@1522a DS:2318
+IF NOT (V_1a14! > 999.0 OR V_1a10! > 999.0) THEN GOTO L_1525f   '@151ec DS:2324
+PRINT USING "(#####,#####)"; RT_PU#(V_1a10!, "(#####,#####)", 1); RT_PU#(V_1a14!, "(#####,#####)", 2);   '@1522a DS:2328
 GOTO L_15291   '@15257
 L_1525f:
-PRINT USING "(###.#,###.#)"; RT_PU#(V_1a04!, "(###.#,###.#)", 1); RT_PU#(V_1a08!, "(###.#,###.#)", 2);   '@1525f DS:232a
+PRINT USING "(###.#,###.#)"; RT_PU#(V_1a10!, "(###.#,###.#)", 1); RT_PU#(V_1a14!, "(###.#,###.#)", 2);   '@1525f DS:233a
 L_15291:
 PRINT CHR$(179);   '@15291
 COLOR 0   '@152a5
 PRINT CHR$(219)   '@152ba
-IF NOT (V_1a0c! <= 15.0) THEN GOTO L_153c7   '@152ce DS:1bbc
-LOCATE , RT_CINT%(FX##(V_1a1c!))   '@152e9
+IF NOT (V_1a18! <= 15.0) THEN GOTO L_153c7   '@152ce DS:1bcc
+LOCATE , RT_CINT%(FX##(V_1a28!))   '@152e9
 COLOR RT_CINT%(FX##(V_0dc0!))   '@15309
 PRINT CHR$(192); RT_STRINGC$((16), (196)); CHR$(217);   '@15326
 COLOR 0   '@1535c
 PRINT CHR$(219)   '@15371
-LOCATE , RT_CINT%(FX##(V_1a1c!) + 2.0)   '@15385 DS:1bf4
+LOCATE , RT_CINT%(FX##(V_1a28!) + 2.0)   '@15385 DS:1c04
 PRINT RT_STRINGC$((17), (219))   '@153aa
 L_153c7:
 COLOR RT_CINT%(FX##(V_0dc0!))   '@153c7
-IF NOT (FX##(V_1a0c!) / 15.0 = RT_CLNG&(FX##(V_1a0c!)) \ 15&) THEN GOTO L_15446   '@153e4 DS:1bbc
+IF NOT (FX##(V_1a18!) / 15.0 = RT_CLNG&(FX##(V_1a18!)) \ 15&) THEN GOTO L_15446   '@153e4 DS:1bcc
 CALL MIXT_07f1_LimpaTeclado   '@1541b
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-V_199c$ = RT_INPUT$(1)   '@15425
+V_19a8$ = RT_INPUT$(1)   '@15425
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
 L_15446:
 RETURN   '@15446
 L_15455:   ' sub-rotina (alvo de GOSUB); entrada vinda de 01232e_FUN_1000_232e, 016a69_F_16a69
-IF NOT (V_19e8! = 1.0) THEN GOTO L_155f9   '@1545a DS:1af0
-A_185a!(RT_CINT%(FX##(V_1a18!)), 0) = V_19e8!   '@15475
-A_185a!(RT_CINT%(FX##(V_1a18!)), 1) = V_1a50!   '@1549f
-A_185a!(RT_CINT%(FX##(V_1a18!)), 2) = V_1a54!   '@154ca
-A_185a!(RT_CINT%(FX##(V_1a18!)), 3) = V_19f8!   '@154f2
-A_185a!(RT_CINT%(FX##(V_1a18!)), 4) = V_1a74!   '@1551d
-A_185a!(RT_CINT%(FX##(V_1a18!)), 5) = V_1a78!   '@15548
-A_185a!(RT_CINT%(FX##(V_1a18!)), 6) = V_1a7c!   '@15573
-A_185a!(RT_CINT%(FX##(V_1a18!)), 7) = V_1a8c!   '@1559e
-A_185a!(RT_CINT%(FX##(V_1a18!)), 8) = V_1a90!   '@155c9
+IF NOT (V_19f4! = 1.0) THEN GOTO L_155f9   '@1545a DS:1b00
+A_1866!(RT_CINT%(FX##(V_1a24!)), 0) = V_19f4!   '@15475
+A_1866!(RT_CINT%(FX##(V_1a24!)), 1) = V_1a5c!   '@1549f
+A_1866!(RT_CINT%(FX##(V_1a24!)), 2) = V_1a60!   '@154ca
+A_1866!(RT_CINT%(FX##(V_1a24!)), 3) = V_1a04!   '@154f2
+A_1866!(RT_CINT%(FX##(V_1a24!)), 4) = V_1a80!   '@1551d
+A_1866!(RT_CINT%(FX##(V_1a24!)), 5) = V_1a84!   '@15548
+A_1866!(RT_CINT%(FX##(V_1a24!)), 6) = V_1a88!   '@15573
+A_1866!(RT_CINT%(FX##(V_1a24!)), 7) = V_1a98!   '@1559e
+A_1866!(RT_CINT%(FX##(V_1a24!)), 8) = V_1a9c!   '@155c9
 L_155f9:
-IF NOT (V_19e8! = 2.0) THEN GOTO L_15798   '@155f9 DS:1bf4
-A_185a!(RT_CINT%(FX##(V_1a18!)), 0) = V_19e8!   '@15614
-A_185a!(RT_CINT%(FX##(V_1a18!)), 1) = V_1a50!   '@1563e
-A_185a!(RT_CINT%(FX##(V_1a18!)), 2) = V_1a58!   '@15669
-A_185a!(RT_CINT%(FX##(V_1a18!)), 3) = V_19f8!   '@15691
-A_185a!(RT_CINT%(FX##(V_1a18!)), 4) = V_1a74!   '@156bc
-A_185a!(RT_CINT%(FX##(V_1a18!)), 5) = 0.0   '@156e7 DS:1c0c
-A_185a!(RT_CINT%(FX##(V_1a18!)), 6) = 0.0   '@15712 DS:1c0c
-A_185a!(RT_CINT%(FX##(V_1a18!)), 7) = 0.0   '@1573d DS:1c0c
-A_185a!(RT_CINT%(FX##(V_1a18!)), 8) = 0.0   '@15768 DS:1c0c
+IF NOT (V_19f4! = 2.0) THEN GOTO L_15798   '@155f9 DS:1c04
+A_1866!(RT_CINT%(FX##(V_1a24!)), 0) = V_19f4!   '@15614
+A_1866!(RT_CINT%(FX##(V_1a24!)), 1) = V_1a5c!   '@1563e
+A_1866!(RT_CINT%(FX##(V_1a24!)), 2) = V_1a64!   '@15669
+A_1866!(RT_CINT%(FX##(V_1a24!)), 3) = V_1a04!   '@15691
+A_1866!(RT_CINT%(FX##(V_1a24!)), 4) = V_1a80!   '@156bc
+A_1866!(RT_CINT%(FX##(V_1a24!)), 5) = 0.0   '@156e7 DS:1c1c
+A_1866!(RT_CINT%(FX##(V_1a24!)), 6) = 0.0   '@15712 DS:1c1c
+A_1866!(RT_CINT%(FX##(V_1a24!)), 7) = 0.0   '@1573d DS:1c1c
+A_1866!(RT_CINT%(FX##(V_1a24!)), 8) = 0.0   '@15768 DS:1c1c
 L_15798:
-IF NOT (V_19e8! = 3.0) THEN GOTO L_1580d   '@15798 DS:2114
-A_185a!(RT_CINT%(FX##(V_1a18!)), 0) = V_19e8!   '@157b3
-A_185a!(RT_CINT%(FX##(V_1a18!)), 3) = V_19f8!   '@157dd
+IF NOT (V_19f4! = 3.0) THEN GOTO L_1580d   '@15798 DS:2124
+A_1866!(RT_CINT%(FX##(V_1a24!)), 0) = V_19f4!   '@157b3
+A_1866!(RT_CINT%(FX##(V_1a24!)), 3) = V_1a04!   '@157dd
 L_1580d:
-V_0fb2! = FX##(A_1746!(0, 0)) + 2.0   '@1580d DS:1bf4
-FOR V_1a14! = 0.0 TO V_0fb2!   '@15833 DS:1af0,1c0c
-A_16ea!(RT_CINT%(FX##(V_1a18!)), RT_CINT%(FX##(V_1a14!)), 0) = A_1746!(RT_CINT%(FX##(V_1a14!)), 0)   '@1583a
-A_16ea!(RT_CINT%(FX##(V_1a18!)), RT_CINT%(FX##(V_1a14!)), 1) = A_1746!(RT_CINT%(FX##(V_1a14!)), 1)   '@15888
+V_0fb2! = FX##(A_1752!(0, 0)) + 2.0   '@1580d DS:1c04
+FOR V_1a20! = 0.0 TO V_0fb2!   '@15833 DS:1b00,1c1c
+A_16f6!(RT_CINT%(FX##(V_1a24!)), RT_CINT%(FX##(V_1a20!)), 0) = A_1752!(RT_CINT%(FX##(V_1a20!)), 0)   '@1583a
+A_16f6!(RT_CINT%(FX##(V_1a24!)), RT_CINT%(FX##(V_1a20!)), 1) = A_1752!(RT_CINT%(FX##(V_1a20!)), 1)   '@15888
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
-NEXT V_1a14!   '@158d8 DS:1af0
-V_0fb6! = A_1774!(0, 0)   '@15904
-FOR V_1a14! = 0.0 TO V_0fb6!   '@15925 DS:1af0,1c0c
-A_1718!(RT_CINT%(FX##(V_1a18!)), RT_CINT%(FX##(V_1a14!)), 0) = A_1774!(RT_CINT%(FX##(V_1a14!)), 0)   '@1592c
-A_1718!(RT_CINT%(FX##(V_1a18!)), RT_CINT%(FX##(V_1a14!)), 1) = A_1774!(RT_CINT%(FX##(V_1a14!)), 1)   '@1597a
-A_1718!(RT_CINT%(FX##(V_1a18!)), RT_CINT%(FX##(V_1a14!)), 2) = A_1774!(RT_CINT%(FX##(V_1a14!)), 2)   '@159ca
+NEXT V_1a20!   '@158d8 DS:1b00
+V_0fb6! = A_1780!(0, 0)   '@15904
+FOR V_1a20! = 0.0 TO V_0fb6!   '@15925 DS:1b00,1c1c
+A_1724!(RT_CINT%(FX##(V_1a24!)), RT_CINT%(FX##(V_1a20!)), 0) = A_1780!(RT_CINT%(FX##(V_1a20!)), 0)   '@1592c
+A_1724!(RT_CINT%(FX##(V_1a24!)), RT_CINT%(FX##(V_1a20!)), 1) = A_1780!(RT_CINT%(FX##(V_1a20!)), 1)   '@1597a
+A_1724!(RT_CINT%(FX##(V_1a24!)), RT_CINT%(FX##(V_1a20!)), 2) = A_1780!(RT_CINT%(FX##(V_1a20!)), 2)   '@159ca
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
-NEXT V_1a14!   '@15a17 DS:1af0
-FOR V_1a14! = 0.0 TO 5.0   '@15a43 DS:1af0,1bec,1c0c
-A_168e!(RT_CINT%(FX##(V_1a18!)), RT_CINT%(FX##(V_1a14!))) = A_16bc!(RT_CINT%(FX##(V_1a14!)))   '@15a50
+NEXT V_1a20!   '@15a17 DS:1b00
+FOR V_1a20! = 0.0 TO 5.0   '@15a43 DS:1b00,1bfc,1c1c
+A_169a!(RT_CINT%(FX##(V_1a24!)), RT_CINT%(FX##(V_1a20!))) = A_16c8!(RT_CINT%(FX##(V_1a20!)))   '@15a50
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
-NEXT V_1a14!   '@15a98 DS:1af0,1bec
-A_1888!(RT_CINT%(FX##(V_1a18!)), 0) = A_182c!(0)   '@15ac1
-A_1888!(RT_CINT%(FX##(V_1a18!)), 1) = A_182c!(1)   '@15af9
-A_1888!(RT_CINT%(FX##(V_1a18!)), 2) = A_182c!(2)   '@15b30
+NEXT V_1a20!   '@15a98 DS:1b00,1bfc
+A_1894!(RT_CINT%(FX##(V_1a24!)), 0) = A_1838!(0)   '@15ac1
+A_1894!(RT_CINT%(FX##(V_1a24!)), 1) = A_1838!(1)   '@15af9
+A_1894!(RT_CINT%(FX##(V_1a24!)), 2) = A_1838!(2)   '@15b30
 RETURN   '@15b67
 L_15b76:   ' sub-rotina (alvo de GOSUB); entrada vinda de 016a69_F_16a69
-IF NOT (A_185a!(RT_CINT%(FX##(V_1a18!)), 0) = 1.0) THEN GOTO L_15d1a   '@15b7b DS:1af0
-V_19e8! = 1.0   '@15baf DS:1af0
-V_1a50! = A_185a!(RT_CINT%(FX##(V_1a18!)), 1)   '@15bc0
-V_1a54! = A_185a!(RT_CINT%(FX##(V_1a18!)), 2)   '@15beb
-V_19f8! = A_185a!(RT_CINT%(FX##(V_1a18!)), 3)   '@15c13
-V_1a74! = A_185a!(RT_CINT%(FX##(V_1a18!)), 4)   '@15c3e
-V_1a78! = A_185a!(RT_CINT%(FX##(V_1a18!)), 5)   '@15c69
-V_1a7c! = A_185a!(RT_CINT%(FX##(V_1a18!)), 6)   '@15c94
-V_1a8c! = A_185a!(RT_CINT%(FX##(V_1a18!)), 7)   '@15cbf
-V_1a90! = A_185a!(RT_CINT%(FX##(V_1a18!)), 8)   '@15cea
+IF NOT (A_1866!(RT_CINT%(FX##(V_1a24!)), 0) = 1.0) THEN GOTO L_15d1a   '@15b7b DS:1b00
+V_19f4! = 1.0   '@15baf DS:1b00
+V_1a5c! = A_1866!(RT_CINT%(FX##(V_1a24!)), 1)   '@15bc0
+V_1a60! = A_1866!(RT_CINT%(FX##(V_1a24!)), 2)   '@15beb
+V_1a04! = A_1866!(RT_CINT%(FX##(V_1a24!)), 3)   '@15c13
+V_1a80! = A_1866!(RT_CINT%(FX##(V_1a24!)), 4)   '@15c3e
+V_1a84! = A_1866!(RT_CINT%(FX##(V_1a24!)), 5)   '@15c69
+V_1a88! = A_1866!(RT_CINT%(FX##(V_1a24!)), 6)   '@15c94
+V_1a98! = A_1866!(RT_CINT%(FX##(V_1a24!)), 7)   '@15cbf
+V_1a9c! = A_1866!(RT_CINT%(FX##(V_1a24!)), 8)   '@15cea
 L_15d1a:
-IF NOT (A_185a!(RT_CINT%(FX##(V_1a18!)), 0) = 2.0) THEN GOTO L_15eca   '@15d1a DS:1bf4
-V_19e8! = 2.0   '@15d4e DS:1bf4
-V_1a50! = A_185a!(RT_CINT%(FX##(V_1a18!)), 1)   '@15d5f
-V_1a54! = V_1a50!   '@15d8a
-V_1a58! = A_185a!(RT_CINT%(FX##(V_1a18!)), 2)   '@15d9b
-V_19f8! = A_185a!(RT_CINT%(FX##(V_1a18!)), 3)   '@15dc3
-V_1a74! = A_185a!(RT_CINT%(FX##(V_1a18!)), 4)   '@15dee
-V_1a78! = A_185a!(RT_CINT%(FX##(V_1a18!)), 5)   '@15e19
-V_1a7c! = A_185a!(RT_CINT%(FX##(V_1a18!)), 6)   '@15e44
-V_1a8c! = A_185a!(RT_CINT%(FX##(V_1a18!)), 7)   '@15e6f
-V_1a90! = A_185a!(RT_CINT%(FX##(V_1a18!)), 8)   '@15e9a
+IF NOT (A_1866!(RT_CINT%(FX##(V_1a24!)), 0) = 2.0) THEN GOTO L_15eca   '@15d1a DS:1c04
+V_19f4! = 2.0   '@15d4e DS:1c04
+V_1a5c! = A_1866!(RT_CINT%(FX##(V_1a24!)), 1)   '@15d5f
+V_1a60! = V_1a5c!   '@15d8a
+V_1a64! = A_1866!(RT_CINT%(FX##(V_1a24!)), 2)   '@15d9b
+V_1a04! = A_1866!(RT_CINT%(FX##(V_1a24!)), 3)   '@15dc3
+V_1a80! = A_1866!(RT_CINT%(FX##(V_1a24!)), 4)   '@15dee
+V_1a84! = A_1866!(RT_CINT%(FX##(V_1a24!)), 5)   '@15e19
+V_1a88! = A_1866!(RT_CINT%(FX##(V_1a24!)), 6)   '@15e44
+V_1a98! = A_1866!(RT_CINT%(FX##(V_1a24!)), 7)   '@15e6f
+V_1a9c! = A_1866!(RT_CINT%(FX##(V_1a24!)), 8)   '@15e9a
 L_15eca:
-IF NOT (A_185a!(RT_CINT%(FX##(V_1a18!)), 0) = 3.0) THEN GOTO L_15f3f   '@15eca DS:2114
-V_19e8! = 3.0   '@15efe DS:2114
-V_19f8! = A_185a!(RT_CINT%(FX##(V_1a18!)), 3)   '@15f0f
+IF NOT (A_1866!(RT_CINT%(FX##(V_1a24!)), 0) = 3.0) THEN GOTO L_15f3f   '@15eca DS:2124
+V_19f4! = 3.0   '@15efe DS:2124
+V_1a04! = A_1866!(RT_CINT%(FX##(V_1a24!)), 3)   '@15f0f
 L_15f3f:
-V_0fba! = FX##(A_16ea!(RT_CINT%(FX##(V_1a18!)), 0, 0)) + 2.0   '@15f3f DS:1bf4
-FOR V_1a14! = 0.0 TO V_0fba!   '@15f70 DS:1af0,1c0c
-A_1746!(RT_CINT%(FX##(V_1a14!)), 0) = A_16ea!(RT_CINT%(FX##(V_1a18!)), RT_CINT%(FX##(V_1a14!)), 0)   '@15f78
-A_1746!(RT_CINT%(FX##(V_1a14!)), 1) = A_16ea!(RT_CINT%(FX##(V_1a18!)), RT_CINT%(FX##(V_1a14!)), 1)   '@15fc6
+V_0fba! = FX##(A_16f6!(RT_CINT%(FX##(V_1a24!)), 0, 0)) + 2.0   '@15f3f DS:1c04
+FOR V_1a20! = 0.0 TO V_0fba!   '@15f70 DS:1b00,1c1c
+A_1752!(RT_CINT%(FX##(V_1a20!)), 0) = A_16f6!(RT_CINT%(FX##(V_1a24!)), RT_CINT%(FX##(V_1a20!)), 0)   '@15f78
+A_1752!(RT_CINT%(FX##(V_1a20!)), 1) = A_16f6!(RT_CINT%(FX##(V_1a24!)), RT_CINT%(FX##(V_1a20!)), 1)   '@15fc6
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
-NEXT V_1a14!   '@16016 DS:1af0
-V_0fbe! = A_1718!(RT_CINT%(FX##(V_1a18!)), 0, 0)   '@16042
-FOR V_1a14! = 0.0 TO V_0fbe!   '@1606e DS:1af0,1c0c
-A_1774!(RT_CINT%(FX##(V_1a14!)), 0) = A_1718!(RT_CINT%(FX##(V_1a18!)), RT_CINT%(FX##(V_1a14!)), 0)   '@16076
-A_1774!(RT_CINT%(FX##(V_1a14!)), 1) = A_1718!(RT_CINT%(FX##(V_1a18!)), RT_CINT%(FX##(V_1a14!)), 1)   '@160c4
-A_1774!(RT_CINT%(FX##(V_1a14!)), 2) = A_1718!(RT_CINT%(FX##(V_1a18!)), RT_CINT%(FX##(V_1a14!)), 2)   '@16114
+NEXT V_1a20!   '@16016 DS:1b00
+V_0fbe! = A_1724!(RT_CINT%(FX##(V_1a24!)), 0, 0)   '@16042
+FOR V_1a20! = 0.0 TO V_0fbe!   '@1606e DS:1b00,1c1c
+A_1780!(RT_CINT%(FX##(V_1a20!)), 0) = A_1724!(RT_CINT%(FX##(V_1a24!)), RT_CINT%(FX##(V_1a20!)), 0)   '@16076
+A_1780!(RT_CINT%(FX##(V_1a20!)), 1) = A_1724!(RT_CINT%(FX##(V_1a24!)), RT_CINT%(FX##(V_1a20!)), 1)   '@160c4
+A_1780!(RT_CINT%(FX##(V_1a20!)), 2) = A_1724!(RT_CINT%(FX##(V_1a24!)), RT_CINT%(FX##(V_1a20!)), 2)   '@16114
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
-NEXT V_1a14!   '@16161 DS:1af0
-FOR V_1a14! = 0.0 TO 5.0   '@1618d DS:1af0,1bec,1c0c
-A_16bc!(RT_CINT%(FX##(V_1a14!))) = A_168e!(RT_CINT%(FX##(V_1a18!)), RT_CINT%(FX##(V_1a14!)))   '@1619a
+NEXT V_1a20!   '@16161 DS:1b00
+FOR V_1a20! = 0.0 TO 5.0   '@1618d DS:1b00,1bfc,1c1c
+A_16c8!(RT_CINT%(FX##(V_1a20!))) = A_169a!(RT_CINT%(FX##(V_1a24!)), RT_CINT%(FX##(V_1a20!)))   '@1619a
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
-NEXT V_1a14!   '@161e2 DS:1af0,1bec
-A_182c!(0) = A_1888!(RT_CINT%(FX##(V_1a18!)), 0)   '@1620b
-A_182c!(1) = A_1888!(RT_CINT%(FX##(V_1a18!)), 1)   '@16243
-A_182c!(2) = A_1888!(RT_CINT%(FX##(V_1a18!)), 2)   '@1627a
+NEXT V_1a20!   '@161e2 DS:1b00,1bfc
+A_1838!(0) = A_1894!(RT_CINT%(FX##(V_1a24!)), 0)   '@1620b
+A_1838!(1) = A_1894!(RT_CINT%(FX##(V_1a24!)), 1)   '@16243
+A_1838!(2) = A_1894!(RT_CINT%(FX##(V_1a24!)), 2)   '@1627a
 V_0e5e! = V_0e66!   '@162ae
 V_0e62! = V_0e6a!   '@162bf
 RETURN   '@162d0
 L_162df:   ' entrada vinda de 01232e_FUN_1000_232e
-IF NOT (V_1acc% = 0) THEN GOTO L_162fb   '@162e4
+IF NOT (V_1ad8% = 0) THEN GOTO L_162fb   '@162e4
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
 GOTO L_1232e   '@162f3
 L_162fb:
@@ -1506,8 +1509,8 @@ RT_VIEWPRINT 1, 25   '@162fb
 COLOR RT_CINT%(FX##(V_0dc0!)), RT_CINT%(FX##(V_0dc8!))   '@1630d
 RT_CLS 2   '@16339
 PRINT RT_STRINGC$((80), (205))   '@16347
-PRINT " Processamento de Secoes Arquivadas"   '@1635f DS:233c
-PRINT " Posicionadas"; V_1acc%; " Secoes"   '@1636d DS:2364,2376
+PRINT " Processamento de Secoes Arquivadas"   '@1635f DS:234c
+PRINT " Posicionadas"; V_1ad8%; " Secoes"   '@1636d DS:2374,2386
 PRINT RT_STRINGC$((80), (205))   '@1638d
 L_163a5:   ' entrada vinda de 016530_F_16530
 RT_VIEWPRINT 6, 25   '@163aa
@@ -1515,45 +1518,45 @@ RT_CLS 2   '@163bc
 COLOR 7   '@163ca
 CALL MIXT_07f1_LimpaTeclado   '@163e0
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-RT_LINEINPUT " Calcular posicoes I/J/N a M/.../K *RETORNO* ", V_0fc2$   '@163ea DS:2382
+RT_LINEINPUT " Calcular posicoes I/J/N a M/.../K *RETORNO* ", V_0fc2$   '@163ea DS:2392
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
 IF NOT (LEN(V_0fc2$) = 0) THEN GOTO L_16421   '@16404
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
 GOTO L_1232e   '@16419
 L_16421:
 V_0fc2$ = UCASE$(V_0fc2$)   '@16421
-V_1a0c! = 1.0   '@16439 DS:1af0
-IF NOT (RT_MID2$((V_0fc2$), (LEN(V_0fc2$))) <> "/") THEN GOTO L_1648e   '@1644a DS:22cc
-V_0fc2$ = V_0fc2$ + "/"   '@16472 DS:22cc
+V_1a18! = 1.0   '@16439 DS:1b00
+IF NOT (RT_MID2$((V_0fc2$), (LEN(V_0fc2$))) <> "/") THEN GOTO L_1648e   '@1644a DS:22dc
+V_0fc2$ = V_0fc2$ + "/"   '@16472 DS:22dc
 L_1648e:
 V_0fc6! = LEN(V_0fc2$)   '@1648e
-FOR V_1a18! = 2.0 TO V_0fc6!   '@164a9 DS:1af0,1bf4
-IF NOT (RT_MID$((V_0fc2$), (RT_CINT%(FX##(V_1a18!))), (1)) = "/") THEN GOTO L_164ff   '@164b0 DS:22cc
+FOR V_1a24! = 2.0 TO V_0fc6!   '@164a9 DS:1b00,1c04
+IF NOT (RT_MID$((V_0fc2$), (RT_CINT%(FX##(V_1a24!))), (1)) = "/") THEN GOTO L_164ff   '@164b0 DS:22dc
 GOSUB L_16530   '@164dc
-V_1a0c! = FX##(V_1a18!) + 1.0   '@164e9 DS:1af0
+V_1a18! = FX##(V_1a24!) + 1.0   '@164e9 DS:1b00
 L_164ff:
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
-NEXT V_1a18!   '@164ff DS:1af0
+NEXT V_1a24!   '@164ff DS:1b00
 GOTO L_166fd   '@16528
-' ---- F_16530 @0x16530  (016530_F_16530.lift.txt; evidence_id (assembly): ev_cca2966e1ec30be09e97a0e818c48dc802e4c5220c71cf066517cddbcb3c96ba)
+' ---- F_16530 @0x16530  (016530_F_16530.lift.txt; evidence_id (assembly): ev_ba444a6aa639005579987edd16cebcaea67b25ab02101368d82fe1e282bbe760)
 L_16530:   ' sub-rotina (alvo de GOSUB); entrada vinda de 01376d_F_1376d
-V_19a0$ = RT_MID$((V_0fc2$), (RT_CINT%(FX##(V_1a0c!))), (RT_CINT%(FX##(V_1a18!) - V_1a0c!)))   '@16535
-L_BP0c% = (VAL(V_19a0$) < 1.0#)   '@16568 DS:1c20
-IF NOT ((VAL(V_19a0$) > V_1acc% OR L_BP0c%) <> 0) THEN GOTO L_165db   '@1659e
-V_0fc2$ = "*"   '@165bf DS:20f2
+V_19ac$ = RT_MID$((V_0fc2$), (RT_CINT%(FX##(V_1a18!))), (RT_CINT%(FX##(V_1a24!) - V_1a18!)))   '@16535
+L_BP0c% = (VAL(V_19ac$) < 1.0#)   '@16568 DS:1c30
+IF NOT ((VAL(V_19ac$) > V_1ad8% OR L_BP0c%) <> 0) THEN GOTO L_165db   '@1659e
+V_0fc2$ = "*"   '@165bf DS:2102
 RETURN   '@165d1
 L_165db:
-IF NOT (RT_INSTR%((1), (V_19a0$), ("A")) = 0) THEN GOTO L_16602   '@165db DS:1b04
+IF NOT (RT_INSTR%((1), (V_19ac$), ("A")) = 0) THEN GOTO L_16602   '@165db DS:1b14
 RETURN   '@165f8
 L_16602:
-L_BP0c% = (VAL(RT_MID2$((V_19a0$), (RT_INSTR%((1), (V_19a0$), ("A")) + 1))) < 1.0#)   '@16602 DS:1b04,1c20
-L_BP0e% = VAL(RT_MID2$((V_19a0$), (RT_INSTR%((1), (V_19a0$), ("A")) + 1))) > V_1acc% OR L_BP0c%   '@16661 DS:1b04
-IF NOT ((VAL(RT_MID2$((V_19a0$), (RT_INSTR%((1), (V_19a0$), ("A")) + 1))) < VAL(V_19a0$) OR L_BP0e%) <> 0) THEN GOTO L_166f3   '@16695 DS:1b04
-V_0fc2$ = "*"   '@166e1 DS:20f2
+L_BP0c% = (VAL(RT_MID2$((V_19ac$), (RT_INSTR%((1), (V_19ac$), ("A")) + 1))) < 1.0#)   '@16602 DS:1b14,1c30
+L_BP0e% = VAL(RT_MID2$((V_19ac$), (RT_INSTR%((1), (V_19ac$), ("A")) + 1))) > V_1ad8% OR L_BP0c%   '@16661 DS:1b14
+IF NOT ((VAL(RT_MID2$((V_19ac$), (RT_INSTR%((1), (V_19ac$), ("A")) + 1))) < VAL(V_19ac$) OR L_BP0e%) <> 0) THEN GOTO L_166f3   '@16695 DS:1b14
+V_0fc2$ = "*"   '@166e1 DS:2102
 L_166f3:
 RETURN   '@166f3
 L_166fd:   ' entrada vinda de 01376d_F_1376d
-IF NOT (V_0fc2$ = "*") THEN GOTO L_1672b   '@16702 DS:20f2
+IF NOT (V_0fc2$ = "*") THEN GOTO L_1672b   '@16702 DS:2102
 BEEP   '@16719
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
 GOTO L_163a5   '@16723
@@ -1561,542 +1564,542 @@ L_1672b:
 LOCATE 8, 1   '@1672b
 CALL MIXT_07f1_LimpaTeclado   '@16746
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-RT_LINEINPUT " Imprimo os resultados S/*N* ", V_199c$   '@16750 DS:23b4
+RT_LINEINPUT " Imprimo os resultados S/*N* ", V_19a8$   '@16750 DS:23c4
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-V_1a20! = 0.0   '@1676a DS:1c0c
-IF NOT (UCASE$(V_199c$) = "S") THEN GOTO L_167a9   '@1677b DS:1bf8
-V_1a20! = 1.0   '@16798 DS:1af0
+V_1a2c! = 0.0   '@1676a DS:1c1c
+IF NOT (UCASE$(V_19a8$) = "S") THEN GOTO L_167a9   '@1677b DS:1c08
+V_1a2c! = 1.0   '@16798 DS:1b00
 L_167a9:
 CALL MIXT_07f1_LimpaTeclado   '@167a9
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-RT_LINEINPUT " Dados Corretos N/*S* ", V_199c$   '@167b3 DS:23d6
+RT_LINEINPUT " Dados Corretos N/*S* ", V_19a8$   '@167b3 DS:23e6
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-IF NOT (UCASE$(V_199c$) = "N") THEN GOTO L_167f2   '@167cd DS:1e66
+IF NOT (UCASE$(V_19a8$) = "N") THEN GOTO L_167f2   '@167cd DS:1e76
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
 GOTO L_1232e   '@167ea
 L_167f2:
 V_0fca$ = V_0dcc$   '@167f2
-IF NOT (V_0fca$ = "HER") THEN GOTO L_1687d   '@16804 DS:1c6a
+IF NOT (V_0fca$ = "HER") THEN GOTO L_1687d   '@16804 DS:1c7a
 RT_SCREEN 3   '@1681b
-V_1a98! = 7.0   '@16831 DS:23f0
-V_1a9c! = 7.0   '@16842 DS:23f0
-V_1aa0! = 7.0   '@16853 DS:23f0
-V_1aa4! = 7.0   '@16864 DS:23f0
+V_1aa4! = 7.0   '@16831 DS:2400
+V_1aa8! = 7.0   '@16842 DS:2400
+V_1aac! = 7.0   '@16853 DS:2400
+V_1ab0! = 7.0   '@16864 DS:2400
 GOTO L_16975   '@16875
 L_1687d:
-IF NOT (V_0fca$ <> "EGA") THEN GOTO L_168a1   '@1687d DS:23f4
-IF NOT (V_0fca$ = "VGA") THEN GOTO L_16919   '@1688f DS:23fc
+IF NOT (V_0fca$ <> "EGA") THEN GOTO L_168a1   '@1687d DS:2404
+IF NOT (V_0fca$ = "VGA") THEN GOTO L_16919   '@1688f DS:240c
 L_168a1:
 RT_SCREEN 9   '@168a1
 COLOR , 1   '@168b7
-V_1a98! = 11.0   '@168cd DS:2404
-V_1a9c! = 14.0   '@168de DS:1c72
-V_1aa0! = 12.0   '@168ef DS:1c60
-V_1aa4! = 15.0   '@16900 DS:1bbc
+V_1aa4! = 11.0   '@168cd DS:2414
+V_1aa8! = 14.0   '@168de DS:1c82
+V_1aac! = 12.0   '@168ef DS:1c70
+V_1ab0! = 15.0   '@16900 DS:1bcc
 GOTO L_16975   '@16911
 L_16919:
 RT_SCREEN 2   '@16919
-V_1a98! = 15.0   '@1692c DS:1bbc
-V_1a9c! = 15.0   '@1693d DS:1bbc
-V_1aa0! = 15.0   '@1694e DS:1bbc
-V_1aa4! = 15.0   '@1695f DS:1bbc
+V_1aa4! = 15.0   '@1692c DS:1bcc
+V_1aa8! = 15.0   '@1693d DS:1bcc
+V_1aac! = 15.0   '@1694e DS:1bcc
+V_1ab0! = 15.0   '@1695f DS:1bcc
 L_16975:
-RT_WINDOW 1, (0), (0), (639), (199)   '@16975 DS:1c0c,1c0e,2408,240a,240c,240e (B$WIND decodificado)
+RT_WINDOW 1, (0), (0), (639), (199)   '@16975 DS:1c1c,1c1e,2418,241a,241c,241e (B$WIND decodificado)
 RT_CLS -1   '@169a3
-V_0fce! = 1.0   '@169b1 DS:1af0
+V_0fce! = 1.0   '@169b1 DS:1b00
 V_0fd2! = LEN(V_0fc2$)   '@169c2
-FOR V_0fd6! = 2.0 TO V_0fd2!   '@169dd DS:1af0,1bf4
-IF NOT (RT_MID$((V_0fc2$), (RT_CINT%(FX##(V_0fd6!))), (1)) = "/") THEN GOTO L_16a38   '@169e4 DS:22cc
+FOR V_0fd6! = 2.0 TO V_0fd2!   '@169dd DS:1b00,1c04
+IF NOT (RT_MID$((V_0fc2$), (RT_CINT%(FX##(V_0fd6!))), (1)) = "/") THEN GOTO L_16a38   '@169e4 DS:22dc
 GOSUB L_16a69   '@16a10
-V_0fce! = FX##(V_0fd6!) + 1.0   '@16a1d DS:1af0
+V_0fce! = FX##(V_0fd6!) + 1.0   '@16a1d DS:1b00
 L_16a38:
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
-NEXT V_0fd6!   '@16a38 DS:1af0
+NEXT V_0fd6!   '@16a38 DS:1b00
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
 GOTO L_1232e   '@16a61
-' ---- F_16a69 @0x16a69  (016a69_F_16a69.lift.txt; evidence_id (assembly): ev_97dbc2f84387f6c3e29f25ccd744436e9e382be6e8f61bb1c6a177a5883a21b6)
+' ---- F_16a69 @0x16a69  (016a69_F_16a69.lift.txt; evidence_id (assembly): ev_383a5b460575fb06c4900771a9acbcce19547e6f57a399af570b013a95309351)
 L_16a69:   ' sub-rotina (alvo de GOSUB); entrada vinda de 016530_F_16530
-V_19a0$ = RT_MID$((V_0fc2$), (RT_CINT%(FX##(V_0fce!))), (RT_CINT%(FX##(V_0fd6!) - V_0fce!)))   '@16a6e
-V_1ac0! = VAL(V_19a0$)   '@16aa1
-V_1ac4! = V_1ac0!   '@16abb
-IF NOT (RT_INSTR%((1), (V_19a0$), ("A")) > 0) THEN GOTO L_16b19   '@16acc DS:1b04
-V_1ac4! = VAL(RT_MID2$((V_19a0$), (INSTR(V_19a0$, "A") + 1)))   '@16ae9 DS:1b04
+V_19ac$ = RT_MID$((V_0fc2$), (RT_CINT%(FX##(V_0fce!))), (RT_CINT%(FX##(V_0fd6!) - V_0fce!)))   '@16a6e
+V_1acc! = VAL(V_19ac$)   '@16aa1
+V_1ad0! = V_1acc!   '@16abb
+IF NOT (RT_INSTR%((1), (V_19ac$), ("A")) > 0) THEN GOTO L_16b19   '@16acc DS:1b14
+V_1ad0! = VAL(RT_MID2$((V_19ac$), (INSTR(V_19ac$, "A") + 1)))   '@16ae9 DS:1b14
 L_16b19:
-V_0fda! = V_1ac4!   '@16b19
-FOR V_1a18! = V_1ac0! TO V_0fda!   '@16b2b DS:1af0
+V_0fda! = V_1ad0!   '@16b19
+FOR V_1a24! = V_1acc! TO V_0fda!   '@16b2b DS:1b00
 GOSUB L_15b76   '@16b32
 GOSUB L_16b84   '@16b3f
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
-NEXT V_1a18!   '@16b4c DS:1af0
+NEXT V_1a24!   '@16b4c DS:1b00
 RETURN   '@16b75
 L_16b84:   ' sub-rotina (alvo de GOSUB)
-V_19ec! = 1.0   '@16b89 DS:1af0
+V_19f8! = 1.0   '@16b89 DS:1b00
 GOSUB L_19c8d   '@16b9a
-V_0fde! = A_16bc!(0)   '@16ba7
-FOR V_0fe2! = 1.0 TO V_0fde!   '@16bc7 DS:1af0
-V_1a1c! = 0.0   '@16bce DS:1c0c
-V_19f4! = A_16bc!(RT_CINT%(FX##(V_0fe2!)))   '@16bdf
+V_0fde! = A_16c8!(0)   '@16ba7
+FOR V_0fe2! = 1.0 TO V_0fde!   '@16bc7 DS:1b00
+V_1a28! = 0.0   '@16bce DS:1c1c
+V_1a00! = A_16c8!(RT_CINT%(FX##(V_0fe2!)))   '@16bdf
 CALL S_2552e   '@16c06
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-FOR V_1a3c! = 0.0625 TO 1.25 STEP 0.03125   '@16c10 DS:2410,2428,242c
-V_0fe6! = V_1a3c!   '@16c1e
-IF NOT (FX##(V_0fe6!) <= 0.2592592537403106689453125##) THEN GOTO L_16c7f   '@16c2f DS:2414
-V_1a38! = (0.00999999977648258209228515625## / (1.0 - FX##(V_1a3c!)) * V_1a3c! + 0.00999999977648258209228515625##) / V_19fc!   '@16c4a DS:1af0,2418
+FOR V_1a48! = 0.0625 TO 1.25 STEP 0.03125   '@16c10 DS:2420,2438,243c
+V_0fe6! = V_1a48!   '@16c1e
+IF NOT (FX##(V_0fe6!) <= 0.2592592537403106689453125##) THEN GOTO L_16c7f   '@16c2f DS:2424
+V_1a44! = (0.00999999977648258209228515625## / (1.0 - FX##(V_1a48!)) * V_1a48! + 0.00999999977648258209228515625##) / V_1a08!   '@16c4a DS:1b00,2428
 GOTO L_16d7a   '@16c77
 L_16c7f:
-IF NOT (FX##(V_0fe6!) >= 0.2592592537403106689453125##) THEN GOTO L_16ce2   '@16c80 DS:2414
-IF NOT (FX##(V_1a54!) / V_19fc! >= FX##(V_0fe6!)) THEN GOTO L_16ce2   '@16c96
-V_1a38! = ((1.0 - FX##(V_1a3c!)) * 0.0035000001080334186553955078125## / V_1a3c! + 0.0035000001080334186553955078125##) / V_19fc!   '@16cb0 DS:1af0,241c
+IF NOT (FX##(V_0fe6!) >= 0.2592592537403106689453125##) THEN GOTO L_16ce2   '@16c80 DS:2424
+IF NOT (FX##(V_1a60!) / V_1a08! >= FX##(V_0fe6!)) THEN GOTO L_16ce2   '@16c96
+V_1a44! = ((1.0 - FX##(V_1a48!)) * 0.0035000001080334186553955078125## / V_1a48! + 0.0035000001080334186553955078125##) / V_1a08!   '@16cb0 DS:1b00,242c
 GOTO L_16d7a   '@16cda
 L_16ce2:
-IF NOT (FX##(V_1a54!) / V_19fc! <= FX##(V_0fe6!)) THEN GOTO L_16d4b   '@16ce3
-IF NOT (V_0fe6! <= 10.0) THEN GOTO L_16d4b   '@16cfe DS:1c88
-V_1a38! = 0.00200000009499490261077880859375## / ((V_1a3c! - 0.4285714328289031982421875## * V_1a54! / V_19fc!) * V_19fc!)   '@16d13 DS:2420,2424
+IF NOT (FX##(V_1a60!) / V_1a08! <= FX##(V_0fe6!)) THEN GOTO L_16d4b   '@16ce3
+IF NOT (V_0fe6! <= 10.0) THEN GOTO L_16d4b   '@16cfe DS:1c98
+V_1a44! = 0.00200000009499490261077880859375## / ((V_1a48! - 0.4285714328289031982421875## * V_1a60! / V_1a08!) * V_1a08!)   '@16d13 DS:2430,2434
 GOTO L_16d7a   '@16d43
 L_16d4b:
-IF NOT (V_0fe6! > 10.0) THEN GOTO L_16d7a   '@16d4c DS:1c88
-V_1a38! = 0.0   '@16d61 DS:1c0c
+IF NOT (V_0fe6! > 10.0) THEN GOTO L_16d7a   '@16d4c DS:1c98
+V_1a44! = 0.0   '@16d61 DS:1c1c
 GOTO L_16d7a   '@16d72
 L_16d7a:
 CALL S_206fb   '@16d7a
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
 CALL S_2012d   '@16d84
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-V_1a1c! = FX##(V_1a1c!) + 1.0   '@16d8e DS:1af0
+V_1a28! = FX##(V_1a28!) + 1.0   '@16d8e DS:1b00
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
-NEXT V_1a3c!   '@16da4 DS:2428,242c
-V_1a38! = 0.0   '@16dd0 DS:1c0c
-V_1a3c! = 12.0   '@16de1 DS:1c60
-V_1a1c! = 39.0   '@16df2 DS:2430
+NEXT V_1a48!   '@16da4 DS:2438,243c
+V_1a44! = 0.0   '@16dd0 DS:1c1c
+V_1a48! = 12.0   '@16de1 DS:1c70
+V_1a28! = 39.0   '@16df2 DS:2440
 CALL S_206fb   '@16e03
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
 CALL S_2012d   '@16e0d
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
 GOSUB L_17068   '@16e17
-IF NOT (V_1a20! = 1.0) THEN GOTO L_16fb0   '@16e24 DS:1af0
-L_BP0c% = ((FX##(V_0fe2!) + 1.0) / 3.0 = RT_CLNG&(FX##(V_0fe2!) + 1.0) \ 3&)   '@16e3f DS:1af0,2114
-L_BP0e% = (V_0dcc$ = "CGA")   '@16e8e DS:1b2c
-IF NOT (((V_0dcc$ = "MCG" OR L_BP0e%) AND L_BP0c%) <> 0) THEN GOTO L_16ed7   '@16ea6 DS:2434
+IF NOT (V_1a2c! = 1.0) THEN GOTO L_16fb0   '@16e24 DS:1b00
+L_BP0c% = ((FX##(V_0fe2!) + 1.0) / 3.0 = RT_CLNG&(FX##(V_0fe2!) + 1.0) \ 3&)   '@16e3f DS:1b00,2124
+L_BP0e% = (V_0dcc$ = "CGA")   '@16e8e DS:1b3c
+IF NOT (((V_0dcc$ = "MCG" OR L_BP0e%) AND L_BP0c%) <> 0) THEN GOTO L_16ed7   '@16ea6 DS:2444
 RT_LPTABRE: RT_LPS CHR$(12): RT_LPFIM   '@16ebe
 L_16ed7:
-L_BP0c% = (FX##(V_0fe2!) / 2.0 = RT_CLNG&(FX##(V_0fe2!)) \ 2&)   '@16ed7 DS:1bf4
-L_BP0e% = (V_0dcc$ = "EGA")   '@16f1c DS:23f4
-IF NOT (((V_0dcc$ = "VGA" OR L_BP0e%) AND L_BP0c%) <> 0) THEN GOTO L_16f65   '@16f34 DS:23fc
+L_BP0c% = (FX##(V_0fe2!) / 2.0 = RT_CLNG&(FX##(V_0fe2!)) \ 2&)   '@16ed7 DS:1c04
+L_BP0e% = (V_0dcc$ = "EGA")   '@16f1c DS:2404
+IF NOT (((V_0dcc$ = "VGA" OR L_BP0e%) AND L_BP0c%) <> 0) THEN GOTO L_16f65   '@16f34 DS:240c
 RT_LPTABRE: RT_LPS CHR$(12): RT_LPFIM   '@16f4c
 L_16f65:
 RT_LPTABRE: RT_LPS V_0e10$: RT_LPFIM   '@16f65
 RT_ROTINA_0F20   '@16f78 (rotina em assembly ligada ao EXE (SUB_70f20); gerada no fim do programa)
-RT_LPTABRE: RT_LPS "": RT_LPFIM   '@16f82 DS:1af4
-RT_LPTABRE: RT_LPS "": RT_LPFIM   '@16f95 DS:1af4
+RT_LPTABRE: RT_LPS "": RT_LPFIM   '@16f82 DS:1b04
+RT_LPTABRE: RT_LPS "": RT_LPFIM   '@16f95 DS:1b04
 GOTO L_1702d   '@16fa8
 L_16fb0:
 LOCATE 22, 4   '@16fb0
-PRINT "Continua ..";   '@16fcb DS:243c
+PRINT "Continua ..";   '@16fcb DS:244c
 CALL MIXT_07f1_LimpaTeclado   '@16fd9
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-V_199c$ = RT_INPUT$(1)   '@16fe3
+V_19a8$ = RT_INPUT$(1)   '@16fe3
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
 LOCATE 22, 4   '@16fff
-PRINT "Aguarde ..."   '@1701a DS:244c
+PRINT "Aguarde ..."   '@1701a DS:245c
 L_1702d:
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
-NEXT V_0fe2!   '@1702d DS:1af0
+NEXT V_0fe2!   '@1702d DS:1b00
 RETURN   '@17059
 L_17068:   ' sub-rotina (alvo de GOSUB)
-V_1a60! = 0.0   '@1706d DS:1c0c
-V_1a64! = 0.0   '@1707e DS:1c0c
-V_1a94! = 0.0   '@1708f DS:1c0c
-V_0fea! = A_182c!(0)   '@170a0
-V_0fee! = A_182c!(1)   '@170bf
-V_0ff2! = A_182c!(2)   '@170d7
+V_1a6c! = 0.0   '@1706d DS:1c1c
+V_1a70! = 0.0   '@1707e DS:1c1c
+V_1aa0! = 0.0   '@1708f DS:1c1c
+V_0fea! = A_1838!(0)   '@170a0
+V_0fee! = A_1838!(1)   '@170bf
+V_0ff2! = A_1838!(2)   '@170d7
 CALL MIXT_082a_Maior(V_0fee!, V_0ff2!, V_0ff6!)   '@170f2
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-A_182c!(2) = V_0ff2!   '@17104
-A_182c!(1) = V_0fee!   '@1711f
+A_1838!(2) = V_0ff2!   '@17104
+A_1838!(1) = V_0fee!   '@1711f
 CALL MIXT_082a_Maior(V_0fea!, V_0ff6!, V_0ffa!)   '@17136
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-A_182c!(0) = V_0fea!   '@17148
-V_1a04! = V_0ffa!   '@17162
-FOR V_1a0c! = 0.0 TO 12.0   '@1716d DS:1af0,1c0c,1c60
-IF NOT (A_0ecc!(RT_CINT%(FX##(V_1a0c!))) = V_1a04!) THEN GOTO L_171da   '@1717a
-V_1a68! = A_0efa!(RT_CINT%(FX##(V_1a0c!)))   '@171ab
+A_1838!(0) = V_0fea!   '@17148
+V_1a10! = V_0ffa!   '@17162
+FOR V_1a18! = 0.0 TO 12.0   '@1716d DS:1b00,1c1c,1c70
+IF NOT (A_0ecc!(RT_CINT%(FX##(V_1a18!))) = V_1a10!) THEN GOTO L_171da   '@1717a
+V_1a74! = A_0efa!(RT_CINT%(FX##(V_1a18!)))   '@171ab
 GOTO L_17206   '@171d2
 L_171da:
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
-NEXT V_1a0c!   '@171da DS:1af0,1c60
+NEXT V_1a18!   '@171da DS:1b00,1c70
 L_17206:
-FOR V_1a0c! = 0.0 TO 39.0   '@17206 DS:1af0,1c0c,2430
-A_196e!(RT_CINT%(FX##(V_1a0c!))) = RT_SQR##(RT_POT##((FX##(A_1940!(RT_CINT%(FX##(V_1a0c!)), 0)) * V_1a68! + A_1912!(RT_CINT%(FX##(V_1a0c!)), 0)), (2.0)) + RT_POT##((FX##(A_1940!(RT_CINT%(FX##(V_1a0c!)), 1)) * V_1a68! + A_1912!(RT_CINT%(FX##(V_1a0c!)), 1)), (2.0))) * SGN(FX##(A_1940!(RT_CINT%(FX##(V_1a0c!)), 0)) * V_1a68! + A_1912!(RT_CINT%(FX##(V_1a0c!)), 0))   '@17214 DS:1bf4
+FOR V_1a18! = 0.0 TO 39.0   '@17206 DS:1b00,1c1c,2440
+A_197a!(RT_CINT%(FX##(V_1a18!))) = RT_SQR##(RT_POT##((FX##(A_194c!(RT_CINT%(FX##(V_1a18!)), 0)) * V_1a74! + A_191e!(RT_CINT%(FX##(V_1a18!)), 0)), (2.0)) + RT_POT##((FX##(A_194c!(RT_CINT%(FX##(V_1a18!)), 1)) * V_1a74! + A_191e!(RT_CINT%(FX##(V_1a18!)), 1)), (2.0))) * SGN(FX##(A_194c!(RT_CINT%(FX##(V_1a18!)), 0)) * V_1a74! + A_191e!(RT_CINT%(FX##(V_1a18!)), 0))   '@17214 DS:1c04
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
-NEXT V_1a0c!   '@17323 DS:1af0,2430
-FOR V_1a1c! = 0.0 TO 39.0   '@1734f DS:1af0,1c0c,2430
-V_0ffe! = FX##(A_18e4!(RT_CINT%(FX##(V_1a1c!)))) * V_1a68! + A_18b6!(RT_CINT%(FX##(V_1a1c!)))   '@1735c
-CALL MIXT_0877_Menor(V_1a60!, V_0ffe!, V_1002!)   '@173a3
+NEXT V_1a18!   '@17323 DS:1b00,2440
+FOR V_1a28! = 0.0 TO 39.0   '@1734f DS:1b00,1c1c,2440
+V_0ffe! = FX##(A_18f0!(RT_CINT%(FX##(V_1a28!)))) * V_1a74! + A_18c2!(RT_CINT%(FX##(V_1a28!)))   '@1735c
+CALL MIXT_0877_Menor(V_1a6c!, V_0ffe!, V_1002!)   '@173a3
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-V_1a60! = V_1002!   '@173b5
-V_1006! = FX##(A_18e4!(RT_CINT%(FX##(V_1a1c!)))) * V_1a68! + A_18b6!(RT_CINT%(FX##(V_1a1c!)))   '@173c0
-CALL MIXT_082a_Maior(V_1a64!, V_1006!, V_100a!)   '@17407
+V_1a6c! = V_1002!   '@173b5
+V_1006! = FX##(A_18f0!(RT_CINT%(FX##(V_1a28!)))) * V_1a74! + A_18c2!(RT_CINT%(FX##(V_1a28!)))   '@173c0
+CALL MIXT_082a_Maior(V_1a70!, V_1006!, V_100a!)   '@17407
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-V_1a64! = V_100a!   '@17419
-V_100e! = A_196e!(RT_CINT%(FX##(V_1a1c!)))   '@17424
-CALL MIXT_082a_Maior(V_1a94!, V_100e!, V_1012!)   '@1744b
+V_1a70! = V_100a!   '@17419
+V_100e! = A_197a!(RT_CINT%(FX##(V_1a28!)))   '@17424
+CALL MIXT_082a_Maior(V_1aa0!, V_100e!, V_1012!)   '@1744b
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-A_196e!(RT_CINT%(FX##(V_1a1c!))) = V_100e!   '@1745d
-V_1a94! = V_1012!   '@1747f
+A_197a!(RT_CINT%(FX##(V_1a28!))) = V_100e!   '@1745d
+V_1aa0! = V_1012!   '@1747f
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
-NEXT V_1a1c!   '@1748a DS:1af0,2430
-V_1a40! = 610.0 / (1.0499999523162841796875## * V_1a64! - V_1a60!)   '@174b6 DS:245c,2460
-V_1a44! = 170.0 / (V_1a94! * 1.0499999523162841796875##)   '@174d9 DS:2460,2464
+NEXT V_1a28!   '@1748a DS:1b00,2440
+V_1a4c! = 610.0 / (1.0499999523162841796875## * V_1a70! - V_1a6c!)   '@174b6 DS:246c,2470
+V_1a50! = 170.0 / (V_1aa0! * 1.0499999523162841796875##)   '@174d9 DS:2470,2474
 RT_CLS -1   '@174f7
 GOSUB L_18e0f   '@17505
-V_1a14! = 0.0   '@17512 DS:1c0c
+V_1a20! = 0.0   '@17512 DS:1c1c
 L_17528:
-V_1016! = 11.0   '@1752d DS:2404
-IF NOT (V_1a14! = 1.0) THEN GOTO L_1756a   '@1753e DS:1af0
-V_1016! = 12.0   '@17559 DS:1c60
+V_1016! = 11.0   '@1752d DS:2414
+IF NOT (V_1a20! = 1.0) THEN GOTO L_1756a   '@1753e DS:1b00
+V_1016! = 12.0   '@17559 DS:1c70
 L_1756a:
-IF NOT (V_1a14! = 2.0) THEN GOTO L_17596   '@1756a DS:1bf4
-V_1016! = 14.0   '@17585 DS:1c72
+IF NOT (V_1a20! = 2.0) THEN GOTO L_17596   '@1756a DS:1c04
+V_1016! = 14.0   '@17585 DS:1c82
 L_17596:
-FOR V_1a0c! = 0.0 TO 12.0   '@17596 DS:1af0,1c0c,1c60
-IF NOT (A_0ecc!(RT_CINT%(FX##(V_1a0c!))) = A_182c!(RT_CINT%(FX##(V_1a14!)))) THEN GOTO L_1761a   '@175a4
-V_1a68! = A_0efa!(RT_CINT%(FX##(V_1a0c!)))   '@175eb
+FOR V_1a18! = 0.0 TO 12.0   '@17596 DS:1b00,1c1c,1c70
+IF NOT (A_0ecc!(RT_CINT%(FX##(V_1a18!))) = A_1838!(RT_CINT%(FX##(V_1a20!)))) THEN GOTO L_1761a   '@175a4
+V_1a74! = A_0efa!(RT_CINT%(FX##(V_1a18!)))   '@175eb
 GOTO L_17646   '@17612
 L_1761a:
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
-NEXT V_1a0c!   '@1761a DS:1af0,1c60
+NEXT V_1a18!   '@1761a DS:1b00,1c70
 L_17646:
-FOR V_1a0c! = 0.0 TO 39.0   '@17646 DS:1af0,1c0c,2430
-A_196e!(RT_CINT%(FX##(V_1a0c!))) = RT_SQR##(RT_POT##((FX##(A_1940!(RT_CINT%(FX##(V_1a0c!)), 0)) * V_1a68! + A_1912!(RT_CINT%(FX##(V_1a0c!)), 0)), (2.0)) + RT_POT##((FX##(A_1940!(RT_CINT%(FX##(V_1a0c!)), 1)) * V_1a68! + A_1912!(RT_CINT%(FX##(V_1a0c!)), 1)), (2.0))) * SGN(FX##(A_1940!(RT_CINT%(FX##(V_1a0c!)), 0)) * V_1a68! + A_1912!(RT_CINT%(FX##(V_1a0c!)), 0))   '@17654 DS:1bf4
+FOR V_1a18! = 0.0 TO 39.0   '@17646 DS:1b00,1c1c,2440
+A_197a!(RT_CINT%(FX##(V_1a18!))) = RT_SQR##(RT_POT##((FX##(A_194c!(RT_CINT%(FX##(V_1a18!)), 0)) * V_1a74! + A_191e!(RT_CINT%(FX##(V_1a18!)), 0)), (2.0)) + RT_POT##((FX##(A_194c!(RT_CINT%(FX##(V_1a18!)), 1)) * V_1a74! + A_191e!(RT_CINT%(FX##(V_1a18!)), 1)), (2.0))) * SGN(FX##(A_194c!(RT_CINT%(FX##(V_1a18!)), 0)) * V_1a74! + A_191e!(RT_CINT%(FX##(V_1a18!)), 0))   '@17654 DS:1c04
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
-NEXT V_1a0c!   '@17763 DS:1af0,2430
-RT_PSET RT_SNG!(15.0 - FX##(V_1a60!) * V_1a40! + (FX##(A_18e4!(0)) * V_1a68! + A_18b6!(0)) * V_1a40!), RT_SNG!(180.0 - FX##(A_196e!(0)) * V_1a44!), 128, 0   '@1778f DS:1bbc,2468
-FOR V_1a1c! = 1.0 TO 39.0   '@17817 DS:1af0,2430
-IF NOT (A_196e!(RT_CINT%(FX##(V_1a1c!))) < 0.0) THEN GOTO L_179dd   '@17824 DS:1c0c
-V_1a04! = 15.0 - FX##(V_1a60!) * V_1a40! + (FX##(A_18e4!(RT_CINT%(FX##(V_1a1c!) - 1.0))) * V_1a68! + A_18b6!(RT_CINT%(FX##(V_1a1c!) - 1.0))) * V_1a40!   '@17855 DS:1bbc,246c
-V_1a04! = (FX##(A_18e4!(RT_CINT%(FX##(V_1a1c!)))) * V_1a68! + A_18b6!(RT_CINT%(FX##(V_1a1c!))) - (FX##(A_18e4!(RT_CINT%(FX##(V_1a1c!) - 1.0))) * V_1a68! + A_18b6!(RT_CINT%(FX##(V_1a1c!) - 1.0)))) / (-A_196e!(RT_CINT%(FX##(V_1a1c!))) / FX##(A_196e!(RT_CINT%(FX##(V_1a1c!) - 1.0))) + 1.0) * V_1a40! + V_1a04!   '@178c0 DS:1af0,246c
-RT_LINE 0, 0, V_1a04!, 180.0, 8, RT_CINT%(FX##(V_1016!)), 0   '@1799f DS:2468
+NEXT V_1a18!   '@17763 DS:1b00,2440
+RT_PSET RT_SNG!(15.0 - FX##(V_1a6c!) * V_1a4c! + (FX##(A_18f0!(0)) * V_1a74! + A_18c2!(0)) * V_1a4c!), RT_SNG!(180.0 - FX##(A_197a!(0)) * V_1a50!), 128, 0   '@1778f DS:1bcc,2478
+FOR V_1a28! = 1.0 TO 39.0   '@17817 DS:1b00,2440
+IF NOT (A_197a!(RT_CINT%(FX##(V_1a28!))) < 0.0) THEN GOTO L_179dd   '@17824 DS:1c1c
+V_1a10! = 15.0 - FX##(V_1a6c!) * V_1a4c! + (FX##(A_18f0!(RT_CINT%(FX##(V_1a28!) - 1.0))) * V_1a74! + A_18c2!(RT_CINT%(FX##(V_1a28!) - 1.0))) * V_1a4c!   '@17855 DS:1bcc,247c
+V_1a10! = (FX##(A_18f0!(RT_CINT%(FX##(V_1a28!)))) * V_1a74! + A_18c2!(RT_CINT%(FX##(V_1a28!))) - (FX##(A_18f0!(RT_CINT%(FX##(V_1a28!) - 1.0))) * V_1a74! + A_18c2!(RT_CINT%(FX##(V_1a28!) - 1.0)))) / (-A_197a!(RT_CINT%(FX##(V_1a28!))) / FX##(A_197a!(RT_CINT%(FX##(V_1a28!) - 1.0))) + 1.0) * V_1a4c! + V_1a10!   '@178c0 DS:1b00,247c
+RT_LINE 0, 0, V_1a10!, 180.0, 8, RT_CINT%(FX##(V_1016!)), 0   '@1799f DS:2478
 GOTO L_17c01   '@179d0
 L_179dd:
-RT_LINE 0, 0, RT_SNG!(15.0 - FX##(V_1a60!) * V_1a40! + (FX##(A_18e4!(RT_CINT%(FX##(V_1a1c!)))) * V_1a68! + A_18b6!(RT_CINT%(FX##(V_1a1c!)))) * V_1a40!), RT_SNG!(180.0 - FX##(A_196e!(RT_CINT%(FX##(V_1a1c!)))) * V_1a44!), 8, RT_CINT%(FX##(V_1016!)), 0   '@179dd DS:1bbc,2468
-IF NOT (V_1a1c! = 20.0) THEN GOTO L_17bd5   '@17a8f DS:1bc6
-V_199c$ = "(" + LTRIM$(STR$(RT_SNG!(FX##(V_1a14!) + 1.0))) + ")"   '@17aaa DS:1af0,1c82,2106
-V_1a04! = 15.0 - FX##(V_1a60!) * V_1a40! + (FX##(A_18e4!(RT_CINT%(FX##(V_1a1c!)))) * V_1a68! + A_18b6!(RT_CINT%(FX##(V_1a1c!)))) * V_1a40!   '@17aec DS:1bbc
-V_1a08! = 180.0 - FX##(A_196e!(RT_CINT%(FX##(V_1a1c!)))) * V_1a44!   '@17b4d DS:2468
-V_101a$ = "CGA"   '@17b81 DS:1b2c
-CALL MIXT_08c4_TextoGrafico(V_1a04!, V_1a08!, V_199c$, V_101a$)   '@17b93
+RT_LINE 0, 0, RT_SNG!(15.0 - FX##(V_1a6c!) * V_1a4c! + (FX##(A_18f0!(RT_CINT%(FX##(V_1a28!)))) * V_1a74! + A_18c2!(RT_CINT%(FX##(V_1a28!)))) * V_1a4c!), RT_SNG!(180.0 - FX##(A_197a!(RT_CINT%(FX##(V_1a28!)))) * V_1a50!), 8, RT_CINT%(FX##(V_1016!)), 0   '@179dd DS:1bcc,2478
+IF NOT (V_1a28! = 20.0) THEN GOTO L_17bd5   '@17a8f DS:1bd6
+V_19a8$ = "(" + LTRIM$(STR$(RT_SNG!(FX##(V_1a20!) + 1.0))) + ")"   '@17aaa DS:1b00,1c92,2116
+V_1a10! = 15.0 - FX##(V_1a6c!) * V_1a4c! + (FX##(A_18f0!(RT_CINT%(FX##(V_1a28!)))) * V_1a74! + A_18c2!(RT_CINT%(FX##(V_1a28!)))) * V_1a4c!   '@17aec DS:1bcc
+V_1a14! = 180.0 - FX##(A_197a!(RT_CINT%(FX##(V_1a28!)))) * V_1a50!   '@17b4d DS:2478
+V_101a$ = "CGA"   '@17b81 DS:1b3c
+CALL MIXT_08c4_TextoGrafico(V_1a10!, V_1a14!, V_19a8$, V_101a$)   '@17b93
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
 ' @17ba8 libera strings locais (V_101a)
-RT_PSET V_1a04!, V_1a08!, 0, 0   '@17bb1
+RT_PSET V_1a10!, V_1a14!, 0, 0   '@17bb1
 L_17bd5:
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
-NEXT V_1a1c!   '@17bd5 DS:1af0,2430
+NEXT V_1a28!   '@17bd5 DS:1b00,2440
 L_17c01:
-IF NOT (V_1a14! < 2.0) THEN GOTO L_17c3f   '@17c01 DS:1bf4
-V_1a14! = FX##(V_1a14!) + 1.0   '@17c1c DS:1af0
+IF NOT (V_1a20! < 2.0) THEN GOTO L_17c3f   '@17c01 DS:1c04
+V_1a20! = FX##(V_1a20!) + 1.0   '@17c1c DS:1b00
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
 GOTO L_17528   '@17c32
 L_17c3f:
-V_1a14! = 0.0   '@17c3f DS:1c0c
-V_1a0c! = 0.0   '@17c50 DS:1c0c
-FOR V_1a1c! = 1.0 TO 38.0   '@17c61 DS:1af0,2470
-V_101e! = FX##(A_1940!(RT_CINT%(FX##(V_1a1c!)), 0)) * V_1a68! + A_1912!(RT_CINT%(FX##(V_1a1c!)), 0)   '@17c6e
-CALL MIXT_082a_Maior(V_1a0c!, V_101e!, V_1022!)   '@17cbb
+V_1a20! = 0.0   '@17c3f DS:1c1c
+V_1a18! = 0.0   '@17c50 DS:1c1c
+FOR V_1a28! = 1.0 TO 38.0   '@17c61 DS:1b00,2480
+V_101e! = FX##(A_194c!(RT_CINT%(FX##(V_1a28!)), 0)) * V_1a74! + A_191e!(RT_CINT%(FX##(V_1a28!)), 0)   '@17c6e
+CALL MIXT_082a_Maior(V_1a18!, V_101e!, V_1022!)   '@17cbb
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-V_1a0c! = V_1022!   '@17ccd
+V_1a18! = V_1022!   '@17ccd
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
-NEXT V_1a1c!   '@17cd8 DS:1af0,2470
-IF NOT (V_1a94! * 0.949999988079071044921875## < FX##(V_1a0c!)) THEN GOTO L_17d2e   '@17d04 DS:1c10
+NEXT V_1a28!   '@17cd8 DS:1b00,2480
+IF NOT (V_1aa0! * 0.949999988079071044921875## < FX##(V_1a18!)) THEN GOTO L_17d2e   '@17d04 DS:1c20
 RETURN   '@17d24
 L_17d2e:
 L_17d33:
-V_1016! = 11.0   '@17d38 DS:2404
-IF NOT (V_1a14! = 1.0) THEN GOTO L_17d75   '@17d49 DS:1af0
-V_1016! = 12.0   '@17d64 DS:1c60
+V_1016! = 11.0   '@17d38 DS:2414
+IF NOT (V_1a20! = 1.0) THEN GOTO L_17d75   '@17d49 DS:1b00
+V_1016! = 12.0   '@17d64 DS:1c70
 L_17d75:
-IF NOT (V_1a14! = 2.0) THEN GOTO L_17da1   '@17d75 DS:1bf4
-V_1016! = 14.0   '@17d90 DS:1c72
+IF NOT (V_1a20! = 2.0) THEN GOTO L_17da1   '@17d75 DS:1c04
+V_1016! = 14.0   '@17d90 DS:1c82
 L_17da1:
-FOR V_1a0c! = 0.0 TO 12.0   '@17da1 DS:1af0,1c0c,1c60
-IF NOT (A_0ecc!(RT_CINT%(FX##(V_1a0c!))) = A_182c!(RT_CINT%(FX##(V_1a14!)))) THEN GOTO L_17e24   '@17dae
-V_1a68! = A_0efa!(RT_CINT%(FX##(V_1a0c!)))   '@17df5
+FOR V_1a18! = 0.0 TO 12.0   '@17da1 DS:1b00,1c1c,1c70
+IF NOT (A_0ecc!(RT_CINT%(FX##(V_1a18!))) = A_1838!(RT_CINT%(FX##(V_1a20!)))) THEN GOTO L_17e24   '@17dae
+V_1a74! = A_0efa!(RT_CINT%(FX##(V_1a18!)))   '@17df5
 GOTO L_17e50   '@17e1c
 L_17e24:
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
-NEXT V_1a0c!   '@17e24 DS:1af0,1c60
+NEXT V_1a18!   '@17e24 DS:1b00,1c70
 L_17e50:
-RT_PSET RT_SNG!(15.0 - FX##(V_1a60!) * V_1a40! + (FX##(A_18e4!(0)) * V_1a68! + A_18b6!(0)) * V_1a40!), RT_SNG!(180.0 - (FX##(A_1940!(0, 0)) * V_1a68! + A_1912!(0, 0)) * V_1a44!), 128, 0   '@17e50 DS:1bbc,2468
-FOR V_1a1c! = 1.0 TO 39.0   '@17ef2 DS:1af0,2430
-IF NOT (FX##(A_1940!(RT_CINT%(FX##(V_1a1c!)), 0)) * V_1a68! + A_1912!(RT_CINT%(FX##(V_1a1c!)), 0) < FX##(0.0)) THEN GOTO L_18133   '@17f00 DS:1c0c
-V_1a04! = 15.0 - FX##(V_1a60!) * V_1a40! + (FX##(A_18e4!(RT_CINT%(FX##(V_1a1c!) - 1.0))) * V_1a68! + A_18b6!(RT_CINT%(FX##(V_1a1c!) - 1.0))) * V_1a40!   '@17f57 DS:1bbc,246c
-V_1a04! = (FX##(A_18e4!(RT_CINT%(FX##(V_1a1c!)))) * V_1a68! + A_18b6!(RT_CINT%(FX##(V_1a1c!))) - (FX##(A_18e4!(RT_CINT%(FX##(V_1a1c!) - 1.0))) * V_1a68! + A_18b6!(RT_CINT%(FX##(V_1a1c!) - 1.0)))) / (-(FX##(A_1940!(RT_CINT%(FX##(V_1a1c!)), 0)) * V_1a68! + A_1912!(RT_CINT%(FX##(V_1a1c!)), 0)) / (FX##(A_1940!(RT_CINT%(FX##(V_1a1c!) - 1.0), 0)) * V_1a68! + A_1912!(RT_CINT%(FX##(V_1a1c!) - 1.0), 0)) + 1.0) * V_1a40! + V_1a04!   '@17fc2 DS:1af0,246c
-RT_LINE 0, 0, V_1a04!, 180.0, 72, RT_CINT%(FX##(V_1016!)), -13108   '@180f5 DS:2468
+RT_PSET RT_SNG!(15.0 - FX##(V_1a6c!) * V_1a4c! + (FX##(A_18f0!(0)) * V_1a74! + A_18c2!(0)) * V_1a4c!), RT_SNG!(180.0 - (FX##(A_194c!(0, 0)) * V_1a74! + A_191e!(0, 0)) * V_1a50!), 128, 0   '@17e50 DS:1bcc,2478
+FOR V_1a28! = 1.0 TO 39.0   '@17ef2 DS:1b00,2440
+IF NOT (FX##(A_194c!(RT_CINT%(FX##(V_1a28!)), 0)) * V_1a74! + A_191e!(RT_CINT%(FX##(V_1a28!)), 0) < FX##(0.0)) THEN GOTO L_18133   '@17f00 DS:1c1c
+V_1a10! = 15.0 - FX##(V_1a6c!) * V_1a4c! + (FX##(A_18f0!(RT_CINT%(FX##(V_1a28!) - 1.0))) * V_1a74! + A_18c2!(RT_CINT%(FX##(V_1a28!) - 1.0))) * V_1a4c!   '@17f57 DS:1bcc,247c
+V_1a10! = (FX##(A_18f0!(RT_CINT%(FX##(V_1a28!)))) * V_1a74! + A_18c2!(RT_CINT%(FX##(V_1a28!))) - (FX##(A_18f0!(RT_CINT%(FX##(V_1a28!) - 1.0))) * V_1a74! + A_18c2!(RT_CINT%(FX##(V_1a28!) - 1.0)))) / (-(FX##(A_194c!(RT_CINT%(FX##(V_1a28!)), 0)) * V_1a74! + A_191e!(RT_CINT%(FX##(V_1a28!)), 0)) / (FX##(A_194c!(RT_CINT%(FX##(V_1a28!) - 1.0), 0)) * V_1a74! + A_191e!(RT_CINT%(FX##(V_1a28!) - 1.0), 0)) + 1.0) * V_1a4c! + V_1a10!   '@17fc2 DS:1b00,247c
+RT_LINE 0, 0, V_1a10!, 180.0, 72, RT_CINT%(FX##(V_1016!)), -13108   '@180f5 DS:2478
 GOTO L_183a3   '@18126
 L_18133:
-RT_LINE 0, 0, RT_SNG!(15.0 - FX##(V_1a60!) * V_1a40! + (FX##(A_18e4!(RT_CINT%(FX##(V_1a1c!)))) * V_1a68! + A_18b6!(RT_CINT%(FX##(V_1a1c!)))) * V_1a40!), RT_SNG!(180.0 - (FX##(A_1940!(RT_CINT%(FX##(V_1a1c!)), 0)) * V_1a68! + A_1912!(RT_CINT%(FX##(V_1a1c!)), 0)) * V_1a44!), 72, RT_CINT%(FX##(V_1016!)), -13108   '@18133 DS:1bbc,2468
-IF NOT (V_1a1c! = 24.0) THEN GOTO L_18377   '@1820b DS:2474
-V_199c$ = "(" + LTRIM$(STR$(RT_SNG!(FX##(V_1a14!) + 1.0))) + "p)"   '@18226 DS:1af0,1c82,2478
-V_1a04! = 15.0 - FX##(V_1a60!) * V_1a40! + (FX##(A_18e4!(RT_CINT%(FX##(V_1a1c!)))) * V_1a68! + A_18b6!(RT_CINT%(FX##(V_1a1c!)))) * V_1a40!   '@18268 DS:1bbc
-V_1a08! = 180.0 - (FX##(A_1940!(RT_CINT%(FX##(V_1a1c!)), 0)) * V_1a68! + A_1912!(RT_CINT%(FX##(V_1a1c!)), 0)) * V_1a44!   '@182c9 DS:2468
-V_1026$ = "CGA"   '@18323 DS:1b2c
-CALL MIXT_08c4_TextoGrafico(V_1a04!, V_1a08!, V_199c$, V_1026$)   '@18335
+RT_LINE 0, 0, RT_SNG!(15.0 - FX##(V_1a6c!) * V_1a4c! + (FX##(A_18f0!(RT_CINT%(FX##(V_1a28!)))) * V_1a74! + A_18c2!(RT_CINT%(FX##(V_1a28!)))) * V_1a4c!), RT_SNG!(180.0 - (FX##(A_194c!(RT_CINT%(FX##(V_1a28!)), 0)) * V_1a74! + A_191e!(RT_CINT%(FX##(V_1a28!)), 0)) * V_1a50!), 72, RT_CINT%(FX##(V_1016!)), -13108   '@18133 DS:1bcc,2478
+IF NOT (V_1a28! = 24.0) THEN GOTO L_18377   '@1820b DS:2484
+V_19a8$ = "(" + LTRIM$(STR$(RT_SNG!(FX##(V_1a20!) + 1.0))) + "p)"   '@18226 DS:1b00,1c92,2488
+V_1a10! = 15.0 - FX##(V_1a6c!) * V_1a4c! + (FX##(A_18f0!(RT_CINT%(FX##(V_1a28!)))) * V_1a74! + A_18c2!(RT_CINT%(FX##(V_1a28!)))) * V_1a4c!   '@18268 DS:1bcc
+V_1a14! = 180.0 - (FX##(A_194c!(RT_CINT%(FX##(V_1a28!)), 0)) * V_1a74! + A_191e!(RT_CINT%(FX##(V_1a28!)), 0)) * V_1a50!   '@182c9 DS:2478
+V_1026$ = "CGA"   '@18323 DS:1b3c
+CALL MIXT_08c4_TextoGrafico(V_1a10!, V_1a14!, V_19a8$, V_1026$)   '@18335
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
 ' @1834a libera strings locais (V_1026)
-RT_PSET V_1a04!, V_1a08!, 0, 0   '@18353
+RT_PSET V_1a10!, V_1a14!, 0, 0   '@18353
 L_18377:
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
-NEXT V_1a1c!   '@18377 DS:1af0,2430
+NEXT V_1a28!   '@18377 DS:1b00,2440
 L_183a3:
-IF NOT (V_1a14! < 2.0) THEN GOTO L_183e1   '@183a3 DS:1bf4
-V_1a14! = FX##(V_1a14!) + 1.0   '@183be DS:1af0
+IF NOT (V_1a20! < 2.0) THEN GOTO L_183e1   '@183a3 DS:1c04
+V_1a20! = FX##(V_1a20!) + 1.0   '@183be DS:1b00
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
 GOTO L_17d33   '@183d4
 L_183e1:
-V_1a14! = 0.0   '@183e1 DS:1c0c
-V_1a0c! = 0.0   '@183f2 DS:1c0c
-V_19dc! = 1.0   '@18403 DS:1af0
+V_1a20! = 0.0   '@183e1 DS:1c1c
+V_1a18! = 0.0   '@183f2 DS:1c1c
+V_19e8! = 1.0   '@18403 DS:1b00
 L_18419:
-FOR V_1a1c! = 1.0 TO 38.0   '@1841e DS:1af0,2470
-V_102a! = (FX##(A_1940!(RT_CINT%(FX##(V_1a1c!)), 1)) * V_1a68! + A_1912!(RT_CINT%(FX##(V_1a1c!)), 1)) * V_19dc!   '@1842c
-CALL MIXT_082a_Maior(V_1a0c!, V_102a!, V_102e!)   '@18480
+FOR V_1a28! = 1.0 TO 38.0   '@1841e DS:1b00,2480
+V_102a! = (FX##(A_194c!(RT_CINT%(FX##(V_1a28!)), 1)) * V_1a74! + A_191e!(RT_CINT%(FX##(V_1a28!)), 1)) * V_19e8!   '@1842c
+CALL MIXT_082a_Maior(V_1a18!, V_102a!, V_102e!)   '@18480
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-V_1a0c! = V_102e!   '@18492
+V_1a18! = V_102e!   '@18492
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
-NEXT V_1a1c!   '@1849d DS:1af0,2470
-IF NOT (V_19dc! = 1.0 AND V_1a0c! = 0.0) THEN GOTO L_18520   '@184c9 DS:1af0,1c0c
-V_19dc! = -1.0   '@18507 DS:246c
+NEXT V_1a28!   '@1849d DS:1b00,2480
+IF NOT (V_19e8! = 1.0 AND V_1a18! = 0.0) THEN GOTO L_18520   '@184c9 DS:1b00,1c1c
+V_19e8! = -1.0   '@18507 DS:247c
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
 GOTO L_18419   '@18518
 L_18520:
-IF NOT (FX##(V_1a84!) / 6.0 > FX##(V_1a0c!)) THEN GOTO L_1854a   '@18520 DS:247e
+IF NOT (FX##(V_1a90!) / 6.0 > FX##(V_1a18!)) THEN GOTO L_1854a   '@18520 DS:248e
 RETURN   '@18540
 L_1854a:
 L_1854f:
-V_1016! = 11.0   '@18554 DS:2404
-IF NOT (V_1a14! = 1.0) THEN GOTO L_18591   '@18565 DS:1af0
-V_1016! = 12.0   '@18580 DS:1c60
+V_1016! = 11.0   '@18554 DS:2414
+IF NOT (V_1a20! = 1.0) THEN GOTO L_18591   '@18565 DS:1b00
+V_1016! = 12.0   '@18580 DS:1c70
 L_18591:
-IF NOT (V_1a14! = 2.0) THEN GOTO L_185bd   '@18591 DS:1bf4
-V_1016! = 14.0   '@185ac DS:1c72
+IF NOT (V_1a20! = 2.0) THEN GOTO L_185bd   '@18591 DS:1c04
+V_1016! = 14.0   '@185ac DS:1c82
 L_185bd:
-FOR V_1a0c! = 0.0 TO 12.0   '@185bd DS:1af0,1c0c,1c60
-IF NOT (A_0ecc!(RT_CINT%(FX##(V_1a0c!))) = A_182c!(RT_CINT%(FX##(V_1a14!)))) THEN GOTO L_18640   '@185ca
-V_1a68! = A_0efa!(RT_CINT%(FX##(V_1a0c!)))   '@18611
+FOR V_1a18! = 0.0 TO 12.0   '@185bd DS:1b00,1c1c,1c70
+IF NOT (A_0ecc!(RT_CINT%(FX##(V_1a18!))) = A_1838!(RT_CINT%(FX##(V_1a20!)))) THEN GOTO L_18640   '@185ca
+V_1a74! = A_0efa!(RT_CINT%(FX##(V_1a18!)))   '@18611
 GOTO L_1866c   '@18638
 L_18640:
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
-NEXT V_1a0c!   '@18640 DS:1af0,1c60
+NEXT V_1a18!   '@18640 DS:1b00,1c70
 L_1866c:
-RT_PSET RT_SNG!(15.0 - FX##(V_1a60!) * V_1a40! + (FX##(A_18e4!(0)) * V_1a68! + A_18b6!(0)) * V_1a40!), RT_SNG!(180.0 - (FX##(A_1940!(0, 1)) * V_1a68! + A_1912!(0, 1)) * V_19dc! * V_1a44!), 128, 0   '@1866c DS:1bbc,2468
-FOR V_1a1c! = 1.0 TO 39.0   '@18719 DS:1af0,2430
-IF NOT ((FX##(A_1940!(RT_CINT%(FX##(V_1a1c!)), 1)) * V_1a68! + A_1912!(RT_CINT%(FX##(V_1a1c!)), 1)) * V_19dc! < FX##(0.0)) THEN GOTO L_18964   '@18726 DS:1c0c
-V_1a04! = 15.0 - FX##(V_1a60!) * V_1a40! + (FX##(A_18e4!(RT_CINT%(FX##(V_1a1c!) - 1.0))) * V_1a68! + A_18b6!(RT_CINT%(FX##(V_1a1c!) - 1.0))) * V_1a40!   '@18784 DS:1bbc,246c
-V_1a04! = (FX##(A_18e4!(RT_CINT%(FX##(V_1a1c!)))) * V_1a68! + A_18b6!(RT_CINT%(FX##(V_1a1c!))) - (FX##(A_18e4!(RT_CINT%(FX##(V_1a1c!) - 1.0))) * V_1a68! + A_18b6!(RT_CINT%(FX##(V_1a1c!) - 1.0)))) / (-(FX##(A_1940!(RT_CINT%(FX##(V_1a1c!)), 1)) * V_1a68! + A_1912!(RT_CINT%(FX##(V_1a1c!)), 1)) / (FX##(A_1940!(RT_CINT%(FX##(V_1a1c!) - 1.0), 1)) * V_1a68! + A_1912!(RT_CINT%(FX##(V_1a1c!) - 1.0), 1)) + 1.0) * V_1a40! + V_1a04!   '@187ef DS:1af0,246c
-RT_LINE 0, 0, V_1a04!, 180.0, 72, RT_CINT%(FX##(V_1016!)), -30584   '@18926 DS:2468
+RT_PSET RT_SNG!(15.0 - FX##(V_1a6c!) * V_1a4c! + (FX##(A_18f0!(0)) * V_1a74! + A_18c2!(0)) * V_1a4c!), RT_SNG!(180.0 - (FX##(A_194c!(0, 1)) * V_1a74! + A_191e!(0, 1)) * V_19e8! * V_1a50!), 128, 0   '@1866c DS:1bcc,2478
+FOR V_1a28! = 1.0 TO 39.0   '@18719 DS:1b00,2440
+IF NOT ((FX##(A_194c!(RT_CINT%(FX##(V_1a28!)), 1)) * V_1a74! + A_191e!(RT_CINT%(FX##(V_1a28!)), 1)) * V_19e8! < FX##(0.0)) THEN GOTO L_18964   '@18726 DS:1c1c
+V_1a10! = 15.0 - FX##(V_1a6c!) * V_1a4c! + (FX##(A_18f0!(RT_CINT%(FX##(V_1a28!) - 1.0))) * V_1a74! + A_18c2!(RT_CINT%(FX##(V_1a28!) - 1.0))) * V_1a4c!   '@18784 DS:1bcc,247c
+V_1a10! = (FX##(A_18f0!(RT_CINT%(FX##(V_1a28!)))) * V_1a74! + A_18c2!(RT_CINT%(FX##(V_1a28!))) - (FX##(A_18f0!(RT_CINT%(FX##(V_1a28!) - 1.0))) * V_1a74! + A_18c2!(RT_CINT%(FX##(V_1a28!) - 1.0)))) / (-(FX##(A_194c!(RT_CINT%(FX##(V_1a28!)), 1)) * V_1a74! + A_191e!(RT_CINT%(FX##(V_1a28!)), 1)) / (FX##(A_194c!(RT_CINT%(FX##(V_1a28!) - 1.0), 1)) * V_1a74! + A_191e!(RT_CINT%(FX##(V_1a28!) - 1.0), 1)) + 1.0) * V_1a4c! + V_1a10!   '@187ef DS:1b00,247c
+RT_LINE 0, 0, V_1a10!, 180.0, 72, RT_CINT%(FX##(V_1016!)), -30584   '@18926 DS:2478
 GOTO L_18dc2   '@18957
 L_18964:
-RT_LINE 0, 0, RT_SNG!(15.0 - FX##(V_1a60!) * V_1a40! + (FX##(A_18e4!(RT_CINT%(FX##(V_1a1c!)))) * V_1a68! + A_18b6!(RT_CINT%(FX##(V_1a1c!)))) * V_1a40!), RT_SNG!(180.0 - (FX##(A_1940!(RT_CINT%(FX##(V_1a1c!)), 1)) * V_1a68! + A_1912!(RT_CINT%(FX##(V_1a1c!)), 1)) * V_19dc! * V_1a44!), 72, RT_CINT%(FX##(V_1016!)), -30584   '@18964 DS:1bbc,2468
-IF NOT (V_1a1c! = 14.0) THEN GOTO L_18bb6   '@18a43 DS:1c72
-V_199c$ = "(" + LTRIM$(STR$(RT_SNG!(FX##(V_1a14!) + 1.0))) + "s)"   '@18a5e DS:1af0,1c82,2482
-V_1a04! = 15.0 - FX##(V_1a60!) * V_1a40! + (FX##(A_18e4!(RT_CINT%(FX##(V_1a1c!)))) * V_1a68! + A_18b6!(RT_CINT%(FX##(V_1a1c!)))) * V_1a40!   '@18aa0 DS:1bbc
-V_1a08! = 180.0 - (FX##(A_1940!(RT_CINT%(FX##(V_1a1c!)), 1)) * V_1a68! + A_1912!(RT_CINT%(FX##(V_1a1c!)), 1)) * V_19dc! * V_1a44!   '@18b01 DS:2468
-V_1032$ = "CGA"   '@18b62 DS:1b2c
-CALL MIXT_08c4_TextoGrafico(V_1a04!, V_1a08!, V_199c$, V_1032$)   '@18b74
+RT_LINE 0, 0, RT_SNG!(15.0 - FX##(V_1a6c!) * V_1a4c! + (FX##(A_18f0!(RT_CINT%(FX##(V_1a28!)))) * V_1a74! + A_18c2!(RT_CINT%(FX##(V_1a28!)))) * V_1a4c!), RT_SNG!(180.0 - (FX##(A_194c!(RT_CINT%(FX##(V_1a28!)), 1)) * V_1a74! + A_191e!(RT_CINT%(FX##(V_1a28!)), 1)) * V_19e8! * V_1a50!), 72, RT_CINT%(FX##(V_1016!)), -30584   '@18964 DS:1bcc,2478
+IF NOT (V_1a28! = 14.0) THEN GOTO L_18bb6   '@18a43 DS:1c82
+V_19a8$ = "(" + LTRIM$(STR$(RT_SNG!(FX##(V_1a20!) + 1.0))) + "s)"   '@18a5e DS:1b00,1c92,2492
+V_1a10! = 15.0 - FX##(V_1a6c!) * V_1a4c! + (FX##(A_18f0!(RT_CINT%(FX##(V_1a28!)))) * V_1a74! + A_18c2!(RT_CINT%(FX##(V_1a28!)))) * V_1a4c!   '@18aa0 DS:1bcc
+V_1a14! = 180.0 - (FX##(A_194c!(RT_CINT%(FX##(V_1a28!)), 1)) * V_1a74! + A_191e!(RT_CINT%(FX##(V_1a28!)), 1)) * V_19e8! * V_1a50!   '@18b01 DS:2478
+V_1032$ = "CGA"   '@18b62 DS:1b3c
+CALL MIXT_08c4_TextoGrafico(V_1a10!, V_1a14!, V_19a8$, V_1032$)   '@18b74
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
 ' @18b89 libera strings locais (V_1032)
-RT_PSET V_1a04!, V_1a08!, 0, 0   '@18b92
+RT_PSET V_1a10!, V_1a14!, 0, 0   '@18b92
 L_18bb6:
-IF NOT (FX##(A_1940!(RT_CINT%(FX##(V_1a1c!)), 1)) * V_1a68! + A_1912!(RT_CINT%(FX##(V_1a1c!)), 1) < FX##(0.0) AND (V_1a14! = 1.0 AND (V_1a1c! = 9.0 OR V_1a1c! = 3.0))) THEN GOTO L_18d96   '@18bb6 DS:1af0,1c0c,1c76,2114
-V_1a04! = 15.0 - FX##(V_1a60!) * V_1a40! + (FX##(A_18e4!(RT_CINT%(FX##(V_1a1c!)))) * V_1a68! + A_18b6!(RT_CINT%(FX##(V_1a1c!)))) * V_1a40!   '@18c6a DS:1bbc
-V_1a08! = 180.0 - (FX##(A_1940!(RT_CINT%(FX##(V_1a1c!)), 1)) * V_1a68! + A_1912!(RT_CINT%(FX##(V_1a1c!)), 1)) * V_19dc! * V_1a44!   '@18ccb DS:2468
-V_1036$ = "(-)"   '@18d2c DS:2488
-V_103a$ = "CGA"   '@18d3e DS:1b2c
-CALL MIXT_08c4_TextoGrafico(V_1a04!, V_1a08!, V_1036$, V_103a$)   '@18d4b
+IF NOT (FX##(A_194c!(RT_CINT%(FX##(V_1a28!)), 1)) * V_1a74! + A_191e!(RT_CINT%(FX##(V_1a28!)), 1) < FX##(0.0) AND (V_1a20! = 1.0 AND (V_1a28! = 9.0 OR V_1a28! = 3.0))) THEN GOTO L_18d96   '@18bb6 DS:1b00,1c1c,1c86,2124
+V_1a10! = 15.0 - FX##(V_1a6c!) * V_1a4c! + (FX##(A_18f0!(RT_CINT%(FX##(V_1a28!)))) * V_1a74! + A_18c2!(RT_CINT%(FX##(V_1a28!)))) * V_1a4c!   '@18c6a DS:1bcc
+V_1a14! = 180.0 - (FX##(A_194c!(RT_CINT%(FX##(V_1a28!)), 1)) * V_1a74! + A_191e!(RT_CINT%(FX##(V_1a28!)), 1)) * V_19e8! * V_1a50!   '@18ccb DS:2478
+V_1036$ = "(-)"   '@18d2c DS:2498
+V_103a$ = "CGA"   '@18d3e DS:1b3c
+CALL MIXT_08c4_TextoGrafico(V_1a10!, V_1a14!, V_1036$, V_103a$)   '@18d4b
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
 ' @18d60 libera strings locais (V_1036)
 ' @18d69 libera strings locais (V_103a)
-RT_PSET V_1a04!, V_1a08!, 0, 0   '@18d72
+RT_PSET V_1a10!, V_1a14!, 0, 0   '@18d72
 L_18d96:
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
-NEXT V_1a1c!   '@18d96 DS:1af0,2430
+NEXT V_1a28!   '@18d96 DS:1b00,2440
 L_18dc2:
-IF NOT (V_1a14! < 2.0) THEN GOTO L_18e00   '@18dc2 DS:1bf4
-V_1a14! = FX##(V_1a14!) + 1.0   '@18ddd DS:1af0
+IF NOT (V_1a20! < 2.0) THEN GOTO L_18e00   '@18dc2 DS:1c04
+V_1a20! = FX##(V_1a20!) + 1.0   '@18ddd DS:1b00
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
 GOTO L_1854f   '@18df3
 L_18e00:
 RETURN   '@18e00
 L_18e0f:   ' sub-rotina (alvo de GOSUB)
-RT_LINE 15, 180, 625, 180, 9, RT_CINT%(FX##(V_1aa4!)), 0   '@18e14
-RT_LINE RT_SNG!(15.0 - FX##(V_1a60!) * V_1a40!), 180.0, RT_SNG!(15.0 - FX##(V_1a60!) * V_1a40!), 10.0, 9, RT_CINT%(FX##(V_1aa4!)), 0   '@18e4a DS:1bbc,1c88,2468
-V_103e! = V_1a64!   '@18eb8
-IF NOT (V_103e! > 400.0) THEN GOTO L_18f21   '@18ec9 DS:2490
-V_1a80! = 10& * (RT_CLNG&(FX##(V_1a64!)) \ 50&)   '@18ee4
+RT_LINE 15, 180, 625, 180, 9, RT_CINT%(FX##(V_1ab0!)), 0   '@18e14
+RT_LINE RT_SNG!(15.0 - FX##(V_1a6c!) * V_1a4c!), 180.0, RT_SNG!(15.0 - FX##(V_1a6c!) * V_1a4c!), 10.0, 9, RT_CINT%(FX##(V_1ab0!)), 0   '@18e4a DS:1bcc,1c98,2478
+V_103e! = V_1a70!   '@18eb8
+IF NOT (V_103e! > 400.0) THEN GOTO L_18f21   '@18ec9 DS:24a0
+V_1a8c! = 10& * (RT_CLNG&(FX##(V_1a70!)) \ 50&)   '@18ee4
 GOTO L_19051   '@18f19
 L_18f21:
-IF NOT (V_103e! > 160.0) THEN GOTO L_18f50   '@18f22 DS:2494
-V_1a80! = 50.0   '@18f37 DS:2498
+IF NOT (V_103e! > 160.0) THEN GOTO L_18f50   '@18f22 DS:24a4
+V_1a8c! = 50.0   '@18f37 DS:24a8
 GOTO L_19051   '@18f48
 L_18f50:
-IF NOT (V_103e! > 120.0) THEN GOTO L_18f7f   '@18f51 DS:249c
-V_1a80! = 20.0   '@18f66 DS:1bc6
+IF NOT (V_103e! > 120.0) THEN GOTO L_18f7f   '@18f51 DS:24ac
+V_1a8c! = 20.0   '@18f66 DS:1bd6
 GOTO L_19051   '@18f77
 L_18f7f:
-IF NOT (V_103e! > 80.0) THEN GOTO L_18fae   '@18f80 DS:1c04
-V_1a80! = 15.0   '@18f95 DS:1bbc
+IF NOT (V_103e! > 80.0) THEN GOTO L_18fae   '@18f80 DS:1c14
+V_1a8c! = 15.0   '@18f95 DS:1bcc
 GOTO L_19051   '@18fa6
 L_18fae:
-IF NOT (V_103e! > 40.0) THEN GOTO L_18fdd   '@18faf DS:1b62
-V_1a80! = 10.0   '@18fc4 DS:1c88
+IF NOT (V_103e! > 40.0) THEN GOTO L_18fdd   '@18faf DS:1b72
+V_1a8c! = 10.0   '@18fc4 DS:1c98
 GOTO L_19051   '@18fd5
 L_18fdd:
-IF NOT (V_103e! > 16.0) THEN GOTO L_1900c   '@18fde DS:24a0
-V_1a80! = 5.0   '@18ff3 DS:1bec
+IF NOT (V_103e! > 16.0) THEN GOTO L_1900c   '@18fde DS:24b0
+V_1a8c! = 5.0   '@18ff3 DS:1bfc
 GOTO L_19051   '@19004
 L_1900c:
-IF NOT (V_103e! > 8.0) THEN GOTO L_1903b   '@1900d DS:211c
-V_1a80! = 2.0   '@19022 DS:1bf4
+IF NOT (V_103e! > 8.0) THEN GOTO L_1903b   '@1900d DS:212c
+V_1a8c! = 2.0   '@19022 DS:1c04
 GOTO L_19051   '@19033
 L_1903b:
-V_1a80! = 1.0   '@1903b DS:1af0
+V_1a8c! = 1.0   '@1903b DS:1b00
 L_19051:
-V_1042! = V_1a94!   '@19051
-IF NOT (V_1042! > 6000.0) THEN GOTO L_190ba   '@19062 DS:24a4
-V_1a84! = 1000& * (RT_CLNG&(FX##(V_1a94!)) \ 3000&)   '@1907d
+V_1042! = V_1aa0!   '@19051
+IF NOT (V_1042! > 6000.0) THEN GOTO L_190ba   '@19062 DS:24b4
+V_1a90! = 1000& * (RT_CLNG&(FX##(V_1aa0!)) \ 3000&)   '@1907d
 GOTO L_19277   '@190b2
 L_190ba:
-IF NOT (V_1042! > 3500.0) THEN GOTO L_190e9   '@190bb DS:24a8
-V_1a84! = 1000.0   '@190d0 DS:24ac
+IF NOT (V_1042! > 3500.0) THEN GOTO L_190e9   '@190bb DS:24b8
+V_1a90! = 1000.0   '@190d0 DS:24bc
 GOTO L_19277   '@190e1
 L_190e9:
-IF NOT (V_1042! > 1800.0) THEN GOTO L_19118   '@190ea DS:24b0
-V_1a84! = 500.0   '@190ff DS:24b4
+IF NOT (V_1042! > 1800.0) THEN GOTO L_19118   '@190ea DS:24c0
+V_1a90! = 500.0   '@190ff DS:24c4
 GOTO L_19277   '@19110
 L_19118:
-IF NOT (V_1042! > 1000.0) THEN GOTO L_19147   '@19119 DS:24ac
-V_1a84! = 300.0   '@1912e DS:24b8
+IF NOT (V_1042! > 1000.0) THEN GOTO L_19147   '@19119 DS:24bc
+V_1a90! = 300.0   '@1912e DS:24c8
 GOTO L_19277   '@1913f
 L_19147:
-IF NOT (V_1042! > 600.0) THEN GOTO L_19176   '@19148 DS:24bc
-V_1a84! = 150.0   '@1915d DS:24c0
+IF NOT (V_1042! > 600.0) THEN GOTO L_19176   '@19148 DS:24cc
+V_1a90! = 150.0   '@1915d DS:24d0
 GOTO L_19277   '@1916e
 L_19176:
-IF NOT (V_1042! > 420.0) THEN GOTO L_191a5   '@19177 DS:24c4
-V_1a84! = 100.0   '@1918c DS:24c8
+IF NOT (V_1042! > 420.0) THEN GOTO L_191a5   '@19177 DS:24d4
+V_1a90! = 100.0   '@1918c DS:24d8
 GOTO L_19277   '@1919d
 L_191a5:
-IF NOT (V_1042! > 300.0) THEN GOTO L_191d4   '@191a6 DS:24b8
-V_1a84! = 70.0   '@191bb DS:24cc
+IF NOT (V_1042! > 300.0) THEN GOTO L_191d4   '@191a6 DS:24c8
+V_1a90! = 70.0   '@191bb DS:24dc
 GOTO L_19277   '@191cc
 L_191d4:
-IF NOT (V_1042! > 240.0) THEN GOTO L_19203   '@191d5 DS:24d0
-V_1a84! = 50.0   '@191ea DS:2498
+IF NOT (V_1042! > 240.0) THEN GOTO L_19203   '@191d5 DS:24e0
+V_1a90! = 50.0   '@191ea DS:24a8
 GOTO L_19277   '@191fb
 L_19203:
-IF NOT (V_1042! > 180.0) THEN GOTO L_19232   '@19204 DS:2468
-V_1a84! = 40.0   '@19219 DS:1b62
+IF NOT (V_1042! > 180.0) THEN GOTO L_19232   '@19204 DS:2478
+V_1a90! = 40.0   '@19219 DS:1b72
 GOTO L_19277   '@1922a
 L_19232:
-IF NOT (V_1042! > 100.0) THEN GOTO L_19261   '@19233 DS:24c8
-V_1a84! = 30.0   '@19248 DS:1bce
+IF NOT (V_1042! > 100.0) THEN GOTO L_19261   '@19233 DS:24d8
+V_1a90! = 30.0   '@19248 DS:1bde
 GOTO L_19277   '@19259
 L_19261:
-V_1a84! = 20.0   '@19261 DS:1bc6
+V_1a90! = 20.0   '@19261 DS:1bd6
 L_19277:
-V_1046! = INT(FX##(V_1a64!) / V_1a80!) * V_1a80!   '@19277
-V_104a! = V_1a80!   '@1929a
-V_1a14! = INT(FX##(V_1a60!) / V_1a80! + 1.0) * V_1a80!   '@192a6 DS:1af0
+V_1046! = INT(FX##(V_1a70!) / V_1a8c!) * V_1a8c!   '@19277
+V_104a! = V_1a8c!   '@1929a
+V_1a20! = INT(FX##(V_1a6c!) / V_1a8c! + 1.0) * V_1a8c!   '@192a6 DS:1b00
 GOTO L_193f4_v   '@192a6
 L_192c4:
-RT_LINE RT_SNG!(15.0 - FX##(V_1a60!) * V_1a40! + FX##(V_1a14!) * V_1a40!), 178.0, RT_SNG!(15.0 - FX##(V_1a60!) * V_1a40! + FX##(V_1a14!) * V_1a40!), 182.0, 9, RT_CINT%(FX##(V_1aa4!)), 0   '@192c4 DS:1bbc,24d4,24d8
-V_1a04! = 15.0 - FX##(V_1a60!) * V_1a40! + (FX##(V_1a14!) * V_1a40! - 15.0)   '@1934c DS:1bbc,24dc
-V_104e! = 192.0   '@1937c DS:24e0
-V_1052$ = STR$(RT_SNG!(FX##(V_1a14!) / V_0de8!))   '@1938e
-V_1056$ = "CGA"   '@193b0 DS:1b2c
-CALL MIXT_08c4_TextoGrafico(V_1a04!, V_104e!, V_1052$, V_1056$)   '@193bd
+RT_LINE RT_SNG!(15.0 - FX##(V_1a6c!) * V_1a4c! + FX##(V_1a20!) * V_1a4c!), 178.0, RT_SNG!(15.0 - FX##(V_1a6c!) * V_1a4c! + FX##(V_1a20!) * V_1a4c!), 182.0, 9, RT_CINT%(FX##(V_1ab0!)), 0   '@192c4 DS:1bcc,24e4,24e8
+V_1a10! = 15.0 - FX##(V_1a6c!) * V_1a4c! + (FX##(V_1a20!) * V_1a4c! - 15.0)   '@1934c DS:1bcc,24ec
+V_104e! = 192.0   '@1937c DS:24f0
+V_1052$ = STR$(RT_SNG!(FX##(V_1a20!) / V_0de8!))   '@1938e
+V_1056$ = "CGA"   '@193b0 DS:1b3c
+CALL MIXT_08c4_TextoGrafico(V_1a10!, V_104e!, V_1052$, V_1056$)   '@193bd
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
 ' @193d2 libera strings locais (V_1052)
 ' @193db libera strings locais (V_1056)
 L_193f3:
-V_1a14! = FX##(V_1a14!) + V_104a!   '@193f4
+V_1a20! = FX##(V_1a20!) + V_104a!   '@193f4
 L_193f4_v:   ' juncao: valor vindo dos GOTO 'leva'
-IF NOT (V_104a! < 0.0) THEN GOTO L_19429   '@193fb DS:1c0c
+IF NOT (V_104a! < 0.0) THEN GOTO L_19429   '@193fb DS:1c1c
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
-IF NOT (V_1a14! < V_1046!) THEN GOTO L_192c4   '@19411
+IF NOT (V_1a20! < V_1046!) THEN GOTO L_192c4   '@19411
 GOTO L_1943f   '@19426
 L_19429:
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
-IF NOT (V_1a14! > V_1046!) THEN GOTO L_192c4   '@1942a
+IF NOT (V_1a20! > V_1046!) THEN GOTO L_192c4   '@1942a
 L_1943f:
-V_105a! = INT(FX##(V_1a94!) / V_1a84!) * V_1a84!   '@1943f
-V_105e! = V_1a84!   '@19462
-V_1a14! = V_1a84!   '@1946e
+V_105a! = INT(FX##(V_1aa0!) / V_1a90!) * V_1a90!   '@1943f
+V_105e! = V_1a90!   '@19462
+V_1a20! = V_1a90!   '@1946e
 GOTO L_195b7_v   '@1946e
 L_19476:
-RT_LINE RT_SNG!(12.0 - FX##(V_1a60!) * V_1a40!), RT_SNG!(180.0 - FX##(V_1a14!) * V_1a44!), RT_SNG!(18.0 - FX##(V_1a60!) * V_1a40!), RT_SNG!(180.0 - FX##(V_1a14!) * V_1a44!), 9, RT_CINT%(FX##(V_1aa4!)), 0   '@19476 DS:1b48,1c60,2468
-V_1062! = 18.0 - FX##(V_1a60!) * V_1a40!   '@1950c DS:1b48
-V_1066! = 184.0 - FX##(V_1a14!) * V_1a44!   '@1952b DS:24e4
-V_106a$ = STR$(RT_SNG!(V_1a14! / (100.0 * FX##(V_0de8!) * V_0de4!)))   '@19544 DS:24c8
-V_106e$ = "CGA"   '@19573 DS:1b2c
+RT_LINE RT_SNG!(12.0 - FX##(V_1a6c!) * V_1a4c!), RT_SNG!(180.0 - FX##(V_1a20!) * V_1a50!), RT_SNG!(18.0 - FX##(V_1a6c!) * V_1a4c!), RT_SNG!(180.0 - FX##(V_1a20!) * V_1a50!), 9, RT_CINT%(FX##(V_1ab0!)), 0   '@19476 DS:1b58,1c70,2478
+V_1062! = 18.0 - FX##(V_1a6c!) * V_1a4c!   '@1950c DS:1b58
+V_1066! = 184.0 - FX##(V_1a20!) * V_1a50!   '@1952b DS:24f4
+V_106a$ = STR$(RT_SNG!(V_1a20! / (100.0 * FX##(V_0de8!) * V_0de4!)))   '@19544 DS:24d8
+V_106e$ = "CGA"   '@19573 DS:1b3c
 CALL MIXT_08c4_TextoGrafico(V_1062!, V_1066!, V_106a$, V_106e$)   '@19580
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
 ' @19595 libera strings locais (V_106a)
 ' @1959e libera strings locais (V_106e)
 L_195b6:
-V_1a14! = FX##(V_1a14!) + V_105e!   '@195b7
+V_1a20! = FX##(V_1a20!) + V_105e!   '@195b7
 L_195b7_v:   ' juncao: valor vindo dos GOTO 'leva'
-IF NOT (V_105e! < 0.0) THEN GOTO L_195ec   '@195be DS:1c0c
+IF NOT (V_105e! < 0.0) THEN GOTO L_195ec   '@195be DS:1c1c
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
-IF NOT (V_1a14! < V_105a!) THEN GOTO L_19476   '@195d4
+IF NOT (V_1a20! < V_105a!) THEN GOTO L_19476   '@195d4
 GOTO L_19602   '@195e9
 L_195ec:
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
-IF NOT (V_1a14! > V_105a!) THEN GOTO L_19476   '@195ed
+IF NOT (V_1a20! > V_105a!) THEN GOTO L_19476   '@195ed
 L_19602:
-V_1072! = 20.0 - FX##(V_1a60!) * V_1a40!   '@19602 DS:1bc6
-V_1076! = 8.0   '@19621 DS:211c
-V_107a$ = "Mk (" + V_0ddc$ + V_0dd8$ + ")"   '@1962c DS:2106,24e8
-V_107e$ = "CGA"   '@19657 DS:1b2c
+V_1072! = 20.0 - FX##(V_1a6c!) * V_1a4c!   '@19602 DS:1bd6
+V_1076! = 8.0   '@19621 DS:212c
+V_107a$ = "Mk (" + V_0ddc$ + V_0dd8$ + ")"   '@1962c DS:2116,24f8
+V_107e$ = "CGA"   '@19657 DS:1b3c
 CALL MIXT_08c4_TextoGrafico(V_1072!, V_1076!, V_107a$, V_107e$)   '@19664
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
 ' @19679 libera strings locais (V_107a)
 ' @19682 libera strings locais (V_107e)
-V_1082! = 570.0   '@1968b DS:24f0
-V_1086! = 176.0   '@1969d DS:24f4
-V_108a$ = "Nk (" + V_0ddc$ + ")"   '@196a8 DS:2106,24f8
-V_108e$ = "CGA"   '@196c9 DS:1b2c
+V_1082! = 570.0   '@1968b DS:2500
+V_1086! = 176.0   '@1969d DS:2504
+V_108a$ = "Nk (" + V_0ddc$ + ")"   '@196a8 DS:2116,2508
+V_108e$ = "CGA"   '@196c9 DS:1b3c
 CALL MIXT_08c4_TextoGrafico(V_1082!, V_1086!, V_108a$, V_108e$)   '@196d6
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
 ' @196eb libera strings locais (V_108a)
 ' @196f4 libera strings locais (V_108e)
-V_1a08! = 4.0   '@196fd DS:2118
-IF NOT (FX##(V_0e1c!) <> 1.39999997615814208984375##) THEN GOTO L_19784   '@1970e DS:1c18
-LOCATE RT_CINT%(FX##(V_1a08!)), 65   '@19729
-PRINT "Csf="; V_0e1c!   '@1974e DS:2500
-V_1a08! = FX##(V_1a08!) + 1.0   '@19769 DS:1af0
+V_1a14! = 4.0   '@196fd DS:2128
+IF NOT (FX##(V_0e1c!) <> 1.39999997615814208984375##) THEN GOTO L_19784   '@1970e DS:1c28
+LOCATE RT_CINT%(FX##(V_1a14!)), 65   '@19729
+PRINT "Csf="; V_0e1c!   '@1974e DS:2510
+V_1a14! = FX##(V_1a14!) + 1.0   '@19769 DS:1b00
 L_19784:
-IF NOT (FX##(V_0e20!) <> 1.39999997615814208984375##) THEN GOTO L_197fa   '@19784 DS:1c18
-LOCATE RT_CINT%(FX##(V_1a08!)), 65   '@1979f
-PRINT "Csc="; V_0e20!   '@197c4 DS:2508
-V_1a08! = FX##(V_1a08!) + 1.0   '@197df DS:1af0
+IF NOT (FX##(V_0e20!) <> 1.39999997615814208984375##) THEN GOTO L_197fa   '@19784 DS:1c28
+LOCATE RT_CINT%(FX##(V_1a14!)), 65   '@1979f
+PRINT "Csc="; V_0e20!   '@197c4 DS:2518
+V_1a14! = FX##(V_1a14!) + 1.0   '@197df DS:1b00
 L_197fa:
-IF NOT (FX##(V_0e24!) <> 1.14999997615814208984375##) THEN GOTO L_1985a   '@197fa DS:1c1c
-LOCATE RT_CINT%(FX##(V_1a08!)), 65   '@19815
-PRINT "Csa="; V_0e24!   '@1983a DS:2510
+IF NOT (FX##(V_0e24!) <> 1.14999997615814208984375##) THEN GOTO L_1985a   '@197fa DS:1c2c
+LOCATE RT_CINT%(FX##(V_1a14!)), 65   '@19815
+PRINT "Csa="; V_0e24!   '@1983a DS:2520
 L_1985a:
-V_1a14! = RT_COS##(FX##(V_0e5a!) * V_19f4! / 180.0)   '@1985a DS:2468
-V_1a04! = RT_SIN##(FX##(V_0e5a!) * V_19f4! / 180.0)   '@1987c DS:2468
-V_1a88! = (FX##(V_1a64!) / 3.0 - V_1a60!) * V_1a40! + 15.0   '@1989e DS:1bbc,2114
-V_1092! = 140.0   '@198c3 DS:1c08
-RT_LINE RT_SNG!(-26.0 * FX##(V_1a14!) + V_1a88!), RT_SNG!(26.0 * FX##(V_1a04!) + V_1092!), RT_SNG!(26.0 * FX##(V_1a14!) + V_1a88!), RT_SNG!(-26.0 * FX##(V_1a04!) + V_1092!), 9, RT_CINT%(FX##(V_1aa4!)), 0   '@198d4 DS:2518,251c
-RT_LINE RT_SNG!(-26.0 * FX##(V_1a14!) + V_1a88!), RT_SNG!(26.0 * FX##(V_1a04!) + V_1092!), RT_SNG!(-22.0 * FX##(V_1a14!) - 4.0 * FX##(V_1a04!) + V_1a88!), RT_SNG!(-4.0 * FX##(V_1a14!) + V_1092! + 22.0 * FX##(V_1a04!)), 9, RT_CINT%(FX##(V_1aa4!)), 0   '@1995e DS:1c90,2118,2518,251c,2520,2524
-RT_LINE RT_SNG!(-23.0 * FX##(V_1a14!) + V_1a88!), RT_SNG!(23.0 * FX##(V_1a04!) + V_1092!), RT_SNG!(-19.0 * FX##(V_1a14!) - 4.0 * FX##(V_1a04!) + V_1a88!), RT_SNG!(-4.0 * FX##(V_1a14!) + V_1092! + 19.0 * FX##(V_1a04!)), 9, RT_CINT%(FX##(V_1aa4!)), 0   '@19a02 DS:1c8c,2118,2524,2528,252c,2530
-RT_LINE RT_SNG!(-26.0 * FX##(V_1a14!) + V_1a88!), RT_SNG!(26.0 * FX##(V_1a04!) + V_1092!), RT_SNG!(-22.0 * FX##(V_1a14!) + V_1a88! + 4.0 * FX##(V_1a04!)), RT_SNG!(4.0 * FX##(V_1a14!) + V_1092! + 22.0 * FX##(V_1a04!)), 9, RT_CINT%(FX##(V_1aa4!)), 0   '@19aa6 DS:1c90,2118,2518,251c,2520
-RT_LINE RT_SNG!(-23.0 * FX##(V_1a14!) + V_1a88!), RT_SNG!(23.0 * FX##(V_1a04!) + V_1092!), RT_SNG!(-19.0 * FX##(V_1a14!) + V_1a88! + 4.0 * FX##(V_1a04!)), RT_SNG!(4.0 * FX##(V_1a14!) + V_1092! + 19.0 * FX##(V_1a04!)), 9, RT_CINT%(FX##(V_1aa4!)), 0   '@19b4a DS:1c8c,2118,2528,252c,2530
-V_1096! = (FX##(V_1a64!) / 3.0 - V_1a60!) * V_1a40! - 35.0   '@19bee DS:2114,2534
-V_109a! = 178.0   '@19c14 DS:24d4
-V_109e$ = "L.N." + STR$(V_19f4!) + " graus"   '@19c1f DS:2538,2540
-V_10a2$ = "CGA"   '@19c4a DS:1b2c
+V_1a20! = RT_COS##(FX##(V_0e5a!) * V_1a00! / 180.0)   '@1985a DS:2478
+V_1a10! = RT_SIN##(FX##(V_0e5a!) * V_1a00! / 180.0)   '@1987c DS:2478
+V_1a94! = (FX##(V_1a70!) / 3.0 - V_1a6c!) * V_1a4c! + 15.0   '@1989e DS:1bcc,2124
+V_1092! = 140.0   '@198c3 DS:1c18
+RT_LINE RT_SNG!(-26.0 * FX##(V_1a20!) + V_1a94!), RT_SNG!(26.0 * FX##(V_1a10!) + V_1092!), RT_SNG!(26.0 * FX##(V_1a20!) + V_1a94!), RT_SNG!(-26.0 * FX##(V_1a10!) + V_1092!), 9, RT_CINT%(FX##(V_1ab0!)), 0   '@198d4 DS:2528,252c
+RT_LINE RT_SNG!(-26.0 * FX##(V_1a20!) + V_1a94!), RT_SNG!(26.0 * FX##(V_1a10!) + V_1092!), RT_SNG!(-22.0 * FX##(V_1a20!) - 4.0 * FX##(V_1a10!) + V_1a94!), RT_SNG!(-4.0 * FX##(V_1a20!) + V_1092! + 22.0 * FX##(V_1a10!)), 9, RT_CINT%(FX##(V_1ab0!)), 0   '@1995e DS:1ca0,2128,2528,252c,2530,2534
+RT_LINE RT_SNG!(-23.0 * FX##(V_1a20!) + V_1a94!), RT_SNG!(23.0 * FX##(V_1a10!) + V_1092!), RT_SNG!(-19.0 * FX##(V_1a20!) - 4.0 * FX##(V_1a10!) + V_1a94!), RT_SNG!(-4.0 * FX##(V_1a20!) + V_1092! + 19.0 * FX##(V_1a10!)), 9, RT_CINT%(FX##(V_1ab0!)), 0   '@19a02 DS:1c9c,2128,2534,2538,253c,2540
+RT_LINE RT_SNG!(-26.0 * FX##(V_1a20!) + V_1a94!), RT_SNG!(26.0 * FX##(V_1a10!) + V_1092!), RT_SNG!(-22.0 * FX##(V_1a20!) + V_1a94! + 4.0 * FX##(V_1a10!)), RT_SNG!(4.0 * FX##(V_1a20!) + V_1092! + 22.0 * FX##(V_1a10!)), 9, RT_CINT%(FX##(V_1ab0!)), 0   '@19aa6 DS:1ca0,2128,2528,252c,2530
+RT_LINE RT_SNG!(-23.0 * FX##(V_1a20!) + V_1a94!), RT_SNG!(23.0 * FX##(V_1a10!) + V_1092!), RT_SNG!(-19.0 * FX##(V_1a20!) + V_1a94! + 4.0 * FX##(V_1a10!)), RT_SNG!(4.0 * FX##(V_1a20!) + V_1092! + 19.0 * FX##(V_1a10!)), 9, RT_CINT%(FX##(V_1ab0!)), 0   '@19b4a DS:1c9c,2128,2538,253c,2540
+V_1096! = (FX##(V_1a70!) / 3.0 - V_1a6c!) * V_1a4c! - 35.0   '@19bee DS:2124,2544
+V_109a! = 178.0   '@19c14 DS:24e4
+V_109e$ = "L.N." + STR$(V_1a00!) + " graus"   '@19c1f DS:2548,2550
+V_10a2$ = "CGA"   '@19c4a DS:1b3c
 CALL MIXT_08c4_TextoGrafico(V_1096!, V_109a!, V_109e$, V_10a2$)   '@19c57
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
 ' @19c6c libera strings locais (V_109e)
@@ -2104,315 +2107,315 @@ IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_12
 RETURN   '@19c7e
 L_19c8d:   ' sub-rotina (alvo de GOSUB)
 RT_CLS -1   '@19c92
-PRINT RT_TAB$(32); ""; "##############"   '@19ca0 DS:1af4,254a
-V_10a6! = V_19e8!   '@19cc0
-IF NOT (V_10a6! = 1.0) THEN GOTO L_19d3a   '@19cd1 DS:1af0
-V_199c$ = LTRIM$(STR$(V_1a50!)) + "/" + LTRIM$(STR$(V_1a54!))   '@19cec DS:22cc
+PRINT RT_TAB$(32); ""; "##############"   '@19ca0 DS:1b04,255a
+V_10a6! = V_19f4!   '@19cc0
+IF NOT (V_10a6! = 1.0) THEN GOTO L_19d3a   '@19cd1 DS:1b00
+V_19a8$ = LTRIM$(STR$(V_1a5c!)) + "/" + LTRIM$(STR$(V_1a60!))   '@19cec DS:22dc
 GOTO L_19dae   '@19d32
 L_19d3a:
-IF NOT (V_10a6! = 2.0) THEN GOTO L_19d7e   '@19d3b DS:1bf4
-V_199c$ = "Diametro" + STR$(V_1a50!)   '@19d50 DS:255c
+IF NOT (V_10a6! = 2.0) THEN GOTO L_19d7e   '@19d3b DS:1c04
+V_19a8$ = "Diametro" + STR$(V_1a5c!)   '@19d50 DS:256c
 GOTO L_19dae   '@19d76
 L_19d7e:
-IF NOT (V_10a6! = 3.0) THEN GOTO L_19dae   '@19d7f DS:2114
-V_199c$ = "Poligonal"   '@19d94 DS:2568
+IF NOT (V_10a6! = 3.0) THEN GOTO L_19dae   '@19d7f DS:2124
+V_19a8$ = "Poligonal"   '@19d94 DS:2578
 GOTO L_19dae   '@19da6
 L_19dae:
-PRINT RT_TAB$(RT_CINT%(39.0 - FX##(LEN(V_199c$)) / 2.0)); ""; V_199c$   '@19dae DS:1af4,1bf4,2430
-PRINT RT_TAB$(32); ""; "##############"   '@19deb DS:1af4,254a
+PRINT RT_TAB$(RT_CINT%(39.0 - FX##(LEN(V_19a8$)) / 2.0)); ""; V_19a8$   '@19dae DS:1b04,1c04,2440
+PRINT RT_TAB$(32); ""; "##############"   '@19deb DS:1b04,255a
 LOCATE 5, 3   '@19e0b
-PRINT V_168a$   '@19e29
+PRINT V_1696$   '@19e29
 LOCATE 6, 3   '@19e37
-PRINT USING "Fck - ####.### \   \"; RT_PU#(V_0e5e!, "Fck - ####.### \   \", 1); V_0de0$;   '@19e55 DS:2576
-IF NOT (V_0dec! = 1.0 AND V_0de0$ = "t/cm2") THEN GOTO L_19ece   '@19e7e DS:1af0,1bde
-PRINT ""   '@19eb8 DS:1af4
+PRINT USING "Fck - ####.### \   \"; RT_PU#(V_0e5e!, "Fck - ####.### \   \", 1); V_0de0$;   '@19e55 DS:2586
+IF NOT (V_0dec! = 1.0 AND V_0de0$ = "t/cm2") THEN GOTO L_19ece   '@19e7e DS:1b00,1bee
+PRINT ""   '@19eb8 DS:1b04
 GOTO L_19efa   '@19ec6
 L_19ece:
-PRINT USING " = #.### t/cm2"; RT_PU#(RT_SNG!(FX##(V_0e5e!) * V_0dec!), " = #.### t/cm2", 1)   '@19ece DS:258e
+PRINT USING " = #.### t/cm2"; RT_PU#(RT_SNG!(FX##(V_0e5e!) * V_0dec!), " = #.### t/cm2", 1)   '@19ece DS:259e
 L_19efa:
 LOCATE 7, 3   '@19efa
-PRINT USING "Fyk - ####.### \   \"; RT_PU#(V_0e62!, "Fyk - ####.### \   \", 1); V_0de0$;   '@19f18 DS:25a0
-IF NOT (V_0dec! = 1.0 AND V_0de0$ = "t/cm2") THEN GOTO L_19f91   '@19f41 DS:1af0,1bde
-PRINT ""   '@19f7b DS:1af4
+PRINT USING "Fyk - ####.### \   \"; RT_PU#(V_0e62!, "Fyk - ####.### \   \", 1); V_0de0$;   '@19f18 DS:25b0
+IF NOT (V_0dec! = 1.0 AND V_0de0$ = "t/cm2") THEN GOTO L_19f91   '@19f41 DS:1b00,1bee
+PRINT ""   '@19f7b DS:1b04
 GOTO L_19fbd   '@19f89
 L_19f91:
-PRINT USING " = #.### t/cm2"; RT_PU#(RT_SNG!(FX##(V_0e62!) * V_0dec!), " = #.### t/cm2", 1)   '@19f91 DS:258e
+PRINT USING " = #.### t/cm2"; RT_PU#(RT_SNG!(FX##(V_0e62!) * V_0dec!), " = #.### t/cm2", 1)   '@19f91 DS:259e
 L_19fbd:
 LOCATE 8, 3   '@19fbd
-PRINT USING "ACO do tipo \\"; V_0e7e$   '@19fdb DS:25b8
-IF NOT (V_19e8! = 3.0) THEN GOTO L_1a05a   '@19ff2 DS:2114
+PRINT USING "ACO do tipo \\"; V_0e7e$   '@19fdb DS:25c8
+IF NOT (V_19f4! = 3.0) THEN GOTO L_1a05a   '@19ff2 DS:2124
 LOCATE 10, 3   '@1a00d
-PRINT "Vertices da Poligonal"; A_1746!(0, 0)   '@1a02b DS:25ca
+PRINT "Vertices da Poligonal"; A_1752!(0, 0)   '@1a02b DS:25da
 L_1a05a:
 LOCATE 11, 3   '@1a05a
-PRINT "c' ="; V_19f8!; "cm"   '@1a078 DS:223c,25e4
+PRINT "c' ="; V_1a04!; "cm"   '@1a078 DS:224c,25f4
 LOCATE 12, 3   '@1a09c
-PRINT "Barras na secao"; A_1774!(0, 0)   '@1a0ba DS:25ec
+PRINT "Barras na secao"; A_1780!(0, 0)   '@1a0ba DS:25fc
 LOCATE 13, 3   '@1a0e4
-PRINT "Bitolas utilizadas"   '@1a102 DS:22a4
+PRINT "Bitolas utilizadas"   '@1a102 DS:22b4
 LOCATE 14, 7   '@1a110
-PRINT "(1) "; A_182c!(0); "mm"   '@1a12e DS:2600,2608
+PRINT "(1) "; A_1838!(0); "mm"   '@1a12e DS:2610,2618
 LOCATE 15, 7   '@1a160
-PRINT "(2) "; A_182c!(1); "mm"   '@1a17e DS:2608,260e
+PRINT "(2) "; A_1838!(1); "mm"   '@1a17e DS:2618,261e
 LOCATE 16, 7   '@1a1ae
-PRINT "(3) "; A_182c!(2); "mm"   '@1a1cc DS:2608,2616
-IF NOT (V_19e8! = 3.0 OR V_19e8! = 1.0) THEN GOTO L_1a396   '@1a1ff DS:1af0,2114
-V_19c0! = 0.0   '@1a23d DS:1c0c
-V_19bc! = 0.0   '@1a24e DS:1c0c
-V_10aa! = A_1746!(0, 0)   '@1a25f
-FOR V_1a14! = 1.0 TO V_10aa!   '@1a280 DS:1af0
-V_10ae! = A_1746!(RT_CINT%(FX##(V_1a14!)), 1)   '@1a288
-CALL MIXT_082a_Maior(V_19c0!, V_10ae!, V_10b2!)   '@1a2b3
+PRINT "(3) "; A_1838!(2); "mm"   '@1a1cc DS:2618,2626
+IF NOT (V_19f4! = 3.0 OR V_19f4! = 1.0) THEN GOTO L_1a396   '@1a1ff DS:1b00,2124
+V_19cc! = 0.0   '@1a23d DS:1c1c
+V_19c8! = 0.0   '@1a24e DS:1c1c
+V_10aa! = A_1752!(0, 0)   '@1a25f
+FOR V_1a20! = 1.0 TO V_10aa!   '@1a280 DS:1b00
+V_10ae! = A_1752!(RT_CINT%(FX##(V_1a20!)), 1)   '@1a288
+CALL MIXT_082a_Maior(V_19cc!, V_10ae!, V_10b2!)   '@1a2b3
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-A_1746!(RT_CINT%(FX##(V_1a14!)), 1) = V_10ae!   '@1a2c5
-V_19c0! = V_10b2!   '@1a2eb
-V_10b6! = A_1746!(RT_CINT%(FX##(V_1a14!)), 0)   '@1a2f6
-CALL MIXT_082a_Maior(V_19bc!, V_10b6!, V_10ba!)   '@1a320
+A_1752!(RT_CINT%(FX##(V_1a20!)), 1) = V_10ae!   '@1a2c5
+V_19cc! = V_10b2!   '@1a2eb
+V_10b6! = A_1752!(RT_CINT%(FX##(V_1a20!)), 0)   '@1a2f6
+CALL MIXT_082a_Maior(V_19c8!, V_10b6!, V_10ba!)   '@1a320
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-A_1746!(RT_CINT%(FX##(V_1a14!)), 0) = V_10b6!   '@1a332
-V_19bc! = V_10ba!   '@1a357
+A_1752!(RT_CINT%(FX##(V_1a20!)), 0) = V_10b6!   '@1a332
+V_19c8! = V_10ba!   '@1a357
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
-NEXT V_1a14!   '@1a362 DS:1af0
+NEXT V_1a20!   '@1a362 DS:1b00
 GOTO L_1a3e1   '@1a38e
 L_1a396:
-V_19c0! = A_1746!(1, 0)   '@1a396
-V_19bc! = A_1746!(1, 0)   '@1a3b9
+V_19cc! = A_1752!(1, 0)   '@1a396
+V_19c8! = A_1752!(1, 0)   '@1a3b9
 L_1a3e1:
-V_1a00! = 88.0 / FX##(V_19c0!)   '@1a3e1 DS:261e
-V_1ace! = 210.0 / FX##(V_19bc!)   '@1a3f7 DS:2622
-IF NOT (V_19bc! > V_19c0!) THEN GOTO L_1a446   '@1a40d
-V_1a00! = V_1ace! / 2.3863999843597412109375##   '@1a428 DS:2626
+V_1a0c! = 88.0 / FX##(V_19cc!)   '@1a3e1 DS:262e
+V_1ada! = 210.0 / FX##(V_19c8!)   '@1a3f7 DS:2632
+IF NOT (V_19c8! > V_19cc!) THEN GOTO L_1a446   '@1a40d
+V_1a0c! = V_1ada! / 2.3863999843597412109375##   '@1a428 DS:2636
 GOTO L_1a461   '@1a43e
 L_1a446:
-V_1ace! = V_1a00! * 2.3863999843597412109375##   '@1a446 DS:2626
+V_1ada! = V_1a0c! * 2.3863999843597412109375##   '@1a446 DS:2636
 L_1a461:
-IF NOT (V_19e8! = 3.0 OR V_19e8! = 1.0) THEN GOTO L_1a5fc   '@1a461 DS:1af0,2114
-V_10be! = A_1746!(0, 0)   '@1a49f
-FOR V_1a14! = 1.0 TO V_10be!   '@1a4c0 DS:1af0
-RT_LINE RT_SNG!(FX##(A_1746!(RT_CINT%(FX##(V_1a14!)), 0)) * V_1ace! + 330.0), RT_SNG!(158.0 - FX##(A_1746!(RT_CINT%(FX##(V_1a14!)), 1)) * V_1a00!), RT_SNG!(FX##(A_1746!(RT_CINT%(FX##(V_1a14!) + 1.0), 0)) * V_1ace! + 330.0), RT_SNG!(158.0 - FX##(A_1746!(RT_CINT%(FX##(V_1a14!) + 1.0), 1)) * V_1a00!), 9, RT_CINT%(FX##(V_1a98!)), 0   '@1a4c8 DS:1af0,262a,262e
+IF NOT (V_19f4! = 3.0 OR V_19f4! = 1.0) THEN GOTO L_1a5fc   '@1a461 DS:1b00,2124
+V_10be! = A_1752!(0, 0)   '@1a49f
+FOR V_1a20! = 1.0 TO V_10be!   '@1a4c0 DS:1b00
+RT_LINE RT_SNG!(FX##(A_1752!(RT_CINT%(FX##(V_1a20!)), 0)) * V_1ada! + 330.0), RT_SNG!(158.0 - FX##(A_1752!(RT_CINT%(FX##(V_1a20!)), 1)) * V_1a0c!), RT_SNG!(FX##(A_1752!(RT_CINT%(FX##(V_1a20!) + 1.0), 0)) * V_1ada! + 330.0), RT_SNG!(158.0 - FX##(A_1752!(RT_CINT%(FX##(V_1a20!) + 1.0), 1)) * V_1a0c!), 9, RT_CINT%(FX##(V_1aa4!)), 0   '@1a4c8 DS:1b00,263a,263e
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
-NEXT V_1a14!   '@1a5c8 DS:1af0
+NEXT V_1a20!   '@1a5c8 DS:1b00
 GOTO L_1a692   '@1a5f4
 L_1a5fc:
-RT_CIRCLE 435, 114, RT_SNG!(FX##(V_1a50!) * V_1ace! / 2.0), 8, RT_CINT%(FX##(V_1a98!)), 0, 0, 0   '@1a5fc DS:1bf4
-IF NOT (V_1a58! > 0.0) THEN GOTO L_1a68d   '@1a637 DS:1c0c
-RT_CIRCLE 435, 114, RT_SNG!(FX##(V_1a58!) * V_1ace! / 2.0), 8, RT_CINT%(FX##(V_1a98!)), 0, 0, 0   '@1a652 DS:1bf4
+RT_CIRCLE 435, 114, RT_SNG!(FX##(V_1a5c!) * V_1ada! / 2.0), 8, RT_CINT%(FX##(V_1aa4!)), 0, 0, 0   '@1a5fc DS:1c04
+IF NOT (V_1a64! > 0.0) THEN GOTO L_1a68d   '@1a637 DS:1c1c
+RT_CIRCLE 435, 114, RT_SNG!(FX##(V_1a64!) * V_1ada! / 2.0), 8, RT_CINT%(FX##(V_1aa4!)), 0, 0, 0   '@1a652 DS:1c04
 L_1a68d:
 L_1a692:
-IF NOT (V_19e8! = 3.0 OR V_19e8! = 1.0) THEN GOTO L_1aaa0   '@1a692 DS:1af0,2114
-V_1a14! = 0.0   '@1a6d0 DS:1c0c
+IF NOT (V_19f4! = 3.0 OR V_19f4! = 1.0) THEN GOTO L_1aaa0   '@1a692 DS:1b00,2124
+V_1a20! = 0.0   '@1a6d0 DS:1c1c
 L_1a6e6:
-V_1a88! = A_1746!(RT_CINT%(FX##(A_1746!(0, 0))), 0)   '@1a6e6
-V_1092! = A_1746!(RT_CINT%(FX##(A_1746!(0, 0))), 1)   '@1a71f
-V_10c2! = FX##(A_1746!(0, 0)) + 1.0   '@1a759 DS:1af0
-FOR V_1a0c! = 1.0 TO V_10c2!   '@1a77f DS:1af0
-V_10c6! = A_1746!(RT_CINT%(FX##(V_1a0c!)), 0)   '@1a786
-V_10ca! = A_1746!(RT_CINT%(FX##(V_1a0c!)), 1)   '@1a7b1
-V_10ce! = A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 0)   '@1a7d7 DS:1af0
-V_10d2! = A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 1)   '@1a801 DS:1af0
-V_10d6! = V_19f8! - FX##(A_182c!(2)) / 20.0 - V_1a14!   '@1a82c DS:1bc6
-CALL S_26731(V_1a88!, V_1092!, V_10c6!, V_10ca!, V_10ce!, V_10d2!, V_10d6!)   '@1a858
+V_1a94! = A_1752!(RT_CINT%(FX##(A_1752!(0, 0))), 0)   '@1a6e6
+V_1092! = A_1752!(RT_CINT%(FX##(A_1752!(0, 0))), 1)   '@1a71f
+V_10c2! = FX##(A_1752!(0, 0)) + 1.0   '@1a759 DS:1b00
+FOR V_1a18! = 1.0 TO V_10c2!   '@1a77f DS:1b00
+V_10c6! = A_1752!(RT_CINT%(FX##(V_1a18!)), 0)   '@1a786
+V_10ca! = A_1752!(RT_CINT%(FX##(V_1a18!)), 1)   '@1a7b1
+V_10ce! = A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 0)   '@1a7d7 DS:1b00
+V_10d2! = A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 1)   '@1a801 DS:1b00
+V_10d6! = V_1a04! - FX##(A_1838!(2)) / 20.0 - V_1a20!   '@1a82c DS:1bd6
+CALL S_26731(V_1a94!, V_1092!, V_10c6!, V_10ca!, V_10ce!, V_10d2!, V_10d6!)   '@1a858
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 1) = V_10d2!   '@1a87a DS:1af0
-A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 0) = V_10ce!   '@1a8a5 DS:1af0
-A_1746!(RT_CINT%(FX##(V_1a0c!)), 1) = V_10ca!   '@1a8cf
-A_1746!(RT_CINT%(FX##(V_1a0c!)), 0) = V_10c6!   '@1a8f5
-IF NOT (V_1a0c! = 1.0) THEN GOTO L_1a98b   '@1a919 DS:1af0
-RT_PSET RT_SNG!(FX##(V_1a04!) * V_1ace! + 330.0), RT_SNG!(158.0 - FX##(V_1a08!) * V_1a00!), 0, 0   '@1a934 DS:262a,262e
+A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 1) = V_10d2!   '@1a87a DS:1b00
+A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 0) = V_10ce!   '@1a8a5 DS:1b00
+A_1752!(RT_CINT%(FX##(V_1a18!)), 1) = V_10ca!   '@1a8cf
+A_1752!(RT_CINT%(FX##(V_1a18!)), 0) = V_10c6!   '@1a8f5
+IF NOT (V_1a18! = 1.0) THEN GOTO L_1a98b   '@1a919 DS:1b00
+RT_PSET RT_SNG!(FX##(V_1a10!) * V_1ada! + 330.0), RT_SNG!(158.0 - FX##(V_1a14!) * V_1a0c!), 0, 0   '@1a934 DS:263a,263e
 GOTO L_1a9e6   '@1a983
 L_1a98b:
-RT_LINE 0, 0, RT_SNG!(FX##(V_1a04!) * V_1ace! + 330.0), RT_SNG!(158.0 - FX##(V_1a08!) * V_1a00!), 8, RT_CINT%(FX##(V_1a9c!)), 0   '@1a98b DS:262a,262e
+RT_LINE 0, 0, RT_SNG!(FX##(V_1a10!) * V_1ada! + 330.0), RT_SNG!(158.0 - FX##(V_1a14!) * V_1a0c!), 8, RT_CINT%(FX##(V_1aa8!)), 0   '@1a98b DS:263a,263e
 L_1a9e6:
-V_1a88! = A_1746!(RT_CINT%(FX##(V_1a0c!)), 0)   '@1a9e6
-V_1092! = A_1746!(RT_CINT%(FX##(V_1a0c!)), 1)   '@1aa10
+V_1a94! = A_1752!(RT_CINT%(FX##(V_1a18!)), 0)   '@1a9e6
+V_1092! = A_1752!(RT_CINT%(FX##(V_1a18!)), 1)   '@1aa10
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
-NEXT V_1a0c!   '@1aa3b DS:1af0
-V_1a14! = V_1a14! + 0.60000002384185791015625##   '@1aa67 DS:2632
+NEXT V_1a18!   '@1aa3b DS:1b00
+V_1a20! = V_1a20! + 0.60000002384185791015625##   '@1aa67 DS:2642
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
-IF NOT (V_1a14! >= 1.0) THEN GOTO L_1a6e6   '@1aa7d DS:1af0
+IF NOT (V_1a20! >= 1.0) THEN GOTO L_1a6e6   '@1aa7d DS:1b00
 GOTO L_1ac45   '@1aa98
 L_1aaa0:
-RT_CIRCLE 435, 114, RT_SNG!((FX##(V_1a50!) / 2.0 - V_19f8! + FX##(A_182c!(2)) / 20.0) * V_1ace!), 8, RT_CINT%(FX##(V_1a9c!)), 0, 0, 0   '@1aaa0 DS:1bc6,1bf4
-RT_CIRCLE 435, 114, RT_SNG!((FX##(V_1a50!) / 2.0 - V_19f8! + FX##(A_182c!(2)) / 20.0 + 0.60000002384185791015625##) * V_1ace!), 8, RT_CINT%(FX##(V_1a9c!)), 0, 0, 0   '@1aafc DS:1bc6,1bf4,2632
-IF NOT (V_1a58! > 0.0) THEN GOTO L_1ac40   '@1ab5d DS:1c0c
-RT_CIRCLE 435, 114, RT_SNG!((FX##(V_1a58!) / 2.0 + (V_19f8! - FX##(A_182c!(2)) / 20.0)) * V_1ace!), 8, RT_CINT%(FX##(V_1a9c!)), 0, 0, 0   '@1ab78 DS:1bc6,1bf4
-RT_CIRCLE 435, 114, RT_SNG!((FX##(V_1a58!) / 2.0 + (V_19f8! - FX##(A_182c!(2)) / 20.0) + 0.60000002384185791015625##) * V_1ace!), 8, RT_CINT%(FX##(V_1a9c!)), 0, 0, 0   '@1abd7 DS:1bc6,1bf4,2632
+RT_CIRCLE 435, 114, RT_SNG!((FX##(V_1a5c!) / 2.0 - V_1a04! + FX##(A_1838!(2)) / 20.0) * V_1ada!), 8, RT_CINT%(FX##(V_1aa8!)), 0, 0, 0   '@1aaa0 DS:1bd6,1c04
+RT_CIRCLE 435, 114, RT_SNG!((FX##(V_1a5c!) / 2.0 - V_1a04! + FX##(A_1838!(2)) / 20.0 + 0.60000002384185791015625##) * V_1ada!), 8, RT_CINT%(FX##(V_1aa8!)), 0, 0, 0   '@1aafc DS:1bd6,1c04,2642
+IF NOT (V_1a64! > 0.0) THEN GOTO L_1ac40   '@1ab5d DS:1c1c
+RT_CIRCLE 435, 114, RT_SNG!((FX##(V_1a64!) / 2.0 + (V_1a04! - FX##(A_1838!(2)) / 20.0)) * V_1ada!), 8, RT_CINT%(FX##(V_1aa8!)), 0, 0, 0   '@1ab78 DS:1bd6,1c04
+RT_CIRCLE 435, 114, RT_SNG!((FX##(V_1a64!) / 2.0 + (V_1a04! - FX##(A_1838!(2)) / 20.0) + 0.60000002384185791015625##) * V_1ada!), 8, RT_CINT%(FX##(V_1aa8!)), 0, 0, 0   '@1abd7 DS:1bd6,1c04,2642
 L_1ac40:
 L_1ac45:
-V_10da! = A_1774!(0, 0)   '@1ac45
-FOR V_1a14! = 1.0 TO V_10da!   '@1ac66 DS:1af0
-V_1a04! = FX##(A_1774!(RT_CINT%(FX##(V_1a14!)), 0)) * V_1ace! + 330.0   '@1ac6e DS:262a
-V_1a08! = 158.0 - FX##(A_1774!(RT_CINT%(FX##(V_1a14!)), 1)) * V_1a00!   '@1aca2 DS:262e
-RT_CIRCLE V_1a04!, V_1a08!, RT_SNG!(FX##(A_182c!(2)) * V_1ace! / 20.0), 8, RT_CINT%(FX##(V_1a9c!)), 0, 0, 0   '@1acda DS:1bc6
+V_10da! = A_1780!(0, 0)   '@1ac45
+FOR V_1a20! = 1.0 TO V_10da!   '@1ac66 DS:1b00
+V_1a10! = FX##(A_1780!(RT_CINT%(FX##(V_1a20!)), 0)) * V_1ada! + 330.0   '@1ac6e DS:263a
+V_1a14! = 158.0 - FX##(A_1780!(RT_CINT%(FX##(V_1a20!)), 1)) * V_1a0c!   '@1aca2 DS:263e
+RT_CIRCLE V_1a10!, V_1a14!, RT_SNG!(FX##(A_1838!(2)) * V_1ada! / 20.0), 8, RT_CINT%(FX##(V_1aa8!)), 0, 0, 0   '@1acda DS:1bd6
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
-NEXT V_1a14!   '@1ad2c DS:1af0
-IF NOT (V_19e8! = 1.0) THEN GOTO L_1b458   '@1ad58 DS:1af0
-RT_LINE 330, 60, RT_SNG!(FX##(V_1a50!) * V_1ace! + 330.0), 60.0, 9, RT_CINT%(FX##(V_1aa0!)), 0   '@1ad73 DS:1bca,262a
-RT_LINE 330, 58, 330, 62, 9, RT_CINT%(FX##(V_1aa0!)), 0   '@1adc2
-RT_LINE RT_SNG!(FX##(V_1a50!) * V_1ace! + 330.0), 58.0, RT_SNG!(FX##(V_1a50!) * V_1ace! + 330.0), 62.0, 9, RT_CINT%(FX##(V_1aa0!)), 0   '@1adf8 DS:262a,2636,263a
-V_10de! = FX##(V_1a50!) * V_1ace! / 2.0 + 352.0   '@1ae60 DS:1bf4,263e
-V_10e2! = 58.0   '@1ae81 DS:2636
-V_10e6$ = STR$(V_1a50!)   '@1ae8c
-V_10ea$ = "CGA"   '@1aea3 DS:1b2c
+NEXT V_1a20!   '@1ad2c DS:1b00
+IF NOT (V_19f4! = 1.0) THEN GOTO L_1b458   '@1ad58 DS:1b00
+RT_LINE 330, 60, RT_SNG!(FX##(V_1a5c!) * V_1ada! + 330.0), 60.0, 9, RT_CINT%(FX##(V_1aac!)), 0   '@1ad73 DS:1bda,263a
+RT_LINE 330, 58, 330, 62, 9, RT_CINT%(FX##(V_1aac!)), 0   '@1adc2
+RT_LINE RT_SNG!(FX##(V_1a5c!) * V_1ada! + 330.0), 58.0, RT_SNG!(FX##(V_1a5c!) * V_1ada! + 330.0), 62.0, 9, RT_CINT%(FX##(V_1aac!)), 0   '@1adf8 DS:263a,2646,264a
+V_10de! = FX##(V_1a5c!) * V_1ada! / 2.0 + 352.0   '@1ae60 DS:1c04,264e
+V_10e2! = 58.0   '@1ae81 DS:2646
+V_10e6$ = STR$(V_1a5c!)   '@1ae8c
+V_10ea$ = "CGA"   '@1aea3 DS:1b3c
 CALL MIXT_08c4_TextoGrafico(V_10de!, V_10e2!, V_10e6$, V_10ea$)   '@1aeb0
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
 ' @1aec5 libera strings locais (V_10e6)
 ' @1aece libera strings locais (V_10ea)
-IF NOT (V_1a7c! > 0.0) THEN GOTO L_1b276   '@1aed7 DS:1c0c
-V_1a04! = 310.0   '@1aef2 DS:2642
-RT_LINE V_1a04!, RT_SNG!(158.0 - FX##(V_1a54!) * V_1a00!), V_1a04!, RT_SNG!(158.0 - (FX##(V_1a54!) - V_1a90!) * V_1a00!), 9, RT_CINT%(FX##(V_1aa0!)), 0   '@1af03 DS:262e
-RT_LINE RT_SNG!(FX##(V_1a04!) - 2.0), RT_SNG!(158.0 - FX##(V_1a54!) * V_1a00!), RT_SNG!(FX##(V_1a04!) + 2.0), RT_SNG!(158.0 - FX##(V_1a54!) * V_1a00!), 9, RT_CINT%(FX##(V_1aa0!)), 0   '@1af76 DS:1bf4,262e,2646
-RT_LINE RT_SNG!(FX##(V_1a04!) - 2.0), RT_SNG!(158.0 - (FX##(V_1a54!) - V_1a8c!) * V_1a00!), RT_SNG!(FX##(V_1a04!) + 2.0), RT_SNG!(158.0 - (FX##(V_1a54!) - V_1a8c!) * V_1a00!), 9, RT_CINT%(FX##(V_1aa0!)), 0   '@1affc DS:1bf4,262e,2646
-RT_LINE RT_SNG!(FX##(V_1a04!) - 2.0), RT_SNG!(158.0 - (FX##(V_1a54!) - V_1a90!) * V_1a00!), RT_SNG!(FX##(V_1a04!) + 2.0), RT_SNG!(158.0 - (FX##(V_1a54!) - V_1a90!) * V_1a00!), 9, RT_CINT%(FX##(V_1aa0!)), 0   '@1b08c DS:1bf4,262e,2646
-IF NOT (V_1a8c! > 0.0) THEN GOTO L_1b1be   '@1b11c DS:1c0c
-V_10ee! = FX##(V_1a04!) - 40.0   '@1b137 DS:264a
-V_10f2! = 158.0 - (V_1a54! - FX##(V_1a8c!) / 2.0) * V_1a00!   '@1b14e DS:1bf4,262e
-V_10f6$ = STR$(V_1a8c!)   '@1b173
-V_10fa$ = "CGA"   '@1b18a DS:1b2c
+IF NOT (V_1a88! > 0.0) THEN GOTO L_1b276   '@1aed7 DS:1c1c
+V_1a10! = 310.0   '@1aef2 DS:2652
+RT_LINE V_1a10!, RT_SNG!(158.0 - FX##(V_1a60!) * V_1a0c!), V_1a10!, RT_SNG!(158.0 - (FX##(V_1a60!) - V_1a9c!) * V_1a0c!), 9, RT_CINT%(FX##(V_1aac!)), 0   '@1af03 DS:263e
+RT_LINE RT_SNG!(FX##(V_1a10!) - 2.0), RT_SNG!(158.0 - FX##(V_1a60!) * V_1a0c!), RT_SNG!(FX##(V_1a10!) + 2.0), RT_SNG!(158.0 - FX##(V_1a60!) * V_1a0c!), 9, RT_CINT%(FX##(V_1aac!)), 0   '@1af76 DS:1c04,263e,2656
+RT_LINE RT_SNG!(FX##(V_1a10!) - 2.0), RT_SNG!(158.0 - (FX##(V_1a60!) - V_1a98!) * V_1a0c!), RT_SNG!(FX##(V_1a10!) + 2.0), RT_SNG!(158.0 - (FX##(V_1a60!) - V_1a98!) * V_1a0c!), 9, RT_CINT%(FX##(V_1aac!)), 0   '@1affc DS:1c04,263e,2656
+RT_LINE RT_SNG!(FX##(V_1a10!) - 2.0), RT_SNG!(158.0 - (FX##(V_1a60!) - V_1a9c!) * V_1a0c!), RT_SNG!(FX##(V_1a10!) + 2.0), RT_SNG!(158.0 - (FX##(V_1a60!) - V_1a9c!) * V_1a0c!), 9, RT_CINT%(FX##(V_1aac!)), 0   '@1b08c DS:1c04,263e,2656
+IF NOT (V_1a98! > 0.0) THEN GOTO L_1b1be   '@1b11c DS:1c1c
+V_10ee! = FX##(V_1a10!) - 40.0   '@1b137 DS:265a
+V_10f2! = 158.0 - (V_1a60! - FX##(V_1a98!) / 2.0) * V_1a0c!   '@1b14e DS:1c04,263e
+V_10f6$ = STR$(V_1a98!)   '@1b173
+V_10fa$ = "CGA"   '@1b18a DS:1b3c
 CALL MIXT_08c4_TextoGrafico(V_10ee!, V_10f2!, V_10f6$, V_10fa$)   '@1b197
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
 ' @1b1ac libera strings locais (V_10f6)
 ' @1b1b5 libera strings locais (V_10fa)
 L_1b1be:
-IF NOT (V_1a90! > V_1a8c!) THEN GOTO L_1b271   '@1b1be
-V_10fe! = FX##(V_1a04!) - 40.0   '@1b1d9 DS:264a
-V_1102! = 158.0 - (V_1a54! - (FX##(V_1a8c!) + V_1a90!) / 2.0) * V_1a00!   '@1b1f0 DS:1bf4,262e
-V_1106$ = STR$(RT_SNG!(FX##(V_1a90!) - V_1a8c!))   '@1b21b
-V_110a$ = "CGA"   '@1b23d DS:1b2c
+IF NOT (V_1a9c! > V_1a98!) THEN GOTO L_1b271   '@1b1be
+V_10fe! = FX##(V_1a10!) - 40.0   '@1b1d9 DS:265a
+V_1102! = 158.0 - (V_1a60! - (FX##(V_1a98!) + V_1a9c!) / 2.0) * V_1a0c!   '@1b1f0 DS:1c04,263e
+V_1106$ = STR$(RT_SNG!(FX##(V_1a9c!) - V_1a98!))   '@1b21b
+V_110a$ = "CGA"   '@1b23d DS:1b3c
 CALL MIXT_08c4_TextoGrafico(V_10fe!, V_1102!, V_1106$, V_110a$)   '@1b24a
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
 ' @1b25f libera strings locais (V_1106)
 ' @1b268 libera strings locais (V_110a)
 L_1b271:
 L_1b276:
-V_1a04! = FX##(V_1a50!) * V_1ace! + 370.0   '@1b276 DS:264e
-RT_LINE V_1a04!, 158.0, V_1a04!, RT_SNG!(158.0 - FX##(V_1a54!) * V_1a00!), 9, RT_CINT%(FX##(V_1aa0!)), 0   '@1b291 DS:262e
-RT_LINE RT_SNG!(FX##(V_1a04!) - 2.0), 158.0, RT_SNG!(FX##(V_1a04!) + 2.0), 158.0, 9, RT_CINT%(FX##(V_1aa0!)), 0   '@1b2eb DS:1bf4,262e,2646
-RT_LINE RT_SNG!(FX##(V_1a04!) - 2.0), RT_SNG!(158.0 - FX##(V_1a54!) * V_1a00!), RT_SNG!(FX##(V_1a04!) + 2.0), RT_SNG!(158.0 - FX##(V_1a54!) * V_1a00!), 9, RT_CINT%(FX##(V_1aa0!)), 0   '@1b349 DS:1bf4,262e,2646
-V_110e! = FX##(V_1a50!) * V_1ace! + 370.0   '@1b3cf DS:264e
-V_1112! = 158.0 - FX##(V_1a54!) * V_1a00! / 2.0   '@1b3eb DS:1bf4,262e
-V_1116$ = STR$(V_1a54!)   '@1b408
-V_111a$ = "CGA"   '@1b41f DS:1b2c
+V_1a10! = FX##(V_1a5c!) * V_1ada! + 370.0   '@1b276 DS:265e
+RT_LINE V_1a10!, 158.0, V_1a10!, RT_SNG!(158.0 - FX##(V_1a60!) * V_1a0c!), 9, RT_CINT%(FX##(V_1aac!)), 0   '@1b291 DS:263e
+RT_LINE RT_SNG!(FX##(V_1a10!) - 2.0), 158.0, RT_SNG!(FX##(V_1a10!) + 2.0), 158.0, 9, RT_CINT%(FX##(V_1aac!)), 0   '@1b2eb DS:1c04,263e,2656
+RT_LINE RT_SNG!(FX##(V_1a10!) - 2.0), RT_SNG!(158.0 - FX##(V_1a60!) * V_1a0c!), RT_SNG!(FX##(V_1a10!) + 2.0), RT_SNG!(158.0 - FX##(V_1a60!) * V_1a0c!), 9, RT_CINT%(FX##(V_1aac!)), 0   '@1b349 DS:1c04,263e,2656
+V_110e! = FX##(V_1a5c!) * V_1ada! + 370.0   '@1b3cf DS:265e
+V_1112! = 158.0 - FX##(V_1a60!) * V_1a0c! / 2.0   '@1b3eb DS:1c04,263e
+V_1116$ = STR$(V_1a60!)   '@1b408
+V_111a$ = "CGA"   '@1b41f DS:1b3c
 CALL MIXT_08c4_TextoGrafico(V_110e!, V_1112!, V_1116$, V_111a$)   '@1b42c
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
 ' @1b441 libera strings locais (V_1116)
 ' @1b44a libera strings locais (V_111a)
 L_1b458:
-IF NOT (V_19e8! = 2.0) THEN GOTO L_1b7e7   '@1b458 DS:1bf4
-RT_LINE 330, 60, RT_SNG!(FX##(V_1a50!) * V_1ace! + 330.0), 60.0, 9, RT_CINT%(FX##(V_1aa0!)), 0   '@1b473 DS:1bca,262a
-RT_LINE 330, 58, 330, 62, 9, RT_CINT%(FX##(V_1aa0!)), 0   '@1b4c2
-RT_LINE RT_SNG!(FX##(V_1a50!) * V_1ace! + 330.0), 58.0, RT_SNG!(FX##(V_1a50!) * V_1ace! + 330.0), 62.0, 9, RT_CINT%(FX##(V_1aa0!)), 0   '@1b4f8 DS:262a,2636,263a
-V_111e! = FX##(V_1a50!) * V_1ace! / 2.0 + 320.0   '@1b560 DS:1bf4,2652
-V_1122! = 60.0   '@1b581 DS:1bca
-V_1126$ = STR$(V_1a50!)   '@1b58c
-V_112a$ = "CGA"   '@1b5a3 DS:1b2c
+IF NOT (V_19f4! = 2.0) THEN GOTO L_1b7e7   '@1b458 DS:1c04
+RT_LINE 330, 60, RT_SNG!(FX##(V_1a5c!) * V_1ada! + 330.0), 60.0, 9, RT_CINT%(FX##(V_1aac!)), 0   '@1b473 DS:1bda,263a
+RT_LINE 330, 58, 330, 62, 9, RT_CINT%(FX##(V_1aac!)), 0   '@1b4c2
+RT_LINE RT_SNG!(FX##(V_1a5c!) * V_1ada! + 330.0), 58.0, RT_SNG!(FX##(V_1a5c!) * V_1ada! + 330.0), 62.0, 9, RT_CINT%(FX##(V_1aac!)), 0   '@1b4f8 DS:263a,2646,264a
+V_111e! = FX##(V_1a5c!) * V_1ada! / 2.0 + 320.0   '@1b560 DS:1c04,2662
+V_1122! = 60.0   '@1b581 DS:1bda
+V_1126$ = STR$(V_1a5c!)   '@1b58c
+V_112a$ = "CGA"   '@1b5a3 DS:1b3c
 CALL MIXT_08c4_TextoGrafico(V_111e!, V_1122!, V_1126$, V_112a$)   '@1b5b0
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
 ' @1b5c5 libera strings locais (V_1126)
 ' @1b5ce libera strings locais (V_112a)
-IF NOT (V_1a58! > 0.0) THEN GOTO L_1b7e2   '@1b5d7 DS:1c0c
-RT_LINE RT_SNG!((FX##(V_1a50!) - V_1a58!) * V_1ace! / 2.0 + 330.0), 50.0, RT_SNG!((FX##(V_1a50!) + V_1a58!) * V_1ace! / 2.0 + 330.0), 50.0, 9, RT_CINT%(FX##(V_1aa0!)), 0   '@1b5f2 DS:1bf4,2498,262a
-RT_LINE RT_SNG!((FX##(V_1a50!) - V_1a58!) * V_1ace! / 2.0 + 330.0), 48.0, RT_SNG!((FX##(V_1a50!) - V_1a58!) * V_1ace! / 2.0 + 330.0), 52.0, 9, RT_CINT%(FX##(V_1aa0!)), 0   '@1b66e DS:1bf4,262a,2656,265a
-RT_LINE RT_SNG!((FX##(V_1a50!) + V_1a58!) * V_1ace! / 2.0 + 330.0), 48.0, RT_SNG!((FX##(V_1a50!) + V_1a58!) * V_1ace! / 2.0 + 330.0), 52.0, 9, RT_CINT%(FX##(V_1aa0!)), 0   '@1b6ea DS:1bf4,262a,2656,265a
-V_112e! = FX##(V_1a50!) * V_1ace! / 2.0 + 320.0   '@1b766 DS:1bf4,2652
-V_1132! = 50.0   '@1b787 DS:2498
-V_1136$ = STR$(V_1a58!)   '@1b792
-V_113a$ = "CGA"   '@1b7a9 DS:1b2c
+IF NOT (V_1a64! > 0.0) THEN GOTO L_1b7e2   '@1b5d7 DS:1c1c
+RT_LINE RT_SNG!((FX##(V_1a5c!) - V_1a64!) * V_1ada! / 2.0 + 330.0), 50.0, RT_SNG!((FX##(V_1a5c!) + V_1a64!) * V_1ada! / 2.0 + 330.0), 50.0, 9, RT_CINT%(FX##(V_1aac!)), 0   '@1b5f2 DS:1c04,24a8,263a
+RT_LINE RT_SNG!((FX##(V_1a5c!) - V_1a64!) * V_1ada! / 2.0 + 330.0), 48.0, RT_SNG!((FX##(V_1a5c!) - V_1a64!) * V_1ada! / 2.0 + 330.0), 52.0, 9, RT_CINT%(FX##(V_1aac!)), 0   '@1b66e DS:1c04,263a,2666,266a
+RT_LINE RT_SNG!((FX##(V_1a5c!) + V_1a64!) * V_1ada! / 2.0 + 330.0), 48.0, RT_SNG!((FX##(V_1a5c!) + V_1a64!) * V_1ada! / 2.0 + 330.0), 52.0, 9, RT_CINT%(FX##(V_1aac!)), 0   '@1b6ea DS:1c04,263a,2666,266a
+V_112e! = FX##(V_1a5c!) * V_1ada! / 2.0 + 320.0   '@1b766 DS:1c04,2662
+V_1132! = 50.0   '@1b787 DS:24a8
+V_1136$ = STR$(V_1a64!)   '@1b792
+V_113a$ = "CGA"   '@1b7a9 DS:1b3c
 CALL MIXT_08c4_TextoGrafico(V_112e!, V_1132!, V_1136$, V_113a$)   '@1b7b6
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
 ' @1b7cb libera strings locais (V_1136)
 ' @1b7d4 libera strings locais (V_113a)
 L_1b7e2:
 L_1b7e7:
-IF NOT (V_19e8! = 3.0) THEN GOTO L_1c05f   '@1b7e7 DS:2114
-V_113e! = A_1746!(0, 0)   '@1b802
-FOR V_1a14! = 1.0 TO V_113e!   '@1b823 DS:1af0
-V_199c$ = LTRIM$(STR$(RT_SNG!(INT(RT_SQR##(RT_POT##((FX##(A_1746!(RT_CINT%(FX##(V_1a14!) + 1.0), 1)) - A_1746!(RT_CINT%(FX##(V_1a14!)), 1)), (2.0)) + RT_POT##((FX##(A_1746!(RT_CINT%(FX##(V_1a14!) + 1.0), 0)) - A_1746!(RT_CINT%(FX##(V_1a14!)), 0)), (2.0))) * 10.0 + 0.00999999977648258209228515625##) / 10.0)))   '@1b82a DS:1af0,1bf4,1c88,2418
-V_1a04! = (FX##(A_1746!(RT_CINT%(FX##(V_1a14!)), 0)) + A_1746!(RT_CINT%(FX##(V_1a14!) + 1.0), 0)) * V_1ace! / 2.0 + 332.0   '@1b906 DS:1af0,1bf4,265e
-IF NOT (A_1746!(RT_CINT%(FX##(V_1a14!)), 1) < A_1746!(RT_CINT%(FX##(V_1a14!) + 1.0), 1) AND A_1746!(RT_CINT%(FX##(V_1a14!)), 0) <= A_1746!(RT_CINT%(FX##(V_1a14!) + 1.0), 0)) THEN GOTO L_1ba3f   '@1b962 DS:1af0
-V_1a04! = FX##(V_1a04!) - LEN(V_199c$) * 8 - 4.0   '@1ba12 DS:2524
+IF NOT (V_19f4! = 3.0) THEN GOTO L_1c05f   '@1b7e7 DS:2124
+V_113e! = A_1752!(0, 0)   '@1b802
+FOR V_1a20! = 1.0 TO V_113e!   '@1b823 DS:1b00
+V_19a8$ = LTRIM$(STR$(RT_SNG!(INT(RT_SQR##(RT_POT##((FX##(A_1752!(RT_CINT%(FX##(V_1a20!) + 1.0), 1)) - A_1752!(RT_CINT%(FX##(V_1a20!)), 1)), (2.0)) + RT_POT##((FX##(A_1752!(RT_CINT%(FX##(V_1a20!) + 1.0), 0)) - A_1752!(RT_CINT%(FX##(V_1a20!)), 0)), (2.0))) * 10.0 + 0.00999999977648258209228515625##) / 10.0)))   '@1b82a DS:1b00,1c04,1c98,2428
+V_1a10! = (FX##(A_1752!(RT_CINT%(FX##(V_1a20!)), 0)) + A_1752!(RT_CINT%(FX##(V_1a20!) + 1.0), 0)) * V_1ada! / 2.0 + 332.0   '@1b906 DS:1b00,1c04,266e
+IF NOT (A_1752!(RT_CINT%(FX##(V_1a20!)), 1) < A_1752!(RT_CINT%(FX##(V_1a20!) + 1.0), 1) AND A_1752!(RT_CINT%(FX##(V_1a20!)), 0) <= A_1752!(RT_CINT%(FX##(V_1a20!) + 1.0), 0)) THEN GOTO L_1ba3f   '@1b962 DS:1b00
+V_1a10! = FX##(V_1a10!) - LEN(V_19a8$) * 8 - 4.0   '@1ba12 DS:2534
 L_1ba3f:
-IF NOT (A_1746!(RT_CINT%(FX##(V_1a14!)), 1) < A_1746!(RT_CINT%(FX##(V_1a14!) + 1.0), 1) AND A_1746!(RT_CINT%(FX##(V_1a14!)), 0) > A_1746!(RT_CINT%(FX##(V_1a14!) + 1.0), 0)) THEN GOTO L_1bb1c   '@1ba3f DS:1af0
-V_1a04! = FX##(V_1a04!) - LEN(V_199c$) * 8 - 4.0   '@1baef DS:2524
+IF NOT (A_1752!(RT_CINT%(FX##(V_1a20!)), 1) < A_1752!(RT_CINT%(FX##(V_1a20!) + 1.0), 1) AND A_1752!(RT_CINT%(FX##(V_1a20!)), 0) > A_1752!(RT_CINT%(FX##(V_1a20!) + 1.0), 0)) THEN GOTO L_1bb1c   '@1ba3f DS:1b00
+V_1a10! = FX##(V_1a10!) - LEN(V_19a8$) * 8 - 4.0   '@1baef DS:2534
 L_1bb1c:
-V_1a08! = 158.0 - (FX##(A_1746!(RT_CINT%(FX##(V_1a14!)), 1)) + A_1746!(RT_CINT%(FX##(V_1a14!) + 1.0), 1)) * V_1a00! / 2.0   '@1bb1c DS:1af0,1bf4,262e
-IF NOT (A_1746!(RT_CINT%(FX##(V_1a14!)), 0) > A_1746!(RT_CINT%(FX##(V_1a14!) + 1.0), 0) AND A_1746!(RT_CINT%(FX##(V_1a14!)), 1) >= A_1746!(RT_CINT%(FX##(V_1a14!) + 1.0), 1)) THEN GOTO L_1bc43   '@1bb7d DS:1af0
-V_1a08! = FX##(V_1a08!) + 10.0   '@1bc2d DS:1c88
+V_1a14! = 158.0 - (FX##(A_1752!(RT_CINT%(FX##(V_1a20!)), 1)) + A_1752!(RT_CINT%(FX##(V_1a20!) + 1.0), 1)) * V_1a0c! / 2.0   '@1bb1c DS:1b00,1c04,263e
+IF NOT (A_1752!(RT_CINT%(FX##(V_1a20!)), 0) > A_1752!(RT_CINT%(FX##(V_1a20!) + 1.0), 0) AND A_1752!(RT_CINT%(FX##(V_1a20!)), 1) >= A_1752!(RT_CINT%(FX##(V_1a20!) + 1.0), 1)) THEN GOTO L_1bc43   '@1bb7d DS:1b00
+V_1a14! = FX##(V_1a14!) + 10.0   '@1bc2d DS:1c98
 L_1bc43:
-IF NOT (A_1746!(RT_CINT%(FX##(V_1a14!)), 0) > A_1746!(RT_CINT%(FX##(V_1a14!) + 1.0), 0) AND A_1746!(RT_CINT%(FX##(V_1a14!)), 1) < A_1746!(RT_CINT%(FX##(V_1a14!) + 1.0), 1)) THEN GOTO L_1bd09   '@1bc43 DS:1af0
-V_1a08! = FX##(V_1a08!) + 10.0   '@1bcf3 DS:1c88
+IF NOT (A_1752!(RT_CINT%(FX##(V_1a20!)), 0) > A_1752!(RT_CINT%(FX##(V_1a20!) + 1.0), 0) AND A_1752!(RT_CINT%(FX##(V_1a20!)), 1) < A_1752!(RT_CINT%(FX##(V_1a20!) + 1.0), 1)) THEN GOTO L_1bd09   '@1bc43 DS:1b00
+V_1a14! = FX##(V_1a14!) + 10.0   '@1bcf3 DS:1c98
 L_1bd09:
-IF NOT (V_1a14! > 1.0) THEN GOTO L_1bff4   '@1bd09 DS:1af0
-IF NOT (ABS(RT_POT##((FX##(A_1746!(RT_CINT%(FX##(V_1a14!) - 1.0), 1)) - A_1746!(RT_CINT%(FX##(V_1a14!)), 1)), (2.0)) + (RT_POT##((FX##(A_1746!(RT_CINT%(FX##(V_1a14!) - 1.0), 0)) - A_1746!(RT_CINT%(FX##(V_1a14!)), 0)), (2.0)) - RT_POT##((FX##(A_1746!(RT_CINT%(FX##(V_1a14!) + 1.0), 1)) - A_1746!(RT_CINT%(FX##(V_1a14!)), 1)), (2.0)) - RT_POT##((FX##(A_1746!(RT_CINT%(FX##(V_1a14!) + 1.0), 0)) - A_1746!(RT_CINT%(FX##(V_1a14!)), 0)), (2.0)))) < 0.100000001490116119384765625##) THEN GOTO L_1bfef   '@1bd24 DS:1af0,1bf4,246c,2662
-IF NOT (ABS(RT_POT##((FX##(A_1746!(RT_CINT%(FX##(V_1a14!)), 1)) - A_1746!(RT_CINT%(FX##(V_1a14!) + 1.0), 1)), (2.0)) + (RT_POT##((FX##(A_1746!(RT_CINT%(FX##(V_1a14!)), 0)) - A_1746!(RT_CINT%(FX##(V_1a14!) + 1.0), 0)), (2.0)) - RT_POT##((FX##(A_1746!(RT_CINT%(FX##(V_1a14!) + 2.0), 1)) - A_1746!(RT_CINT%(FX##(V_1a14!) + 1.0), 1)), (2.0)) - RT_POT##((FX##(A_1746!(RT_CINT%(FX##(V_1a14!) + 2.0), 0)) - A_1746!(RT_CINT%(FX##(V_1a14!) + 1.0), 0)), (2.0)))) < 0.100000001490116119384765625##) THEN GOTO L_1bfea   '@1be7e DS:1af0,1bf4,2662
+IF NOT (V_1a20! > 1.0) THEN GOTO L_1bff4   '@1bd09 DS:1b00
+IF NOT (ABS(RT_POT##((FX##(A_1752!(RT_CINT%(FX##(V_1a20!) - 1.0), 1)) - A_1752!(RT_CINT%(FX##(V_1a20!)), 1)), (2.0)) + (RT_POT##((FX##(A_1752!(RT_CINT%(FX##(V_1a20!) - 1.0), 0)) - A_1752!(RT_CINT%(FX##(V_1a20!)), 0)), (2.0)) - RT_POT##((FX##(A_1752!(RT_CINT%(FX##(V_1a20!) + 1.0), 1)) - A_1752!(RT_CINT%(FX##(V_1a20!)), 1)), (2.0)) - RT_POT##((FX##(A_1752!(RT_CINT%(FX##(V_1a20!) + 1.0), 0)) - A_1752!(RT_CINT%(FX##(V_1a20!)), 0)), (2.0)))) < 0.100000001490116119384765625##) THEN GOTO L_1bfef   '@1bd24 DS:1b00,1c04,247c,2672
+IF NOT (ABS(RT_POT##((FX##(A_1752!(RT_CINT%(FX##(V_1a20!)), 1)) - A_1752!(RT_CINT%(FX##(V_1a20!) + 1.0), 1)), (2.0)) + (RT_POT##((FX##(A_1752!(RT_CINT%(FX##(V_1a20!)), 0)) - A_1752!(RT_CINT%(FX##(V_1a20!) + 1.0), 0)), (2.0)) - RT_POT##((FX##(A_1752!(RT_CINT%(FX##(V_1a20!) + 2.0), 1)) - A_1752!(RT_CINT%(FX##(V_1a20!) + 1.0), 1)), (2.0)) - RT_POT##((FX##(A_1752!(RT_CINT%(FX##(V_1a20!) + 2.0), 0)) - A_1752!(RT_CINT%(FX##(V_1a20!) + 1.0), 0)), (2.0)))) < 0.100000001490116119384765625##) THEN GOTO L_1bfea   '@1be7e DS:1b00,1c04,2672
 GOTO L_1c029   '@1bfe2
 L_1bfea:
 L_1bfef:
 L_1bff4:
-V_1142$ = "CGA"   '@1bff4 DS:1b2c
-CALL MIXT_08c4_TextoGrafico(V_1a04!, V_1a08!, V_199c$, V_1142$)   '@1c006
+V_1142$ = "CGA"   '@1bff4 DS:1b3c
+CALL MIXT_08c4_TextoGrafico(V_1a10!, V_1a14!, V_19a8$, V_1142$)   '@1c006
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
 ' @1c01b libera strings locais (V_1142)
 L_1c029:
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
-NEXT V_1a14!   '@1c02e DS:1af0
+NEXT V_1a20!   '@1c02e DS:1b00
 L_1c05f:
-IF NOT (V_1a20! = 1.0) THEN GOTO L_1c5ac   '@1c05f DS:1af0
+IF NOT (V_1a2c! = 1.0) THEN GOTO L_1c5ac   '@1c05f DS:1b00
 RT_LPTABRE: RT_LPS CHR$(12): RT_LPFIM   '@1c07a
 RT_LPTABRE: RT_LPS V_0e10$: RT_LPFIM   '@1c093
 RT_ROTINA_0F20   '@1c0a6 (rotina em assembly ligada ao EXE (SUB_70f20); gerada no fim do programa)
 RT_LPTABRE: RT_LPS V_0e08$   '@1c0b0
 RT_LPTABRE: RT_LPS V_0e0c$: RT_LPFIM   '@1c0c8
-IF NOT (V_19e8! = 3.0) THEN GOTO L_1c31d   '@1c0db DS:2114
-RT_LPTABRE: RT_LPS "  Coordenadas dos Vertices da Poligonal": RT_LPFIM   '@1c0f6 DS:2666
-V_1146! = A_1746!(0, 0)   '@1c109
-FOR V_1a14! = 1.0 TO V_1146! STEP 4.0   '@1c12a DS:1af0,2118
-V_114a! = FX##(V_1a14!) + 3.0   '@1c132 DS:2114
-V_114e! = A_1746!(0, 0)   '@1c148
+IF NOT (V_19f4! = 3.0) THEN GOTO L_1c31d   '@1c0db DS:2124
+RT_LPTABRE: RT_LPS "  Coordenadas dos Vertices da Poligonal": RT_LPFIM   '@1c0f6 DS:2676
+V_1146! = A_1752!(0, 0)   '@1c109
+FOR V_1a20! = 1.0 TO V_1146! STEP 4.0   '@1c12a DS:1b00,2128
+V_114a! = FX##(V_1a20!) + 3.0   '@1c132 DS:2124
+V_114e! = A_1752!(0, 0)   '@1c148
 CALL MIXT_0877_Menor(V_114a!, V_114e!, V_1152!)   '@1c163
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-A_1746!(0, 0) = V_114e!   '@1c175
+A_1752!(0, 0) = V_114e!   '@1c175
 V_1156! = V_1152!   '@1c190
-FOR V_1a0c! = V_1a14! TO V_1156!   '@1c19c DS:1af0
-V_199c$ = " ###(###.##,###.##)"   '@1c1a4 DS:2692
-IF NOT (A_1746!(RT_CINT%(FX##(V_1a0c!)), 1) > 999.0 OR A_1746!(RT_CINT%(FX##(V_1a0c!)), 0) > 999.0) THEN GOTO L_1c23b   '@1c1b6 DS:2314
-V_199c$ = " ###(####.#,####.#)"   '@1c229 DS:26aa
+FOR V_1a18! = V_1a20! TO V_1156!   '@1c19c DS:1b00
+V_19a8$ = " ###(###.##,###.##)"   '@1c1a4 DS:26a2
+IF NOT (A_1752!(RT_CINT%(FX##(V_1a18!)), 1) > 999.0 OR A_1752!(RT_CINT%(FX##(V_1a18!)), 0) > 999.0) THEN GOTO L_1c23b   '@1c1b6 DS:2324
+V_19a8$ = " ###(####.#,####.#)"   '@1c229 DS:26ba
 L_1c23b:
-RT_LPTABRE: PRINT #RT_LPT, USING V_199c$; RT_PU#(V_1a0c!, V_199c$, 1); RT_PU#(A_1746!(RT_CINT%(FX##(V_1a0c!)), 0), V_199c$, 2); RT_PU#(A_1746!(RT_CINT%(FX##(V_1a0c!)), 1), V_199c$, 3);: RT_LPTQUEBRA 0   '@1c23b
+RT_LPTABRE: PRINT #RT_LPT, USING V_19a8$; RT_PU#(V_1a18!, V_19a8$, 1); RT_PU#(A_1752!(RT_CINT%(FX##(V_1a18!)), 0), V_19a8$, 2); RT_PU#(A_1752!(RT_CINT%(FX##(V_1a18!)), 1), V_19a8$, 3);: RT_LPTQUEBRA 0   '@1c23b
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
-NEXT V_1a0c!   '@1c2ad DS:1af0
-RT_LPTABRE: RT_LPS "": RT_LPFIM   '@1c2d9 DS:1af4
+NEXT V_1a18!   '@1c2ad DS:1b00
+RT_LPTABRE: RT_LPS "": RT_LPFIM   '@1c2d9 DS:1b04
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
-NEXT V_1a14!   '@1c2ec DS:2118
+NEXT V_1a20!   '@1c2ec DS:2128
 L_1c31d:
-IF NOT (V_19e8! = 3.0 OR V_19e8! = 2.0) THEN GOTO L_1c581   '@1c31d DS:1bf4,2114
-RT_LPTABRE: RT_LPS "  Coordenadas das Barras": RT_LPFIM   '@1c35b DS:26c2
-V_115a! = A_1774!(0, 0)   '@1c36e
-FOR V_1a14! = 1.0 TO V_115a! STEP 4.0   '@1c38f DS:1af0,2118
-V_115e! = FX##(V_1a14!) + 3.0   '@1c396 DS:2114
-V_1162! = A_1774!(0, 0)   '@1c3ac
+IF NOT (V_19f4! = 3.0 OR V_19f4! = 2.0) THEN GOTO L_1c581   '@1c31d DS:1c04,2124
+RT_LPTABRE: RT_LPS "  Coordenadas das Barras": RT_LPFIM   '@1c35b DS:26d2
+V_115a! = A_1780!(0, 0)   '@1c36e
+FOR V_1a20! = 1.0 TO V_115a! STEP 4.0   '@1c38f DS:1b00,2128
+V_115e! = FX##(V_1a20!) + 3.0   '@1c396 DS:2124
+V_1162! = A_1780!(0, 0)   '@1c3ac
 CALL MIXT_0877_Menor(V_115e!, V_1162!, V_1166!)   '@1c3c7
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-A_1774!(0, 0) = V_1162!   '@1c3d9
+A_1780!(0, 0) = V_1162!   '@1c3d9
 V_116a! = V_1166!   '@1c3f4
-FOR V_1a0c! = V_1a14! TO V_116a!   '@1c400 DS:1af0
-V_199c$ = " ###(###.##,###.##)"   '@1c408 DS:2692
-IF NOT (A_1774!(RT_CINT%(FX##(V_1a0c!)), 1) > 999.0 OR A_1774!(RT_CINT%(FX##(V_1a0c!)), 0) > 999.0) THEN GOTO L_1c49f   '@1c41a DS:2314
-V_199c$ = " ###(####.#,####.#)"   '@1c48d DS:26aa
+FOR V_1a18! = V_1a20! TO V_116a!   '@1c400 DS:1b00
+V_19a8$ = " ###(###.##,###.##)"   '@1c408 DS:26a2
+IF NOT (A_1780!(RT_CINT%(FX##(V_1a18!)), 1) > 999.0 OR A_1780!(RT_CINT%(FX##(V_1a18!)), 0) > 999.0) THEN GOTO L_1c49f   '@1c41a DS:2324
+V_19a8$ = " ###(####.#,####.#)"   '@1c48d DS:26ba
 L_1c49f:
-RT_LPTABRE: PRINT #RT_LPT, USING V_199c$; RT_PU#(V_1a0c!, V_199c$, 1); RT_PU#(A_1774!(RT_CINT%(FX##(V_1a0c!)), 0), V_199c$, 2); RT_PU#(A_1774!(RT_CINT%(FX##(V_1a0c!)), 1), V_199c$, 3);: RT_LPTQUEBRA 0   '@1c49f
+RT_LPTABRE: PRINT #RT_LPT, USING V_19a8$; RT_PU#(V_1a18!, V_19a8$, 1); RT_PU#(A_1780!(RT_CINT%(FX##(V_1a18!)), 0), V_19a8$, 2); RT_PU#(A_1780!(RT_CINT%(FX##(V_1a18!)), 1), V_19a8$, 3);: RT_LPTQUEBRA 0   '@1c49f
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
-NEXT V_1a0c!   '@1c511 DS:1af0
-RT_LPTABRE: RT_LPS "": RT_LPFIM   '@1c53d DS:1af4
+NEXT V_1a18!   '@1c511 DS:1b00
+RT_LPTABRE: RT_LPS "": RT_LPFIM   '@1c53d DS:1b04
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
-NEXT V_1a14!   '@1c550 DS:2118
+NEXT V_1a20!   '@1c550 DS:2128
 L_1c581:
-RT_LPTABRE: RT_LPS "": RT_LPFIM   '@1c581 DS:1af4
+RT_LPTABRE: RT_LPS "": RT_LPFIM   '@1c581 DS:1b04
 RT_LPTABRE: RT_LPS V_0e04$: RT_LPFIM   '@1c594
 L_1c5ac:
 RETURN   '@1c5ac
 L_1c5bb:   ' entrada vinda de 01232e_FUN_1000_232e
-IF NOT (V_1acc% = 0) THEN GOTO L_1c5d7   '@1c5c0
+IF NOT (V_1ad8% = 0) THEN GOTO L_1c5d7   '@1c5c0
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
 GOTO L_1232e   '@1c5cf
 L_1c5d7:
@@ -2420,8 +2423,8 @@ RT_VIEWPRINT 1, 25   '@1c5d7
 COLOR RT_CINT%(FX##(V_0dc0!)), RT_CINT%(FX##(V_0dc8!))   '@1c5e9
 RT_CLS 2   '@1c615
 PRINT RT_STRINGC$((80), (205))   '@1c623
-PRINT " Correcao de Secoes"   '@1c63b DS:26de
-PRINT " Posicionadas"; V_1acc%; "Secoes"   '@1c649 DS:20da,2364
+PRINT " Correcao de Secoes"   '@1c63b DS:26ee
+PRINT " Posicionadas"; V_1ad8%; "Secoes"   '@1c649 DS:20ea,2374
 PRINT RT_STRINGC$((80), (205))   '@1c669
 RT_VIEWPRINT 6, 25   '@1c681
 L_1c698:
@@ -2429,23 +2432,23 @@ COLOR 7   '@1c69d
 RT_CLS 2   '@1c6b3
 CALL MIXT_07f1_LimpaTeclado   '@1c6c1
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-RT_LINEINPUT " Numero da posicao a ser alterada *FIM* ", V_199c$   '@1c6cb DS:26f6
+RT_LINEINPUT " Numero da posicao a ser alterada *FIM* ", V_19a8$   '@1c6cb DS:2706
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-IF NOT (LEN(V_199c$) = 0) THEN GOTO L_1c702   '@1c6e5
+IF NOT (LEN(V_19a8$) = 0) THEN GOTO L_1c702   '@1c6e5
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
 GOTO L_1232e   '@1c6fa
 L_1c702:
-L_BP0c% = (VAL(V_199c$) < 1.0#)   '@1c702 DS:1c20
-IF NOT ((VAL(V_199c$) > V_1acc% OR L_BP0c%) <> 0) THEN GOTO L_1c761   '@1c738
+L_BP0c% = (VAL(V_19a8$) < 1.0#)   '@1c702 DS:1c30
+IF NOT ((VAL(V_19a8$) > V_1ad8% OR L_BP0c%) <> 0) THEN GOTO L_1c761   '@1c738
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
 GOTO L_1c698   '@1c759
 L_1c761:
-V_1a18! = VAL(V_199c$)   '@1c761
+V_1a24! = VAL(V_19a8$)   '@1c761
 GOSUB L_15b76   '@1c77b
 L_1c78d:
 CALL S_22914   '@1c792
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-IF NOT (V_19a8$ = "CORRECAO") THEN GOTO L_1c7f4   '@1c79c DS:2722
+IF NOT (V_19b4$ = "CORRECAO") THEN GOTO L_1c7f4   '@1c79c DS:2732
 CALL S_4045f   '@1c7b3
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
 RT_VIEWPRINT 8, 25   '@1c7bd
@@ -2455,104 +2458,104 @@ L_1c7f4:
 CALL S_2218a   '@1c7f4
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
 GOSUB L_15455   '@1c7fe
-IF NOT (V_199c$ = "FIM") THEN GOTO L_1c82a   '@1c80b DS:210c
+IF NOT (V_19a8$ = "FIM") THEN GOTO L_1c82a   '@1c80b DS:211c
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
 GOTO L_1c698   '@1c822
 L_1c82a:
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
 GOTO L_1c78d   '@1c82a
-' ---- FUN_1000_c837 @0x1c837  (01c837_FUN_1000_c837.lift.txt; evidence_id (assembly): ev_cadc1824cf5fbf4c93e91139e3f070b2d52e7b4b8e374c257b4cc298452cbef1)
+' ---- FUN_1000_c837 @0x1c837  (01c837_FUN_1000_c837.lift.txt; evidence_id (assembly): ev_156631ddc2b199a59d16f4cf0db03c5c72b39e88ee5f92d402a29b4f4bc428d7)
 L_1c837:   ' entrada vinda de 01232e_FUN_1000_232e
 RT_VIEWPRINT 1, 25   '@1c83c
 COLOR RT_CINT%(FX##(V_0dc0!)), RT_CINT%(FX##(V_0dc8!))   '@1c84e
 RT_CLS 2   '@1c87a
 PRINT RT_STRINGC$((80), (205))   '@1c888
-PRINT " Correcao de Parametros"   '@1c8a0 DS:272e
+PRINT " Correcao de Parametros"   '@1c8a0 DS:273e
 PRINT RT_STRINGC$((80), (205))   '@1c8ae
 L_1c8cb:
 LOCATE 6, 1   '@1c8d0
 COLOR 7   '@1c8eb
-PRINT " Coeficientes de Seguranca"   '@1c901 DS:274a
+PRINT " Coeficientes de Seguranca"   '@1c901 DS:275a
 COLOR RT_CINT%(FX##(V_0dc0!))   '@1c90f
-PRINT " (1)  Forcas ="; V_0e1c!; "    "   '@1c92c DS:2768,277a
-PRINT " (2)  Concreto ="; V_0e20!; "    "   '@1c950 DS:277a,2782
-PRINT " (3)  Aco ="; V_0e24!; "    "   '@1c974 DS:277a,2796
-PRINT ""   '@1c998 DS:1af4
+PRINT " (1)  Forcas ="; V_0e1c!; "    "   '@1c92c DS:2778,278a
+PRINT " (2)  Concreto ="; V_0e20!; "    "   '@1c950 DS:278a,2792
+PRINT " (3)  Aco ="; V_0e24!; "    "   '@1c974 DS:278a,27a6
+PRINT ""   '@1c998 DS:1b04
 COLOR 7   '@1c9a6
-PRINT " Coeficientes para o calculo da fluencia"   '@1c9bc DS:27a6
+PRINT " Coeficientes para o calculo da fluencia"   '@1c9bc DS:27b6
 COLOR RT_CINT%(FX##(V_0dc0!))   '@1c9ca
-PRINT " (4)  "; CHR$(237); " de Fluencia (0 a 2) ="; V_0e42!; "    "   '@1c9e7 DS:277a,27d2,27dc
-PRINT " (5)  Mult. de  Nk  para  obter (Ngk + "; CHR$(229); " Nqk)  ="; V_0e4a!; "      "   '@1ca23 DS:27f6,2822,282e
-PRINT " (6)  Mult. Fluencia (1.1 a 1.25) ="; V_0e4e!; "      "   '@1ca5f DS:282e,2838
-PRINT ""   '@1ca83 DS:1af4
+PRINT " (4)  "; CHR$(237); " de Fluencia (0 a 2) ="; V_0e42!; "    "   '@1c9e7 DS:278a,27e2,27ec
+PRINT " (5)  Mult. de  Nk  para  obter (Ngk + "; CHR$(229); " Nqk)  ="; V_0e4a!; "      "   '@1ca23 DS:2806,2832,283e
+PRINT " (6)  Mult. Fluencia (1.1 a 1.25) ="; V_0e4e!; "      "   '@1ca5f DS:283e,2848
+PRINT ""   '@1ca83 DS:1b04
 COLOR 7   '@1ca91
-PRINT " Unidades de trabalho dos esforcos solicitantes"   '@1caa7 DS:2860
+PRINT " Unidades de trabalho dos esforcos solicitantes"   '@1caa7 DS:2870
 COLOR RT_CINT%(FX##(V_0dc0!))   '@1cab5
-PRINT " (7)  Unidade de Forca = "; V_0ddc$; "    "   '@1cad2 DS:277a,2894
-PRINT " (8)  Coef. multiplicador para transformar em toneladas ="; V_0de8!; "   "   '@1caf2 DS:28b2,28f0
-PRINT " (9)  Unidade de Medida = "; V_0dd8$; "    "   '@1cb16 DS:277a,28f8
-PRINT " (10) Coef. multiplicador para transformar em metros ="; V_0de4!; "   "   '@1cb36 DS:28f0,2916
+PRINT " (7)  Unidade de Forca = "; V_0ddc$; "    "   '@1cad2 DS:278a,28a4
+PRINT " (8)  Coef. multiplicador para transformar em toneladas ="; V_0de8!; "   "   '@1caf2 DS:28c2,2900
+PRINT " (9)  Unidade de Medida = "; V_0dd8$; "    "   '@1cb16 DS:278a,2908
+PRINT " (10) Coef. multiplicador para transformar em metros ="; V_0de4!; "   "   '@1cb36 DS:2900,2926
 L_1cb5f:
 COLOR 7   '@1cb64
 LOCATE 22, 1   '@1cb7a
-PRINT " item , Novo Valor  *NAO* "; RT_TAB$(70); "";   '@1cb95 DS:1af4,2950
+PRINT " item , Novo Valor  *NAO* "; RT_TAB$(70); "";   '@1cb95 DS:1b04,2960
 LOCATE 22, 27   '@1cbb5
 CALL MIXT_07f1_LimpaTeclado   '@1cbd3
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-CALL MIXT_0049_Le2Campos(V_199c$, V_19a0$)   '@1cbdd
+CALL MIXT_0049_Le2Campos(V_19a8$, V_19ac$)   '@1cbdd
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-IF NOT (LEN(V_199c$) = 0) THEN GOTO L_1cc0c   '@1cbef
+IF NOT (LEN(V_19a8$) = 0) THEN GOTO L_1cc0c   '@1cbef
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
 GOTO L_1232e   '@1cc04
 L_1cc0c:
-V_116e# = VAL(V_199c$)   '@1cc0c
-IF NOT (V_116e# = 1.0#) THEN GOTO L_1cc63   '@1cc26 DS:1c20
-V_0e1c! = VAL(V_19a0$)   '@1cc41
+V_116e# = VAL(V_19a8$)   '@1cc0c
+IF NOT (V_116e# = 1.0#) THEN GOTO L_1cc63   '@1cc26 DS:1c30
+V_0e1c! = VAL(V_19ac$)   '@1cc41
 GOTO L_1cf5e   '@1cc5b
 L_1cc63:
-IF NOT (V_116e# = 2.0#) THEN GOTO L_1cc9b   '@1cc64 DS:296e
-V_0e20! = VAL(V_19a0$)   '@1cc79
+IF NOT (V_116e# = 2.0#) THEN GOTO L_1cc9b   '@1cc64 DS:297e
+V_0e20! = VAL(V_19ac$)   '@1cc79
 GOTO L_1cf5e   '@1cc93
 L_1cc9b:
-IF NOT (V_116e# = 3.0#) THEN GOTO L_1ccd3   '@1cc9c DS:2976
-V_0e24! = VAL(V_19a0$)   '@1ccb1
+IF NOT (V_116e# = 3.0#) THEN GOTO L_1ccd3   '@1cc9c DS:2986
+V_0e24! = VAL(V_19ac$)   '@1ccb1
 GOTO L_1cf5e   '@1cccb
 L_1ccd3:
-IF NOT (V_116e# = 4.0#) THEN GOTO L_1cd5f   '@1ccd4 DS:1c28
-L_BP0c% = (VAL(V_19a0$) >= 0.0#)   '@1cce9 DS:1fac,296e
-IF NOT ((VAL(V_19a0$) <= 2.0# AND L_BP0c%) <> 0) THEN GOTO L_1cd57   '@1cd1c
-V_0e42! = VAL(V_19a0$)   '@1cd3d
+IF NOT (V_116e# = 4.0#) THEN GOTO L_1cd5f   '@1ccd4 DS:1c38
+L_BP0c% = (VAL(V_19ac$) >= 0.0#)   '@1cce9 DS:1fbc,297e
+IF NOT ((VAL(V_19ac$) <= 2.0# AND L_BP0c%) <> 0) THEN GOTO L_1cd57   '@1cd1c
+V_0e42! = VAL(V_19ac$)   '@1cd3d
 L_1cd57:
 GOTO L_1cf5e   '@1cd57
 L_1cd5f:
-IF NOT (V_116e# = 5.0#) THEN GOTO L_1cdeb   '@1cd60 DS:297e
-L_BP0c% = (VAL(V_19a0$) > 0.0#)   '@1cd75 DS:1c20,1fac
-IF NOT ((VAL(V_19a0$) <= 1.0# AND L_BP0c%) <> 0) THEN GOTO L_1cde3   '@1cda8
-V_0e4a! = VAL(V_19a0$)   '@1cdc9
+IF NOT (V_116e# = 5.0#) THEN GOTO L_1cdeb   '@1cd60 DS:298e
+L_BP0c% = (VAL(V_19ac$) > 0.0#)   '@1cd75 DS:1c30,1fbc
+IF NOT ((VAL(V_19ac$) <= 1.0# AND L_BP0c%) <> 0) THEN GOTO L_1cde3   '@1cda8
+V_0e4a! = VAL(V_19ac$)   '@1cdc9
 L_1cde3:
 GOTO L_1cf5e   '@1cde3
 L_1cdeb:
-IF NOT (V_116e# = 6.0#) THEN GOTO L_1ce77   '@1cdec DS:2986
-L_BP0c% = (FX##(VAL(V_19a0$)) >= 1.10000002384185791015625##)   '@1ce01 DS:298e,2996
-IF NOT ((VAL(V_19a0$) <= 1.25# AND L_BP0c%) <> 0) THEN GOTO L_1ce6f   '@1ce34
-V_0e4e! = VAL(V_19a0$)   '@1ce55
+IF NOT (V_116e# = 6.0#) THEN GOTO L_1ce77   '@1cdec DS:2996
+L_BP0c% = (FX##(VAL(V_19ac$)) >= 1.10000002384185791015625##)   '@1ce01 DS:299e,29a6
+IF NOT ((VAL(V_19ac$) <= 1.25# AND L_BP0c%) <> 0) THEN GOTO L_1ce6f   '@1ce34
+V_0e4e! = VAL(V_19ac$)   '@1ce55
 L_1ce6f:
 GOTO L_1cf5e   '@1ce6f
 L_1ce77:
-IF NOT (V_116e# = 7.0#) THEN GOTO L_1cea7   '@1ce78 DS:2304
-V_0ddc$ = V_19a0$   '@1ce8d
+IF NOT (V_116e# = 7.0#) THEN GOTO L_1cea7   '@1ce78 DS:2314
+V_0ddc$ = V_19ac$   '@1ce8d
 GOTO L_1cf5e   '@1ce9f
 L_1cea7:
-IF NOT (V_116e# = 8.0#) THEN GOTO L_1cedf   '@1cea8 DS:299e
-V_0de8! = VAL(V_19a0$)   '@1cebd
+IF NOT (V_116e# = 8.0#) THEN GOTO L_1cedf   '@1cea8 DS:29ae
+V_0de8! = VAL(V_19ac$)   '@1cebd
 GOTO L_1cf5e   '@1ced7
 L_1cedf:
-IF NOT (V_116e# = 9.0#) THEN GOTO L_1cf0f   '@1cee0 DS:29a6
-V_0dd8$ = V_19a0$   '@1cef5
+IF NOT (V_116e# = 9.0#) THEN GOTO L_1cf0f   '@1cee0 DS:29b6
+V_0dd8$ = V_19ac$   '@1cef5
 GOTO L_1cf5e   '@1cf07
 L_1cf0f:
-IF NOT (V_116e# = 10.0#) THEN GOTO L_1cf47   '@1cf10 DS:29ae
-V_0de4! = VAL(V_19a0$)   '@1cf25
+IF NOT (V_116e# = 10.0#) THEN GOTO L_1cf47   '@1cf10 DS:29be
+V_0de4! = VAL(V_19ac$)   '@1cf25
 GOTO L_1cf5e   '@1cf3f
 L_1cf47:
 BEEP   '@1cf47
@@ -2561,61 +2564,61 @@ GOTO L_1cb5f   '@1cf51
 L_1cf5e:
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
 GOTO L_1c8cb   '@1cf5e
-' ---- FUN_1000_cf6b @0x1cf6b  (01cf6b_FUN_1000_cf6b.lift.txt; evidence_id (assembly): ev_bda00d62158c2a7fb65586a0a597dc8f87b05407e5031982ab5b83b87c32e1c7)
+' ---- FUN_1000_cf6b @0x1cf6b  (01cf6b_FUN_1000_cf6b.lift.txt; evidence_id (assembly): ev_0b1e3b7e53884e94098772eefb6bfc7785600dd916a6400b409ccae1b05f445e)
 L_1cf6b:   ' entrada vinda de 01232e_FUN_1000_232e
-IF NOT (V_1acc% = 0) THEN GOTO L_1cf87   '@1cf70
+IF NOT (V_1ad8% = 0) THEN GOTO L_1cf87   '@1cf70
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
 GOTO L_1232e   '@1cf7f
 L_1cf87:
 RT_VIEWPRINT 1, 25   '@1cf87
 RT_CLS 2   '@1cf99
-V_1a14! = 1.0   '@1cfa7 DS:1af0
+V_1a20! = 1.0   '@1cfa7 DS:1b00
 L_1cfbd:
-V_1a18! = FX##(V_1a14!) + 16.0   '@1cfc2 DS:24a0
-IF NOT (V_1acc% < V_1a18!) THEN GOTO L_1d00a   '@1cfd8
-V_1a18! = V_1acc%   '@1cff6
+V_1a24! = FX##(V_1a20!) + 16.0   '@1cfc2 DS:24b0
+IF NOT (V_1ad8% < V_1a24!) THEN GOTO L_1d00a   '@1cfd8
+V_1a24! = V_1ad8%   '@1cff6
 L_1d00a:
 GOSUB L_1d060   '@1d00a
-IF NOT (V_1acc% = V_1a18!) THEN GOTO L_1d03d   '@1d017
+IF NOT (V_1ad8% = V_1a24!) THEN GOTO L_1d03d   '@1d017
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
 GOTO L_1232e   '@1d035
 L_1d03d:
-V_1a14! = FX##(V_1a18!) + 1.0   '@1d03d DS:1af0
+V_1a20! = FX##(V_1a24!) + 1.0   '@1d03d DS:1b00
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
 GOTO L_1cfbd   '@1d053
-' ---- F_1d05b @0x1d05b  (01d05b_F_1d05b.lift.txt; evidence_id (assembly): ev_196403e63d31d1d9a043a6ee06a01ef74e5387fa61a80cff02a897c021896c14)
+' ---- F_1d05b @0x1d05b  (01d05b_F_1d05b.lift.txt; evidence_id (assembly): ev_297a66c98b9f5fa2f87af0606ccf64155db0c2d54b3e501774dd48be06f8f45d)
 L_1d060:   ' sub-rotina (alvo de GOSUB); entrada vinda de 01cf6b_FUN_1000_cf6b
 COLOR 7   '@1d065
 RT_CLS 2   '@1d07b
 PRINT RT_STRINGC$((80), (205))   '@1d089
-PRINT " Lista das Secoes arquivadas"   '@1d0a1 DS:29b6
-PRINT " POS tipo B(cm) H(cm) c'(cm) Sup Inf Lat   d1    d2  Diametro  Bit da armadura"   '@1d0af DS:29d6
+PRINT " Lista das Secoes arquivadas"   '@1d0a1 DS:29c6
+PRINT " POS tipo B(cm) H(cm) c'(cm) Sup Inf Lat   d1    d2  Diametro  Bit da armadura"   '@1d0af DS:29e6
 PRINT RT_STRINGC$((80), (205))   '@1d0bd
-V_19a0$ = "##.#/##.#/##.#"   '@1d0d5 DS:2a28
-V_1176! = V_1a18!   '@1d0e7
-FOR V_1a0c! = V_1a14! TO V_1176!   '@1d0f9 DS:1af0
+V_19ac$ = "##.#/##.#/##.#"   '@1d0d5 DS:2a38
+V_1176! = V_1a24!   '@1d0e7
+FOR V_1a18! = V_1a20! TO V_1176!   '@1d0f9 DS:1b00
 COLOR RT_CINT%(FX##(V_0dc0!))   '@1d100
-IF NOT (A_185a!(RT_CINT%(FX##(V_1a0c!)), 0) = 1.0) THEN GOTO L_1d2cf   '@1d11d DS:1af0
-V_199c$ = "###  \ \####.# ####.#  ###.# ##  ##  ## ###.# ###.#"   '@1d151 DS:2a3a
-PRINT USING V_199c$; RT_PU#(V_1a0c!, V_199c$, 1); "ret"; RT_PU#(A_185a!(RT_CINT%(FX##(V_1a0c!)), 1), V_199c$, 2); RT_PU#(A_185a!(RT_CINT%(FX##(V_1a0c!)), 2), V_199c$, 3); RT_PU#(A_185a!(RT_CINT%(FX##(V_1a0c!)), 3), V_199c$, 4); RT_PU#(A_185a!(RT_CINT%(FX##(V_1a0c!)), 4), V_199c$, 5); RT_PU#(A_185a!(RT_CINT%(FX##(V_1a0c!)), 5), V_199c$, 6); RT_PU#(A_185a!(RT_CINT%(FX##(V_1a0c!)), 6), V_199c$, 7); RT_PU#(A_185a!(RT_CINT%(FX##(V_1a0c!)), 7), V_199c$, 8); RT_PU#(A_185a!(RT_CINT%(FX##(V_1a0c!)), 8), V_199c$, 9); TAB(65);   '@1d163 DS:2a72
+IF NOT (A_1866!(RT_CINT%(FX##(V_1a18!)), 0) = 1.0) THEN GOTO L_1d2cf   '@1d11d DS:1b00
+V_19a8$ = "###  \ \####.# ####.#  ###.# ##  ##  ## ###.# ###.#"   '@1d151 DS:2a4a
+PRINT USING V_19a8$; RT_PU#(V_1a18!, V_19a8$, 1); "ret"; RT_PU#(A_1866!(RT_CINT%(FX##(V_1a18!)), 1), V_19a8$, 2); RT_PU#(A_1866!(RT_CINT%(FX##(V_1a18!)), 2), V_19a8$, 3); RT_PU#(A_1866!(RT_CINT%(FX##(V_1a18!)), 3), V_19a8$, 4); RT_PU#(A_1866!(RT_CINT%(FX##(V_1a18!)), 4), V_19a8$, 5); RT_PU#(A_1866!(RT_CINT%(FX##(V_1a18!)), 5), V_19a8$, 6); RT_PU#(A_1866!(RT_CINT%(FX##(V_1a18!)), 6), V_19a8$, 7); RT_PU#(A_1866!(RT_CINT%(FX##(V_1a18!)), 7), V_19a8$, 8); RT_PU#(A_1866!(RT_CINT%(FX##(V_1a18!)), 8), V_19a8$, 9); TAB(65);   '@1d163 DS:2a82
 L_1d2cf:
-IF NOT (A_185a!(RT_CINT%(FX##(V_1a0c!)), 0) = 2.0) THEN GOTO L_1d39a   '@1d2cf DS:1bf4
-V_199c$ = "###  \ \   Circular  com ### barras na secao         ####.#"   '@1d303 DS:2a7a
-PRINT USING V_199c$; RT_PU#(V_1a0c!, V_199c$, 1); "cir"; RT_PU#(A_1718!(RT_CINT%(FX##(V_1a0c!)), 0, 0), V_199c$, 2); RT_PU#(A_185a!(RT_CINT%(FX##(V_1a0c!)), 1), V_199c$, 3); TAB(65);   '@1d315 DS:2aba
+IF NOT (A_1866!(RT_CINT%(FX##(V_1a18!)), 0) = 2.0) THEN GOTO L_1d39a   '@1d2cf DS:1c04
+V_19a8$ = "###  \ \   Circular  com ### barras na secao         ####.#"   '@1d303 DS:2a8a
+PRINT USING V_19a8$; RT_PU#(V_1a18!, V_19a8$, 1); "cir"; RT_PU#(A_1724!(RT_CINT%(FX##(V_1a18!)), 0, 0), V_19a8$, 2); RT_PU#(A_1866!(RT_CINT%(FX##(V_1a18!)), 1), V_19a8$, 3); TAB(65);   '@1d315 DS:2aca
 L_1d39a:
-IF NOT (A_185a!(RT_CINT%(FX##(V_1a0c!)), 0) = 3.0) THEN GOTO L_1d465   '@1d39a DS:2114
-V_199c$ = "###  \ \   Poligonal com ### Vertices e ### barras na secao"   '@1d3ce DS:2ac2
-PRINT USING V_199c$; RT_PU#(V_1a0c!, V_199c$, 1); "pol"; RT_PU#(A_16ea!(RT_CINT%(FX##(V_1a0c!)), 0, 0), V_199c$, 2); RT_PU#(A_1718!(RT_CINT%(FX##(V_1a0c!)), 0, 0), V_199c$, 3); TAB(65);   '@1d3e0 DS:2b02
+IF NOT (A_1866!(RT_CINT%(FX##(V_1a18!)), 0) = 3.0) THEN GOTO L_1d465   '@1d39a DS:2124
+V_19a8$ = "###  \ \   Poligonal com ### Vertices e ### barras na secao"   '@1d3ce DS:2ad2
+PRINT USING V_19a8$; RT_PU#(V_1a18!, V_19a8$, 1); "pol"; RT_PU#(A_16f6!(RT_CINT%(FX##(V_1a18!)), 0, 0), V_19a8$, 2); RT_PU#(A_1724!(RT_CINT%(FX##(V_1a18!)), 0, 0), V_19a8$, 3); TAB(65);   '@1d3e0 DS:2b12
 L_1d465:
 COLOR 7   '@1d465
-PRINT USING V_19a0$; RT_PU#(A_1888!(RT_CINT%(FX##(V_1a0c!)), 0), V_19a0$, 1); RT_PU#(A_1888!(RT_CINT%(FX##(V_1a0c!)), 1), V_19a0$, 2); RT_PU#(A_1888!(RT_CINT%(FX##(V_1a0c!)), 2), V_19a0$, 3)   '@1d47b
+PRINT USING V_19ac$; RT_PU#(A_1894!(RT_CINT%(FX##(V_1a18!)), 0), V_19ac$, 1); RT_PU#(A_1894!(RT_CINT%(FX##(V_1a18!)), 1), V_19ac$, 2); RT_PU#(A_1894!(RT_CINT%(FX##(V_1a18!)), 2), V_19ac$, 3)   '@1d47b
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
-NEXT V_1a0c!   '@1d4fa DS:1af0
-PRINT ""   '@1d526 DS:1af4
-PRINT " Qualquer Tecla para Continuar ";   '@1d534 DS:2b0a
+NEXT V_1a18!   '@1d4fa DS:1b00
+PRINT ""   '@1d526 DS:1b04
+PRINT " Qualquer Tecla para Continuar ";   '@1d534 DS:2b1a
 CALL MIXT_07f1_LimpaTeclado   '@1d542
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-V_199c$ = RT_INPUT$(1)   '@1d54c
+V_19a8$ = RT_INPUT$(1)   '@1d54c
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
 RETURN   '@1d568
 L_1d577:   ' entrada vinda de 01232e_FUN_1000_232e
@@ -2623,19 +2626,19 @@ RT_VIEWPRINT 1, 25   '@1d57c
 COLOR RT_CINT%(FX##(V_0dc0!)), RT_CINT%(FX##(V_0dc8!))   '@1d58e
 RT_CLS 2   '@1d5ba
 PRINT RT_STRINGC$((80), (205))   '@1d5c8
-PRINT " Verificacao de Pilares segundo a Norma Brasileira - NB1/78"   '@1d5e0 DS:2b2e
+PRINT " Verificacao de Pilares segundo a Norma Brasileira - NB1/78"   '@1d5e0 DS:2b3e
 PRINT RT_STRINGC$((80), (205))   '@1d5ee
-V_1a24! = 2.0   '@1d606 DS:1bf4
+V_1a30! = 2.0   '@1d606 DS:1c04
 GOSUB L_12c5a   '@1d617
-V_19ec! = 2.0   '@1d624 DS:1bf4
+V_19f8! = 2.0   '@1d624 DS:1c04
 CALL S_4045f   '@1d635
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-IF NOT (V_199c$ = "FIM") THEN GOTO L_1d65e   '@1d63f DS:210c
+IF NOT (V_19a8$ = "FIM") THEN GOTO L_1d65e   '@1d63f DS:211c
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
 GOTO L_1232e   '@1d656
 L_1d65e:
 GOSUB L_13772   '@1d65e
-IF NOT (UCASE$(V_199c$) = "N") THEN GOTO L_1d690   '@1d66b DS:1e66
+IF NOT (UCASE$(V_19a8$) = "N") THEN GOTO L_1d690   '@1d66b DS:1e76
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
 GOTO L_1232e   '@1d688
 L_1d690:
@@ -2643,72 +2646,72 @@ CALL S_3013c   '@1d690
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
 GOTO L_1232e   '@1d69a
-' ---- FUN_1000_d6a7 @0x1d6a7  (01d6a7_FUN_1000_d6a7.lift.txt; evidence_id (assembly): ev_62d34f9f3a906155754bd7d706d2e101297aba4ff191100c577751dff023de73)
+' ---- FUN_1000_d6a7 @0x1d6a7  (01d6a7_FUN_1000_d6a7.lift.txt; evidence_id (assembly): ev_fc8b56ad907fa72d115181da075e730aac2c9e7b83f1a40f3cfd0375ff811d10)
 L_1d6a7:   ' entrada vinda de 01232e_FUN_1000_232e
 RT_VIEWPRINT 8, 25   '@1d6ac
 RT_CLS 2   '@1d6be
-IF NOT (V_1acc% > 0) THEN GOTO L_1d7b0   '@1d6cc
+IF NOT (V_1ad8% > 0) THEN GOTO L_1d7b0   '@1d6cc
 BEEP   '@1d6db
 COLOR RT_CINT%(FX##(V_0dc0!))   '@1d6e5
-PRINT " ATENCAO !!!"   '@1d702 DS:2b6e
-PRINT ""   '@1d710 DS:1af4
+PRINT " ATENCAO !!!"   '@1d702 DS:2b7e
+PRINT ""   '@1d710 DS:1b04
 COLOR 7   '@1d71e
-PRINT " Todas as secoes arquivadas serao perdidas ao acionarmos o modulo PILAREDI."   '@1d734 DS:2b7e
-PRINT " Corfime seguir  SIM/*N* ";   '@1d742 DS:2bce
+PRINT " Todas as secoes arquivadas serao perdidas ao acionarmos o modulo PILAREDI."   '@1d734 DS:2b8e
+PRINT " Corfime seguir  SIM/*N* ";   '@1d742 DS:2bde
 CALL MIXT_07f1_LimpaTeclado   '@1d750
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-RT_LINEINPUT "", V_199c$   '@1d75a DS:1af4
+RT_LINEINPUT "", V_19a8$   '@1d75a DS:1b04
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-IF NOT (UCASE$(V_199c$) <> "SIM") THEN GOTO L_1d799   '@1d774 DS:2bec
+IF NOT (UCASE$(V_19a8$) <> "SIM") THEN GOTO L_1d799   '@1d774 DS:2bfc
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
 GOTO L_1232e   '@1d791
 L_1d799:
 RT_VIEWPRINT 13, 25   '@1d799
 L_1d7b0:
 RT_CLS 2   '@1d7b0
-REDIM A_185a!(-32768 TO -32768, -32768 TO -32768)   '@1d7be
-REDIM A_1888!(-32768 TO -32768, -32768 TO -32768)   '@1d7cc
-REDIM A_16ea!(-32768 TO -32768, -32768 TO -32768, -32768 TO -32768)   '@1d7d5
-REDIM A_1718!(-32768 TO -32768, -32768 TO -32768, -32768 TO -32768)   '@1d7de
-REDIM A_168e!(-32768 TO -32768, -32768 TO -32768)   '@1d7e7
-REDIM A_1746!(-32768 TO -32768, -32768 TO -32768)   '@1d7f0
-REDIM A_1774!(-32768 TO -32768, -32768 TO -32768)   '@1d7f9
-REDIM A_17a2!(-32768 TO -32768, -32768 TO -32768)   '@1d802
-REDIM A_17d0!(-32768 TO -32768, -32768 TO -32768)   '@1d80b
-REDIM A_17fe!(-32768 TO -32768, -32768 TO -32768)   '@1d814
-L_BP0c% = (V_0e00$ = "A:\")   '@1d81d DS:1c3c
-IF NOT ((V_0e00$ = "B:\" OR L_BP0c%) <> 0) THEN GOTO L_1d899   '@1d842 DS:2bf4
-PRINT " Coloque o Disco contendo o Modulo PILAREDI em "; V_0e00$;   '@1d857 DS:2bfc
+REDIM A_1866!(-32768 TO -32768, -32768 TO -32768)   '@1d7be
+REDIM A_1894!(-32768 TO -32768, -32768 TO -32768)   '@1d7cc
+REDIM A_16f6!(-32768 TO -32768, -32768 TO -32768, -32768 TO -32768)   '@1d7d5
+REDIM A_1724!(-32768 TO -32768, -32768 TO -32768, -32768 TO -32768)   '@1d7de
+REDIM A_169a!(-32768 TO -32768, -32768 TO -32768)   '@1d7e7
+REDIM A_1752!(-32768 TO -32768, -32768 TO -32768)   '@1d7f0
+REDIM A_1780!(-32768 TO -32768, -32768 TO -32768)   '@1d7f9
+REDIM A_17ae!(-32768 TO -32768, -32768 TO -32768)   '@1d802
+REDIM A_17dc!(-32768 TO -32768, -32768 TO -32768)   '@1d80b
+REDIM A_180a!(-32768 TO -32768, -32768 TO -32768)   '@1d814
+L_BP0c% = (V_0e00$ = "A:\")   '@1d81d DS:1c4c
+IF NOT ((V_0e00$ = "B:\" OR L_BP0c%) <> 0) THEN GOTO L_1d899   '@1d842 DS:2c04
+PRINT " Coloque o Disco contendo o Modulo PILAREDI em "; V_0e00$;   '@1d857 DS:2c0c
 CALL MIXT_07f1_LimpaTeclado   '@1d86e
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-V_199c$ = RT_INPUT$(1)   '@1d878
+V_19a8$ = RT_INPUT$(1)   '@1d878
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
 L_1d899:
-PRINT " Aguarde .."   '@1d899 DS:2c30
+PRINT " Aguarde .."   '@1d899 DS:2c40
 ON ERROR GOTO L_1d932
 RT_ONERR = &H1d932   '@1d8b1
-V_1a04! = RT_FRE&("")   '@1d8c0 DS:1af4
+V_1a10! = RT_FRE&("")   '@1d8c0 DS:1b04
 L_BP0c% = (LEN(V_0e00$) > 3)   '@1d8da
 CHDIR RT_ARQ$(RT_LEFT$((V_0e00$), (LEN(V_0e00$) + L_BP0c%)))   '@1d8f9
-RT_CHAIN V_0e00$ + "PILAREDI"   '@1d90d DS:2c40
+RT_CHAIN V_0e00$ + "PILAREDI"   '@1d90d DS:2c50
 ' @1d925 (trecho de 6 bytes sem caminho de entrada conhecido: codigo morto ou alcancado por meio nao rastreado; traduzido abaixo)
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
 GOTO L_1232e   '@1d925
-' ---- F_1d92d @0x1d92d  (01d92d_F_1d92d.lift.txt; evidence_id (assembly): ev_d482899e44b009a807134aa6ad6b97fe70969794d27b6d9a53959eddbc808aea)
+' ---- F_1d92d @0x1d92d  (01d92d_F_1d92d.lift.txt; evidence_id (assembly): ev_c61b37d3db0dd3cea3a2bbc5b4858eb519e4eb530da318413a1e4d3ef38cf7b0)
 L_1d932:   ' entrada vinda de 01d6a7_FUN_1000_d6a7
-PRINT ""   '@1d937 DS:1af4
-PRINT " Modulo PILAREDI nao encontrado em "; V_0e00$   '@1d945 DS:2c4c
+PRINT ""   '@1d937 DS:1b04
+PRINT " Modulo PILAREDI nao encontrado em "; V_0e00$   '@1d945 DS:2c5c
 CALL MIXT_07f1_LimpaTeclado   '@1d95c
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-V_199c$ = RT_INPUT$(1)   '@1d966
+V_19a8$ = RT_INPUT$(1)   '@1d966
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
 RESUME NEXT   '@1d982
 ' @1d98c (trecho de 6 bytes sem caminho de entrada conhecido: codigo morto ou alcancado por meio nao rastreado; traduzido abaixo)
 GOTO L_1db0e   '@1d98c
-' ---- RT_EA @0x1db0e  (01db0e_RT_EA.lift.txt; evidence_id (assembly): ev_e375d3853a5d5c22ac23a62f08a3761cbd732837849e171b9daf91073a1d8880)
+' ---- RT_EA @0x1db0e  (01db0e_RT_EA.lift.txt; evidence_id (assembly): ev_31bcc1bc7f63fa2963da97b569029cb2401581cfe6d71faa858472a81dcb7e73)
 L_1db0e:   ' entrada vinda de 01d92d_F_1d92d
 RT_FIM   ' @1db0e B$CENP (inicio/fim do modulo)
-' ---- F_1db13 @0x1db13  (01db13_F_1db13.lift.txt; evidence_id (assembly): ev_8f60e192e1f8fabf575b753560ba22025f5169eaa045b04a20b84b7c6471df36)
+' ---- F_1db13 @0x1db13  (01db13_F_1db13.lift.txt; evidence_id (assembly): ev_b893a8ebdd5ae15c8ae35d2c92521164f147952196683f028f429286c260b213)
 'RETRAD? @1db13 ?? 50 bytes que nao parecem codigo do QuickBASIC (dados lidos como instrucoes; 23 instr.): XOR AX, 0x0; ADD byte ptr [BP + SI], BH ...
 L_1db45:
 'RETRAD? @1db45 ?? 4 bytes que nao parecem codigo do QuickBASIC (dados lidos como instrucoes; 2 instr.): ADD byte ptr [BX + SI], AL; JBE 0x1000:db49
@@ -2716,47 +2719,47 @@ L_1db49:
 'RETRAD? @1db49 ?? 4 bytes que nao parecem codigo do QuickBASIC (dados lidos como instrucoes; 2 instr.): ADD byte ptr [BX + SI], AL; JNP 0x1000:db4d
 L_1db4d:
 'RETRAD? @1db4d ?? 331 bytes que nao parecem codigo do QuickBASIC (dados lidos como instrucoes; 143 instr.): ADD byte ptr [BX + SI], AL; ADD byte ptr [BX + SI], 0x0 ...
-' ---- F_1dc98 @0x1dc98  (01dc98_F_1dc98.lift.txt; evidence_id (assembly): ev_bc2eec83a639a4c49002d4bd17bad688f01b6fb61aef75d8ed92cdf79d735fe2)
+' ---- F_1dc98 @0x1dc98  (01dc98_F_1dc98.lift.txt; evidence_id (assembly): ev_3bbc1b7116f2fcd64c32c7d7a8e8ddf5cd290ae1d39b2e40fc98739c7b8efe17)
 'RETRAD? @1dc9b ?? 5 bytes que nao parecem codigo do QuickBASIC (dados lidos como instrucoes; 3 instr.): LOOP 0x1000:dca2; ADD byte ptr [BX + SI], AL ...
-' ---- F_1dca4 @0x1dca4  (01dca4_F_1dca4.lift.txt; evidence_id (assembly): ev_7c4caa5289dd86130f918333cfb8271edce0c2aeb4542145b2a3530012aa459d)
+' ---- F_1dca4 @0x1dca4  (01dca4_F_1dca4.lift.txt; evidence_id (assembly): ev_b69051512535464223dd21bb21a5c011273323059b019db518c681549be6d6d7)
 'RETRAD? @1dca5 ?? 22 bytes que nao parecem codigo do QuickBASIC (dados lidos como instrucoes; 10 instr.): ADD byte ptr [BX + SI], AL; ADC AL, byte ptr [0x0] ...
 L_1dcbb:
 'RETRAD? @1dcbb ?? 57 bytes que nao parecem codigo do QuickBASIC (dados lidos como instrucoes; 34 instr.): XCHG AX, SP; PUSH ES ...
 L_1dcf4:
 'RETRAD? @1dcf5 ?? 219 bytes que nao parecem codigo do QuickBASIC (dados lidos como instrucoes; 103 instr.): ADD byte ptr [BX + SI], AL; STOSB ES:DI ...
-' ---- F_1ddd0 @0x1ddd0  (01ddd0_F_1ddd0.lift.txt; evidence_id (assembly): ev_7a0c0e72a24ab392db9e90d60a64753925e9684aa9a4277542fe66350041fad9)
+' ---- F_1ddd0 @0x1ddd0  (01ddd0_F_1ddd0.lift.txt; evidence_id (assembly): ev_f98cd530a304285e60f92fcb4e5fa1e35b832d7923471b4313596793c54a4164)
 'RETRAD? @1ddd1 ?? 31 bytes que nao parecem codigo do QuickBASIC (dados lidos como instrucoes; 17 instr.): ADD byte ptr [BX + SI], AL; OUT DX, AX ...
-' ---- M_PILAUX @0x20030  (020030_M_PILAUX.lift.txt; evidence_id (assembly): ev_de56b4649cbd3fc2d5a879aee510b6402013bae3de6a375901332ae4cef95141)
+' ---- M_PILAUX @0x20030  (020030_M_PILAUX.lift.txt; evidence_id (assembly): ev_1dcb3af61a990b07fa289e00231e5f2effbf8f674f26e579f6eab815be3ae3ae)
 ' @20030 inicio do programa (B$?EVT)
 GOTO L_206f3   '@20125
-' ---- FUN_2000_06f3 @0x206f3  (0206f3_FUN_2000_06f3.lift.txt; evidence_id (assembly): ev_3ddf3fa11540ac893f82e3e9f014a9475570ad667b19bc667bbcaff55cf25234)
+' ---- FUN_2000_06f3 @0x206f3  (0206f3_FUN_2000_06f3.lift.txt; evidence_id (assembly): ev_6ac2bdfcdf48e49d8be6b4e7cadaa0b9a474fbecd9124b4c4b06199bce20a9be)
 L_206f3:   ' entrada vinda de 020030_M_PILAUX
 GOTO L_22182   '@206f3
-' ---- FUN_2000_2182 @0x22182  (022182_FUN_2000_2182.lift.txt; evidence_id (assembly): ev_636952c4f7f930ee881adf2d42730095dc0a5f563f775bfea30c38fc140ea3a6)
+' ---- FUN_2000_2182 @0x22182  (022182_FUN_2000_2182.lift.txt; evidence_id (assembly): ev_192c6b43b05c8552d77c8a6f05c72cbf1d3ccd1c43285850422c3b4d6a882974)
 L_22182:   ' entrada vinda de 0206f3_FUN_2000_06f3
 GOTO L_2290c   '@22182
-' ---- FUN_2000_290c @0x2290c  (02290c_FUN_2000_290c.lift.txt; evidence_id (assembly): ev_8b915b206f3f9b5a3113f4bad1785270facda8f91c9df377e94356f30eba1abc)
+' ---- FUN_2000_290c @0x2290c  (02290c_FUN_2000_290c.lift.txt; evidence_id (assembly): ev_e089860dfbe2c0d3418c6814729bc79c0c4b2111dc772a672d9217daf7a844f2)
 L_2290c:   ' entrada vinda de 022182_FUN_2000_2182
 GOTO L_25526   '@2290c
-' ---- FUN_2000_5526 @0x25526  (025526_FUN_2000_5526.lift.txt; evidence_id (assembly): ev_d40a50b228792a129e6c1488178002cf0ba49421f22078009cea300219ace7af)
+' ---- FUN_2000_5526 @0x25526  (025526_FUN_2000_5526.lift.txt; evidence_id (assembly): ev_d6ab16c75f0188c3f9311f51f9a9affe52d26772331f77e59e976932c720f073)
 L_25526:   ' entrada vinda de 02290c_FUN_2000_290c
 GOTO L_26729   '@25526
-' ---- FUN_2000_6729 @0x26729  (026729_FUN_2000_6729.lift.txt; evidence_id (assembly): ev_8c3636828d91aa78b6980add72bf5d6801304ddb491cc7100a6c6d7984236a6f)
+' ---- FUN_2000_6729 @0x26729  (026729_FUN_2000_6729.lift.txt; evidence_id (assembly): ev_c78cbaf3662238737ef9d4bf5b765151e724396ff37d44944b2b9c882cbeec48)
 L_26729:   ' entrada vinda de 025526_FUN_2000_5526
 GOTO L_27519   '@26729
-' ---- FUN_2000_7519 @0x27519  (027519_FUN_2000_7519.lift.txt; evidence_id (assembly): ev_bdbbd332541bc050a02d27eb295a6b198f6e461a70d44f46a0b2b5d32b330632)
+' ---- FUN_2000_7519 @0x27519  (027519_FUN_2000_7519.lift.txt; evidence_id (assembly): ev_3769ad416154cdb83b4c75cbdef10d101c610ddb4b24c863b4bdb825af44ad6b)
 L_27519:   ' entrada vinda de 026729_FUN_2000_6729
 GOTO L_278a4   '@27519
-' ---- RT_EA @0x278a4  (0278a4_RT_EA.lift.txt; evidence_id (assembly): ev_704ebd2a0e3b6cb7da6d0a964976021f45d966bfa90dd3871d65428e050c3f6c)
+' ---- RT_EA @0x278a4  (0278a4_RT_EA.lift.txt; evidence_id (assembly): ev_bd30993e4128d7183f5b7ba7b0d184d6bba7b300b05cc32c8bbb63e45bf2b884)
 L_278a4:   ' entrada vinda de 027519_FUN_2000_7519
 RT_FIM   ' @278a4 B$CENP (inicio/fim do modulo)
-' ---- M_PILVERIF @0x30030  (030030_M_PILVERIF.lift.txt; evidence_id (assembly): ev_aeea1a2f1418cb534b3ce1328798fa3f56f84bc431f5f54e903e455da99b71ce)
+' ---- M_PILVERIF @0x30030  (030030_M_PILVERIF.lift.txt; evidence_id (assembly): ev_c19c8af59e7ef1dab701b269259d9513d6365f6c7e1bd947c42034a9c86a858d)
 ' @30030 inicio do programa (B$?EVT)
-GOTO L_3c8d2   '@30134
-' ---- RT_EA @0x3c8d2  (03c8d2_RT_EA.lift.txt; evidence_id (assembly): ev_2f2747e67d7700515bf75588623e20442154821775d4da34c52ff4db0d0a18c3)
-L_3c8d2:   ' entrada vinda de 030030_M_PILVERIF
-RT_FIM   ' @3c8d2 B$CENP (inicio/fim do modulo)
-' ---- M_PILDADOS @0x40030  (040030_M_PILDADOS.lift.txt; evidence_id (assembly): ev_6be77cf0a8f656379c9ddb045218f72e7eb0a6bfd46dfa5a4eafc26ae93087c6)
+GOTO L_3c7b6   '@30134
+' ---- RT_EA @0x3c7b6  (03c7b6_RT_EA.lift.txt; evidence_id (assembly): ev_aa08a220f96d247640f49fbb65c1d7958b6dbfd50009d94b15aa3f905c80a5a5)
+L_3c7b6:   ' entrada vinda de 030030_M_PILVERIF
+RT_FIM   ' @3c7b6 B$CENP (inicio/fim do modulo)
+' ---- M_PILDADOS @0x40030  (040030_M_PILDADOS.lift.txt; evidence_id (assembly): ev_d8712f53c82f9192812f79b676bb7e7cb9ac29c7364bfa40ea6d2ec141e64b15)
 ' @40030 inicio do programa (B$?EVT)
 L_40125:   ' entrada vinda de 040161_F_40161, 0488ad_F_488ad
 RESUME L_4013c   '@4012a
@@ -2767,15 +2770,15 @@ CALL S_1d994   '@40150
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
 IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY no laco (B$EVCK)
 GOTO L_4013c   '@4015a
-' ---- F_40161 @0x40161  (040161_F_40161.lift.txt; evidence_id (assembly): ev_96b45775dc4c4193969ff521a4e0c8f04099b253cf602c5b4488f0181ac09212)
+' ---- F_40161 @0x40161  (040161_F_40161.lift.txt; evidence_id (assembly): ev_fe690fb9a98c769dcb3f740bf2b4b4a367c40acbedf9577cab87b7cb2d146b93)
 L_40166:   ' entrada vinda de 0488ad_F_488ad
 IF NOT (ERR = 53) THEN GOTO L_401ac   '@4016b
-PRINT " Nenhum Arquivo Encontrado"   '@4017d DS:3ba0
+PRINT " Nenhum Arquivo Encontrado"   '@4017d DS:3bb0
 RESUME NEXT   '@4018b
 ' @40195 (trecho de 23 bytes sem caminho de entrada conhecido: codigo morto ou alcancado por meio nao rastreado; traduzido abaixo)
-V_199c$ = ""   '@40195 DS:3bbe
+V_19a8$ = ""   '@40195 DS:3bce
 L_401ac:
-V_199c$ = "ERRPIL"   '@401ac DS:3bc2
+V_19a8$ = "ERRPIL"   '@401ac DS:3bd2
 RESUME NEXT   '@401be
 L_401cd:   ' entrada vinda de 0488ad_F_488ad
 ON ERROR GOTO L_40125
@@ -2784,53 +2787,53 @@ RT_CLS 2   '@401e1
 COLOR 14   '@401ef
 BEEP   '@40205
 BEEP   '@4020f
-PRINT " ATENCAO ! .. Drive e Diretorio nao encontrados"   '@40219 DS:3bcc
+PRINT " ATENCAO ! .. Drive e Diretorio nao encontrados"   '@40219 DS:3bdc
 COLOR 7   '@40227
 CALL MIXT_07f1_LimpaTeclado   '@4023d
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-PRINT " Crio o Diretorio "; V_0df8$; ":"; V_0dfc$;   '@40247 DS:3c00,3c16
-RT_LINEINPUT "    S/*N* ", V_199c$   '@40270 DS:3c1c
+PRINT " Crio o Diretorio "; V_0df8$; ":"; V_0dfc$;   '@40247 DS:3c10,3c26
+RT_LINEINPUT "    S/*N* ", V_19a8$   '@40270 DS:3c2c
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-IF NOT (UCASE$(V_199c$) <> "S") THEN GOTO L_402da   '@4028a DS:3c2a
+IF NOT (UCASE$(V_19a8$) <> "S") THEN GOTO L_402da   '@4028a DS:3c3a
 V_0dfc$ = V_0df4$   '@402a7
 V_0df8$ = V_0df0$   '@402b9
 RESUME   '@402cb
 L_402da:
-PRINT " Criando Diretorio     Aguarde ..."   '@402da DS:3c30
-L_BP0c% = (LEN(V_0dfc$) > 1)   '@402e8 DS:3c16
+PRINT " Criando Diretorio     Aguarde ..."   '@402da DS:3c40
+L_BP0c% = (LEN(V_0dfc$) > 1)   '@402e8 DS:3c26
 MKDIR RT_ARQ$(V_0df8$ + ":" + RT_LEFT$((V_0dfc$), (LEN(V_0dfc$) + L_BP0c%)))   '@40315
 RESUME   '@4032f
 L_4033e:   ' entrada vinda de 0488ad_F_488ad
 BEEP   '@40343
 COLOR 14   '@4034d
 LOCATE 10, 1   '@40363
-V_1586% = ERR   '@4037e
-IF NOT (V_1586% = 53) THEN GOTO L_403b0   '@4038b
-PRINT " ESTE ARQUIVO NAO EXISTE,  FAVOR REPETIR ";   '@4039a DS:3c56
+V_1592% = ERR   '@4037e
+IF NOT (V_1592% = 53) THEN GOTO L_403b0   '@4038b
+PRINT " ESTE ARQUIVO NAO EXISTE,  FAVOR REPETIR ";   '@4039a DS:3c66
 GOTO L_403e3   '@403a8
 L_403b0:
-IF NOT (V_1586% = 61) THEN GOTO L_403d0   '@403b0
-PRINT " O SEU DISCO DE DADOS ESTA LOTADO ";   '@403ba DS:3c84
+IF NOT (V_1592% = 61) THEN GOTO L_403d0   '@403b0
+PRINT " O SEU DISCO DE DADOS ESTA LOTADO ";   '@403ba DS:3c94
 GOTO L_403e3   '@403c8
 L_403d0:
-PRINT " VERIFIQUE O SEU DRIVE ";   '@403d0 DS:3caa
+PRINT " VERIFIQUE O SEU DRIVE ";   '@403d0 DS:3cba
 L_403e3:
 RT_CLOSE   '@403e3 (CLOSE sem numero: nao fecha a impressora (LPT1) do LPRINT)
 COLOR 7   '@403f0
 CALL MIXT_07f1_LimpaTeclado   '@40406
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-V_199c$ = RT_INPUT$(1)   '@40410
+V_19a8$ = RT_INPUT$(1)   '@40410
 IF RT_EVENTO THEN RT_EV = RT_EVENTO: RT_EVENTO = 0: ON RT_EV GOSUB L_121bb, L_121e6, L_12300   ' ON KEY pelo roteiro (entre comandos)
-V_199c$ = "ERRO"   '@4042c DS:3cc6
+V_19a8$ = "ERRO"   '@4042c DS:3cd6
 ON ERROR GOTO L_40125
 RT_ONERR = &H40125   '@4043e
 RESUME NEXT   '@4044d
 ' @40457 (trecho de 6 bytes sem caminho de entrada conhecido: codigo morto ou alcancado por meio nao rastreado; traduzido abaixo)
 GOTO L_49e9d   '@40457
-' ---- F_49e9d @0x49e9d  (049e9d_F_49e9d.lift.txt; evidence_id (assembly): ev_5b21a9f5f66d9dd246349c58c9721e277b1035463e0ab4cc109d47c0e7d79db3)
+' ---- F_49e9d @0x49e9d  (049e9d_F_49e9d.lift.txt; evidence_id (assembly): ev_7007daeb95431336d47c4d6a8eb04e87368d7434a0cdddc35808b34d04b0f95e)
 L_49e9d:   ' entrada vinda de 040161_F_40161
 RT_FIM   ' @49e9d B$CENP (inicio/fim do modulo)
-' ---- F_49ea2 @0x49ea2  (049ea2_F_49ea2.lift.txt; evidence_id (assembly): ev_93aeeb5de7646916aade490046a8f1bd4c09ed6ead51b416834c6eef9ea20bdf)
+' ---- F_49ea2 @0x49ea2  (049ea2_F_49ea2.lift.txt; evidence_id (assembly): ev_3cf76d64452067e4fad6d13e7d14072c7c5595f8c313f02318af5bc6a78ed796)
 'RETRAD? @49ea2 ?? 50 bytes que nao parecem codigo do QuickBASIC (dados lidos como instrucoes; 23 instr.): XOR AX, 0x0; ADD byte ptr [BP + SI], BH ...
 L_49ed4:
 'RETRAD? @49ed4 ?? 4 bytes que nao parecem codigo do QuickBASIC (dados lidos como instrucoes; 2 instr.): ADD byte ptr [BX + SI], AL; JBE 0x4000:9ed8
@@ -2844,7 +2847,7 @@ L_4a099:
 'RETRAD? @4a099 ?? 25 bytes que nao parecem codigo do QuickBASIC (dados lidos como instrucoes; 12 instr.): ADD byte ptr [BX], CL; PUSH ES ...
 L_4a0b2:
 'RETRAD? @4a0b2 ?? 13 bytes que nao parecem codigo do QuickBASIC (dados lidos como instrucoes; 10 instr.): PUSHF; PUSH ES ...
-' ---- F_4a0c1 @0x4a0c1  (04a0c1_F_4a0c1.lift.txt; evidence_id (assembly): ev_4358538cb2b6a77e58bce8badd49b6d4afd420b31cc800da0f285e46470e8043)
+' ---- F_4a0c1 @0x4a0c1  (04a0c1_F_4a0c1.lift.txt; evidence_id (assembly): ev_ca6f7a9659ca6d56091c3a99373febff2307517da6eb66e95d39fa5b74e2911f)
 'RETRAD? @4a0c1 ?? 42 bytes que nao parecem codigo do QuickBASIC (dados lidos como instrucoes; 24 instr.): ADD AL, BL; PUSH ES ...
 L_4a0eb:
 'RETRAD? @4a0ec ?? 23 bytes que nao parecem codigo do QuickBASIC (dados lidos como instrucoes; 12 instr.): ADD byte ptr [BX + SI], AL; SCASW ES:DI ...
@@ -2866,10 +2869,10 @@ L_4a35b:
 'RETRAD? @4a35b ?? 147 bytes que nao parecem codigo do QuickBASIC (dados lidos como instrucoes; 64 instr.): POP SS; ADD byte ptr [BX + SI], AL ...
 L_4a3ee:
 'RETRAD? @4a3f1 ?? 144 bytes que nao parecem codigo do QuickBASIC (dados lidos como instrucoes; 65 instr.): ADD byte ptr [BX + DI + 0x1b], BH; ADD byte ptr [BX + SI], AL ...
-' ---- M_NOM @0x50030  (050030_M_NOM.lift.txt; evidence_id (assembly): ev_47400c4eba85c29b9c4f958ce8808224818b04b9ded2cbabc7aafcab0cb00b41)
+' ---- M_NOM @0x50030  (050030_M_NOM.lift.txt; evidence_id (assembly): ev_37b70d1c0679d6024e13f672c2d257da52117fe7fd59de040735d2a51ac13c1a)
 ' @50030 inicio do programa (B$?EVT)
 GOTO L_502f1   '@5003a
-' ---- RT_EA @0x502f1  (0502f1_RT_EA.lift.txt; evidence_id (assembly): ev_3222adc9ef524fb5f37a5bfbf868b9303f5bd751228166d76403f47d75237586)
+' ---- RT_EA @0x502f1  (0502f1_RT_EA.lift.txt; evidence_id (assembly): ev_c925820bfa6d7256ed4d9a1fdc4291e728f7cfe330ada3978356c71c40cf9e26)
 L_502f1:   ' entrada vinda de 050030_M_NOM
 RT_FIM   ' @502f1 B$CENP (inicio/fim do modulo)
 RT_FIM
@@ -2882,13 +2885,13 @@ RT_ERRO_FATAL:
 RT_ERRO_SEM_TRATADOR
 
 ' ---- DATA do original (texto da area de DATA do EXE, na ordem; ver RETRADUCAO.md)
-' DATA do arquivo do EXE em 43772
+' DATA do arquivo do EXE em 43632
 DATA 3.2,4,5,6.3,8,10,12.5,16,20,22.2,25,32,40
-' DATA do arquivo do EXE em 4379f
+' DATA do arquivo do EXE em 4365f
 DATA .08,.125,.2,.315,.5,.8,1.25,2,3.15,3.88,5,8,12.5
 
 ' Rotina em assembly do EXE em 0x70f20 (chamada por CALL SUB_70f20 no lift).
-' Versao A; DS do original: inicio DS:4E3A, CR LF DS:4E34, fim DS:4E37, margem em [DS:512B], ESC L em [DS:4E32].
+' Versao A; DS do original: inicio DS:4E4A, CR LF DS:4E44, fim DS:4E47, margem em [DS:513B], ESC L em [DS:4E42].
 SUB RT_ROTINA_0F20
     SELECT CASE RT_MODO
         CASE 9
@@ -2905,24 +2908,24 @@ END SUB
 ' CLEAR do original: zera as variaveis deste programa (as do COMMON: RT_COMMON_LIMPA).
 SUB RT_PROG_LIMPA
     ERASE ST_123c!
-    REDIM A_168e!(-32768 TO -32768, -32768 TO -32768)
-    REDIM A_16bc!(-32768 TO -32768)
-    REDIM A_16ea!(-32768 TO -32768, -32768 TO -32768, -32768 TO -32768)
-    REDIM A_1718!(-32768 TO -32768, -32768 TO -32768, -32768 TO -32768)
-    REDIM A_1746!(-32768 TO -32768, -32768 TO -32768)
-    REDIM A_1774!(-32768 TO -32768, -32768 TO -32768)
-    REDIM A_17a2!(-32768 TO -32768, -32768 TO -32768)
-    REDIM A_17d0!(-32768 TO -32768, -32768 TO -32768)
-    REDIM A_17fe!(-32768 TO -32768, -32768 TO -32768)
-    REDIM A_182c!(-32768 TO -32768)
-    REDIM A_185a!(-32768 TO -32768, -32768 TO -32768)
-    REDIM A_1888!(-32768 TO -32768, -32768 TO -32768)
-    REDIM A_18b6!(-32768 TO -32768)
-    REDIM A_18e4!(-32768 TO -32768)
-    REDIM A_1912!(-32768 TO -32768, -32768 TO -32768)
-    REDIM A_1940!(-32768 TO -32768, -32768 TO -32768)
-    REDIM A_196e!(-32768 TO -32768)
-    REDIM A_3580!(-32768 TO -32768)
+    REDIM A_169a!(-32768 TO -32768, -32768 TO -32768)
+    REDIM A_16c8!(-32768 TO -32768)
+    REDIM A_16f6!(-32768 TO -32768, -32768 TO -32768, -32768 TO -32768)
+    REDIM A_1724!(-32768 TO -32768, -32768 TO -32768, -32768 TO -32768)
+    REDIM A_1752!(-32768 TO -32768, -32768 TO -32768)
+    REDIM A_1780!(-32768 TO -32768, -32768 TO -32768)
+    REDIM A_17ae!(-32768 TO -32768, -32768 TO -32768)
+    REDIM A_17dc!(-32768 TO -32768, -32768 TO -32768)
+    REDIM A_180a!(-32768 TO -32768, -32768 TO -32768)
+    REDIM A_1838!(-32768 TO -32768)
+    REDIM A_1866!(-32768 TO -32768, -32768 TO -32768)
+    REDIM A_1894!(-32768 TO -32768, -32768 TO -32768)
+    REDIM A_18c2!(-32768 TO -32768)
+    REDIM A_18f0!(-32768 TO -32768)
+    REDIM A_191e!(-32768 TO -32768, -32768 TO -32768)
+    REDIM A_194c!(-32768 TO -32768, -32768 TO -32768)
+    REDIM A_197a!(-32768 TO -32768)
+    REDIM A_3590!(-32768 TO -32768)
     V_0f8a& = 0
     V_0f8e! = 0
     V_0f92$ = ""
@@ -3201,23 +3204,23 @@ SUB RT_PROG_LIMPA
     V_1418! = 0
     V_141c! = 0
     V_1420! = 0
-    V_1424$ = ""
+    V_1424! = 0
     V_1428! = 0
     V_142c! = 0
-    V_1430! = 0
+    V_1430$ = ""
     V_1434! = 0
     V_1438! = 0
     V_143c! = 0
     V_1440! = 0
     V_1444! = 0
-    V_1448$ = ""
-    V_144c$ = ""
+    V_1448! = 0
+    V_144c! = 0
     V_1450! = 0
     V_1454$ = ""
     V_1458$ = ""
     V_145c! = 0
-    V_1460! = 0
-    V_1464! = 0
+    V_1460$ = ""
+    V_1464$ = ""
     V_1468! = 0
     V_146c! = 0
     V_1470! = 0
@@ -3252,51 +3255,51 @@ SUB RT_PROG_LIMPA
     V_14e4! = 0
     V_14e8! = 0
     V_14ec! = 0
-    V_14f0$ = ""
-    V_14f4$ = ""
+    V_14f0! = 0
+    V_14f4! = 0
     V_14f8! = 0
-    V_14fc! = 0
+    V_14fc$ = ""
     V_1500$ = ""
     V_1504! = 0
     V_1508! = 0
     V_150c$ = ""
     V_1510! = 0
     V_1514! = 0
-    V_1518! = 0
+    V_1518$ = ""
     V_151c! = 0
     V_1520! = 0
     V_1524! = 0
     V_1528! = 0
     V_152c! = 0
     V_1530! = 0
-    V_1534$ = ""
-    V_1538$ = ""
+    V_1534! = 0
+    V_1538! = 0
     V_153c! = 0
-    V_1540! = 0
+    V_1540$ = ""
     V_1544$ = ""
-    V_1548$ = ""
+    V_1548! = 0
     V_154c! = 0
-    V_1550! = 0
+    V_1550$ = ""
     V_1554$ = ""
-    V_1558$ = ""
+    V_1558! = 0
     V_155c! = 0
-    V_1560! = 0
+    V_1560$ = ""
     V_1564$ = ""
-    V_1568$ = ""
+    V_1568! = 0
     V_156c! = 0
-    V_1570! = 0
+    V_1570$ = ""
     V_1574$ = ""
-    V_1578$ = ""
+    V_1578! = 0
     V_157c! = 0
-    V_1586% = 0
-    V_168a$ = ""
-    V_199c$ = ""
-    V_19a0$ = ""
-    V_19a4$ = ""
+    V_1580$ = ""
+    V_1584$ = ""
+    V_1588! = 0
+    V_1592% = 0
+    V_1696$ = ""
     V_19a8$ = ""
-    V_19b4! = 0
-    V_19b8! = 0
-    V_19bc! = 0
+    V_19ac$ = ""
+    V_19b0$ = ""
+    V_19b4$ = ""
     V_19c0! = 0
     V_19c4! = 0
     V_19c8! = 0
@@ -3306,9 +3309,9 @@ SUB RT_PROG_LIMPA
     V_19d8! = 0
     V_19dc! = 0
     V_19e0! = 0
+    V_19e4! = 0
     V_19e8! = 0
     V_19ec! = 0
-    V_19f0! = 0
     V_19f4! = 0
     V_19f8! = 0
     V_19fc! = 0
@@ -3316,14 +3319,14 @@ SUB RT_PROG_LIMPA
     V_1a04! = 0
     V_1a08! = 0
     V_1a0c! = 0
+    V_1a10! = 0
     V_1a14! = 0
     V_1a18! = 0
-    V_1a1c! = 0
     V_1a20! = 0
     V_1a24! = 0
+    V_1a28! = 0
     V_1a2c! = 0
     V_1a30! = 0
-    V_1a34! = 0
     V_1a38! = 0
     V_1a3c! = 0
     V_1a40! = 0
@@ -3333,12 +3336,12 @@ SUB RT_PROG_LIMPA
     V_1a50! = 0
     V_1a54! = 0
     V_1a58! = 0
+    V_1a5c! = 0
     V_1a60! = 0
     V_1a64! = 0
-    V_1a68! = 0
+    V_1a6c! = 0
+    V_1a70! = 0
     V_1a74! = 0
-    V_1a78! = 0
-    V_1a7c! = 0
     V_1a80! = 0
     V_1a84! = 0
     V_1a88! = 0
@@ -3349,11 +3352,14 @@ SUB RT_PROG_LIMPA
     V_1a9c! = 0
     V_1aa0! = 0
     V_1aa4! = 0
-    V_1ab8! = 0
-    V_1ac0! = 0
+    V_1aa8! = 0
+    V_1aac! = 0
+    V_1ab0! = 0
     V_1ac4! = 0
-    V_1acc% = 0
-    V_1ace! = 0
+    V_1acc! = 0
+    V_1ad0! = 0
+    V_1ad8% = 0
+    V_1ada! = 0
 END SUB
 
 ' ON KEY dentro de SUB: -1 = o tratador i volta com RETURN simples e roda aqui; 0 = sai da SUB.
@@ -3381,28 +3387,28 @@ SUB RT_REARMA_ERRO
 END SUB
 
 SUB S_1d994   ' entrada de SUB/FUNCTION (B$ENRA, locais 0 bytes) (0x1d994)
-    ' ---- FUN_1000_d994 @0x1d994  (01d994_FUN_1000_d994.lift.txt; evidence_id (assembly): ev_8198b86f9df19073ac59436818fe7d6f29e1440e6983319dd74d67c86916ff02)
+    ' ---- FUN_1000_d994 @0x1d994  (01d994_FUN_1000_d994.lift.txt; evidence_id (assembly): ev_6b01f7bf5627a74d6c4ca27f4e9cadfd63ee0e6f6183e4d86bd01e05c1c80ba7)
     BEEP   '@1d9a1
     BEEP   '@1d9ab
     BEEP   '@1d9b5
     RT_SCREEN 0   '@1d9bf
     RT_VIEWPRINT 1, 25   '@1d9d4
     RT_CLOSE   '@1d9e6 (CLOSE sem numero: nao fecha a impressora (LPT1) do LPRINT)
-    COLOR RT_CINT%(FX##(V_0dc0!)), RT_CINT%(4.0 * FX##(V_0dc8!)), RT_CINT%(4.0 * FX##(V_0dc8!))   '@1d9f3 DS:2118
+    COLOR RT_CINT%(FX##(V_0dc0!)), RT_CINT%(4.0 * FX##(V_0dc8!)), RT_CINT%(4.0 * FX##(V_0dc8!))   '@1d9f3 DS:2128
     RT_CLS 0   '@1da38
     LOCATE 10, 1   '@1da45
-    PRINT RT_TAB$(30); ""; "erro no processamento"   '@1da60 DS:1af4,2c74
-    PRINT RT_TAB$(20); ""; "verifique a consistencia dos seus dados"   '@1da80 DS:1af4,2c8e
-    PRINT RT_TAB$(24); ""; "Acione ESC <Enter> para Continuar ";   '@1daa0 DS:1af4,2cba
+    PRINT RT_TAB$(30); ""; "erro no processamento"   '@1da60 DS:1b04,2c84
+    PRINT RT_TAB$(20); ""; "verifique a consistencia dos seus dados"   '@1da80 DS:1b04,2c9e
+    PRINT RT_TAB$(24); ""; "Acione ESC <Enter> para Continuar ";   '@1daa0 DS:1b04,2cca
 L_1dac5:
     CALL MIXT_07f1_LimpaTeclado   '@1daca
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    V_199c$ = RT_INPUT$(1)   '@1dad4
+    V_19a8$ = RT_INPUT$(1)   '@1dad4
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
     BEEP   '@1daf0
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_1dac5   '@1dafa
-    ' ---- F_1db01 @0x1db01  (01db01_F_1db01.lift.txt; evidence_id (assembly): ev_80308b7527f208e6fad486e9b84c4b5689ac627ea225dd501fc5df503db55d04)
+    ' ---- F_1db01 @0x1db01  (01db01_F_1db01.lift.txt; evidence_id (assembly): ev_f2df2e7c02c0f16b5e76a7ac3f5ce0e1460882596385e8b08432422990a895a9)
     ' END SUB   '@1db01
 END SUB
 
@@ -3410,47 +3416,47 @@ SUB S_2012d   ' entrada de SUB/FUNCTION (B$ENRA, locais 12 bytes) (0x2012d)
     DIM L_BP0e!
     DIM L_BP12!
     DIM L_BP16!
-    ' ---- FUN_2000_012d @0x2012d  (02012d_FUN_2000_012d.lift.txt; evidence_id (assembly): ev_871e2c69108c7e4ad4fe09535308aa0002f535b967276603ea58b4a1f8dc6d84)
-    A_18e4!(RT_CINT%(FX##(V_1a1c!))) = 0.0   '@2013f DS:2ce0
-    A_1940!(RT_CINT%(FX##(V_1a1c!)), 0) = 0.0   '@20166 DS:2ce0
-    A_1940!(RT_CINT%(FX##(V_1a1c!)), 1) = 0.0   '@20190 DS:2ce0
-    V_1a00! = -100.0   '@201bb DS:2ce4
-    IF NOT (V_19ec! = 1.0) THEN GOTO L_2043e   '@201cc DS:2ce8
-    L_BP0e! = A_17d0!(0, 0)   '@201e7
-    FOR V_1a0c! = 1.0 TO L_BP0e!   '@20207 DS:2ce8
-    V_1a08! = FX##(V_1a54!) - A_17d0!(RT_CINT%(FX##(V_1a0c!)), 1)   '@2020e
-    IF NOT (A_17d0!(RT_CINT%(FX##(V_1a0c!)), 1) <> A_17d0!(RT_CINT%(FX##(V_1a0c!) - 1.0), 1) AND V_1a0c! > 1.0 OR V_1a0c! = 1.0) THEN GOTO L_202e1   '@2023e DS:2ce8,2cec
+    ' ---- FUN_2000_012d @0x2012d  (02012d_FUN_2000_012d.lift.txt; evidence_id (assembly): ev_48c7961ba06b3e71edddbd682387b11aad1abd4301c3b99837d6f410b87ace5a)
+    A_18f0!(RT_CINT%(FX##(V_1a28!))) = 0.0   '@2013f DS:2cf0
+    A_194c!(RT_CINT%(FX##(V_1a28!)), 0) = 0.0   '@20166 DS:2cf0
+    A_194c!(RT_CINT%(FX##(V_1a28!)), 1) = 0.0   '@20190 DS:2cf0
+    V_1a0c! = -100.0   '@201bb DS:2cf4
+    IF NOT (V_19f8! = 1.0) THEN GOTO L_2043e   '@201cc DS:2cf8
+    L_BP0e! = A_17dc!(0, 0)   '@201e7
+    FOR V_1a18! = 1.0 TO L_BP0e!   '@20207 DS:2cf8
+    V_1a14! = FX##(V_1a60!) - A_17dc!(RT_CINT%(FX##(V_1a18!)), 1)   '@2020e
+    IF NOT (A_17dc!(RT_CINT%(FX##(V_1a18!)), 1) <> A_17dc!(RT_CINT%(FX##(V_1a18!) - 1.0), 1) AND V_1a18! > 1.0 OR V_1a18! = 1.0) THEN GOTO L_202e1   '@2023e DS:2cf8,2cfc
     CALL S_27521   '@202d2
     IF RT_EVENTO THEN EXIT SUB   ' ON KEY que sai da SUB
 L_202e1:
-    A_18e4!(RT_CINT%(FX##(V_1a1c!))) = FX##(V_1a2c!) / V_0e1c! + A_18e4!(RT_CINT%(FX##(V_1a1c!)))   '@202e1
-    A_1940!(RT_CINT%(FX##(V_1a1c!)), 0) = (FX##(A_17d0!(RT_CINT%(FX##(V_1a0c!)), 1)) - V_19c4!) * V_1a2c! / V_0e1c! + A_1940!(RT_CINT%(FX##(V_1a1c!)), 0)   '@20328
-    A_1940!(RT_CINT%(FX##(V_1a1c!)), 1) = (FX##(A_17d0!(RT_CINT%(FX##(V_1a0c!)), 0)) - V_19c8!) * V_1a2c! / V_0e1c! + A_1940!(RT_CINT%(FX##(V_1a1c!)), 1)   '@20399
+    A_18f0!(RT_CINT%(FX##(V_1a28!))) = FX##(V_1a38!) / V_0e1c! + A_18f0!(RT_CINT%(FX##(V_1a28!)))   '@202e1
+    A_194c!(RT_CINT%(FX##(V_1a28!)), 0) = (FX##(A_17dc!(RT_CINT%(FX##(V_1a18!)), 1)) - V_19d0!) * V_1a38! / V_0e1c! + A_194c!(RT_CINT%(FX##(V_1a28!)), 0)   '@20328
+    A_194c!(RT_CINT%(FX##(V_1a28!)), 1) = (FX##(A_17dc!(RT_CINT%(FX##(V_1a18!)), 0)) - V_19d4!) * V_1a38! / V_0e1c! + A_194c!(RT_CINT%(FX##(V_1a28!)), 1)   '@20399
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a0c!   '@2040b DS:2ce8
+    NEXT V_1a18!   '@2040b DS:2cf8
     GOTO L_206e6   '@20436
 L_2043e:
-    L_BP12! = A_17d0!(0, 0)   '@2043e
-    FOR V_1a0c! = 1.0 TO L_BP12!   '@2045e DS:2ce8
-    FOR L_BP16! = 0.0 TO 12.0   '@20466 DS:2ce0,2ce8,2cf0
-    IF NOT (A_0ecc!(RT_CINT%(FX##(L_BP16!))) = A_1774!(RT_CINT%(FX##(V_1a0c!)), 2)) THEN GOTO L_204e9   '@20474
-    V_1a68! = A_0efa!(RT_CINT%(FX##(L_BP16!)))   '@204bb
+    L_BP12! = A_17dc!(0, 0)   '@2043e
+    FOR V_1a18! = 1.0 TO L_BP12!   '@2045e DS:2cf8
+    FOR L_BP16! = 0.0 TO 12.0   '@20466 DS:2cf0,2cf8,2d00
+    IF NOT (A_0ecc!(RT_CINT%(FX##(L_BP16!))) = A_1780!(RT_CINT%(FX##(V_1a18!)), 2)) THEN GOTO L_204e9   '@20474
+    V_1a74! = A_0efa!(RT_CINT%(FX##(L_BP16!)))   '@204bb
     GOTO L_20512   '@204e1
 L_204e9:
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT L_BP16!   '@204e9 DS:2ce8,2cf0
+    NEXT L_BP16!   '@204e9 DS:2cf8,2d00
 L_20512:
-    V_1a08! = FX##(V_1a54!) - A_17d0!(RT_CINT%(FX##(V_1a0c!)), 1)   '@20512
+    V_1a14! = FX##(V_1a60!) - A_17dc!(RT_CINT%(FX##(V_1a18!)), 1)   '@20512
     CALL S_27521   '@20542
     IF RT_EVENTO THEN EXIT SUB   ' ON KEY que sai da SUB
-    A_18e4!(RT_CINT%(FX##(V_1a1c!))) = FX##(V_1a68!) * V_1a2c! / V_0e1c! + A_18e4!(RT_CINT%(FX##(V_1a1c!)))   '@2054c
-    A_1940!(RT_CINT%(FX##(V_1a1c!)), 0) = (FX##(A_17d0!(RT_CINT%(FX##(V_1a0c!)), 1)) - V_19c4!) * V_1a68! * V_1a2c! / V_0e1c! + A_1940!(RT_CINT%(FX##(V_1a1c!)), 0)   '@20598
-    A_1940!(RT_CINT%(FX##(V_1a1c!)), 1) = (FX##(A_17d0!(RT_CINT%(FX##(V_1a0c!)), 0)) - V_19c8!) * V_1a68! * V_1a2c! / V_0e1c! + A_1940!(RT_CINT%(FX##(V_1a1c!)), 1)   '@2060e
-    IF NOT (V_1a34! > V_1a00!) THEN GOTO L_206b6   '@20685
-    V_1a00! = V_1a34!   '@206a0
+    A_18f0!(RT_CINT%(FX##(V_1a28!))) = FX##(V_1a74!) * V_1a38! / V_0e1c! + A_18f0!(RT_CINT%(FX##(V_1a28!)))   '@2054c
+    A_194c!(RT_CINT%(FX##(V_1a28!)), 0) = (FX##(A_17dc!(RT_CINT%(FX##(V_1a18!)), 1)) - V_19d0!) * V_1a74! * V_1a38! / V_0e1c! + A_194c!(RT_CINT%(FX##(V_1a28!)), 0)   '@20598
+    A_194c!(RT_CINT%(FX##(V_1a28!)), 1) = (FX##(A_17dc!(RT_CINT%(FX##(V_1a18!)), 0)) - V_19d4!) * V_1a74! * V_1a38! / V_0e1c! + A_194c!(RT_CINT%(FX##(V_1a28!)), 1)   '@2060e
+    IF NOT (V_1a40! > V_1a0c!) THEN GOTO L_206b6   '@20685
+    V_1a0c! = V_1a40!   '@206a0
 L_206b6:
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a0c!   '@206b6 DS:2ce8
+    NEXT V_1a18!   '@206b6 DS:2cf8
 L_206e6:
     ' END SUB   '@206e6
 END SUB
@@ -3462,126 +3468,126 @@ SUB S_206fb   ' entrada de SUB/FUNCTION (B$ENRA, locais 24 bytes) (0x206fb)
     DIM L_BP1a!
     DIM L_BP1e!
     DIM L_BP22!
-    ' ---- FUN_2000_06fb @0x206fb  (0206fb_FUN_2000_06fb.lift.txt; evidence_id (assembly): ev_410bd6e73691063bb17d83265180848a097497b924efd9708b87e60b8f3297e7)
-    L_BP12! = V_1a3c!   '@20712
-    IF NOT (L_BP12! > 10.0) THEN GOTO L_20755   '@20722 DS:2cf4
-    V_1a30! = 0.00200000009499490261077880859375##   '@2073c DS:2cf8
+    ' ---- FUN_2000_06fb @0x206fb  (0206fb_FUN_2000_06fb.lift.txt; evidence_id (assembly): ev_70c7ea476881be7c1f7ad48ce23fae8557c0dad33c630741eb2b0dcfc6fda3bb)
+    L_BP12! = V_1a48!   '@20712
+    IF NOT (L_BP12! > 10.0) THEN GOTO L_20755   '@20722 DS:2d04
+    V_1a3c! = 0.00200000009499490261077880859375##   '@2073c DS:2d08
     GOTO L_20775   '@2074d
 L_20755:
-    V_1a30! = FX##(V_19fc!) * V_1a3c! * V_1a38!   '@20755
+    V_1a3c! = FX##(V_1a08!) * V_1a48! * V_1a44!   '@20755
 L_20775:
-    IF NOT (V_19e8! = 3.0 OR V_19e8! = 1.0) THEN GOTO L_2141b   '@20775 DS:2ce8,2cfc
-    A_17fe!(0, 0) = 0.0   '@207b3 DS:2ce0
-    L_BP16! = 0.0   '@207d3 DS:2ce0
-    L_BP1a! = FX##(A_17a2!(0, 0)) + 1.0   '@207e3 DS:2ce8
-    FOR V_1a0c! = 2.0 TO L_BP1a!   '@20808 DS:2ce8,2d00
-    IF NOT (V_1a0c! = 2.0) THEN GOTO L_20952   '@20810 DS:2d00
-    IF NOT (FX##(A_17a2!(2, 1)) < V_1a54! - 0.800000011920928955078125## * V_1a3c! * V_19fc! AND FX##(A_17a2!(1, 1)) > V_1a54! - 0.800000011920928955078125## * V_1a3c! * V_19fc!) THEN GOTO L_2094d   '@2082b DS:2d04
-    A_17fe!(0, 0) = 1.0   '@208b2 DS:2ce8
-    A_17fe!(1, 0) = A_17a2!(1, 0)   '@208d2
-    A_17fe!(1, 1) = A_17a2!(1, 1)   '@20907
-    L_BP16! = 1.0   '@20938 DS:2ce8
+    IF NOT (V_19f4! = 3.0 OR V_19f4! = 1.0) THEN GOTO L_2141b   '@20775 DS:2cf8,2d0c
+    A_180a!(0, 0) = 0.0   '@207b3 DS:2cf0
+    L_BP16! = 0.0   '@207d3 DS:2cf0
+    L_BP1a! = FX##(A_17ae!(0, 0)) + 1.0   '@207e3 DS:2cf8
+    FOR V_1a18! = 2.0 TO L_BP1a!   '@20808 DS:2cf8,2d10
+    IF NOT (V_1a18! = 2.0) THEN GOTO L_20952   '@20810 DS:2d10
+    IF NOT (FX##(A_17ae!(2, 1)) < V_1a60! - 0.800000011920928955078125## * V_1a48! * V_1a08! AND FX##(A_17ae!(1, 1)) > V_1a60! - 0.800000011920928955078125## * V_1a48! * V_1a08!) THEN GOTO L_2094d   '@2082b DS:2d14
+    A_180a!(0, 0) = 1.0   '@208b2 DS:2cf8
+    A_180a!(1, 0) = A_17ae!(1, 0)   '@208d2
+    A_180a!(1, 1) = A_17ae!(1, 1)   '@20907
+    L_BP16! = 1.0   '@20938 DS:2cf8
 L_2094d:
 L_20952:
-    IF NOT (L_BP16! = 0.0 AND FX##(A_17a2!(RT_CINT%(FX##(V_1a0c!)), 1)) < V_1a54! - 0.800000011920928955078125## * V_1a3c! * V_19fc!) THEN GOTO L_209c3   '@20952 DS:2ce0,2d04
+    IF NOT (L_BP16! = 0.0 AND FX##(A_17ae!(RT_CINT%(FX##(V_1a18!)), 1)) < V_1a60! - 0.800000011920928955078125## * V_1a48! * V_1a08!) THEN GOTO L_209c3   '@20952 DS:2cf0,2d14
     GOTO L_2102e   '@209bb
 L_209c3:
-    IF NOT (L_BP16! = 1.0) THEN GOTO L_20cba   '@209c3 DS:2ce8
-    IF NOT (FX##(A_17a2!(RT_CINT%(FX##(V_1a0c!)), 1)) >= V_1a54! - 0.800000011920928955078125## * V_1a3c! * V_19fc!) THEN GOTO L_20b06   '@209dd DS:2d04
-    A_17fe!(0, 0) = FX##(A_17fe!(0, 0)) + 1.0   '@20a24 DS:2ce8
-    A_17fe!(RT_CINT%(FX##(A_17fe!(0, 0))), 0) = A_17a2!(RT_CINT%(FX##(V_1a0c!)), 0)   '@20a58
-    A_17fe!(RT_CINT%(FX##(A_17fe!(0, 0))), 1) = A_17a2!(RT_CINT%(FX##(V_1a0c!)), 1)   '@20aaa
+    IF NOT (L_BP16! = 1.0) THEN GOTO L_20cba   '@209c3 DS:2cf8
+    IF NOT (FX##(A_17ae!(RT_CINT%(FX##(V_1a18!)), 1)) >= V_1a60! - 0.800000011920928955078125## * V_1a48! * V_1a08!) THEN GOTO L_20b06   '@209dd DS:2d14
+    A_180a!(0, 0) = FX##(A_180a!(0, 0)) + 1.0   '@20a24 DS:2cf8
+    A_180a!(RT_CINT%(FX##(A_180a!(0, 0))), 0) = A_17ae!(RT_CINT%(FX##(V_1a18!)), 0)   '@20a58
+    A_180a!(RT_CINT%(FX##(A_180a!(0, 0))), 1) = A_17ae!(RT_CINT%(FX##(V_1a18!)), 1)   '@20aaa
     GOTO L_20cb2   '@20afe
 L_20b06:
-    A_17fe!(0, 0) = FX##(A_17fe!(0, 0)) + 1.0   '@20b06 DS:2ce8
-    A_17fe!(RT_CINT%(FX##(A_17fe!(0, 0))), 0) = (FX##(A_17a2!(RT_CINT%(FX##(V_1a0c!)), 0)) - A_17a2!(RT_CINT%(FX##(V_1a0c!) - 1.0), 0)) / ((A_17a2!(RT_CINT%(FX##(V_1a0c!)), 1) - (V_1a54! - 0.800000011920928955078125## * V_1a3c! * V_19fc!)) / (V_1a54! - 0.800000011920928955078125## * V_1a3c! * V_19fc! - A_17a2!(RT_CINT%(FX##(V_1a0c!) - 1.0), 1)) + 1.0) + A_17a2!(RT_CINT%(FX##(V_1a0c!) - 1.0), 0)   '@20b3a DS:2ce8,2cec,2d04
-    A_17fe!(RT_CINT%(FX##(A_17fe!(0, 0))), 1) = V_1a54! - 0.800000011920928955078125## * V_1a3c! * V_19fc!   '@20c51 DS:2d04
-    L_BP16! = 0.0   '@20c9d DS:2ce0
+    A_180a!(0, 0) = FX##(A_180a!(0, 0)) + 1.0   '@20b06 DS:2cf8
+    A_180a!(RT_CINT%(FX##(A_180a!(0, 0))), 0) = (FX##(A_17ae!(RT_CINT%(FX##(V_1a18!)), 0)) - A_17ae!(RT_CINT%(FX##(V_1a18!) - 1.0), 0)) / ((A_17ae!(RT_CINT%(FX##(V_1a18!)), 1) - (V_1a60! - 0.800000011920928955078125## * V_1a48! * V_1a08!)) / (V_1a60! - 0.800000011920928955078125## * V_1a48! * V_1a08! - A_17ae!(RT_CINT%(FX##(V_1a18!) - 1.0), 1)) + 1.0) + A_17ae!(RT_CINT%(FX##(V_1a18!) - 1.0), 0)   '@20b3a DS:2cf8,2cfc,2d14
+    A_180a!(RT_CINT%(FX##(A_180a!(0, 0))), 1) = V_1a60! - 0.800000011920928955078125## * V_1a48! * V_1a08!   '@20c51 DS:2d14
+    L_BP16! = 0.0   '@20c9d DS:2cf0
 L_20cb2:
     GOTO L_21029   '@20cb2
 L_20cba:
-    A_17fe!(0, 0) = FX##(A_17fe!(0, 0)) + 2.0   '@20cba DS:2d00
-    IF NOT (FX##(A_17a2!(RT_CINT%(FX##(V_1a0c!) - 1.0), 1)) < V_1a54! - 0.800000011920928955078125## * V_1a3c! * V_19fc!) THEN GOTO L_20eaf   '@20cee DS:2cec,2d04
-    A_17fe!(RT_CINT%(FX##(A_17fe!(0, 0)) - 1.0), 0) = (FX##(A_17a2!(RT_CINT%(FX##(V_1a0c!)), 0)) - A_17a2!(RT_CINT%(FX##(V_1a0c!) - 1.0), 0)) / ((A_17a2!(RT_CINT%(FX##(V_1a0c!)), 1) - (V_1a54! - 0.800000011920928955078125## * V_1a3c! * V_19fc!)) / (V_1a54! - 0.800000011920928955078125## * V_1a3c! * V_19fc! - A_17a2!(RT_CINT%(FX##(V_1a0c!) - 1.0), 1)) + 1.0) + A_17a2!(RT_CINT%(FX##(V_1a0c!) - 1.0), 0)   '@20d3a DS:2ce8,2cec,2d04
-    A_17fe!(RT_CINT%(FX##(A_17fe!(0, 0)) - 1.0), 1) = V_1a54! - 0.800000011920928955078125## * V_1a3c! * V_19fc!   '@20e56 DS:2cec,2d04
+    A_180a!(0, 0) = FX##(A_180a!(0, 0)) + 2.0   '@20cba DS:2d10
+    IF NOT (FX##(A_17ae!(RT_CINT%(FX##(V_1a18!) - 1.0), 1)) < V_1a60! - 0.800000011920928955078125## * V_1a48! * V_1a08!) THEN GOTO L_20eaf   '@20cee DS:2cfc,2d14
+    A_180a!(RT_CINT%(FX##(A_180a!(0, 0)) - 1.0), 0) = (FX##(A_17ae!(RT_CINT%(FX##(V_1a18!)), 0)) - A_17ae!(RT_CINT%(FX##(V_1a18!) - 1.0), 0)) / ((A_17ae!(RT_CINT%(FX##(V_1a18!)), 1) - (V_1a60! - 0.800000011920928955078125## * V_1a48! * V_1a08!)) / (V_1a60! - 0.800000011920928955078125## * V_1a48! * V_1a08! - A_17ae!(RT_CINT%(FX##(V_1a18!) - 1.0), 1)) + 1.0) + A_17ae!(RT_CINT%(FX##(V_1a18!) - 1.0), 0)   '@20d3a DS:2cf8,2cfc,2d14
+    A_180a!(RT_CINT%(FX##(A_180a!(0, 0)) - 1.0), 1) = V_1a60! - 0.800000011920928955078125## * V_1a48! * V_1a08!   '@20e56 DS:2cfc,2d14
     GOTO L_20f6e   '@20ea7
 L_20eaf:
-    A_17fe!(RT_CINT%(FX##(A_17fe!(0, 0)) - 1.0), 0) = A_17a2!(RT_CINT%(FX##(V_1a0c!) - 1.0), 0)   '@20eaf DS:2cec
-    A_17fe!(RT_CINT%(FX##(A_17fe!(0, 0)) - 1.0), 1) = A_17a2!(RT_CINT%(FX##(V_1a0c!) - 1.0), 1)   '@20f0b DS:2cec
+    A_180a!(RT_CINT%(FX##(A_180a!(0, 0)) - 1.0), 0) = A_17ae!(RT_CINT%(FX##(V_1a18!) - 1.0), 0)   '@20eaf DS:2cfc
+    A_180a!(RT_CINT%(FX##(A_180a!(0, 0)) - 1.0), 1) = A_17ae!(RT_CINT%(FX##(V_1a18!) - 1.0), 1)   '@20f0b DS:2cfc
 L_20f6e:
-    A_17fe!(RT_CINT%(FX##(A_17fe!(0, 0))), 0) = A_17a2!(RT_CINT%(FX##(V_1a0c!)), 0)   '@20f6e
-    A_17fe!(RT_CINT%(FX##(A_17fe!(0, 0))), 1) = A_17a2!(RT_CINT%(FX##(V_1a0c!)), 1)   '@20fc0
-    L_BP16! = 1.0   '@21014 DS:2ce8
+    A_180a!(RT_CINT%(FX##(A_180a!(0, 0))), 0) = A_17ae!(RT_CINT%(FX##(V_1a18!)), 0)   '@20f6e
+    A_180a!(RT_CINT%(FX##(A_180a!(0, 0))), 1) = A_17ae!(RT_CINT%(FX##(V_1a18!)), 1)   '@20fc0
+    L_BP16! = 1.0   '@21014 DS:2cf8
 L_21029:
 L_2102e:
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a0c!   '@21033 DS:2ce8
-    A_17fe!(RT_CINT%(FX##(A_17fe!(0, 0)) + 1.0), 0) = A_17fe!(1, 0)   '@2105e DS:2ce8
-    A_17fe!(RT_CINT%(FX##(A_17fe!(0, 0)) + 1.0), 1) = A_17fe!(1, 1)   '@210ae DS:2ce8
-    V_19d4! = 0.0   '@210fd DS:2ce0
-    V_19d8! = 0.0   '@2110e DS:2ce0
-    V_19d0! = 0.0   '@2111f DS:2ce0
-    L_BP1e! = A_17fe!(0, 0)   '@21130
-    FOR V_1a0c! = 1.0 TO L_BP1e!   '@21150 DS:2ce8
-    V_19d4! = (FX##(A_17fe!(RT_CINT%(FX##(V_1a0c!)), 1)) + A_17fe!(RT_CINT%(FX##(V_1a0c!) + 1.0), 1)) * (FX##(A_17fe!(RT_CINT%(FX##(V_1a0c!)), 0)) * A_17fe!(RT_CINT%(FX##(V_1a0c!) + 1.0), 1) - FX##(A_17fe!(RT_CINT%(FX##(V_1a0c!) + 1.0), 0)) * A_17fe!(RT_CINT%(FX##(V_1a0c!)), 1)) / 6.0 + V_19d4!   '@21158 DS:2ce8,2d08
-    V_19d8! = (FX##(A_17fe!(RT_CINT%(FX##(V_1a0c!)), 0)) + A_17fe!(RT_CINT%(FX##(V_1a0c!) + 1.0), 0)) * (FX##(A_17fe!(RT_CINT%(FX##(V_1a0c!)), 0)) * A_17fe!(RT_CINT%(FX##(V_1a0c!) + 1.0), 1) - FX##(A_17fe!(RT_CINT%(FX##(V_1a0c!) + 1.0), 0)) * A_17fe!(RT_CINT%(FX##(V_1a0c!)), 1)) / 6.0 + V_19d8!   '@2123b DS:2ce8,2d08
-    V_19d0! = (FX##(A_17fe!(RT_CINT%(FX##(V_1a0c!)), 0)) + A_17fe!(RT_CINT%(FX##(V_1a0c!) + 1.0), 0)) * (FX##(A_17fe!(RT_CINT%(FX##(V_1a0c!)), 1)) - A_17fe!(RT_CINT%(FX##(V_1a0c!) + 1.0), 1)) / 2.0 + V_19d0!   '@2131c DS:2ce8,2d00
+    NEXT V_1a18!   '@21033 DS:2cf8
+    A_180a!(RT_CINT%(FX##(A_180a!(0, 0)) + 1.0), 0) = A_180a!(1, 0)   '@2105e DS:2cf8
+    A_180a!(RT_CINT%(FX##(A_180a!(0, 0)) + 1.0), 1) = A_180a!(1, 1)   '@210ae DS:2cf8
+    V_19e0! = 0.0   '@210fd DS:2cf0
+    V_19e4! = 0.0   '@2110e DS:2cf0
+    V_19dc! = 0.0   '@2111f DS:2cf0
+    L_BP1e! = A_180a!(0, 0)   '@21130
+    FOR V_1a18! = 1.0 TO L_BP1e!   '@21150 DS:2cf8
+    V_19e0! = (FX##(A_180a!(RT_CINT%(FX##(V_1a18!)), 1)) + A_180a!(RT_CINT%(FX##(V_1a18!) + 1.0), 1)) * (FX##(A_180a!(RT_CINT%(FX##(V_1a18!)), 0)) * A_180a!(RT_CINT%(FX##(V_1a18!) + 1.0), 1) - FX##(A_180a!(RT_CINT%(FX##(V_1a18!) + 1.0), 0)) * A_180a!(RT_CINT%(FX##(V_1a18!)), 1)) / 6.0 + V_19e0!   '@21158 DS:2cf8,2d18
+    V_19e4! = (FX##(A_180a!(RT_CINT%(FX##(V_1a18!)), 0)) + A_180a!(RT_CINT%(FX##(V_1a18!) + 1.0), 0)) * (FX##(A_180a!(RT_CINT%(FX##(V_1a18!)), 0)) * A_180a!(RT_CINT%(FX##(V_1a18!) + 1.0), 1) - FX##(A_180a!(RT_CINT%(FX##(V_1a18!) + 1.0), 0)) * A_180a!(RT_CINT%(FX##(V_1a18!)), 1)) / 6.0 + V_19e4!   '@2123b DS:2cf8,2d18
+    V_19dc! = (FX##(A_180a!(RT_CINT%(FX##(V_1a18!)), 0)) + A_180a!(RT_CINT%(FX##(V_1a18!) + 1.0), 0)) * (FX##(A_180a!(RT_CINT%(FX##(V_1a18!)), 1)) - A_180a!(RT_CINT%(FX##(V_1a18!) + 1.0), 1)) / 2.0 + V_19dc!   '@2131c DS:2cf8,2d10
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a0c!   '@213b9 DS:2ce8
-    V_19d4! = ABS(FX##(V_19d4!) / V_19d0!)   '@213e4
-    V_19d8! = ABS(FX##(V_19d8!) / V_19d0!)   '@213fd
+    NEXT V_1a18!   '@213b9 DS:2cf8
+    V_19e0! = ABS(FX##(V_19e0!) / V_19dc!)   '@213e4
+    V_19e4! = ABS(FX##(V_19e4!) / V_19dc!)   '@213fd
 L_2141b:
-    IF NOT (V_19e8! = 2.0) THEN GOTO L_22029   '@2141b DS:2d00
-    L_BP22! = FX##(V_1a3c!) * V_19fc! * 0.800000011920928955078125##   '@21436 DS:2d04
-    IF NOT ((FX##(A_17a2!(1, 0)) - A_17a2!(1, 1)) / 2.0 >= FX##(L_BP22!)) THEN GOTO L_21677   '@21450 DS:2d00
-    V_19b4! = RT_SQR##(FX##(A_17a2!(1, 0)) * V_1a3c! * V_19fc! * 0.800000011920928955078125## - RT_POT##((FX##(V_1a3c!) * V_19fc! * 0.800000011920928955078125##), (2.0)))   '@21496 DS:2d00,2d04
-    V_19b4! = ATN(V_19b4! / (FX##(A_17a2!(1, 0)) / 2.0 - FX##(V_1a3c!) * V_19fc! * 0.800000011920928955078125##)) - FX##(FX##(A_17a2!(1, 0)) / 2.0 - FX##(V_1a3c!) * V_19fc! * 0.800000011920928955078125## < FX##(0.0)) * V_0e5a!   '@214e9 DS:2ce0,2d00,2d04
-    V_19b8! = 0.0   '@2157f DS:2ce0
-    V_19d0! = RT_POT##((FX##(A_17a2!(1, 0))), (2.0)) * (V_19b4! - RT_SIN##(FX##(V_19b4!)) * RT_COS##(FX##(V_19b4!))) / 4.0   '@21590 DS:2d00,2d0c
-    V_19d4! = FX##(A_17a2!(1, 0)) / 2.0 + RT_POT##((RT_SIN##(FX##(V_19b4!))), (3.0)) * A_17a2!(1, 0) / ((V_19b4! - RT_SIN##(FX##(V_19b4!)) * RT_COS##(FX##(V_19b4!))) * 3.0)   '@215ea DS:2cfc,2d00
+    IF NOT (V_19f4! = 2.0) THEN GOTO L_22029   '@2141b DS:2d10
+    L_BP22! = FX##(V_1a48!) * V_1a08! * 0.800000011920928955078125##   '@21436 DS:2d14
+    IF NOT ((FX##(A_17ae!(1, 0)) - A_17ae!(1, 1)) / 2.0 >= FX##(L_BP22!)) THEN GOTO L_21677   '@21450 DS:2d10
+    V_19c0! = RT_SQR##(FX##(A_17ae!(1, 0)) * V_1a48! * V_1a08! * 0.800000011920928955078125## - RT_POT##((FX##(V_1a48!) * V_1a08! * 0.800000011920928955078125##), (2.0)))   '@21496 DS:2d10,2d14
+    V_19c0! = ATN(V_19c0! / (FX##(A_17ae!(1, 0)) / 2.0 - FX##(V_1a48!) * V_1a08! * 0.800000011920928955078125##)) - FX##(FX##(A_17ae!(1, 0)) / 2.0 - FX##(V_1a48!) * V_1a08! * 0.800000011920928955078125## < FX##(0.0)) * V_0e5a!   '@214e9 DS:2cf0,2d10,2d14
+    V_19c4! = 0.0   '@2157f DS:2cf0
+    V_19dc! = RT_POT##((FX##(A_17ae!(1, 0))), (2.0)) * (V_19c0! - RT_SIN##(FX##(V_19c0!)) * RT_COS##(FX##(V_19c0!))) / 4.0   '@21590 DS:2d10,2d1c
+    V_19e0! = FX##(A_17ae!(1, 0)) / 2.0 + RT_POT##((RT_SIN##(FX##(V_19c0!))), (3.0)) * A_17ae!(1, 0) / ((V_19c0! - RT_SIN##(FX##(V_19c0!)) * RT_COS##(FX##(V_19c0!))) * 3.0)   '@215ea DS:2d0c,2d10
     GOTO L_21ffc   '@2166f
 L_21677:
-    IF NOT ((FX##(A_17a2!(1, 0)) - A_17a2!(1, 1)) / 2.0 <= FX##(L_BP22!)) THEN GOTO L_21bbd   '@21678 DS:2d00
-    IF NOT ((FX##(A_17a2!(1, 0)) - A_17a2!(1, 1)) / 2.0 + A_17a2!(1, 1) >= FX##(L_BP22!)) THEN GOTO L_21bbd   '@216b9 DS:2d00
-    V_19b4! = RT_SQR##(FX##(A_17a2!(1, 0)) * V_1a3c! * V_19fc! * 0.800000011920928955078125## - RT_POT##((FX##(V_1a3c!) * V_19fc! * 0.800000011920928955078125##), (2.0)))   '@2170e DS:2d00,2d04
-    V_19b4! = ATN(V_19b4! / (FX##(A_17a2!(1, 0)) / 2.0 - FX##(V_1a3c!) * V_19fc! * 0.800000011920928955078125##)) - FX##(FX##(A_17a2!(1, 0)) / 2.0 - FX##(V_1a3c!) * V_19fc! * 0.800000011920928955078125## < FX##(0.0)) * V_0e5a!   '@21761 DS:2ce0,2d00,2d04
-    V_19b8! = RT_SQR##((FX##(V_1a3c!) * V_19fc! * 0.800000011920928955078125## - (FX##(A_17a2!(1, 0)) - A_17a2!(1, 1)) / 2.0) * A_17a2!(1, 1) - RT_POT##((FX##(V_1a3c!) * V_19fc! * 0.800000011920928955078125## - (FX##(A_17a2!(1, 0)) - A_17a2!(1, 1)) / 2.0), (2.0)))   '@217f7 DS:2d00,2d04
-    V_19b8! = ATN(V_19b8! / (FX##(A_17a2!(1, 1)) / 2.0 - (FX##(V_1a3c!) * V_19fc! * 0.800000011920928955078125## - (FX##(A_17a2!(1, 0)) - A_17a2!(1, 1)) / 2.0))) - FX##(FX##(A_17a2!(1, 1)) / 2.0 - (FX##(V_1a3c!) * V_19fc! * 0.800000011920928955078125## - (FX##(A_17a2!(1, 0)) - A_17a2!(1, 1)) / 2.0) < FX##(0.0)) * V_0e5a!   '@218b0 DS:2ce0,2d00,2d04
-    V_19d0! = RT_POT##((FX##(A_17a2!(1, 0))), (2.0)) * (V_19b4! - RT_SIN##(FX##(V_19b4!)) * RT_COS##(FX##(V_19b4!))) / 4.0 - RT_POT##((FX##(A_17a2!(1, 1))), (2.0)) * (V_19b8! - RT_SIN##(FX##(V_19b8!)) * RT_COS##(FX##(V_19b8!))) / 4.0   '@219aa DS:2d00,2d0c
-    V_19d4! = RT_POT##((FX##(A_17a2!(1, 0))), (3.0)) * RT_POT##((RT_SIN##(FX##(V_19b4!))), (3.0)) - RT_POT##((FX##(A_17a2!(1, 1))), (3.0)) * RT_POT##((RT_SIN##(FX##(V_19b8!))), (3.0))   '@21a53 DS:2cfc
-    V_19d4! = V_19d4! / ((RT_POT##((FX##(A_17a2!(1, 0))), (2.0)) * (V_19b4! - RT_SIN##(FX##(V_19b4!)) * RT_COS##(FX##(V_19b4!))) - RT_POT##((FX##(A_17a2!(1, 1))), (2.0)) * (V_19b8! - RT_SIN##(FX##(V_19b8!)) * RT_COS##(FX##(V_19b8!)))) * 3.0)   '@21adc DS:2cfc,2d00
-    V_19d4! = FX##(A_17a2!(1, 0)) / 2.0 + V_19d4!   '@21b88 DS:2d00
+    IF NOT ((FX##(A_17ae!(1, 0)) - A_17ae!(1, 1)) / 2.0 <= FX##(L_BP22!)) THEN GOTO L_21bbd   '@21678 DS:2d10
+    IF NOT ((FX##(A_17ae!(1, 0)) - A_17ae!(1, 1)) / 2.0 + A_17ae!(1, 1) >= FX##(L_BP22!)) THEN GOTO L_21bbd   '@216b9 DS:2d10
+    V_19c0! = RT_SQR##(FX##(A_17ae!(1, 0)) * V_1a48! * V_1a08! * 0.800000011920928955078125## - RT_POT##((FX##(V_1a48!) * V_1a08! * 0.800000011920928955078125##), (2.0)))   '@2170e DS:2d10,2d14
+    V_19c0! = ATN(V_19c0! / (FX##(A_17ae!(1, 0)) / 2.0 - FX##(V_1a48!) * V_1a08! * 0.800000011920928955078125##)) - FX##(FX##(A_17ae!(1, 0)) / 2.0 - FX##(V_1a48!) * V_1a08! * 0.800000011920928955078125## < FX##(0.0)) * V_0e5a!   '@21761 DS:2cf0,2d10,2d14
+    V_19c4! = RT_SQR##((FX##(V_1a48!) * V_1a08! * 0.800000011920928955078125## - (FX##(A_17ae!(1, 0)) - A_17ae!(1, 1)) / 2.0) * A_17ae!(1, 1) - RT_POT##((FX##(V_1a48!) * V_1a08! * 0.800000011920928955078125## - (FX##(A_17ae!(1, 0)) - A_17ae!(1, 1)) / 2.0), (2.0)))   '@217f7 DS:2d10,2d14
+    V_19c4! = ATN(V_19c4! / (FX##(A_17ae!(1, 1)) / 2.0 - (FX##(V_1a48!) * V_1a08! * 0.800000011920928955078125## - (FX##(A_17ae!(1, 0)) - A_17ae!(1, 1)) / 2.0))) - FX##(FX##(A_17ae!(1, 1)) / 2.0 - (FX##(V_1a48!) * V_1a08! * 0.800000011920928955078125## - (FX##(A_17ae!(1, 0)) - A_17ae!(1, 1)) / 2.0) < FX##(0.0)) * V_0e5a!   '@218b0 DS:2cf0,2d10,2d14
+    V_19dc! = RT_POT##((FX##(A_17ae!(1, 0))), (2.0)) * (V_19c0! - RT_SIN##(FX##(V_19c0!)) * RT_COS##(FX##(V_19c0!))) / 4.0 - RT_POT##((FX##(A_17ae!(1, 1))), (2.0)) * (V_19c4! - RT_SIN##(FX##(V_19c4!)) * RT_COS##(FX##(V_19c4!))) / 4.0   '@219aa DS:2d10,2d1c
+    V_19e0! = RT_POT##((FX##(A_17ae!(1, 0))), (3.0)) * RT_POT##((RT_SIN##(FX##(V_19c0!))), (3.0)) - RT_POT##((FX##(A_17ae!(1, 1))), (3.0)) * RT_POT##((RT_SIN##(FX##(V_19c4!))), (3.0))   '@21a53 DS:2d0c
+    V_19e0! = V_19e0! / ((RT_POT##((FX##(A_17ae!(1, 0))), (2.0)) * (V_19c0! - RT_SIN##(FX##(V_19c0!)) * RT_COS##(FX##(V_19c0!))) - RT_POT##((FX##(A_17ae!(1, 1))), (2.0)) * (V_19c4! - RT_SIN##(FX##(V_19c4!)) * RT_COS##(FX##(V_19c4!)))) * 3.0)   '@21adc DS:2d0c,2d10
+    V_19e0! = FX##(A_17ae!(1, 0)) / 2.0 + V_19e0!   '@21b88 DS:2d10
     GOTO L_21ffc   '@21bb5
 L_21bbd:
-    IF NOT ((FX##(A_17a2!(1, 0)) - A_17a2!(1, 1)) / 2.0 + A_17a2!(1, 1) <= FX##(L_BP22!)) THEN GOTO L_21f26   '@21bbe DS:2d00
-    IF NOT (A_17a2!(1, 0) >= L_BP22!) THEN GOTO L_21f26   '@21c14
-    V_19b4! = RT_SQR##(FX##(A_17a2!(1, 0)) * V_1a3c! * V_19fc! * 0.800000011920928955078125## - RT_POT##((FX##(V_1a3c!) * V_19fc! * 0.800000011920928955078125##), (2.0)))   '@21c3a DS:2d00,2d04
-    V_19b4! = ATN(V_19b4! / (FX##(A_17a2!(1, 0)) / 2.0 - FX##(V_1a3c!) * V_19fc! * 0.800000011920928955078125##)) - FX##(FX##(A_17a2!(1, 0)) / 2.0 - FX##(V_1a3c!) * V_19fc! * 0.800000011920928955078125## < FX##(0.0)) * V_0e5a!   '@21c8d DS:2ce0,2d00,2d04
-    V_19b8! = V_0e5a!   '@21d23
-    V_19d0! = RT_POT##((FX##(A_17a2!(1, 0))), (2.0)) * (V_19b4! - RT_SIN##(FX##(V_19b4!)) * RT_COS##(FX##(V_19b4!))) / 4.0 - RT_POT##((FX##(A_17a2!(1, 1))), (2.0)) * V_0e5a! / 4.0   '@21d34 DS:2d00,2d0c
-    V_19d4! = RT_POT##((FX##(A_17a2!(1, 0))), (3.0)) * RT_POT##((RT_SIN##(FX##(V_19b4!))), (3.0)) - RT_POT##((FX##(A_17a2!(1, 1))), (3.0)) * RT_POT##((RT_SIN##(FX##(V_19b8!))), (3.0))   '@21dbc DS:2cfc
-    V_19d4! = V_19d4! / ((RT_POT##((FX##(A_17a2!(1, 0))), (2.0)) * (V_19b4! - RT_SIN##(FX##(V_19b4!)) * RT_COS##(FX##(V_19b4!))) - RT_POT##((FX##(A_17a2!(1, 1))), (2.0)) * (V_19b8! - RT_SIN##(FX##(V_19b8!)) * RT_COS##(FX##(V_19b8!)))) * 3.0)   '@21e45 DS:2cfc,2d00
-    V_19d4! = FX##(A_17a2!(1, 0)) / 2.0 + V_19d4!   '@21ef1 DS:2d00
+    IF NOT ((FX##(A_17ae!(1, 0)) - A_17ae!(1, 1)) / 2.0 + A_17ae!(1, 1) <= FX##(L_BP22!)) THEN GOTO L_21f26   '@21bbe DS:2d10
+    IF NOT (A_17ae!(1, 0) >= L_BP22!) THEN GOTO L_21f26   '@21c14
+    V_19c0! = RT_SQR##(FX##(A_17ae!(1, 0)) * V_1a48! * V_1a08! * 0.800000011920928955078125## - RT_POT##((FX##(V_1a48!) * V_1a08! * 0.800000011920928955078125##), (2.0)))   '@21c3a DS:2d10,2d14
+    V_19c0! = ATN(V_19c0! / (FX##(A_17ae!(1, 0)) / 2.0 - FX##(V_1a48!) * V_1a08! * 0.800000011920928955078125##)) - FX##(FX##(A_17ae!(1, 0)) / 2.0 - FX##(V_1a48!) * V_1a08! * 0.800000011920928955078125## < FX##(0.0)) * V_0e5a!   '@21c8d DS:2cf0,2d10,2d14
+    V_19c4! = V_0e5a!   '@21d23
+    V_19dc! = RT_POT##((FX##(A_17ae!(1, 0))), (2.0)) * (V_19c0! - RT_SIN##(FX##(V_19c0!)) * RT_COS##(FX##(V_19c0!))) / 4.0 - RT_POT##((FX##(A_17ae!(1, 1))), (2.0)) * V_0e5a! / 4.0   '@21d34 DS:2d10,2d1c
+    V_19e0! = RT_POT##((FX##(A_17ae!(1, 0))), (3.0)) * RT_POT##((RT_SIN##(FX##(V_19c0!))), (3.0)) - RT_POT##((FX##(A_17ae!(1, 1))), (3.0)) * RT_POT##((RT_SIN##(FX##(V_19c4!))), (3.0))   '@21dbc DS:2d0c
+    V_19e0! = V_19e0! / ((RT_POT##((FX##(A_17ae!(1, 0))), (2.0)) * (V_19c0! - RT_SIN##(FX##(V_19c0!)) * RT_COS##(FX##(V_19c0!))) - RT_POT##((FX##(A_17ae!(1, 1))), (2.0)) * (V_19c4! - RT_SIN##(FX##(V_19c4!)) * RT_COS##(FX##(V_19c4!)))) * 3.0)   '@21e45 DS:2d0c,2d10
+    V_19e0! = FX##(A_17ae!(1, 0)) / 2.0 + V_19e0!   '@21ef1 DS:2d10
     GOTO L_21ffc   '@21f1e
 L_21f26:
-    IF NOT (A_17a2!(1, 0) <= L_BP22!) THEN GOTO L_21ffc   '@21f27
-    V_19b4! = V_0e5a!   '@21f4d
-    V_19b8! = V_0e5a!   '@21f5e
-    V_19d0! = (RT_POT##((FX##(A_17a2!(1, 0))), (2.0)) - RT_POT##((FX##(A_17a2!(1, 1))), (2.0))) * V_0e5a! / 4.0   '@21f6f DS:2d00,2d0c
-    V_19d4! = FX##(A_17a2!(1, 0)) / 2.0   '@21fcc DS:2d00
+    IF NOT (A_17ae!(1, 0) <= L_BP22!) THEN GOTO L_21ffc   '@21f27
+    V_19c0! = V_0e5a!   '@21f4d
+    V_19c4! = V_0e5a!   '@21f5e
+    V_19dc! = (RT_POT##((FX##(A_17ae!(1, 0))), (2.0)) - RT_POT##((FX##(A_17ae!(1, 1))), (2.0))) * V_0e5a! / 4.0   '@21f6f DS:2d10,2d1c
+    V_19e0! = FX##(A_17ae!(1, 0)) / 2.0   '@21fcc DS:2d10
     GOTO L_21ffc   '@21ff4
 L_21ffc:
-    V_19d8! = FX##(A_17a2!(1, 0)) / 2.0   '@21ffc DS:2d00
+    V_19e4! = FX##(A_17ae!(1, 0)) / 2.0   '@21ffc DS:2d10
 L_22029:
-    IF NOT (FX##(V_1a30!) >= 0.00200000009499490261077880859375##) THEN GOTO L_22066   '@22029 DS:2cf8
+    IF NOT (FX##(V_1a3c!) >= 0.00200000009499490261077880859375##) THEN GOTO L_22066   '@22029 DS:2d08
     L_BP0e! = FX##(V_0dec!) * V_0e5e! / V_0e20!   '@22044
     GOTO L_220ab   '@2205e
 L_22066:
-    L_BP0e! = (1.0 - RT_POT##((1.0 - V_1a30! / 0.00200000009499490261077880859375##), (2.0))) * V_0dec! * V_0e5e! / V_0e20!   '@22066 DS:2ce8,2cf8,2d00
+    L_BP0e! = (1.0 - RT_POT##((1.0 - V_1a3c! / 0.00200000009499490261077880859375##), (2.0))) * V_0dec! * V_0e5e! / V_0e20!   '@22066 DS:2cf8,2d08,2d10
 L_220ab:
-    A_18b6!(RT_CINT%(FX##(V_1a1c!))) = FX##(V_19d0!) * V_19dc! * L_BP0e! / V_0e1c!   '@220ab
-    A_1912!(RT_CINT%(FX##(V_1a1c!)), 0) = (FX##(V_19d4!) - V_19c4!) * A_18b6!(RT_CINT%(FX##(V_1a1c!)))   '@220e0
-    A_1912!(RT_CINT%(FX##(V_1a1c!)), 1) = (FX##(V_19d8!) - V_19c8!) * A_18b6!(RT_CINT%(FX##(V_1a1c!)))   '@2212a
+    A_18c2!(RT_CINT%(FX##(V_1a28!))) = FX##(V_19dc!) * V_19e8! * L_BP0e! / V_0e1c!   '@220ab
+    A_191e!(RT_CINT%(FX##(V_1a28!)), 0) = (FX##(V_19e0!) - V_19d0!) * A_18c2!(RT_CINT%(FX##(V_1a28!)))   '@220e0
+    A_191e!(RT_CINT%(FX##(V_1a28!)), 1) = (FX##(V_19e4!) - V_19d4!) * A_18c2!(RT_CINT%(FX##(V_1a28!)))   '@2212a
     ' END SUB   '@22175
 END SUB
 
@@ -3598,65 +3604,65 @@ SUB S_2218a   ' entrada de SUB/FUNCTION (B$ENRA, locais 48 bytes) (0x2218a)
     DIM L_BP32!
     DIM L_BP36!
     DIM L_BP3a!
-    ' ---- FUN_2000_218a @0x2218a  (02218a_FUN_2000_218a.lift.txt; evidence_id (assembly): ev_185bb5d5ca036de3ecb328a54c92e254f64c2e453e68e1a4cd1cc4e535448cea)
-    IF NOT (V_19e8! = 1.0) THEN GOTO L_2271a   '@2219c DS:2ce8
-    A_1746!(0, 0) = 4.0   '@221b7 DS:2d0c
-    A_1746!(1, 0) = 0.0   '@221d7 DS:2ce0
-    A_1746!(1, 1) = 0.0   '@221fa DS:2ce0
-    A_1746!(2, 0) = 0.0   '@2221b DS:2ce0
-    A_1746!(2, 1) = V_1a54!   '@2223e
-    A_1746!(3, 0) = V_1a50!   '@22262
-    A_1746!(3, 1) = V_1a54!   '@22285
-    A_1746!(4, 0) = V_1a50!   '@222a9
-    A_1746!(4, 1) = 0.0   '@222cc DS:2ce0
-    A_1746!(5, 0) = 0.0   '@222f0 DS:2ce0
-    A_1746!(5, 1) = 0.0   '@22313 DS:2ce0
-    A_1746!(6, 0) = 0.0   '@22337 DS:2ce0
-    A_1746!(6, 1) = V_1a54!   '@2235a
-    A_1774!(0, 0) = FX##(V_1a74!) + V_1a78! + 2.0 * FX##(V_1a7c!)   '@2237e DS:2d00
-    L_BP0e! = V_1a74!   '@223b0
-    FOR V_1a1c! = 1.0 TO L_BP0e!   '@223c1 DS:2ce8
-    L_BP12! = 1.0   '@223c8 DS:2ce8
-    L_BP16! = FX##(V_1a74!) - 1.0   '@223d9 DS:2cec
+    ' ---- FUN_2000_218a @0x2218a  (02218a_FUN_2000_218a.lift.txt; evidence_id (assembly): ev_9371cfc9bffd62aaccb77effa39b2fcfb87b700a8ccf2f73eb335ba7a4e5422b)
+    IF NOT (V_19f4! = 1.0) THEN GOTO L_2271a   '@2219c DS:2cf8
+    A_1752!(0, 0) = 4.0   '@221b7 DS:2d1c
+    A_1752!(1, 0) = 0.0   '@221d7 DS:2cf0
+    A_1752!(1, 1) = 0.0   '@221fa DS:2cf0
+    A_1752!(2, 0) = 0.0   '@2221b DS:2cf0
+    A_1752!(2, 1) = V_1a60!   '@2223e
+    A_1752!(3, 0) = V_1a5c!   '@22262
+    A_1752!(3, 1) = V_1a60!   '@22285
+    A_1752!(4, 0) = V_1a5c!   '@222a9
+    A_1752!(4, 1) = 0.0   '@222cc DS:2cf0
+    A_1752!(5, 0) = 0.0   '@222f0 DS:2cf0
+    A_1752!(5, 1) = 0.0   '@22313 DS:2cf0
+    A_1752!(6, 0) = 0.0   '@22337 DS:2cf0
+    A_1752!(6, 1) = V_1a60!   '@2235a
+    A_1780!(0, 0) = FX##(V_1a80!) + V_1a84! + 2.0 * FX##(V_1a88!)   '@2237e DS:2d10
+    L_BP0e! = V_1a80!   '@223b0
+    FOR V_1a28! = 1.0 TO L_BP0e!   '@223c1 DS:2cf8
+    L_BP12! = 1.0   '@223c8 DS:2cf8
+    L_BP16! = FX##(V_1a80!) - 1.0   '@223d9 DS:2cfc
     CALL MIXT_082a_Maior(L_BP12!, L_BP16!, L_BP1a!)   '@223e8
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    A_1774!(RT_CINT%(FX##(V_1a1c!)), 0) = (FX##(V_1a1c!) - 1.0) * (V_1a50! - 2.0 * FX##(V_19f8!)) / L_BP1a! + V_19f8!   '@223fa DS:2cec,2d00
-    A_1774!(RT_CINT%(FX##(V_1a1c!)), 1) = FX##(V_1a54!) - V_19f8!   '@22441
+    A_1780!(RT_CINT%(FX##(V_1a28!)), 0) = (FX##(V_1a28!) - 1.0) * (V_1a5c! - 2.0 * FX##(V_1a04!)) / L_BP1a! + V_1a04!   '@223fa DS:2cfc,2d10
+    A_1780!(RT_CINT%(FX##(V_1a28!)), 1) = FX##(V_1a60!) - V_1a04!   '@22441
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a1c!   '@22471 DS:2ce8
-    L_BP1e! = FX##(V_1a74!) + V_1a78!   '@2249c
-    FOR V_1a1c! = FX##(V_1a74!) + 1.0 TO L_BP1e!   '@224b2 DS:2ce8
-    L_BP22! = 1.0   '@224be DS:2ce8
-    L_BP26! = FX##(V_1a78!) - 1.0   '@224cf DS:2cec
+    NEXT V_1a28!   '@22471 DS:2cf8
+    L_BP1e! = FX##(V_1a80!) + V_1a84!   '@2249c
+    FOR V_1a28! = FX##(V_1a80!) + 1.0 TO L_BP1e!   '@224b2 DS:2cf8
+    L_BP22! = 1.0   '@224be DS:2cf8
+    L_BP26! = FX##(V_1a84!) - 1.0   '@224cf DS:2cfc
     CALL MIXT_082a_Maior(L_BP22!, L_BP26!, L_BP2a!)   '@224de
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    A_1774!(RT_CINT%(FX##(V_1a1c!)), 0) = (FX##(V_1a1c!) - V_1a74! - 1.0) * (V_1a50! - 2.0 * FX##(V_19f8!)) / L_BP2a! + V_19f8!   '@224f0 DS:2cec,2d00
-    A_1774!(RT_CINT%(FX##(V_1a1c!)), 1) = V_19f8!   '@2253c
+    A_1780!(RT_CINT%(FX##(V_1a28!)), 0) = (FX##(V_1a28!) - V_1a80! - 1.0) * (V_1a5c! - 2.0 * FX##(V_1a04!)) / L_BP2a! + V_1a04!   '@224f0 DS:2cfc,2d10
+    A_1780!(RT_CINT%(FX##(V_1a28!)), 1) = V_1a04!   '@2253c
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a1c!   '@22567 DS:2ce8
-    L_BP2e! = FX##(V_1a74!) + V_1a78! + V_1a7c!   '@22592
-    FOR V_1a1c! = FX##(V_1a74!) + V_1a78! + 1.0 TO L_BP2e!   '@225ad DS:2ce8
-    A_1774!(RT_CINT%(FX##(V_1a1c!)), 0) = V_19f8!   '@225be
-    L_BP32! = 1.0   '@225e8 DS:2ce8
-    L_BP36! = FX##(V_1a7c!) - 1.0   '@225f9 DS:2cec
+    NEXT V_1a28!   '@22567 DS:2cf8
+    L_BP2e! = FX##(V_1a80!) + V_1a84! + V_1a88!   '@22592
+    FOR V_1a28! = FX##(V_1a80!) + V_1a84! + 1.0 TO L_BP2e!   '@225ad DS:2cf8
+    A_1780!(RT_CINT%(FX##(V_1a28!)), 0) = V_1a04!   '@225be
+    L_BP32! = 1.0   '@225e8 DS:2cf8
+    L_BP36! = FX##(V_1a88!) - 1.0   '@225f9 DS:2cfc
     CALL MIXT_082a_Maior(L_BP32!, L_BP36!, L_BP3a!)   '@22608
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    A_1774!(RT_CINT%(FX##(V_1a1c!)), 1) = FX##(V_1a54!) - V_1a8c! - (FX##(V_1a1c!) - V_1a74! - V_1a78! - 1.0) * (FX##(V_1a90!) - V_1a8c!) / L_BP3a!   '@2261a DS:2cec
-    A_1774!(RT_CINT%(FX##(V_1a1c!) + V_1a7c!), 0) = FX##(V_1a50!) - V_19f8!   '@2266c
-    A_1774!(RT_CINT%(FX##(V_1a1c!) + V_1a7c!), 1) = A_1774!(RT_CINT%(FX##(V_1a1c!)), 1)   '@226a0
+    A_1780!(RT_CINT%(FX##(V_1a28!)), 1) = FX##(V_1a60!) - V_1a98! - (FX##(V_1a28!) - V_1a80! - V_1a84! - 1.0) * (FX##(V_1a9c!) - V_1a98!) / L_BP3a!   '@2261a DS:2cfc
+    A_1780!(RT_CINT%(FX##(V_1a28!) + V_1a88!), 0) = FX##(V_1a5c!) - V_1a04!   '@2266c
+    A_1780!(RT_CINT%(FX##(V_1a28!) + V_1a88!), 1) = A_1780!(RT_CINT%(FX##(V_1a28!)), 1)   '@226a0
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a1c!   '@226ea DS:2ce8
+    NEXT V_1a28!   '@226ea DS:2cf8
 L_2271a:
-    IF NOT (V_19e8! = 2.0) THEN GOTO L_2279e   '@2271a DS:2d00
-    A_1746!(0, 0) = 1.0   '@22735 DS:2ce8
-    A_1746!(1, 0) = V_1a50!   '@22755
-    A_1746!(1, 1) = V_1a58!   '@22778
+    IF NOT (V_19f4! = 2.0) THEN GOTO L_2279e   '@2271a DS:2d10
+    A_1752!(0, 0) = 1.0   '@22735 DS:2cf8
+    A_1752!(1, 0) = V_1a5c!   '@22755
+    A_1752!(1, 1) = V_1a64!   '@22778
 L_2279e:
-    IF NOT (V_19e8! = 3.0) THEN GOTO L_228ff   '@2279e DS:2cfc
-    A_1746!(RT_CINT%(FX##(A_1746!(0, 0)) + 1.0), 0) = A_1746!(1, 0)   '@227b9 DS:2ce8
-    A_1746!(RT_CINT%(FX##(A_1746!(0, 0)) + 1.0), 1) = A_1746!(1, 1)   '@22809 DS:2ce8
-    A_1746!(RT_CINT%(FX##(A_1746!(0, 0)) + 2.0), 0) = A_1746!(2, 0)   '@22858 DS:2d00
-    A_1746!(RT_CINT%(FX##(A_1746!(0, 0)) + 2.0), 1) = A_1746!(2, 1)   '@228a8 DS:2d00
+    IF NOT (V_19f4! = 3.0) THEN GOTO L_228ff   '@2279e DS:2d0c
+    A_1752!(RT_CINT%(FX##(A_1752!(0, 0)) + 1.0), 0) = A_1752!(1, 0)   '@227b9 DS:2cf8
+    A_1752!(RT_CINT%(FX##(A_1752!(0, 0)) + 1.0), 1) = A_1752!(1, 1)   '@22809 DS:2cf8
+    A_1752!(RT_CINT%(FX##(A_1752!(0, 0)) + 2.0), 0) = A_1752!(2, 0)   '@22858 DS:2d10
+    A_1752!(RT_CINT%(FX##(A_1752!(0, 0)) + 2.0), 1) = A_1752!(2, 1)   '@228a8 DS:2d10
 L_228ff:
     ' END SUB   '@228ff
 END SUB
@@ -3701,120 +3707,120 @@ SUB S_22914   ' entrada de SUB/FUNCTION (B$ENRA, locais 142 bytes) (0x22914)
     DIM L_BP94%
     DIM L_BP96%
     DIM L_BP98%
-    ' ---- FUN_2000_2914 @0x22914  (022914_FUN_2000_2914.lift.txt; evidence_id (assembly): ev_c2a683ac4509c0d21e8216d190a0427afa91df78504b2183b3d310bf8301a273)
+    ' ---- FUN_2000_2914 @0x22914  (022914_FUN_2000_2914.lift.txt; evidence_id (assembly): ev_d0d292a398bf56b313cdb3dfb91452084cd0b18802bcf96422f53076ba627174)
     LOCATE 8, 1   '@2291c
     COLOR RT_CINT%(FX##(V_0dc0!))   '@22937
-    PRINT "( Posicao"; V_1a18!; ")"   '@22954 DS:2d10,2d1e
+    PRINT "( Posicao"; V_1a24!; ")"   '@22954 DS:2d20,2d2e
     COLOR 7   '@22978
-    IF NOT (V_19e8! = 1.0) THEN GOTO L_22b9e   '@2298e DS:2ce8
-    PRINT ""   '@229a9 DS:2d24
-    PRINT "  (1) Bw ="; V_1a50!; "cm     "   '@229b7 DS:2d28,2d36
-    PRINT "  (2) Hw ="; V_1a54!; "cm     "   '@229db DS:2d36,2d42
-    PRINT "  (3) c'="; V_19f8!; "cm     "   '@229ff DS:2d36,2d50
-    PRINT ""   '@22a23 DS:2d24
-    PRINT "  (4) Barras na borda superior ="; V_1a74!; "    "   '@22a31 DS:2d5e,2d82
-    PRINT "  (5) Barras na borda inferior ="; V_1a78!; "    "   '@22a55 DS:2d82,2d8a
-    PRINT "  (6) Barras nas bordas laterais (por lado) ="; V_1a7c!; "    "   '@22a79 DS:2d82,2dae
-    PRINT "  (7) Distancia da primeira Barra lateral ="; V_1a8c!; "cm  "   '@22a9d DS:2de0,2e10
-    PRINT "  (8) Distancia da  ultima  Barra lateral ="; V_1a90!; "cm  "   '@22ac1 DS:2e10,2e18
-    PRINT "  (9) Bitolas utilizadas ="; A_182c!(0); ","; A_182c!(1); ","; A_182c!(2); RT_TAB$(78); ""; ""   '@22ae5 DS:2d24,2e48,2e66
-    PRINT " (10) Inclinacoes da Linha Neutra ="; A_16bc!(0)   '@22b70 DS:2e6c
+    IF NOT (V_19f4! = 1.0) THEN GOTO L_22b9e   '@2298e DS:2cf8
+    PRINT ""   '@229a9 DS:2d34
+    PRINT "  (1) Bw ="; V_1a5c!; "cm     "   '@229b7 DS:2d38,2d46
+    PRINT "  (2) Hw ="; V_1a60!; "cm     "   '@229db DS:2d46,2d52
+    PRINT "  (3) c'="; V_1a04!; "cm     "   '@229ff DS:2d46,2d60
+    PRINT ""   '@22a23 DS:2d34
+    PRINT "  (4) Barras na borda superior ="; V_1a80!; "    "   '@22a31 DS:2d6e,2d92
+    PRINT "  (5) Barras na borda inferior ="; V_1a84!; "    "   '@22a55 DS:2d92,2d9a
+    PRINT "  (6) Barras nas bordas laterais (por lado) ="; V_1a88!; "    "   '@22a79 DS:2d92,2dbe
+    PRINT "  (7) Distancia da primeira Barra lateral ="; V_1a98!; "cm  "   '@22a9d DS:2df0,2e20
+    PRINT "  (8) Distancia da  ultima  Barra lateral ="; V_1a9c!; "cm  "   '@22ac1 DS:2e20,2e28
+    PRINT "  (9) Bitolas utilizadas ="; A_1838!(0); ","; A_1838!(1); ","; A_1838!(2); RT_TAB$(78); ""; ""   '@22ae5 DS:2d34,2e58,2e76
+    PRINT " (10) Inclinacoes da Linha Neutra ="; A_16c8!(0)   '@22b70 DS:2e7c
 L_22b9e:
-    IF NOT (V_19e8! = 2.0) THEN GOTO L_22d32   '@22b9e DS:2d00
-    PRINT ""   '@22bb9 DS:2d24
-    PRINT "  (1) Diametro ="; V_1a50!; "cm     "   '@22bc7 DS:2d36,2e94
-    PRINT "  (2) Dinterno ="; V_1a58!; "cm     "   '@22beb DS:2d36,2ea8
-    PRINT "  (3) c' ="; V_19f8!; "cm      "   '@22c0f DS:2ebc,2eca
-    PRINT ""   '@22c33 DS:2d24
-    PRINT "  (4) Numero total de Barras ="; A_1774!(0, 0)   '@22c41 DS:2ed6
-    PRINT ""   '@22c6b DS:2d24
-    PRINT "  (9) Bitolas utilizadas ="; A_182c!(0); ","; A_182c!(1); ","; A_182c!(2); RT_TAB$(78); ""; ""   '@22c79 DS:2d24,2e48,2e66
-    PRINT " (10) Inclinacoes da Linha Neutra ="; A_16bc!(0)   '@22d04 DS:2e6c
+    IF NOT (V_19f4! = 2.0) THEN GOTO L_22d32   '@22b9e DS:2d10
+    PRINT ""   '@22bb9 DS:2d34
+    PRINT "  (1) Diametro ="; V_1a5c!; "cm     "   '@22bc7 DS:2d46,2ea4
+    PRINT "  (2) Dinterno ="; V_1a64!; "cm     "   '@22beb DS:2d46,2eb8
+    PRINT "  (3) c' ="; V_1a04!; "cm      "   '@22c0f DS:2ecc,2eda
+    PRINT ""   '@22c33 DS:2d34
+    PRINT "  (4) Numero total de Barras ="; A_1780!(0, 0)   '@22c41 DS:2ee6
+    PRINT ""   '@22c6b DS:2d34
+    PRINT "  (9) Bitolas utilizadas ="; A_1838!(0); ","; A_1838!(1); ","; A_1838!(2); RT_TAB$(78); ""; ""   '@22c79 DS:2d34,2e58,2e76
+    PRINT " (10) Inclinacoes da Linha Neutra ="; A_16c8!(0)   '@22d04 DS:2e7c
 L_22d32:
-    IF NOT (V_19e8! = 3.0) THEN GOTO L_22eb6   '@22d32 DS:2cfc
-    PRINT ""   '@22d4d DS:2d24
-    PRINT "  (1) Numero de Vertices da Poligonal ="; A_1746!(0, 0)   '@22d5b DS:2ef8
-    PRINT ""   '@22d85 DS:2d24
-    PRINT "  (3) c' ="; V_19f8!; "cm     "   '@22d93 DS:2d36,2ebc
-    PRINT ""   '@22db7 DS:2d24
-    PRINT "  (4) Numero total de Barras ="; A_1774!(0, 0)   '@22dc5 DS:2ed6
-    PRINT ""   '@22def DS:2d24
-    PRINT "  (9) Bitolas utilizadas ="; A_182c!(0); ","; A_182c!(1); ","; A_182c!(2); RT_TAB$(78); ""; ""   '@22dfd DS:2d24,2e48,2e66
-    PRINT " (10) Inclinacoes da Linha Neutra ="; A_16bc!(0)   '@22e88 DS:2e6c
+    IF NOT (V_19f4! = 3.0) THEN GOTO L_22eb6   '@22d32 DS:2d0c
+    PRINT ""   '@22d4d DS:2d34
+    PRINT "  (1) Numero de Vertices da Poligonal ="; A_1752!(0, 0)   '@22d5b DS:2f08
+    PRINT ""   '@22d85 DS:2d34
+    PRINT "  (3) c' ="; V_1a04!; "cm     "   '@22d93 DS:2d46,2ecc
+    PRINT ""   '@22db7 DS:2d34
+    PRINT "  (4) Numero total de Barras ="; A_1780!(0, 0)   '@22dc5 DS:2ee6
+    PRINT ""   '@22def DS:2d34
+    PRINT "  (9) Bitolas utilizadas ="; A_1838!(0); ","; A_1838!(1); ","; A_1838!(2); RT_TAB$(78); ""; ""   '@22dfd DS:2d34,2e58,2e76
+    PRINT " (10) Inclinacoes da Linha Neutra ="; A_16c8!(0)   '@22e88 DS:2e7c
 L_22eb6:
 L_22ebb:
-    V_19a8$ = ""   '@22ec0 DS:2d24
+    V_19b4$ = ""   '@22ec0 DS:2d34
     COLOR 7   '@22ed2
     LOCATE 22, 1   '@22ee8
-    PRINT " item , Novo Valor  *NAO* "; RT_TAB$(80); "";   '@22f03 DS:2d24,2f24
+    PRINT " item , Novo Valor  *NAO* "; RT_TAB$(80); "";   '@22f03 DS:2d34,2f34
     LOCATE 22, 27   '@22f23
     CALL MIXT_07f1_LimpaTeclado   '@22f41
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    CALL MIXT_021e_Le4Campos(V_199c$, V_19a0$, V_19a4$, V_19a8$)   '@22f4b
+    CALL MIXT_021e_Le4Campos(V_19a8$, V_19ac$, V_19b0$, V_19b4$)   '@22f4b
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    IF NOT (LEN(V_199c$) = 0) THEN GOTO L_22f94   '@22f65
-    V_199c$ = "FIM"   '@22f7a DS:2f42
+    IF NOT (LEN(V_19a8$) = 0) THEN GOTO L_22f94   '@22f65
+    V_19a8$ = "FIM"   '@22f7a DS:2f52
     GOTO L_2551e   '@22f8c
 L_22f94:
-    IF NOT (VAL(V_19a0$) < 0.0#) THEN GOTO L_22fca   '@22f94 DS:2f4a
+    IF NOT (VAL(V_19ac$) < 0.0#) THEN GOTO L_22fca   '@22f94 DS:2f5a
     BEEP   '@22fb8
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_22ebb   '@22fc2
 L_22fca:
-    IF NOT (V_19e8! = 1.0) THEN GOTO L_23331   '@22fca DS:2ce8
-    L_BP12# = VAL(V_199c$)   '@22fe5
-    IF NOT (L_BP12# = 1.0#) THEN GOTO L_2305e   '@22ffe DS:2f52
-    IF NOT (VAL(V_19a0$) > 0.0#) THEN GOTO L_23056   '@23018 DS:2f4a
-    V_1a50! = VAL(V_19a0$)   '@2303c
+    IF NOT (V_19f4! = 1.0) THEN GOTO L_23331   '@22fca DS:2cf8
+    L_BP12# = VAL(V_19a8$)   '@22fe5
+    IF NOT (L_BP12# = 1.0#) THEN GOTO L_2305e   '@22ffe DS:2f62
+    IF NOT (VAL(V_19ac$) > 0.0#) THEN GOTO L_23056   '@23018 DS:2f5a
+    V_1a5c! = VAL(V_19ac$)   '@2303c
 L_23056:
     GOTO L_2332c   '@23056
 L_2305e:
-    IF NOT (L_BP12# = 2.0#) THEN GOTO L_230b9   '@2305f DS:2f5a
-    IF NOT (VAL(V_19a0$) > 0.0#) THEN GOTO L_230b1   '@23073 DS:2f4a
-    V_1a54! = VAL(V_19a0$)   '@23097
+    IF NOT (L_BP12# = 2.0#) THEN GOTO L_230b9   '@2305f DS:2f6a
+    IF NOT (VAL(V_19ac$) > 0.0#) THEN GOTO L_230b1   '@23073 DS:2f5a
+    V_1a60! = VAL(V_19ac$)   '@23097
 L_230b1:
     GOTO L_2332c   '@230b1
 L_230b9:
-    IF NOT (L_BP12# = 3.0#) THEN GOTO L_23114   '@230ba DS:2f62
-    IF NOT (VAL(V_19a0$) > 0.0#) THEN GOTO L_2310c   '@230ce DS:2f4a
-    V_19f8! = VAL(V_19a0$)   '@230f2
+    IF NOT (L_BP12# = 3.0#) THEN GOTO L_23114   '@230ba DS:2f72
+    IF NOT (VAL(V_19ac$) > 0.0#) THEN GOTO L_2310c   '@230ce DS:2f5a
+    V_1a04! = VAL(V_19ac$)   '@230f2
 L_2310c:
     GOTO L_2332c   '@2310c
 L_23114:
-    IF NOT (L_BP12# = 4.0#) THEN GOTO L_2316f   '@23115 DS:2f6a
-    IF NOT (VAL(V_19a0$) >= 0.0#) THEN GOTO L_23167   '@23129 DS:2f4a
-    V_1a74! = VAL(V_19a0$)   '@2314d
+    IF NOT (L_BP12# = 4.0#) THEN GOTO L_2316f   '@23115 DS:2f7a
+    IF NOT (VAL(V_19ac$) >= 0.0#) THEN GOTO L_23167   '@23129 DS:2f5a
+    V_1a80! = VAL(V_19ac$)   '@2314d
 L_23167:
     GOTO L_2332c   '@23167
 L_2316f:
-    IF NOT (L_BP12# = 5.0#) THEN GOTO L_231ca   '@23170 DS:2f72
-    IF NOT (VAL(V_19a0$) >= 0.0#) THEN GOTO L_231c2   '@23184 DS:2f4a
-    V_1a78! = VAL(V_19a0$)   '@231a8
+    IF NOT (L_BP12# = 5.0#) THEN GOTO L_231ca   '@23170 DS:2f82
+    IF NOT (VAL(V_19ac$) >= 0.0#) THEN GOTO L_231c2   '@23184 DS:2f5a
+    V_1a84! = VAL(V_19ac$)   '@231a8
 L_231c2:
     GOTO L_2332c   '@231c2
 L_231ca:
-    IF NOT (L_BP12# = 6.0#) THEN GOTO L_23225   '@231cb DS:2f7a
-    IF NOT (VAL(V_19a0$) >= 0.0#) THEN GOTO L_2321d   '@231df DS:2f4a
-    V_1a7c! = VAL(V_19a0$)   '@23203
+    IF NOT (L_BP12# = 6.0#) THEN GOTO L_23225   '@231cb DS:2f8a
+    IF NOT (VAL(V_19ac$) >= 0.0#) THEN GOTO L_2321d   '@231df DS:2f5a
+    V_1a88! = VAL(V_19ac$)   '@23203
 L_2321d:
     GOTO L_2332c   '@2321d
 L_23225:
-    IF NOT (L_BP12# = 7.0#) THEN GOTO L_23280   '@23226 DS:2f82
-    IF NOT (VAL(V_19a0$) >= 0.0#) THEN GOTO L_23278   '@2323a DS:2f4a
-    V_1a8c! = VAL(V_19a0$)   '@2325e
+    IF NOT (L_BP12# = 7.0#) THEN GOTO L_23280   '@23226 DS:2f92
+    IF NOT (VAL(V_19ac$) >= 0.0#) THEN GOTO L_23278   '@2323a DS:2f5a
+    V_1a98! = VAL(V_19ac$)   '@2325e
 L_23278:
     GOTO L_2332c   '@23278
 L_23280:
-    IF NOT (L_BP12# = 8.0#) THEN GOTO L_232db   '@23281 DS:2f8a
-    IF NOT (VAL(V_19a0$) >= 0.0#) THEN GOTO L_232d3   '@23295 DS:2f4a
-    V_1a90! = VAL(V_19a0$)   '@232b9
+    IF NOT (L_BP12# = 8.0#) THEN GOTO L_232db   '@23281 DS:2f9a
+    IF NOT (VAL(V_19ac$) >= 0.0#) THEN GOTO L_232d3   '@23295 DS:2f5a
+    V_1a9c! = VAL(V_19ac$)   '@232b9
 L_232d3:
     GOTO L_2332c   '@232d3
 L_232db:
-    IF NOT (L_BP12# = 9.0#) THEN GOTO L_232f8   '@232dc DS:2f92
+    IF NOT (L_BP12# = 9.0#) THEN GOTO L_232f8   '@232dc DS:2fa2
     GOTO L_2332c   '@232f0
 L_232f8:
-    IF NOT (L_BP12# = 10.0#) THEN GOTO L_23315   '@232f9 DS:2f9a
+    IF NOT (L_BP12# = 10.0#) THEN GOTO L_23315   '@232f9 DS:2faa
     GOTO L_2332c   '@2330d
 L_23315:
     BEEP   '@23315
@@ -3822,56 +3828,56 @@ L_23315:
     GOTO L_22ebb   '@2331f
 L_2332c:
 L_23331:
-    IF NOT (V_19e8! = 2.0) THEN GOTO L_237a7   '@23331 DS:2d00
-    L_BP1a# = VAL(V_199c$)   '@2334c
-    IF NOT (L_BP1a# = 1.0#) THEN GOTO L_233d6   '@23365 DS:2f52
-    IF NOT (VAL(V_19a0$) > 0.0#) THEN GOTO L_233bd   '@2337f DS:2f4a
-    V_1a50! = VAL(V_19a0$)   '@233a3
+    IF NOT (V_19f4! = 2.0) THEN GOTO L_237a7   '@23331 DS:2d10
+    L_BP1a# = VAL(V_19a8$)   '@2334c
+    IF NOT (L_BP1a# = 1.0#) THEN GOTO L_233d6   '@23365 DS:2f62
+    IF NOT (VAL(V_19ac$) > 0.0#) THEN GOTO L_233bd   '@2337f DS:2f5a
+    V_1a5c! = VAL(V_19ac$)   '@233a3
 L_233bd:
-    V_1a54! = V_1a50!   '@233bd
+    V_1a60! = V_1a5c!   '@233bd
     GOTO L_237a2   '@233ce
 L_233d6:
-    IF NOT (L_BP1a# = 2.0#) THEN GOTO L_2346e   '@233d7 DS:2f5a
-    L_BP1c% = (VAL(V_19a0$) >= 0.0#)   '@233eb DS:2d0c,2f4a
-    IF NOT ((FX##(VAL(V_19a0$)) < V_1a50! - 4.0 * FX##(V_19f8!) AND L_BP1c%) <> 0) THEN GOTO L_23466   '@2342b
-    V_1a58! = VAL(V_19a0$)   '@2344c
+    IF NOT (L_BP1a# = 2.0#) THEN GOTO L_2346e   '@233d7 DS:2f6a
+    L_BP1c% = (VAL(V_19ac$) >= 0.0#)   '@233eb DS:2d1c,2f5a
+    IF NOT ((FX##(VAL(V_19ac$)) < V_1a5c! - 4.0 * FX##(V_1a04!) AND L_BP1c%) <> 0) THEN GOTO L_23466   '@2342b
+    V_1a64! = VAL(V_19ac$)   '@2344c
 L_23466:
     GOTO L_237a2   '@23466
 L_2346e:
-    IF NOT (L_BP1a# = 3.0#) THEN GOTO L_234c9   '@2346f DS:2f62
-    IF NOT (VAL(V_19a0$) > 0.0#) THEN GOTO L_234c1   '@23483 DS:2f4a
-    V_19f8! = VAL(V_19a0$)   '@234a7
+    IF NOT (L_BP1a# = 3.0#) THEN GOTO L_234c9   '@2346f DS:2f72
+    IF NOT (VAL(V_19ac$) > 0.0#) THEN GOTO L_234c1   '@23483 DS:2f5a
+    V_1a04! = VAL(V_19ac$)   '@234a7
 L_234c1:
     GOTO L_237a2   '@234c1
 L_234c9:
-    IF NOT (L_BP1a# = 4.0#) THEN GOTO L_23751   '@234ca DS:2f6a
-    L_BP1e% = (LEN(V_19a0$) > 0)   '@234de DS:2f4a
-    IF NOT ((VAL(V_19a0$) >= 0.0# AND L_BP1e%) <> 0) THEN GOTO L_2355f   '@23500
-    A_1774!(0, 0) = VAL(V_19a0$)   '@23521
+    IF NOT (L_BP1a# = 4.0#) THEN GOTO L_23751   '@234ca DS:2f7a
+    L_BP1e% = (LEN(V_19ac$) > 0)   '@234de DS:2f5a
+    IF NOT ((VAL(V_19ac$) >= 0.0# AND L_BP1e%) <> 0) THEN GOTO L_2355f   '@23500
+    A_1780!(0, 0) = VAL(V_19ac$)   '@23521
     GOSUB L_2417c   '@2354a
     GOTO L_23717   '@23557
 L_2355f:
     LOCATE 22, 7   '@2355f
-    PRINT " "; RT_TAB$(79); ""; " "   '@2357d DS:2d24,2fa2
+    PRINT " "; RT_TAB$(79); ""; " "   '@2357d DS:2d34,2fb2
     LOCATE 22, 1   '@235a6
-    PRINT " Deseja gerar as Coordenadas das Barras Novamente  S/*N* ";   '@235c1 DS:2fa8
+    PRINT " Deseja gerar as Coordenadas das Barras Novamente  S/*N* ";   '@235c1 DS:2fb8
     CALL MIXT_07f1_LimpaTeclado   '@235cf
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    RT_LINEINPUT "", V_199c$   '@235d9 DS:2d24
+    RT_LINEINPUT "", V_19a8$   '@235d9 DS:2d34
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
     LOCATE 22, 7   '@235f3
-    PRINT " "; RT_TAB$(79); ""; " "   '@23611 DS:2d24,2fa2
-    IF NOT (UCASE$(V_199c$) = "S") THEN GOTO L_23700   '@2363a DS:2fe6
+    PRINT " "; RT_TAB$(79); ""; " "   '@23611 DS:2d34,2fb2
+    IF NOT (UCASE$(V_19a8$) = "S") THEN GOTO L_23700   '@2363a DS:2ff6
     RT_VIEWPRINT 9, 25   '@23657
     RT_CLS 2   '@23669
-    PRINT " Secao CIRCULAR       Diametro"; V_1a50!;   '@23677 DS:2fec
-    IF NOT (V_1a58! > 0.0) THEN GOTO L_236d0   '@23692 DS:2ce0
-    PRINT "    Dinterno"; V_1a58!   '@236ad DS:300e
+    PRINT " Secao CIRCULAR       Diametro"; V_1a5c!;   '@23677 DS:2ffc
+    IF NOT (V_1a64! > 0.0) THEN GOTO L_236d0   '@23692 DS:2cf0
+    PRINT "    Dinterno"; V_1a64!   '@236ad DS:301e
     GOTO L_236de   '@236c8
 L_236d0:
-    PRINT ""   '@236d0 DS:2d24
+    PRINT ""   '@236d0 DS:2d34
 L_236de:
-    V_19a8$ = "CORRECAO"   '@236de DS:301e
+    V_19b4$ = "CORRECAO"   '@236de DS:302e
     GOTO L_2551e   '@236f0
 L_23700:
     GOSUB L_2417c   '@23700
@@ -3881,10 +3887,10 @@ L_23717:
     RT_VIEWPRINT 6, 25   '@23737
     GOTO L_237a2   '@23749
 L_23751:
-    IF NOT (L_BP1a# = 9.0#) THEN GOTO L_2376e   '@23752 DS:2f92
+    IF NOT (L_BP1a# = 9.0#) THEN GOTO L_2376e   '@23752 DS:2fa2
     GOTO L_237a2   '@23766
 L_2376e:
-    IF NOT (L_BP1a# = 10.0#) THEN GOTO L_2378b   '@2376f DS:2f9a
+    IF NOT (L_BP1a# = 10.0#) THEN GOTO L_2378b   '@2376f DS:2faa
     GOTO L_237a2   '@23783
 L_2378b:
     BEEP   '@2378b
@@ -3892,12 +3898,12 @@ L_2378b:
     GOTO L_22ebb   '@23795
 L_237a2:
 L_237a7:
-    IF NOT (V_19e8! = 3.0) THEN GOTO L_23b89   '@237a7 DS:2cfc
-    L_BP26# = VAL(V_199c$)   '@237c2
-    IF NOT (L_BP26# = 1.0#) THEN GOTO L_238a8   '@237db DS:2f52
-    L_BP28% = (LEN(V_19a0$) > 0)   '@237f5 DS:2f62
-    IF NOT ((VAL(V_19a0$) >= 3.0# AND L_BP28%) <> 0) THEN GOTO L_23861   '@23817
-    A_1746!(0, 0) = VAL(V_19a0$)   '@23838
+    IF NOT (V_19f4! = 3.0) THEN GOTO L_23b89   '@237a7 DS:2d0c
+    L_BP26# = VAL(V_19a8$)   '@237c2
+    IF NOT (L_BP26# = 1.0#) THEN GOTO L_238a8   '@237db DS:2f62
+    L_BP28% = (LEN(V_19ac$) > 0)   '@237f5 DS:2f72
+    IF NOT ((VAL(V_19ac$) >= 3.0# AND L_BP28%) <> 0) THEN GOTO L_23861   '@23817
+    A_1752!(0, 0) = VAL(V_19ac$)   '@23838
 L_23861:
     GOSUB L_24aaf   '@23861
     RT_VIEWPRINT 8, 25   '@2386e
@@ -3905,32 +3911,32 @@ L_23861:
     RT_VIEWPRINT 6, 25   '@2388e
     GOTO L_23b84   '@238a0
 L_238a8:
-    IF NOT (L_BP26# = 3.0#) THEN GOTO L_238df   '@238a9 DS:2f62
-    V_19f8! = VAL(V_19a0$)   '@238bd
+    IF NOT (L_BP26# = 3.0#) THEN GOTO L_238df   '@238a9 DS:2f72
+    V_1a04! = VAL(V_19ac$)   '@238bd
     GOTO L_23b84   '@238d7
 L_238df:
-    IF NOT (L_BP26# = 4.0#) THEN GOTO L_23b33   '@238e0 DS:2f6a
-    L_BP2a% = (LEN(V_19a0$) > 0)   '@238f4 DS:2f4a
-    IF NOT ((VAL(V_19a0$) >= 0.0# AND L_BP2a%) <> 0) THEN GOTO L_23975   '@23916
-    A_1774!(0, 0) = VAL(V_19a0$)   '@23937
+    IF NOT (L_BP26# = 4.0#) THEN GOTO L_23b33   '@238e0 DS:2f7a
+    L_BP2a% = (LEN(V_19ac$) > 0)   '@238f4 DS:2f5a
+    IF NOT ((VAL(V_19ac$) >= 0.0# AND L_BP2a%) <> 0) THEN GOTO L_23975   '@23916
+    A_1780!(0, 0) = VAL(V_19ac$)   '@23937
     GOSUB L_2417c   '@23960
     GOTO L_23af9   '@2396d
 L_23975:
     LOCATE 22, 7   '@23975
-    PRINT " "; RT_TAB$(79); ""; " "   '@23993 DS:2d24,2fa2
+    PRINT " "; RT_TAB$(79); ""; " "   '@23993 DS:2d34,2fb2
     LOCATE 22, 1   '@239bc
-    PRINT " Deseja gerar as Coordenadas das Barras Novamente  S/*N* ";   '@239d7 DS:2fa8
+    PRINT " Deseja gerar as Coordenadas das Barras Novamente  S/*N* ";   '@239d7 DS:2fb8
     CALL MIXT_07f1_LimpaTeclado   '@239e5
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    RT_LINEINPUT "", V_199c$   '@239ef DS:2d24
+    RT_LINEINPUT "", V_19a8$   '@239ef DS:2d34
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
     LOCATE 22, 7   '@23a09
-    PRINT " "; RT_TAB$(79); ""; " "   '@23a27 DS:2d24,2fa2
-    IF NOT (UCASE$(V_199c$) = "S") THEN GOTO L_23ae2   '@23a50 DS:2fe6
+    PRINT " "; RT_TAB$(79); ""; " "   '@23a27 DS:2d34,2fb2
+    IF NOT (UCASE$(V_19a8$) = "S") THEN GOTO L_23ae2   '@23a50 DS:2ff6
     RT_VIEWPRINT 9, 25   '@23a6d
     RT_CLS 2   '@23a7f
-    PRINT " Secao POLIGONAL      "; A_1746!(0, 0); "Vertices"   '@23a8d DS:302a,3044
-    V_19a8$ = "CORRECAO"   '@23ac0 DS:301e
+    PRINT " Secao POLIGONAL      "; A_1752!(0, 0); "Vertices"   '@23a8d DS:303a,3054
+    V_19b4$ = "CORRECAO"   '@23ac0 DS:302e
     GOTO L_2551e   '@23ad2
 L_23ae2:
     GOSUB L_2417c   '@23ae2
@@ -3940,10 +3946,10 @@ L_23af9:
     RT_VIEWPRINT 6, 25   '@23b19
     GOTO L_23b84   '@23b2b
 L_23b33:
-    IF NOT (L_BP26# = 9.0#) THEN GOTO L_23b50   '@23b34 DS:2f92
+    IF NOT (L_BP26# = 9.0#) THEN GOTO L_23b50   '@23b34 DS:2fa2
     GOTO L_23b84   '@23b48
 L_23b50:
-    IF NOT (L_BP26# = 10.0#) THEN GOTO L_23b6d   '@23b51 DS:2f9a
+    IF NOT (L_BP26# = 10.0#) THEN GOTO L_23b6d   '@23b51 DS:2faa
     GOTO L_23b84   '@23b65
 L_23b6d:
     BEEP   '@23b6d
@@ -3951,290 +3957,290 @@ L_23b6d:
     GOTO L_22ebb   '@23b77
 L_23b84:
 L_23b89:
-    L_BP2c% = (V_19e8! = 3.0 OR (V_19e8! = 2.0 OR V_19e8! = 1.0))   '@23b89 DS:2ce8,2cfc,2d00
-    L_BP2e% = (V_199c$ = "9")   '@23be8 DS:3050
-    IF NOT (((V_199c$ = "10" OR L_BP2e%) AND L_BP2c%) <> 0) THEN GOTO L_2416f   '@23c00 DS:3056
-    L_BP36# = VAL(V_199c$)   '@23c18
-    IF NOT (L_BP36# = 9.0#) THEN GOTO L_23df6   '@23c31 DS:2f92
-    L_BP3a! = A_182c!(0)   '@23c4b
-    L_BP3e! = A_182c!(1)   '@23c69
-    L_BP42! = A_182c!(2)   '@23c85
-    IF NOT (LEN(V_19a0$) > 0) THEN GOTO L_23ce1   '@23ca4
-    A_182c!(0) = VAL(V_19a0$)   '@23cb9
+    L_BP2c% = (V_19f4! = 3.0 OR (V_19f4! = 2.0 OR V_19f4! = 1.0))   '@23b89 DS:2cf8,2d0c,2d10
+    L_BP2e% = (V_19a8$ = "9")   '@23be8 DS:3060
+    IF NOT (((V_19a8$ = "10" OR L_BP2e%) AND L_BP2c%) <> 0) THEN GOTO L_2416f   '@23c00 DS:3066
+    L_BP36# = VAL(V_19a8$)   '@23c18
+    IF NOT (L_BP36# = 9.0#) THEN GOTO L_23df6   '@23c31 DS:2fa2
+    L_BP3a! = A_1838!(0)   '@23c4b
+    L_BP3e! = A_1838!(1)   '@23c69
+    L_BP42! = A_1838!(2)   '@23c85
+    IF NOT (LEN(V_19ac$) > 0) THEN GOTO L_23ce1   '@23ca4
+    A_1838!(0) = VAL(V_19ac$)   '@23cb9
 L_23ce1:
-    IF NOT (LEN(V_19a4$) > 0) THEN GOTO L_23d1c   '@23ce1
-    A_182c!(1) = VAL(V_19a4$)   '@23cf6
+    IF NOT (LEN(V_19b0$) > 0) THEN GOTO L_23d1c   '@23ce1
+    A_1838!(1) = VAL(V_19b0$)   '@23cf6
 L_23d1c:
-    IF NOT (LEN(V_19a8$) > 0) THEN GOTO L_23d5a   '@23d1c
-    A_182c!(2) = VAL(V_19a8$)   '@23d31
+    IF NOT (LEN(V_19b4$) > 0) THEN GOTO L_23d5a   '@23d1c
+    A_1838!(2) = VAL(V_19b4$)   '@23d31
 L_23d5a:
     GOSUB L_25403   '@23d5a
-    IF NOT (V_199c$ = "*") THEN GOTO L_23dee   '@23d67 DS:305c
-    A_182c!(0) = L_BP3a!   '@23d7e
-    A_182c!(1) = L_BP3e!   '@23d9c
-    A_182c!(2) = L_BP42!   '@23db8
+    IF NOT (V_19a8$ = "*") THEN GOTO L_23dee   '@23d67 DS:306c
+    A_1838!(0) = L_BP3a!   '@23d7e
+    A_1838!(1) = L_BP3e!   '@23d9c
+    A_1838!(2) = L_BP42!   '@23db8
     BEEP   '@23dd7
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_22ebb   '@23de1
 L_23dee:
     GOTO L_2416a   '@23dee
 L_23df6:
-    IF NOT (L_BP36# = 10.0#) THEN GOTO L_2416a   '@23df7 DS:2f9a
-    L_BP44% = (LEN(V_19a0$) > 0)   '@23e0b DS:2f4a
-    IF NOT ((VAL(V_19a0$) > 0.0# AND L_BP44%) <> 0) THEN GOTO L_23e76   '@23e2d
-    A_16bc!(0) = VAL(V_19a0$)   '@23e4e
+    IF NOT (L_BP36# = 10.0#) THEN GOTO L_2416a   '@23df7 DS:2faa
+    L_BP44% = (LEN(V_19ac$) > 0)   '@23e0b DS:2f5a
+    IF NOT ((VAL(V_19ac$) > 0.0# AND L_BP44%) <> 0) THEN GOTO L_23e76   '@23e2d
+    A_16c8!(0) = VAL(V_19ac$)   '@23e4e
 L_23e76:
 L_23e7b:
     LOCATE 22, 1   '@23e80
-    PRINT RT_TAB$(80); "";   '@23e9b DS:2d24
-    L_BP48! = A_16bc!(0)   '@23eb2
-    FOR V_1a0c! = 1.0 TO L_BP48!   '@23ed1 DS:2ce8
-    LOCATE 22, RT_CINT%(FX##(V_1a0c!) * 15.0 - 14.0)   '@23ed8 DS:3062,3066
-    PRINT STR$(V_1a0c!); ")"; A_16bc!(RT_CINT%(FX##(V_1a0c!)))   '@23f07 DS:2d1e
+    PRINT RT_TAB$(80); "";   '@23e9b DS:2d34
+    L_BP48! = A_16c8!(0)   '@23eb2
+    FOR V_1a18! = 1.0 TO L_BP48!   '@23ed1 DS:2cf8
+    LOCATE 22, RT_CINT%(FX##(V_1a18!) * 15.0 - 14.0)   '@23ed8 DS:3072,3076
+    PRINT STR$(V_1a18!); ")"; A_16c8!(RT_CINT%(FX##(V_1a18!)))   '@23f07 DS:2d2e
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a0c!   '@23f4b DS:2ce8
+    NEXT V_1a18!   '@23f4b DS:2cf8
 L_23f7b:
     LOCATE 23, 1   '@23f80
-    PRINT " ordem , Inclinacao em Graus (0 A 360)  *FIM* "; RT_TAB$(79); ""; "";   '@23f9b DS:2d24,306a
+    PRINT " ordem , Inclinacao em Graus (0 A 360)  *FIM* "; RT_TAB$(79); ""; "";   '@23f9b DS:2d34,307a
     LOCATE , 48   '@23fc4
     CALL MIXT_07f1_LimpaTeclado   '@23fdd
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    CALL MIXT_0049_Le2Campos(V_199c$, V_19a0$)   '@23fe7
+    CALL MIXT_0049_Le2Campos(V_19a8$, V_19ac$)   '@23fe7
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    IF NOT (LEN(V_199c$) > 0) THEN GOTO L_24130   '@23ff9
-    L_BP4a% = (VAL(V_199c$) < 1.0#)   '@2400e DS:2f52
-    IF NOT ((FX##(VAL(V_199c$)) > FX##(A_16bc!(0)) OR L_BP4a%) <> 0) THEN GOTO L_24084   '@24051
+    IF NOT (LEN(V_19a8$) > 0) THEN GOTO L_24130   '@23ff9
+    L_BP4a% = (VAL(V_19a8$) < 1.0#)   '@2400e DS:2f62
+    IF NOT ((FX##(VAL(V_19a8$)) > FX##(A_16c8!(0)) OR L_BP4a%) <> 0) THEN GOTO L_24084   '@24051
     BEEP   '@24072
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_23f7b   '@2407c
 L_24084:
-    L_BP4c% = (VAL(V_19a0$) < 0.0#)   '@24084 DS:2f4a,309c
-    IF NOT ((VAL(V_19a0$) > 360.0# OR L_BP4c%) <> 0) THEN GOTO L_240ea   '@240b7
+    L_BP4c% = (VAL(V_19ac$) < 0.0#)   '@24084 DS:2f5a,30ac
+    IF NOT ((VAL(V_19ac$) > 360.0# OR L_BP4c%) <> 0) THEN GOTO L_240ea   '@240b7
     BEEP   '@240d8
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_23f7b   '@240e2
 L_240ea:
-    A_16bc!(RT_CINT%(FX##(VAL(V_199c$)))) = VAL(V_19a0$)   '@240ea
+    A_16c8!(RT_CINT%(FX##(VAL(V_19a8$)))) = VAL(V_19ac$)   '@240ea
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_23e7b   '@24123
 L_24130:
     LOCATE 23, 1   '@24130
-    PRINT RT_TAB$(80); "";   '@2414b DS:2d24
+    PRINT RT_TAB$(80); "";   '@2414b DS:2d34
     GOTO L_2416a   '@24162
 L_2416a:
 L_2416f:
     GOTO L_2551e   '@2416f
-    ' ---- F_24177 @0x24177  (024177_F_24177.lift.txt; evidence_id (assembly): ev_ca253dbc0ba83c9f78b000634eed22b087b701aa5f1f351b985aa930e9e4e4f2)
+    ' ---- F_24177 @0x24177  (024177_F_24177.lift.txt; evidence_id (assembly): ev_e5bca1ff72c1983120037a8632ebfe8f0343bae56b934eb7d335be2a4a25d886)
 L_2417c:   ' sub-rotina (alvo de GOSUB); entrada vinda de 022914_FUN_2000_2914
-    IF NOT (A_1774!(0, 0) > 40.0) THEN GOTO L_241d7   '@24181 DS:30a4
-    L_BP50! = 0.0   '@241ab DS:2ce0
-    L_BP54! = 1.0   '@241bc DS:2ce8
+    IF NOT (A_1780!(0, 0) > 40.0) THEN GOTO L_241d7   '@24181 DS:30b4
+    L_BP50! = 0.0   '@241ab DS:2cf0
+    L_BP54! = 1.0   '@241bc DS:2cf8
     CALL MIXT_0dbe_GuardaTela(L_BP50!, L_BP54!, V_0dcc$)   '@241c6
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
 L_241d7:
-    V_1a14! = 1.0   '@241d7 DS:2ce8
+    V_1a20! = 1.0   '@241d7 DS:2cf8
 L_241ed:
-    L_BP58! = FX##(V_1a14!) + 39.0   '@241f2 DS:30a8
-    L_BP5c! = A_1774!(0, 0)   '@24207
+    L_BP58! = FX##(V_1a20!) + 39.0   '@241f2 DS:30b8
+    L_BP5c! = A_1780!(0, 0)   '@24207
     CALL MIXT_0877_Menor(L_BP58!, L_BP5c!, L_BP60!)   '@24221
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    A_1774!(0, 0) = L_BP5c!   '@24233
-    V_1a1c! = L_BP60!   '@2424d
+    A_1780!(0, 0) = L_BP5c!   '@24233
+    V_1a28! = L_BP60!   '@2424d
     GOSUB L_24311   '@24257
-    IF NOT (A_1774!(0, 0) > 40.0) THEN GOTO L_242ba   '@24264 DS:30a4
-    L_BP64! = 1.0   '@2428e DS:2ce8
-    L_BP68! = 0.0   '@2429f DS:2ce0
+    IF NOT (A_1780!(0, 0) > 40.0) THEN GOTO L_242ba   '@24264 DS:30b4
+    L_BP64! = 1.0   '@2428e DS:2cf8
+    L_BP68! = 0.0   '@2429f DS:2cf0
     CALL MIXT_0dbe_GuardaTela(L_BP64!, L_BP68!, V_0dcc$)   '@242a9
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
 L_242ba:
-    IF NOT (A_1774!(0, 0) = V_1a1c!) THEN GOTO L_242ee   '@242ba
+    IF NOT (A_1780!(0, 0) = V_1a28!) THEN GOTO L_242ee   '@242ba
     RETURN   '@242e4
 L_242ee:
-    V_1a14! = FX##(V_1a1c!) + 1.0   '@242ee DS:2ce8
+    V_1a20! = FX##(V_1a28!) + 1.0   '@242ee DS:2cf8
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_241ed   '@24304
-    ' ---- F_2430c @0x2430c  (02430c_F_2430c.lift.txt; evidence_id (assembly): ev_6e4574ecd24fafa439378f3f42ff6e545063f718f0acf1ceb270d5de763bf346)
+    ' ---- F_2430c @0x2430c  (02430c_F_2430c.lift.txt; evidence_id (assembly): ev_e642c2cf70e0dd8e30f4a56a83a5424a83a452776f7f87de5917a27fdc16e0e4)
 L_24311:   ' sub-rotina (alvo de GOSUB); entrada vinda de 024177_F_24177
-    V_19a8$ = "*"   '@24316 DS:305c
+    V_19b4$ = "*"   '@24316 DS:306c
     LOCATE 22, 1   '@24328
-    PRINT RT_TAB$(80); "";   '@24343 DS:2d24
+    PRINT RT_TAB$(80); "";   '@24343 DS:2d34
 L_2435f:
-    COLOR RT_CINT%(FX##(V_0dc0!)), RT_CINT%(4.0 * FX##(V_0dc8!))   '@24364 DS:2d0c
-    L_BP6c! = V_1a1c!   '@24395
-    FOR V_1a0c! = V_1a14! TO L_BP6c!   '@243a6 DS:2ce8
+    COLOR RT_CINT%(FX##(V_0dc0!)), RT_CINT%(4.0 * FX##(V_0dc8!))   '@24364 DS:2d1c
+    L_BP6c! = V_1a28!   '@24395
+    FOR V_1a18! = V_1a20! TO L_BP6c!   '@243a6 DS:2cf8
     COLOR RT_CINT%(FX##(V_0dc0!))   '@243ae
-    IF NOT ((FX##(V_1a0c!) - 1.0) / 10.0 = RT_CLNG&(FX##(V_1a0c!) - 1.0) \ 10&) THEN GOTO L_24491   '@243cb DS:2cec,2cf4
-    LOCATE 9, 19& * (RT_CLNG&(FX##(V_1a0c!) - V_1a14!) \ 10&) + 1&   '@2440c
+    IF NOT ((FX##(V_1a18!) - 1.0) / 10.0 = RT_CLNG&(FX##(V_1a18!) - 1.0) \ 10&) THEN GOTO L_24491   '@243cb DS:2cfc,2d04
+    LOCATE 9, 19& * (RT_CLNG&(FX##(V_1a18!) - V_1a20!) \ 10&) + 1&   '@2440c
     PRINT CHR$(218); RT_STRINGC$((14), (196)); CHR$(191)   '@24456
 L_24491:
-    LOCATE RT_CINT%(FX##(V_1a0c!) - 10& * (RT_CLNG&(FX##(V_1a0c!) - 1.0) \ 10&) + 9.0#), 19& * (RT_CLNG&(FX##(V_1a0c!) - V_1a14!) \ 10&) + 1&   '@24491 DS:2cec,2f92
+    LOCATE RT_CINT%(FX##(V_1a18!) - 10& * (RT_CLNG&(FX##(V_1a18!) - 1.0) \ 10&) + 9.0#), 19& * (RT_CLNG&(FX##(V_1a18!) - V_1a20!) \ 10&) + 1&   '@24491 DS:2cfc,2fa2
     PRINT CHR$(179);   '@24514
     COLOR 14   '@24528
-    PRINT USING "## "; RT_PU#(V_1a0c!, "## ", 1);   '@2453e DS:30ac
+    PRINT USING "## "; RT_PU#(V_1a18!, "## ", 1);   '@2453e DS:30bc
     COLOR RT_CINT%(FX##(V_0dc0!))   '@2455e
-    IF NOT (A_1774!(RT_CINT%(FX##(V_1a0c!)), 1) > 999.0 OR A_1774!(RT_CINT%(FX##(V_1a0c!)), 0) > 999.0) THEN GOTO L_24656   '@2457b DS:30b4
-    PRINT USING "#####,#####"; RT_PU#(A_1774!(RT_CINT%(FX##(V_1a0c!)), 0), "#####,#####", 1); RT_PU#(A_1774!(RT_CINT%(FX##(V_1a0c!)), 1), "#####,#####", 2);   '@245ee DS:30b8
+    IF NOT (A_1780!(RT_CINT%(FX##(V_1a18!)), 1) > 999.0 OR A_1780!(RT_CINT%(FX##(V_1a18!)), 0) > 999.0) THEN GOTO L_24656   '@2457b DS:30c4
+    PRINT USING "#####,#####"; RT_PU#(A_1780!(RT_CINT%(FX##(V_1a18!)), 0), "#####,#####", 1); RT_PU#(A_1780!(RT_CINT%(FX##(V_1a18!)), 1), "#####,#####", 2);   '@245ee DS:30c8
     GOTO L_246bb   '@2464e
 L_24656:
-    PRINT USING "###.#,###.#"; RT_PU#(A_1774!(RT_CINT%(FX##(V_1a0c!)), 0), "###.#,###.#", 1); RT_PU#(A_1774!(RT_CINT%(FX##(V_1a0c!)), 1), "###.#,###.#", 2);   '@24656 DS:30c8
+    PRINT USING "###.#,###.#"; RT_PU#(A_1780!(RT_CINT%(FX##(V_1a18!)), 0), "###.#,###.#", 1); RT_PU#(A_1780!(RT_CINT%(FX##(V_1a18!)), 1), "###.#,###.#", 2);   '@24656 DS:30d8
 L_246bb:
     PRINT CHR$(179);   '@246bb
     COLOR 0   '@246cf
     PRINT CHR$(219)   '@246e4
-    IF NOT (V_19a8$ = "*") THEN GOTO L_24832   '@246f8 DS:305c
-    LOCATE , 19& * (RT_CLNG&(FX##(V_1a0c!) - V_1a14!) \ 10&) + 1&   '@2470f
+    IF NOT (V_19b4$ = "*") THEN GOTO L_24832   '@246f8 DS:306c
+    LOCATE , 19& * (RT_CLNG&(FX##(V_1a18!) - V_1a20!) \ 10&) + 1&   '@2470f
     COLOR RT_CINT%(FX##(V_0dc0!))   '@24754
     PRINT CHR$(192); RT_STRINGC$((14), (196)); CHR$(217);   '@24771
     COLOR 0   '@247a7
     PRINT CHR$(219)   '@247bc
-    LOCATE , 19& * (RT_CLNG&(FX##(V_1a0c!) - V_1a14!) \ 10&) + 3&   '@247d0
+    LOCATE , 19& * (RT_CLNG&(FX##(V_1a18!) - V_1a20!) \ 10&) + 3&   '@247d0
     PRINT RT_STRINGC$((15), (219))   '@24815
 L_24832:
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a0c!   '@24832 DS:2ce8
+    NEXT V_1a18!   '@24832 DS:2cf8
     COLOR RT_CINT%(FX##(V_0dc0!)), RT_CINT%(FX##(V_0dc8!))   '@2485d
-    V_19a8$ = ""   '@24889 DS:2d24
+    V_19b4$ = ""   '@24889 DS:2d34
 L_248a0:
     LOCATE 22, 1   '@248a5
-    PRINT " Barra , Cood X , Cood y  *FIM* "; RT_TAB$(79); "";   '@248c0 DS:2d24,30d8
+    PRINT " Barra , Cood X , Cood y  *FIM* "; RT_TAB$(79); "";   '@248c0 DS:2d34,30e8
     LOCATE 22, 33   '@248e0
     CALL MIXT_07f1_LimpaTeclado   '@248fe
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    CALL MIXT_00ff_Le3Campos(V_199c$, V_19a0$, V_19a4$)   '@24908
+    CALL MIXT_00ff_Le3Campos(V_19a8$, V_19ac$, V_19b0$)   '@24908
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    IF NOT (LEN(V_199c$) = 0) THEN GOTO L_2493d   '@2491e
+    IF NOT (LEN(V_19a8$) = 0) THEN GOTO L_2493d   '@2491e
     RETURN   '@24933
 L_2493d:
-    L_BP6e% = (VAL(V_199c$) < 1.0#)   '@2493d DS:2f52
-    IF NOT ((FX##(VAL(V_199c$)) > FX##(V_1a1c!) OR L_BP6e%) <> 0) THEN GOTO L_249a3   '@24970
+    L_BP6e% = (VAL(V_19a8$) < 1.0#)   '@2493d DS:2f62
+    IF NOT ((FX##(VAL(V_19a8$)) > FX##(V_1a28!) OR L_BP6e%) <> 0) THEN GOTO L_249a3   '@24970
     BEEP   '@24991
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_248a0   '@2499b
 L_249a3:
-    L_BP70% = (LEN(V_19a0$) > 0)   '@249a3 DS:2f4a
-    IF NOT ((VAL(V_19a0$) >= 0.0# AND L_BP70%) <> 0) THEN GOTO L_24a22   '@249c5
-    A_1774!(RT_CINT%(FX##(VAL(V_199c$))), 0) = VAL(V_19a0$)   '@249e6
+    L_BP70% = (LEN(V_19ac$) > 0)   '@249a3 DS:2f5a
+    IF NOT ((VAL(V_19ac$) >= 0.0# AND L_BP70%) <> 0) THEN GOTO L_24a22   '@249c5
+    A_1780!(RT_CINT%(FX##(VAL(V_19a8$))), 0) = VAL(V_19ac$)   '@249e6
 L_24a22:
-    L_BP72% = (LEN(V_19a4$) > 0)   '@24a22 DS:2f4a
-    IF NOT ((VAL(V_19a4$) >= 0.0# AND L_BP72%) <> 0) THEN GOTO L_24aa2   '@24a44
-    A_1774!(RT_CINT%(FX##(VAL(V_199c$))), 1) = VAL(V_19a4$)   '@24a65
+    L_BP72% = (LEN(V_19b0$) > 0)   '@24a22 DS:2f5a
+    IF NOT ((VAL(V_19b0$) >= 0.0# AND L_BP72%) <> 0) THEN GOTO L_24aa2   '@24a44
+    A_1780!(RT_CINT%(FX##(VAL(V_19a8$))), 1) = VAL(V_19b0$)   '@24a65
 L_24aa2:
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_2435f   '@24aa2
-    ' ---- F_24aaa @0x24aaa  (024aaa_F_24aaa.lift.txt; evidence_id (assembly): ev_7eb2e68333e66d99a6fa9df0fb19df0db1df4975ce5d785e896b1e90e3e2f01c)
+    ' ---- F_24aaa @0x24aaa  (024aaa_F_24aaa.lift.txt; evidence_id (assembly): ev_dc5de3709150c7c8a18ca2249aaad8857c5c35028fe868fb0e5e31e0c0e38fe9)
 L_24aaf:   ' sub-rotina (alvo de GOSUB); entrada vinda de 022914_FUN_2000_2914
-    IF NOT (A_1746!(0, 0) > 40.0) THEN GOTO L_24b0a   '@24ab4 DS:30a4
-    L_BP76! = 0.0   '@24ade DS:2ce0
-    L_BP7a! = 1.0   '@24aef DS:2ce8
+    IF NOT (A_1752!(0, 0) > 40.0) THEN GOTO L_24b0a   '@24ab4 DS:30b4
+    L_BP76! = 0.0   '@24ade DS:2cf0
+    L_BP7a! = 1.0   '@24aef DS:2cf8
     CALL MIXT_0dbe_GuardaTela(L_BP76!, L_BP7a!, V_0dcc$)   '@24af9
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
 L_24b0a:
-    V_1a14! = 1.0   '@24b0a DS:2ce8
+    V_1a20! = 1.0   '@24b0a DS:2cf8
 L_24b20:
-    L_BP7e! = FX##(V_1a14!) + 39.0   '@24b25 DS:30a8
-    L_BP82! = A_1746!(0, 0)   '@24b3a
+    L_BP7e! = FX##(V_1a20!) + 39.0   '@24b25 DS:30b8
+    L_BP82! = A_1752!(0, 0)   '@24b3a
     CALL MIXT_0877_Menor(L_BP7e!, L_BP82!, L_BP86!)   '@24b55
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    A_1746!(0, 0) = L_BP82!   '@24b69
-    V_1a1c! = L_BP86!   '@24b84
+    A_1752!(0, 0) = L_BP82!   '@24b69
+    V_1a28! = L_BP86!   '@24b84
     GOSUB L_24c4d   '@24b8f
-    IF NOT (A_1746!(0, 0) > 40.0) THEN GOTO L_24bf6   '@24b9c DS:30a4
-    L_BP8a! = 1.0   '@24bc6 DS:2ce8
-    L_BP8e! = 0.0   '@24bd8 DS:2ce0
+    IF NOT (A_1752!(0, 0) > 40.0) THEN GOTO L_24bf6   '@24b9c DS:30b4
+    L_BP8a! = 1.0   '@24bc6 DS:2cf8
+    L_BP8e! = 0.0   '@24bd8 DS:2cf0
     CALL MIXT_0dbe_GuardaTela(L_BP8a!, L_BP8e!, V_0dcc$)   '@24be3
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
 L_24bf6:
-    IF NOT (A_1746!(0, 0) = V_1a1c!) THEN GOTO L_24c2a   '@24bf6
+    IF NOT (A_1752!(0, 0) = V_1a28!) THEN GOTO L_24c2a   '@24bf6
     RETURN   '@24c20
 L_24c2a:
-    V_1a14! = FX##(V_1a1c!) + 1.0   '@24c2a DS:2ce8
+    V_1a20! = FX##(V_1a28!) + 1.0   '@24c2a DS:2cf8
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_24b20   '@24c40
-    ' ---- F_24c48 @0x24c48  (024c48_F_24c48.lift.txt; evidence_id (assembly): ev_1cb1f16e8d3a47f6461dfbaf77e9c8401f07ee005e2d3dad3b74b10406aa7733)
+    ' ---- F_24c48 @0x24c48  (024c48_F_24c48.lift.txt; evidence_id (assembly): ev_d50d44c7c35f6728091d569b40773abb9941106a278d6ad43a86dc94fc1cc2a3)
 L_24c4d:   ' sub-rotina (alvo de GOSUB); entrada vinda de 024aaa_F_24aaa
-    V_19a8$ = "*"   '@24c52 DS:305c
+    V_19b4$ = "*"   '@24c52 DS:306c
     LOCATE 22, 1   '@24c64
-    PRINT RT_TAB$(80); "";   '@24c7f DS:2d24
+    PRINT RT_TAB$(80); "";   '@24c7f DS:2d34
 L_24c9b:
-    COLOR RT_CINT%(FX##(V_0dc0!)), RT_CINT%(4.0 * FX##(V_0dc8!))   '@24ca0 DS:2d0c
-    L_BP92! = V_1a1c!   '@24cd1
-    FOR V_1a0c! = V_1a14! TO L_BP92!   '@24ce3 DS:2ce8
+    COLOR RT_CINT%(FX##(V_0dc0!)), RT_CINT%(4.0 * FX##(V_0dc8!))   '@24ca0 DS:2d1c
+    L_BP92! = V_1a28!   '@24cd1
+    FOR V_1a18! = V_1a20! TO L_BP92!   '@24ce3 DS:2cf8
     COLOR RT_CINT%(FX##(V_0dc0!))   '@24cea
-    IF NOT ((FX##(V_1a0c!) - 1.0) / 10.0 = RT_CLNG&(FX##(V_1a0c!) - 1.0) \ 10&) THEN GOTO L_24dcd   '@24d07 DS:2cec,2cf4
-    LOCATE 9, 19& * (RT_CLNG&(FX##(V_1a0c!) - V_1a14!) \ 10&) + 1&   '@24d48
+    IF NOT ((FX##(V_1a18!) - 1.0) / 10.0 = RT_CLNG&(FX##(V_1a18!) - 1.0) \ 10&) THEN GOTO L_24dcd   '@24d07 DS:2cfc,2d04
+    LOCATE 9, 19& * (RT_CLNG&(FX##(V_1a18!) - V_1a20!) \ 10&) + 1&   '@24d48
     PRINT CHR$(218); RT_STRINGC$((14), (196)); CHR$(191)   '@24d92
 L_24dcd:
-    LOCATE RT_CINT%(FX##(V_1a0c!) - 10& * (RT_CLNG&(FX##(V_1a0c!) - 1.0) \ 10&) + 9.0#), 19& * (RT_CLNG&(FX##(V_1a0c!) - V_1a14!) \ 10&) + 1&   '@24dcd DS:2cec,2f92
+    LOCATE RT_CINT%(FX##(V_1a18!) - 10& * (RT_CLNG&(FX##(V_1a18!) - 1.0) \ 10&) + 9.0#), 19& * (RT_CLNG&(FX##(V_1a18!) - V_1a20!) \ 10&) + 1&   '@24dcd DS:2cfc,2fa2
     PRINT CHR$(179);   '@24e50
     COLOR 14   '@24e64
-    PRINT USING "## "; RT_PU#(V_1a0c!, "## ", 1);   '@24e7a DS:30ac
+    PRINT USING "## "; RT_PU#(V_1a18!, "## ", 1);   '@24e7a DS:30bc
     COLOR RT_CINT%(FX##(V_0dc0!))   '@24e9a
-    IF NOT (A_1746!(RT_CINT%(FX##(V_1a0c!)), 1) > 999.0 OR A_1746!(RT_CINT%(FX##(V_1a0c!)), 0) > 999.0) THEN GOTO L_24f92   '@24eb7 DS:30b4
-    PRINT USING "#####,#####"; RT_PU#(A_1746!(RT_CINT%(FX##(V_1a0c!)), 0), "#####,#####", 1); RT_PU#(A_1746!(RT_CINT%(FX##(V_1a0c!)), 1), "#####,#####", 2);   '@24f2a DS:30b8
+    IF NOT (A_1752!(RT_CINT%(FX##(V_1a18!)), 1) > 999.0 OR A_1752!(RT_CINT%(FX##(V_1a18!)), 0) > 999.0) THEN GOTO L_24f92   '@24eb7 DS:30c4
+    PRINT USING "#####,#####"; RT_PU#(A_1752!(RT_CINT%(FX##(V_1a18!)), 0), "#####,#####", 1); RT_PU#(A_1752!(RT_CINT%(FX##(V_1a18!)), 1), "#####,#####", 2);   '@24f2a DS:30c8
     GOTO L_24ff7   '@24f8a
 L_24f92:
-    PRINT USING "###.#,###.#"; RT_PU#(A_1746!(RT_CINT%(FX##(V_1a0c!)), 0), "###.#,###.#", 1); RT_PU#(A_1746!(RT_CINT%(FX##(V_1a0c!)), 1), "###.#,###.#", 2);   '@24f92 DS:30c8
+    PRINT USING "###.#,###.#"; RT_PU#(A_1752!(RT_CINT%(FX##(V_1a18!)), 0), "###.#,###.#", 1); RT_PU#(A_1752!(RT_CINT%(FX##(V_1a18!)), 1), "###.#,###.#", 2);   '@24f92 DS:30d8
 L_24ff7:
     PRINT CHR$(179);   '@24ff7
     COLOR 0   '@2500b
     PRINT CHR$(219)   '@25020
-    IF NOT (V_19a8$ = "*") THEN GOTO L_2516e   '@25034 DS:305c
-    LOCATE , 19& * (RT_CLNG&(FX##(V_1a0c!) - V_1a14!) \ 10&) + 1&   '@2504b
+    IF NOT (V_19b4$ = "*") THEN GOTO L_2516e   '@25034 DS:306c
+    LOCATE , 19& * (RT_CLNG&(FX##(V_1a18!) - V_1a20!) \ 10&) + 1&   '@2504b
     COLOR RT_CINT%(FX##(V_0dc0!))   '@25090
     PRINT CHR$(192); RT_STRINGC$((14), (196)); CHR$(217);   '@250ad
     COLOR 0   '@250e3
     PRINT CHR$(219)   '@250f8
-    LOCATE , 19& * (RT_CLNG&(FX##(V_1a0c!) - V_1a14!) \ 10&) + 3&   '@2510c
+    LOCATE , 19& * (RT_CLNG&(FX##(V_1a18!) - V_1a20!) \ 10&) + 3&   '@2510c
     PRINT RT_STRINGC$((15), (219))   '@25151
 L_2516e:
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a0c!   '@2516e DS:2ce8
+    NEXT V_1a18!   '@2516e DS:2cf8
     COLOR RT_CINT%(FX##(V_0dc0!)), RT_CINT%(FX##(V_0dc8!))   '@2519a
-    V_19a8$ = ""   '@251c6 DS:2d24
+    V_19b4$ = ""   '@251c6 DS:2d34
 L_251dd:
     LOCATE 22, 1   '@251e2
-    PRINT " Vertice , Cood X , Cood y  *FIM* "; RT_TAB$(79); "";   '@251fd DS:2d24,30fc
+    PRINT " Vertice , Cood X , Cood y  *FIM* "; RT_TAB$(79); "";   '@251fd DS:2d34,310c
     LOCATE 22, 35   '@2521d
     CALL MIXT_07f1_LimpaTeclado   '@2523b
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    CALL MIXT_00ff_Le3Campos(V_199c$, V_19a0$, V_19a4$)   '@25245
+    CALL MIXT_00ff_Le3Campos(V_19a8$, V_19ac$, V_19b0$)   '@25245
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    IF NOT (LEN(V_199c$) = 0) THEN GOTO L_2527a   '@2525b
+    IF NOT (LEN(V_19a8$) = 0) THEN GOTO L_2527a   '@2525b
     RETURN   '@25270
 L_2527a:
-    L_BP94% = (VAL(V_199c$) < 1.0#)   '@2527a DS:2f52
-    IF NOT ((FX##(VAL(V_199c$)) > FX##(A_1746!(0, 0)) OR L_BP94%) <> 0) THEN GOTO L_252f3   '@252bf
+    L_BP94% = (VAL(V_19a8$) < 1.0#)   '@2527a DS:2f62
+    IF NOT ((FX##(VAL(V_19a8$)) > FX##(A_1752!(0, 0)) OR L_BP94%) <> 0) THEN GOTO L_252f3   '@252bf
     BEEP   '@252e1
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_251dd   '@252eb
 L_252f3:
-    L_BP96% = (LEN(V_19a0$) > 0)   '@252f3 DS:2f4a
-    IF NOT ((VAL(V_19a0$) >= 0.0# AND L_BP96%) <> 0) THEN GOTO L_25374   '@25316
-    A_1746!(RT_CINT%(FX##(VAL(V_199c$))), 0) = VAL(V_19a0$)   '@25338
+    L_BP96% = (LEN(V_19ac$) > 0)   '@252f3 DS:2f5a
+    IF NOT ((VAL(V_19ac$) >= 0.0# AND L_BP96%) <> 0) THEN GOTO L_25374   '@25316
+    A_1752!(RT_CINT%(FX##(VAL(V_19a8$))), 0) = VAL(V_19ac$)   '@25338
 L_25374:
-    L_BP98% = (LEN(V_19a4$) > 0)   '@25374 DS:2f4a
-    IF NOT ((VAL(V_19a4$) >= 0.0# AND L_BP98%) <> 0) THEN GOTO L_253f6   '@25397
-    A_1746!(RT_CINT%(FX##(VAL(V_199c$))), 1) = VAL(V_19a4$)   '@253b9
+    L_BP98% = (LEN(V_19b0$) > 0)   '@25374 DS:2f5a
+    IF NOT ((VAL(V_19b0$) >= 0.0# AND L_BP98%) <> 0) THEN GOTO L_253f6   '@25397
+    A_1752!(RT_CINT%(FX##(VAL(V_19a8$))), 1) = VAL(V_19b0$)   '@253b9
 L_253f6:
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_24c9b   '@253f6
-    ' ---- F_253fe @0x253fe  (0253fe_F_253fe.lift.txt; evidence_id (assembly): ev_f176a217fe671849fc3b48d46acb9f3b66e208a3d7fc460bb1f04429f34e2b1e)
+    ' ---- F_253fe @0x253fe  (0253fe_F_253fe.lift.txt; evidence_id (assembly): ev_0c06be8bb5b6a54c8c18e6872785ceabfda191d5503a413f19ddbe0e27c370c4)
 L_25403:   ' sub-rotina (alvo de GOSUB); entrada vinda de 022914_FUN_2000_2914
-    V_199c$ = " "   '@25408 DS:2fa2
-    FOR V_1a14! = 0.0 TO 2.0   '@2541a DS:2ce0,2ce8,2d00
-    FOR V_1a1c! = 0.0 TO 12.0   '@25428 DS:2ce0,2ce8,2cf0
-    IF NOT (A_182c!(RT_CINT%(FX##(V_1a14!))) = A_0ecc!(RT_CINT%(FX##(V_1a1c!)))) THEN GOTO L_25485   '@25436
+    V_19a8$ = " "   '@25408 DS:2fb2
+    FOR V_1a20! = 0.0 TO 2.0   '@2541a DS:2cf0,2cf8,2d10
+    FOR V_1a28! = 0.0 TO 12.0   '@25428 DS:2cf0,2cf8,2d00
+    IF NOT (A_1838!(RT_CINT%(FX##(V_1a20!))) = A_0ecc!(RT_CINT%(FX##(V_1a28!)))) THEN GOTO L_25485   '@25436
     GOTO L_254ae   '@2547d
 L_25485:
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a1c!   '@25485 DS:2ce8,2cf0
+    NEXT V_1a28!   '@25485 DS:2cf8,2d00
 L_254ae:
-    IF NOT (V_1a1c! >= 13.0) THEN GOTO L_254e3   '@254ae DS:3122
-    V_199c$ = "*"   '@254c9 DS:305c
+    IF NOT (V_1a28! >= 13.0) THEN GOTO L_254e3   '@254ae DS:3132
+    V_19a8$ = "*"   '@254c9 DS:306c
     GOTO L_2550f   '@254db
 L_254e3:
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a14!   '@254e3 DS:2ce8,2d00
+    NEXT V_1a20!   '@254e3 DS:2cf8,2d10
 L_2550f:
     RETURN   '@2550f
 L_2551e:   ' entrada vinda de 022914_FUN_2000_2914
@@ -4260,120 +4266,120 @@ SUB S_2552e   ' entrada de SUB/FUNCTION (B$ENRA, locais 72 bytes) (0x2552e)
     DIM L_BP4a!
     DIM L_BP4e!
     DIM L_BP52!
-    ' ---- FUN_2000_552e @0x2552e  (02552e_FUN_2000_552e.lift.txt; evidence_id (assembly): ev_129074cfbf4124b1196936acfd02250463ed8fd102e791e57b2504ff44af1f9c)
-    IF NOT (V_19e8! = 3.0 OR V_19e8! = 1.0) THEN GOTO L_2618b   '@25540 DS:2ce8,2cfc
-    A_17a2!(0, 0) = A_1746!(0, 0)   '@2557e
-    L_BP0e! = FX##(A_1746!(0, 0)) + 1.0   '@255ad DS:2ce8
-    FOR V_1a04! = 1.0 TO L_BP0e!   '@255d2 DS:2ce8
-    A_17a2!(RT_CINT%(FX##(V_1a04!)), 0) = RT_COS##(FX##(V_0e5a!) * V_19f4! / 180.0) * A_1746!(RT_CINT%(FX##(V_1a04!)), 0) + RT_SIN##(FX##(V_0e5a!) * V_19f4! / 180.0) * A_1746!(RT_CINT%(FX##(V_1a04!)), 1)   '@255da DS:3126
-    A_17a2!(RT_CINT%(FX##(V_1a04!)), 1) = RT_COS##(FX##(V_0e5a!) * V_19f4! / 180.0) * A_1746!(RT_CINT%(FX##(V_1a04!)), 1) - RT_SIN##(FX##(V_0e5a!) * V_19f4! / 180.0) * A_1746!(RT_CINT%(FX##(V_1a04!)), 0)   '@2566b DS:3126
+    ' ---- FUN_2000_552e @0x2552e  (02552e_FUN_2000_552e.lift.txt; evidence_id (assembly): ev_9bc9ee794472a23474fb355014ac3dc530da72c76895dc1fc70ce2cbab8af720)
+    IF NOT (V_19f4! = 3.0 OR V_19f4! = 1.0) THEN GOTO L_2618b   '@25540 DS:2cf8,2d0c
+    A_17ae!(0, 0) = A_1752!(0, 0)   '@2557e
+    L_BP0e! = FX##(A_1752!(0, 0)) + 1.0   '@255ad DS:2cf8
+    FOR V_1a10! = 1.0 TO L_BP0e!   '@255d2 DS:2cf8
+    A_17ae!(RT_CINT%(FX##(V_1a10!)), 0) = RT_COS##(FX##(V_0e5a!) * V_1a00! / 180.0) * A_1752!(RT_CINT%(FX##(V_1a10!)), 0) + RT_SIN##(FX##(V_0e5a!) * V_1a00! / 180.0) * A_1752!(RT_CINT%(FX##(V_1a10!)), 1)   '@255da DS:3136
+    A_17ae!(RT_CINT%(FX##(V_1a10!)), 1) = RT_COS##(FX##(V_0e5a!) * V_1a00! / 180.0) * A_1752!(RT_CINT%(FX##(V_1a10!)), 1) - RT_SIN##(FX##(V_0e5a!) * V_1a00! / 180.0) * A_1752!(RT_CINT%(FX##(V_1a10!)), 0)   '@2566b DS:3136
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a04!   '@256fd DS:2ce8
-    A_17d0!(0, 0) = A_1774!(0, 0)   '@25728
-    L_BP12! = A_1774!(0, 0)   '@25757
-    FOR V_1a04! = 1.0 TO L_BP12!   '@25777 DS:2ce8
-    A_17d0!(RT_CINT%(FX##(V_1a04!)), 0) = RT_COS##(FX##(V_0e5a!) * V_19f4! / 180.0) * A_1774!(RT_CINT%(FX##(V_1a04!)), 0) + RT_SIN##(FX##(V_0e5a!) * V_19f4! / 180.0) * A_1774!(RT_CINT%(FX##(V_1a04!)), 1)   '@2577e DS:3126
-    A_17d0!(RT_CINT%(FX##(V_1a04!)), 1) = RT_COS##(FX##(V_0e5a!) * V_19f4! / 180.0) * A_1774!(RT_CINT%(FX##(V_1a04!)), 1) - RT_SIN##(FX##(V_0e5a!) * V_19f4! / 180.0) * A_1774!(RT_CINT%(FX##(V_1a04!)), 0)   '@2580f DS:3126
+    NEXT V_1a10!   '@256fd DS:2cf8
+    A_17dc!(0, 0) = A_1780!(0, 0)   '@25728
+    L_BP12! = A_1780!(0, 0)   '@25757
+    FOR V_1a10! = 1.0 TO L_BP12!   '@25777 DS:2cf8
+    A_17dc!(RT_CINT%(FX##(V_1a10!)), 0) = RT_COS##(FX##(V_0e5a!) * V_1a00! / 180.0) * A_1780!(RT_CINT%(FX##(V_1a10!)), 0) + RT_SIN##(FX##(V_0e5a!) * V_1a00! / 180.0) * A_1780!(RT_CINT%(FX##(V_1a10!)), 1)   '@2577e DS:3136
+    A_17dc!(RT_CINT%(FX##(V_1a10!)), 1) = RT_COS##(FX##(V_0e5a!) * V_1a00! / 180.0) * A_1780!(RT_CINT%(FX##(V_1a10!)), 1) - RT_SIN##(FX##(V_0e5a!) * V_1a00! / 180.0) * A_1780!(RT_CINT%(FX##(V_1a10!)), 0)   '@2580f DS:3136
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a04!   '@258a1 DS:2ce8
-    L_BP16! = A_17a2!(0, 0)   '@258cc
-    FOR V_1a04! = 1.0 TO L_BP16!   '@258ec DS:2ce8
-    IF NOT (V_1a04! = 1.0) THEN GOTO L_2595b   '@258f4 DS:2ce8
-    V_19bc! = A_17a2!(1, 0)   '@2590f
-    V_19c0! = A_17a2!(1, 1)   '@25932
+    NEXT V_1a10!   '@258a1 DS:2cf8
+    L_BP16! = A_17ae!(0, 0)   '@258cc
+    FOR V_1a10! = 1.0 TO L_BP16!   '@258ec DS:2cf8
+    IF NOT (V_1a10! = 1.0) THEN GOTO L_2595b   '@258f4 DS:2cf8
+    V_19c8! = A_17ae!(1, 0)   '@2590f
+    V_19cc! = A_17ae!(1, 1)   '@25932
     GOTO L_25a34   '@25953
 L_2595b:
-    L_BP1a! = A_17a2!(RT_CINT%(FX##(V_1a04!)), 0)   '@2595b
-    CALL MIXT_0877_Menor(V_19bc!, L_BP1a!, L_BP1e!)   '@25984
+    L_BP1a! = A_17ae!(RT_CINT%(FX##(V_1a10!)), 0)   '@2595b
+    CALL MIXT_0877_Menor(V_19c8!, L_BP1a!, L_BP1e!)   '@25984
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    A_17a2!(RT_CINT%(FX##(V_1a04!)), 0) = L_BP1a!   '@25996
-    V_19bc! = L_BP1e!   '@259ba
-    L_BP22! = A_17a2!(RT_CINT%(FX##(V_1a04!)), 1)   '@259c4
-    CALL MIXT_0877_Menor(V_19c0!, L_BP22!, L_BP26!)   '@259ee
+    A_17ae!(RT_CINT%(FX##(V_1a10!)), 0) = L_BP1a!   '@25996
+    V_19c8! = L_BP1e!   '@259ba
+    L_BP22! = A_17ae!(RT_CINT%(FX##(V_1a10!)), 1)   '@259c4
+    CALL MIXT_0877_Menor(V_19cc!, L_BP22!, L_BP26!)   '@259ee
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    A_17a2!(RT_CINT%(FX##(V_1a04!)), 1) = L_BP22!   '@25a00
-    V_19c0! = L_BP26!   '@25a25
+    A_17ae!(RT_CINT%(FX##(V_1a10!)), 1) = L_BP22!   '@25a00
+    V_19cc! = L_BP26!   '@25a25
 L_25a34:
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a04!   '@25a34 DS:2ce8
-    V_1a54! = 0.0   '@25a5f DS:2ce0
-    L_BP2a! = FX##(A_17a2!(0, 0)) + 1.0   '@25a70 DS:2ce8
-    FOR V_1a04! = 1.0 TO L_BP2a!   '@25a95 DS:2ce8
-    A_17a2!(RT_CINT%(FX##(V_1a04!)), 0) = FX##(A_17a2!(RT_CINT%(FX##(V_1a04!)), 0)) - V_19bc!   '@25a9c
-    A_17a2!(RT_CINT%(FX##(V_1a04!)), 1) = FX##(A_17a2!(RT_CINT%(FX##(V_1a04!)), 1)) - V_19c0!   '@25ae4
-    L_BP2e! = A_17a2!(RT_CINT%(FX##(V_1a04!)), 1)   '@25b2e
-    CALL MIXT_082a_Maior(V_1a54!, L_BP2e!, L_BP32!)   '@25b58
+    NEXT V_1a10!   '@25a34 DS:2cf8
+    V_1a60! = 0.0   '@25a5f DS:2cf0
+    L_BP2a! = FX##(A_17ae!(0, 0)) + 1.0   '@25a70 DS:2cf8
+    FOR V_1a10! = 1.0 TO L_BP2a!   '@25a95 DS:2cf8
+    A_17ae!(RT_CINT%(FX##(V_1a10!)), 0) = FX##(A_17ae!(RT_CINT%(FX##(V_1a10!)), 0)) - V_19c8!   '@25a9c
+    A_17ae!(RT_CINT%(FX##(V_1a10!)), 1) = FX##(A_17ae!(RT_CINT%(FX##(V_1a10!)), 1)) - V_19cc!   '@25ae4
+    L_BP2e! = A_17ae!(RT_CINT%(FX##(V_1a10!)), 1)   '@25b2e
+    CALL MIXT_082a_Maior(V_1a60!, L_BP2e!, L_BP32!)   '@25b58
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    A_17a2!(RT_CINT%(FX##(V_1a04!)), 1) = L_BP2e!   '@25b6a
-    V_1a54! = L_BP32!   '@25b8f
+    A_17ae!(RT_CINT%(FX##(V_1a10!)), 1) = L_BP2e!   '@25b6a
+    V_1a60! = L_BP32!   '@25b8f
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a04!   '@25b99 DS:2ce8
-    V_19fc! = V_1a54!   '@25bc4
-    L_BP36! = A_17d0!(0, 0)   '@25bd5
-    FOR V_1a04! = 1.0 TO L_BP36!   '@25bf5 DS:2ce8
-    A_17d0!(RT_CINT%(FX##(V_1a04!)), 0) = FX##(A_17d0!(RT_CINT%(FX##(V_1a04!)), 0)) - V_19bc!   '@25bfc
-    A_17d0!(RT_CINT%(FX##(V_1a04!)), 1) = FX##(A_17d0!(RT_CINT%(FX##(V_1a04!)), 1)) - V_19c0!   '@25c44
-    L_BP3a! = A_17d0!(RT_CINT%(FX##(V_1a04!)), 1)   '@25c8e
-    CALL MIXT_0877_Menor(V_19fc!, L_BP3a!, L_BP3e!)   '@25cb8
+    NEXT V_1a10!   '@25b99 DS:2cf8
+    V_1a08! = V_1a60!   '@25bc4
+    L_BP36! = A_17dc!(0, 0)   '@25bd5
+    FOR V_1a10! = 1.0 TO L_BP36!   '@25bf5 DS:2cf8
+    A_17dc!(RT_CINT%(FX##(V_1a10!)), 0) = FX##(A_17dc!(RT_CINT%(FX##(V_1a10!)), 0)) - V_19c8!   '@25bfc
+    A_17dc!(RT_CINT%(FX##(V_1a10!)), 1) = FX##(A_17dc!(RT_CINT%(FX##(V_1a10!)), 1)) - V_19cc!   '@25c44
+    L_BP3a! = A_17dc!(RT_CINT%(FX##(V_1a10!)), 1)   '@25c8e
+    CALL MIXT_0877_Menor(V_1a08!, L_BP3a!, L_BP3e!)   '@25cb8
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    A_17d0!(RT_CINT%(FX##(V_1a04!)), 1) = L_BP3a!   '@25cca
-    V_19fc! = L_BP3e!   '@25cef
+    A_17dc!(RT_CINT%(FX##(V_1a10!)), 1) = L_BP3a!   '@25cca
+    V_1a08! = L_BP3e!   '@25cef
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a04!   '@25cf9 DS:2ce8
-    V_19fc! = FX##(V_1a54!) - V_19fc!   '@25d24
-    V_19c4! = 0.0   '@25d3a DS:2ce0
-    V_19c8! = 0.0   '@25d4b DS:2ce0
-    V_19cc! = 0.0   '@25d5c DS:2ce0
-    L_BP42! = A_17a2!(0, 0)   '@25d6d
-    FOR V_1a04! = 1.0 TO L_BP42!   '@25d8d DS:2ce8
-    V_19c4! = (FX##(A_17a2!(RT_CINT%(FX##(V_1a04!)), 1)) + A_17a2!(RT_CINT%(FX##(V_1a04!) + 1.0), 1)) * (FX##(A_17a2!(RT_CINT%(FX##(V_1a04!)), 0)) * A_17a2!(RT_CINT%(FX##(V_1a04!) + 1.0), 1) - FX##(A_17a2!(RT_CINT%(FX##(V_1a04!) + 1.0), 0)) * A_17a2!(RT_CINT%(FX##(V_1a04!)), 1)) / 6.0 + V_19c4!   '@25d94 DS:2ce8,2d08
-    V_19c8! = (FX##(A_17a2!(RT_CINT%(FX##(V_1a04!)), 0)) + A_17a2!(RT_CINT%(FX##(V_1a04!) + 1.0), 0)) * (FX##(A_17a2!(RT_CINT%(FX##(V_1a04!)), 0)) * A_17a2!(RT_CINT%(FX##(V_1a04!) + 1.0), 1) - FX##(A_17a2!(RT_CINT%(FX##(V_1a04!) + 1.0), 0)) * A_17a2!(RT_CINT%(FX##(V_1a04!)), 1)) / 6.0 + V_19c8!   '@25e77 DS:2ce8,2d08
-    V_19cc! = (FX##(A_1746!(RT_CINT%(FX##(V_1a04!)), 0)) + A_1746!(RT_CINT%(FX##(V_1a04!) + 1.0), 0)) * (FX##(A_1746!(RT_CINT%(FX##(V_1a04!)), 1)) - A_1746!(RT_CINT%(FX##(V_1a04!) + 1.0), 1)) / 2.0 + V_19cc!   '@25f58 DS:2ce8,2d00
+    NEXT V_1a10!   '@25cf9 DS:2cf8
+    V_1a08! = FX##(V_1a60!) - V_1a08!   '@25d24
+    V_19d0! = 0.0   '@25d3a DS:2cf0
+    V_19d4! = 0.0   '@25d4b DS:2cf0
+    V_19d8! = 0.0   '@25d5c DS:2cf0
+    L_BP42! = A_17ae!(0, 0)   '@25d6d
+    FOR V_1a10! = 1.0 TO L_BP42!   '@25d8d DS:2cf8
+    V_19d0! = (FX##(A_17ae!(RT_CINT%(FX##(V_1a10!)), 1)) + A_17ae!(RT_CINT%(FX##(V_1a10!) + 1.0), 1)) * (FX##(A_17ae!(RT_CINT%(FX##(V_1a10!)), 0)) * A_17ae!(RT_CINT%(FX##(V_1a10!) + 1.0), 1) - FX##(A_17ae!(RT_CINT%(FX##(V_1a10!) + 1.0), 0)) * A_17ae!(RT_CINT%(FX##(V_1a10!)), 1)) / 6.0 + V_19d0!   '@25d94 DS:2cf8,2d18
+    V_19d4! = (FX##(A_17ae!(RT_CINT%(FX##(V_1a10!)), 0)) + A_17ae!(RT_CINT%(FX##(V_1a10!) + 1.0), 0)) * (FX##(A_17ae!(RT_CINT%(FX##(V_1a10!)), 0)) * A_17ae!(RT_CINT%(FX##(V_1a10!) + 1.0), 1) - FX##(A_17ae!(RT_CINT%(FX##(V_1a10!) + 1.0), 0)) * A_17ae!(RT_CINT%(FX##(V_1a10!)), 1)) / 6.0 + V_19d4!   '@25e77 DS:2cf8,2d18
+    V_19d8! = (FX##(A_1752!(RT_CINT%(FX##(V_1a10!)), 0)) + A_1752!(RT_CINT%(FX##(V_1a10!) + 1.0), 0)) * (FX##(A_1752!(RT_CINT%(FX##(V_1a10!)), 1)) - A_1752!(RT_CINT%(FX##(V_1a10!) + 1.0), 1)) / 2.0 + V_19d8!   '@25f58 DS:2cf8,2d10
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a04!   '@25ff5 DS:2ce8
-    V_19c4! = ABS(FX##(V_19c4!) / V_19cc!)   '@26020
-    V_19c8! = ABS(FX##(V_19c8!) / V_19cc!)   '@26039
-    V_19dc! = 0.85000002384185791015625##   '@26052 DS:312a
-    L_BP46! = A_17a2!(0, 0)   '@26063
-    FOR V_1a04! = 1.0 TO L_BP46!   '@26083 DS:2ce8
-    IF NOT (ABS(FX##(A_17a2!(RT_CINT%(FX##(V_1a04!)), 1)) - A_17a2!(RT_CINT%(FX##(V_1a04!) + 1.0), 1)) > 0.100000001490116119384765625##) THEN GOTO L_2615b   '@2608a DS:2ce8,312e
-    IF NOT (FX##(A_17a2!(RT_CINT%(FX##(V_1a04!)), 0)) < A_17a2!(RT_CINT%(FX##(V_1a04!) + 1.0), 0) - 0.100000001490116119384765625##) THEN GOTO L_26156   '@260e6 DS:2ce8,3132
-    V_19dc! = 0.800000011920928955078125##   '@2613d DS:2d04
+    NEXT V_1a10!   '@25ff5 DS:2cf8
+    V_19d0! = ABS(FX##(V_19d0!) / V_19d8!)   '@26020
+    V_19d4! = ABS(FX##(V_19d4!) / V_19d8!)   '@26039
+    V_19e8! = 0.85000002384185791015625##   '@26052 DS:313a
+    L_BP46! = A_17ae!(0, 0)   '@26063
+    FOR V_1a10! = 1.0 TO L_BP46!   '@26083 DS:2cf8
+    IF NOT (ABS(FX##(A_17ae!(RT_CINT%(FX##(V_1a10!)), 1)) - A_17ae!(RT_CINT%(FX##(V_1a10!) + 1.0), 1)) > 0.100000001490116119384765625##) THEN GOTO L_2615b   '@2608a DS:2cf8,313e
+    IF NOT (FX##(A_17ae!(RT_CINT%(FX##(V_1a10!)), 0)) < A_17ae!(RT_CINT%(FX##(V_1a10!) + 1.0), 0) - 0.100000001490116119384765625##) THEN GOTO L_26156   '@260e6 DS:2cf8,3142
+    V_19e8! = 0.800000011920928955078125##   '@2613d DS:2d14
     GOTO L_26186   '@2614e
 L_26156:
 L_2615b:
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a04!   '@2615b DS:2ce8
+    NEXT V_1a10!   '@2615b DS:2cf8
 L_26186:
 L_2618b:
-    IF NOT (V_19e8! = 2.0) THEN GOTO L_2671c   '@2618b DS:2d00
-    A_17a2!(0, 0) = A_1746!(0, 0)   '@261a6
-    A_17a2!(1, 0) = A_1746!(1, 0)   '@261d5
-    A_17a2!(1, 1) = A_1746!(1, 1)   '@2620a
-    A_17d0!(0, 0) = A_1774!(0, 0)   '@2623b
-    V_19bc! = RT_COS##(FX##(V_0e5a!) * V_19f4! / 180.0) * A_1746!(1, 0) / 2.0 + (RT_SIN##(FX##(V_0e5a!) * V_19f4! / 180.0) * A_1746!(1, 0) / 2.0 - FX##(A_1746!(1, 0)) / 2.0)   '@2626a DS:2d00,3126
-    V_19c0! = RT_COS##(FX##(V_0e5a!) * V_19f4! / 180.0) * A_1746!(1, 0) / 2.0 - RT_SIN##(FX##(V_0e5a!) * V_19f4! / 180.0) * A_1746!(1, 0) / 2.0 - FX##(A_1746!(1, 0)) / 2.0   '@262fc DS:2d00,3126
-    V_19fc! = A_17a2!(1, 0)   '@2638e
-    L_BP4a! = A_1774!(0, 0)   '@263b1
-    FOR V_1a04! = 1.0 TO L_BP4a!   '@263d1 DS:2ce8
-    A_17d0!(RT_CINT%(FX##(V_1a04!)), 0) = RT_COS##(FX##(V_0e5a!) * V_19f4! / 180.0) * A_1774!(RT_CINT%(FX##(V_1a04!)), 0) + RT_SIN##(FX##(V_0e5a!) * V_19f4! / 180.0) * A_1774!(RT_CINT%(FX##(V_1a04!)), 1)   '@263d8 DS:3126
-    A_17d0!(RT_CINT%(FX##(V_1a04!)), 1) = RT_COS##(FX##(V_0e5a!) * V_19f4! / 180.0) * A_1774!(RT_CINT%(FX##(V_1a04!)), 1) - RT_SIN##(FX##(V_0e5a!) * V_19f4! / 180.0) * A_1774!(RT_CINT%(FX##(V_1a04!)), 0)   '@26469 DS:3126
-    A_17d0!(RT_CINT%(FX##(V_1a04!)), 0) = FX##(A_17d0!(RT_CINT%(FX##(V_1a04!)), 0)) - V_19bc!   '@264fb
-    A_17d0!(RT_CINT%(FX##(V_1a04!)), 1) = FX##(A_17d0!(RT_CINT%(FX##(V_1a04!)), 1)) - V_19c0!   '@26543
-    L_BP4e! = A_17d0!(RT_CINT%(FX##(V_1a04!)), 1)   '@2658d
-    CALL MIXT_0877_Menor(V_19fc!, L_BP4e!, L_BP52!)   '@265b7
+    IF NOT (V_19f4! = 2.0) THEN GOTO L_2671c   '@2618b DS:2d10
+    A_17ae!(0, 0) = A_1752!(0, 0)   '@261a6
+    A_17ae!(1, 0) = A_1752!(1, 0)   '@261d5
+    A_17ae!(1, 1) = A_1752!(1, 1)   '@2620a
+    A_17dc!(0, 0) = A_1780!(0, 0)   '@2623b
+    V_19c8! = RT_COS##(FX##(V_0e5a!) * V_1a00! / 180.0) * A_1752!(1, 0) / 2.0 + (RT_SIN##(FX##(V_0e5a!) * V_1a00! / 180.0) * A_1752!(1, 0) / 2.0 - FX##(A_1752!(1, 0)) / 2.0)   '@2626a DS:2d10,3136
+    V_19cc! = RT_COS##(FX##(V_0e5a!) * V_1a00! / 180.0) * A_1752!(1, 0) / 2.0 - RT_SIN##(FX##(V_0e5a!) * V_1a00! / 180.0) * A_1752!(1, 0) / 2.0 - FX##(A_1752!(1, 0)) / 2.0   '@262fc DS:2d10,3136
+    V_1a08! = A_17ae!(1, 0)   '@2638e
+    L_BP4a! = A_1780!(0, 0)   '@263b1
+    FOR V_1a10! = 1.0 TO L_BP4a!   '@263d1 DS:2cf8
+    A_17dc!(RT_CINT%(FX##(V_1a10!)), 0) = RT_COS##(FX##(V_0e5a!) * V_1a00! / 180.0) * A_1780!(RT_CINT%(FX##(V_1a10!)), 0) + RT_SIN##(FX##(V_0e5a!) * V_1a00! / 180.0) * A_1780!(RT_CINT%(FX##(V_1a10!)), 1)   '@263d8 DS:3136
+    A_17dc!(RT_CINT%(FX##(V_1a10!)), 1) = RT_COS##(FX##(V_0e5a!) * V_1a00! / 180.0) * A_1780!(RT_CINT%(FX##(V_1a10!)), 1) - RT_SIN##(FX##(V_0e5a!) * V_1a00! / 180.0) * A_1780!(RT_CINT%(FX##(V_1a10!)), 0)   '@26469 DS:3136
+    A_17dc!(RT_CINT%(FX##(V_1a10!)), 0) = FX##(A_17dc!(RT_CINT%(FX##(V_1a10!)), 0)) - V_19c8!   '@264fb
+    A_17dc!(RT_CINT%(FX##(V_1a10!)), 1) = FX##(A_17dc!(RT_CINT%(FX##(V_1a10!)), 1)) - V_19cc!   '@26543
+    L_BP4e! = A_17dc!(RT_CINT%(FX##(V_1a10!)), 1)   '@2658d
+    CALL MIXT_0877_Menor(V_1a08!, L_BP4e!, L_BP52!)   '@265b7
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    A_17d0!(RT_CINT%(FX##(V_1a04!)), 1) = L_BP4e!   '@265c9
-    V_19fc! = L_BP52!   '@265ee
+    A_17dc!(RT_CINT%(FX##(V_1a10!)), 1) = L_BP4e!   '@265c9
+    V_1a08! = L_BP52!   '@265ee
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a04!   '@265f8 DS:2ce8
-    V_1a54! = A_17a2!(1, 0)   '@26623
-    V_1a58! = A_17a2!(1, 1)   '@26646
-    V_19fc! = FX##(V_1a54!) - V_19fc!   '@26667
-    V_19cc! = (RT_POT##((FX##(A_1746!(1, 0))), (2.0)) - RT_POT##((FX##(A_1746!(1, 1))), (2.0))) * V_0e5a! / 4.0   '@2667d DS:2d00,2d0c
-    V_19c4! = FX##(V_1a54!) / 2.0   '@266da DS:2d00
-    V_19c8! = FX##(V_1a54!) / 2.0   '@266f0 DS:2d00
-    V_19dc! = 0.800000011920928955078125##   '@26706 DS:2d04
+    NEXT V_1a10!   '@265f8 DS:2cf8
+    V_1a60! = A_17ae!(1, 0)   '@26623
+    V_1a64! = A_17ae!(1, 1)   '@26646
+    V_1a08! = FX##(V_1a60!) - V_1a08!   '@26667
+    V_19d8! = (RT_POT##((FX##(A_1752!(1, 0))), (2.0)) - RT_POT##((FX##(A_1752!(1, 1))), (2.0))) * V_0e5a! / 4.0   '@2667d DS:2d10,2d1c
+    V_19d0! = FX##(V_1a60!) / 2.0   '@266da DS:2d10
+    V_19d4! = FX##(V_1a60!) / 2.0   '@266f0 DS:2d10
+    V_19e8! = 0.800000011920928955078125##   '@26706 DS:2d14
 L_2671c:
     ' END SUB   '@2671c
 END SUB
@@ -4396,9 +4402,9 @@ SUB S_26731 (P_BP12!, P_BP10!, P_BP0e!, P_BP0c!, P_BP0a!, P_BP08!, P_BP06!)   ' 
     DIM L_BP46!
     DIM L_BP4a!
     DIM L_BP4e!
-    ' ---- FUN_2000_6731 @0x26731  (026731_FUN_2000_6731.lift.txt; evidence_id (assembly): ev_947b9046eb5078bf33e477382f5071eb1540868f8535243c5aca577a81f8810f)
-    L_BP0e! = FX##(V_0e5a!) / 4.0   '@26739 DS:2d0c
-    L_BP12! = FX##(V_0e5a!) / 2.0   '@2674e DS:2d00
+    ' ---- FUN_2000_6731 @0x26731  (026731_FUN_2000_6731.lift.txt; evidence_id (assembly): ev_1c6ec1375552422c0b9ccad821c613bbe0786ede2ed2dfb3aa25fd40e32426cc)
+    L_BP0e! = FX##(V_0e5a!) / 4.0   '@26739 DS:2d1c
+    L_BP12! = FX##(V_0e5a!) / 2.0   '@2674e DS:2d10
     IF NOT (P_BP10! >= P_BP0c! AND P_BP12! > P_BP0e!) THEN GOTO L_26aba   '@26763
     L_BP16! = ATN((FX##(P_BP10!) - P_BP0c!) / (FX##(P_BP12!) - P_BP0e!))   '@267a5
     IF NOT (P_BP08! >= P_BP0c! AND P_BP0a! > P_BP0e!) THEN GOTO L_268d1   '@267d2
@@ -4406,7 +4412,7 @@ SUB S_26731 (P_BP12!, P_BP10!, P_BP0e!, P_BP0c!, P_BP0a!, P_BP08!, P_BP06!)   ' 
     L_BP1a! = ATN((FX##(P_BP08!) - P_BP0c!) / (FX##(P_BP0a!) - P_BP0e!))   '@26858
     GOTO L_268cc   '@26885
 L_2688d:
-    L_BP1a! = 2.0 * FX##(V_0e5a!) + ATN((FX##(P_BP08!) - P_BP0c!) / (FX##(P_BP0a!) - P_BP0e!))   '@2688d DS:2d00
+    L_BP1a! = 2.0 * FX##(V_0e5a!) + ATN((FX##(P_BP08!) - P_BP0c!) / (FX##(P_BP0a!) - P_BP0e!))   '@2688d DS:2d10
 L_268cc:
 L_268d1:
     IF NOT (P_BP08! > P_BP0c! AND P_BP0a! <= P_BP0e!) THEN GOTO L_26981   '@268d1
@@ -4422,21 +4428,21 @@ L_26981:
 L_269fa:
     IF NOT (P_BP08! < P_BP0c! AND P_BP0a! >= P_BP0e!) THEN GOTO L_26ab5   '@269fa
     IF NOT (P_BP0a! = P_BP0e!) THEN GOTO L_26a76   '@26a3c
-    L_BP1a! = 1.5 * FX##(V_0e5a!)   '@26a59 DS:3136
+    L_BP1a! = 1.5 * FX##(V_0e5a!)   '@26a59 DS:3146
     GOTO L_26ab0   '@26a6e
 L_26a76:
-    L_BP1a! = 2.0 * FX##(V_0e5a!) - ATN((FX##(P_BP0c!) - P_BP08!) / (FX##(P_BP0a!) - P_BP0e!))   '@26a76 DS:2d00
+    L_BP1a! = 2.0 * FX##(V_0e5a!) - ATN((FX##(P_BP0c!) - P_BP08!) / (FX##(P_BP0a!) - P_BP0e!))   '@26a76 DS:2d10
 L_26ab0:
 L_26ab5:
 L_26aba:
     IF NOT (P_BP10! > P_BP0c! AND P_BP12! <= P_BP0e!) THEN GOTO L_26e34   '@26aba
     L_BP16! = ATN((FX##(P_BP0e!) - P_BP12!) / (FX##(P_BP10!) - P_BP0c!)) + L_BP12!   '@26afc
     IF NOT (P_BP08! > P_BP0c! AND P_BP0a! <= P_BP0e!) THEN GOTO L_26c7a   '@26b2d
-    L_BP1e! = 0.0000999999974737875163555145263671875##   '@26b6f DS:313a
+    L_BP1e! = 0.0000999999974737875163555145263671875##   '@26b6f DS:314a
     L_BP22! = FX##(P_BP0e!) - P_BP0a!   '@26b7f
     CALL MIXT_082a_Maior(L_BP1e!, L_BP22!, L_BP26!)   '@26b91
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    L_BP2a! = 0.0000999999974737875163555145263671875##   '@26ba3 DS:313a
+    L_BP2a! = 0.0000999999974737875163555145263671875##   '@26ba3 DS:314a
     L_BP2e! = FX##(P_BP0e!) - P_BP12!   '@26bad
     CALL MIXT_082a_Maior(L_BP2a!, L_BP2e!, L_BP32!)   '@26bbf
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
@@ -4444,7 +4450,7 @@ L_26aba:
     L_BP1a! = V_0e5a! - ATN((FX##(P_BP08!) - P_BP0c!) / (FX##(P_BP0e!) - P_BP0a!))   '@26bf9
     GOTO L_26c75   '@26c2e
 L_26c36:
-    L_BP1a! = 2.5 * FX##(V_0e5a!) + ATN((FX##(P_BP0e!) - P_BP0a!) / (FX##(P_BP08!) - P_BP0c!))   '@26c36 DS:313e
+    L_BP1a! = 2.5 * FX##(V_0e5a!) + ATN((FX##(P_BP0e!) - P_BP0a!) / (FX##(P_BP08!) - P_BP0c!))   '@26c36 DS:314e
 L_26c75:
 L_26c7a:
     IF NOT (P_BP08! <= P_BP0c! AND P_BP0a! < P_BP0e!) THEN GOTO L_26cf3   '@26c7a
@@ -4452,14 +4458,14 @@ L_26c7a:
 L_26cf3:
     IF NOT (P_BP08! < P_BP0c! AND P_BP0a! >= P_BP0e!) THEN GOTO L_26dae   '@26cf3
     IF NOT (P_BP0a! = P_BP0e!) THEN GOTO L_26d6f   '@26d35
-    L_BP1a! = 1.5 * FX##(V_0e5a!)   '@26d52 DS:3136
+    L_BP1a! = 1.5 * FX##(V_0e5a!)   '@26d52 DS:3146
     GOTO L_26da9   '@26d67
 L_26d6f:
-    L_BP1a! = 2.0 * FX##(V_0e5a!) - ATN((FX##(P_BP0c!) - P_BP08!) / (FX##(P_BP0a!) - P_BP0e!))   '@26d6f DS:2d00
+    L_BP1a! = 2.0 * FX##(V_0e5a!) - ATN((FX##(P_BP0c!) - P_BP08!) / (FX##(P_BP0a!) - P_BP0e!))   '@26d6f DS:2d10
 L_26da9:
 L_26dae:
     IF NOT (P_BP08! >= P_BP0c! AND P_BP0a! > P_BP0e!) THEN GOTO L_26e2f   '@26dae
-    L_BP1a! = 2.0 * FX##(V_0e5a!) + ATN((FX##(P_BP08!) - P_BP0c!) / (FX##(P_BP0a!) - P_BP0e!))   '@26df0 DS:2d00
+    L_BP1a! = 2.0 * FX##(V_0e5a!) + ATN((FX##(P_BP08!) - P_BP0c!) / (FX##(P_BP0a!) - P_BP0e!))   '@26df0 DS:2d10
 L_26e2f:
 L_26e34:
     IF NOT (P_BP10! <= P_BP0c! AND P_BP12! < P_BP0e!) THEN GOTO L_27134   '@26e34
@@ -4469,95 +4475,95 @@ L_26e34:
     L_BP1a! = ATN((FX##(P_BP0c!) - P_BP08!) / (FX##(P_BP0e!) - P_BP0a!)) + V_0e5a!   '@26f2e
     GOTO L_26fa7   '@26f60
 L_26f68:
-    L_BP1a! = 3.0 * FX##(V_0e5a!) + ATN((FX##(P_BP0c!) - P_BP08!) / (FX##(P_BP0e!) - P_BP0a!))   '@26f68 DS:2cfc
+    L_BP1a! = 3.0 * FX##(V_0e5a!) + ATN((FX##(P_BP0c!) - P_BP08!) / (FX##(P_BP0e!) - P_BP0a!))   '@26f68 DS:2d0c
 L_26fa7:
 L_26fac:
     IF NOT (P_BP08! < P_BP0c! AND P_BP0a! >= P_BP0e!) THEN GOTO L_2702d   '@26fac
-    L_BP1a! = 1.5 * FX##(V_0e5a!) + ATN((FX##(P_BP0a!) - P_BP0e!) / (FX##(P_BP0c!) - P_BP08!))   '@26fee DS:3136
+    L_BP1a! = 1.5 * FX##(V_0e5a!) + ATN((FX##(P_BP0a!) - P_BP0e!) / (FX##(P_BP0c!) - P_BP08!))   '@26fee DS:3146
 L_2702d:
     IF NOT (P_BP08! >= P_BP0c! AND P_BP0a! > P_BP0e!) THEN GOTO L_270ae   '@2702d
-    L_BP1a! = 2.0 * FX##(V_0e5a!) + ATN((FX##(P_BP08!) - P_BP0c!) / (FX##(P_BP0a!) - P_BP0e!))   '@2706f DS:2d00
+    L_BP1a! = 2.0 * FX##(V_0e5a!) + ATN((FX##(P_BP08!) - P_BP0c!) / (FX##(P_BP0a!) - P_BP0e!))   '@2706f DS:2d10
 L_270ae:
     IF NOT (P_BP08! > P_BP0c! AND P_BP0a! <= P_BP0e!) THEN GOTO L_2712f   '@270ae
-    L_BP1a! = 2.5 * FX##(V_0e5a!) + ATN((FX##(P_BP0e!) - P_BP0a!) / (FX##(P_BP08!) - P_BP0c!))   '@270f0 DS:313e
+    L_BP1a! = 2.5 * FX##(V_0e5a!) + ATN((FX##(P_BP0e!) - P_BP0a!) / (FX##(P_BP08!) - P_BP0c!))   '@270f0 DS:314e
 L_2712f:
 L_27134:
     IF NOT (P_BP10! < P_BP0c! AND P_BP12! >= P_BP0e!) THEN GOTO L_2748a   '@27134
-    L_BP16! = 1.5 * FX##(V_0e5a!) + ATN((FX##(P_BP12!) - P_BP0e!) / (FX##(P_BP0c!) - P_BP10!))   '@27176 DS:3136
+    L_BP16! = 1.5 * FX##(V_0e5a!) + ATN((FX##(P_BP12!) - P_BP0e!) / (FX##(P_BP0c!) - P_BP10!))   '@27176 DS:3146
     IF NOT (P_BP08! < P_BP0c! AND P_BP0a! >= P_BP0e!) THEN GOTO L_27302   '@271b0
-    L_BP36! = 0.0000999999974737875163555145263671875##   '@271f2 DS:313a
+    L_BP36! = 0.0000999999974737875163555145263671875##   '@271f2 DS:314a
     L_BP3a! = FX##(P_BP0a!) - P_BP0e!   '@27202
     CALL MIXT_082a_Maior(L_BP36!, L_BP3a!, L_BP3e!)   '@27214
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    L_BP42! = 0.0000999999974737875163555145263671875##   '@27226 DS:313a
+    L_BP42! = 0.0000999999974737875163555145263671875##   '@27226 DS:314a
     L_BP46! = FX##(P_BP12!) - P_BP0e!   '@27230
     CALL MIXT_082a_Maior(L_BP42!, L_BP46!, L_BP4a!)   '@27242
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
     IF NOT ((FX##(P_BP0c!) - P_BP08!) / L_BP3e! < (FX##(P_BP0c!) - P_BP10!) / L_BP4a!) THEN GOTO L_272be   '@27253
-    L_BP1a! = 2.0 * FX##(V_0e5a!) - ATN((FX##(P_BP0c!) - P_BP08!) / (FX##(P_BP0a!) - P_BP0e!))   '@2727c DS:2d00
+    L_BP1a! = 2.0 * FX##(V_0e5a!) - ATN((FX##(P_BP0c!) - P_BP08!) / (FX##(P_BP0a!) - P_BP0e!))   '@2727c DS:2d10
     GOTO L_272fd   '@272b6
 L_272be:
-    L_BP1a! = 3.5 * FX##(V_0e5a!) + ATN((FX##(P_BP0a!) - P_BP0e!) / (FX##(P_BP0c!) - P_BP08!))   '@272be DS:3142
+    L_BP1a! = 3.5 * FX##(V_0e5a!) + ATN((FX##(P_BP0a!) - P_BP0e!) / (FX##(P_BP0c!) - P_BP08!))   '@272be DS:3152
 L_272fd:
 L_27302:
     IF NOT (P_BP08! >= P_BP0c! AND P_BP0a! > P_BP0e!) THEN GOTO L_27383   '@27302
-    L_BP1a! = 2.0 * FX##(V_0e5a!) + ATN((FX##(P_BP08!) - P_BP0c!) / (FX##(P_BP0a!) - P_BP0e!))   '@27344 DS:2d00
+    L_BP1a! = 2.0 * FX##(V_0e5a!) + ATN((FX##(P_BP08!) - P_BP0c!) / (FX##(P_BP0a!) - P_BP0e!))   '@27344 DS:2d10
 L_27383:
     IF NOT (P_BP08! > P_BP0c! AND P_BP0a! <= P_BP0e!) THEN GOTO L_27404   '@27383
-    L_BP1a! = 2.5 * FX##(V_0e5a!) + ATN((FX##(P_BP0e!) - P_BP0a!) / (FX##(P_BP08!) - P_BP0c!))   '@273c5 DS:313e
+    L_BP1a! = 2.5 * FX##(V_0e5a!) + ATN((FX##(P_BP0e!) - P_BP0a!) / (FX##(P_BP08!) - P_BP0c!))   '@273c5 DS:314e
 L_27404:
     IF NOT (P_BP08! <= P_BP0c! AND P_BP0a! < P_BP0e!) THEN GOTO L_27485   '@27404
-    L_BP1a! = 3.0 * FX##(V_0e5a!) + ATN((FX##(P_BP0c!) - P_BP08!) / (FX##(P_BP0e!) - P_BP0a!))   '@27446 DS:2cfc
+    L_BP1a! = 3.0 * FX##(V_0e5a!) + ATN((FX##(P_BP0c!) - P_BP08!) / (FX##(P_BP0e!) - P_BP0a!))   '@27446 DS:2d0c
 L_27485:
 L_2748a:
-    L_BP4e! = (FX##(L_BP16!) + L_BP1a!) / 2.0   '@2748a DS:2d00
-    V_1a04! = RT_COS##(FX##(L_BP4e!)) / RT_SIN##(FX##(L_BP4e!) - L_BP16!) * P_BP06! + P_BP0e!   '@274a2
-    V_1a08! = RT_SIN##(FX##(L_BP4e!)) / RT_SIN##(FX##(L_BP4e!) - L_BP16!) * P_BP06! + P_BP0c!   '@274d7
+    L_BP4e! = (FX##(L_BP16!) + L_BP1a!) / 2.0   '@2748a DS:2d10
+    V_1a10! = RT_COS##(FX##(L_BP4e!)) / RT_SIN##(FX##(L_BP4e!) - L_BP16!) * P_BP06! + P_BP0e!   '@274a2
+    V_1a14! = RT_SIN##(FX##(L_BP4e!)) / RT_SIN##(FX##(L_BP4e!) - L_BP16!) * P_BP06! + P_BP0c!   '@274d7
     ' END SUB   '@2750c
 END SUB
 
 SUB S_27521   ' entrada de SUB/FUNCTION (B$ENRA, locais 8 bytes) (0x27521)
     DIM L_BP0e!
     DIM L_BP12!
-    ' ---- FUN_2000_7521 @0x27521  (027521_FUN_2000_7521.lift.txt; evidence_id (assembly): ev_7a0546a37b2e0819ed2d60f9b9cc992174bde33a2279f5edb6b401a7915933b7)
-    L_BP0e! = V_1a3c!   '@27533
-    IF NOT (L_BP0e! > 10.0) THEN GOTO L_27576   '@27543 DS:2cf4
-    V_1a34! = V_1a30!   '@2755d
+    ' ---- FUN_2000_7521 @0x27521  (027521_FUN_2000_7521.lift.txt; evidence_id (assembly): ev_f8847f4c8909ff7a1f9b1603aa486db406398a926bc9da488ee1296d7d5e8657)
+    L_BP0e! = V_1a48!   '@27533
+    IF NOT (L_BP0e! > 10.0) THEN GOTO L_27576   '@27543 DS:2d04
+    V_1a40! = V_1a3c!   '@2755d
     GOTO L_2760d   '@2756e
 L_27576:
-    IF NOT (FX##(V_1a08!) / V_19fc! <= FX##(L_BP0e!)) THEN GOTO L_275c3   '@27577
-    V_1a34! = (1.0 - V_1a08! / (FX##(V_1a3c!) * V_19fc!)) * V_1a30!   '@27590 DS:2ce8
+    IF NOT (FX##(V_1a14!) / V_1a08! <= FX##(L_BP0e!)) THEN GOTO L_275c3   '@27577
+    V_1a40! = (1.0 - V_1a14! / (FX##(V_1a48!) * V_1a08!)) * V_1a3c!   '@27590 DS:2cf8
     GOTO L_2760d   '@275bb
 L_275c3:
-    IF NOT (FX##(V_1a08!) / V_19fc! > FX##(L_BP0e!)) THEN GOTO L_2760d   '@275c4
-    V_1a34! = (V_1a08! / (FX##(V_1a3c!) * V_19fc!) - 1.0) * V_1a30!   '@275dd DS:2cec
+    IF NOT (FX##(V_1a14!) / V_1a08! > FX##(L_BP0e!)) THEN GOTO L_2760d   '@275c4
+    V_1a40! = (V_1a14! / (FX##(V_1a48!) * V_1a08!) - 1.0) * V_1a3c!   '@275dd DS:2cfc
     GOTO L_2760d   '@27605
 L_2760d:
-    IF NOT (V_0e7e$ = "A") THEN GOTO L_2768a   '@2760d DS:3146
-    V_1a2c! = 2100.0 * FX##(V_1a34!)   '@27624 DS:314c
-    IF NOT (V_0dec! / (FX##(V_0e24!) * 2100.0) * V_0e62! < FX##(V_1a34!)) THEN GOTO L_27682   '@2763a DS:314c
-    V_1a2c! = FX##(V_0dec!) * V_0e62! / V_0e24!   '@27667
+    IF NOT (V_0e7e$ = "A") THEN GOTO L_2768a   '@2760d DS:3156
+    V_1a38! = 2100.0 * FX##(V_1a40!)   '@27624 DS:315c
+    IF NOT (V_0dec! / (FX##(V_0e24!) * 2100.0) * V_0e62! < FX##(V_1a40!)) THEN GOTO L_27682   '@2763a DS:315c
+    V_1a38! = FX##(V_0dec!) * V_0e62! / V_0e24!   '@27667
 L_27682:
     GOTO L_27842   '@27682
 L_2768a:
-    L_BP12! = V_1a34!   '@2768a
-    IF NOT (0.699999988079071044921875## / (FX##(V_0e24!) * 2100.0) * V_0e62! * V_0dec! >= FX##(L_BP12!)) THEN GOTO L_276e9   '@2769a DS:314c,3150
-    V_1a2c! = FX##(V_1a34!) * 2100.0   '@276cb DS:314c
+    L_BP12! = V_1a40!   '@2768a
+    IF NOT (0.699999988079071044921875## / (FX##(V_0e24!) * 2100.0) * V_0e62! * V_0dec! >= FX##(L_BP12!)) THEN GOTO L_276e9   '@2769a DS:315c,3160
+    V_1a38! = FX##(V_1a40!) * 2100.0   '@276cb DS:315c
     GOTO L_2783d   '@276e1
 L_276e9:
-    IF NOT (V_0dec! / (FX##(V_0e24!) * 2100.0) * V_0e62! + 0.00200000009499490261077880859375## <= FX##(L_BP12!)) THEN GOTO L_27738   '@276ea DS:2cf8,314c
-    V_1a2c! = FX##(V_0dec!) * V_0e62! / V_0e24!   '@27715
+    IF NOT (V_0dec! / (FX##(V_0e24!) * 2100.0) * V_0e62! + 0.00200000009499490261077880859375## <= FX##(L_BP12!)) THEN GOTO L_27738   '@276ea DS:2d08,315c
+    V_1a38! = FX##(V_0dec!) * V_0e62! / V_0e24!   '@27715
     GOTO L_2783d   '@27730
 L_27738:
-    V_1a2c! = RT_POT##((0.000476190471090376377105712890625## - 1.39999997615814208984375## / (FX##(V_0e62!) * V_0dec! * 45.0) * V_0e24!), (2.0)) - RT_POT##((FX##(V_0e24!)), (2.0)) * (RT_POT##((0.699999988079071044921875##), (2.0)) / 45.0 - V_1a34!) / (RT_POT##((FX##(V_0dec!) * V_0e62!), (2.0)) * 45.0) * 4.0   '@27738 DS:2d00,2d0c,3150,3154,3158,315c
-    V_1a2c! = (1.39999997615814208984375## / (FX##(V_0e62!) * V_0dec! * 45.0) * V_0e24! - 0.000476190471090376377105712890625## + RT_SQR##(FX##(V_1a2c!))) * RT_POT##((FX##(V_0dec!) * V_0e62!), (2.0)) / (RT_POT##((FX##(V_0e24!)), (2.0)) * 2.0) * 45.0   '@277c9 DS:2d00,3158,315c,3160
+    V_1a38! = RT_POT##((0.000476190471090376377105712890625## - 1.39999997615814208984375## / (FX##(V_0e62!) * V_0dec! * 45.0) * V_0e24!), (2.0)) - RT_POT##((FX##(V_0e24!)), (2.0)) * (RT_POT##((0.699999988079071044921875##), (2.0)) / 45.0 - V_1a40!) / (RT_POT##((FX##(V_0dec!) * V_0e62!), (2.0)) * 45.0) * 4.0   '@27738 DS:2d10,2d1c,3160,3164,3168,316c
+    V_1a38! = (1.39999997615814208984375## / (FX##(V_0e62!) * V_0dec! * 45.0) * V_0e24! - 0.000476190471090376377105712890625## + RT_SQR##(FX##(V_1a38!))) * RT_POT##((FX##(V_0dec!) * V_0e62!), (2.0)) / (RT_POT##((FX##(V_0e24!)), (2.0)) * 2.0) * 45.0   '@277c9 DS:2d10,3168,316c,3170
 L_2783d:
 L_27842:
-    IF NOT (FX##(V_1a3c!) * V_19fc! < FX##(V_1a08!)) THEN GOTO L_2787e   '@27842
-    V_1a2c! = -V_1a2c!   '@27862
+    IF NOT (FX##(V_1a48!) * V_1a08! < FX##(V_1a14!)) THEN GOTO L_2787e   '@27842
+    V_1a38! = -V_1a38!   '@27862
     GOTO L_27897   '@27876
 L_2787e:
-    V_1a34! = -V_1a34!   '@2787e
+    V_1a40! = -V_1a40!   '@2787e
 L_27897:
     ' END SUB   '@27897
 END SUB
@@ -4568,86 +4574,86 @@ SUB S_3013c   ' entrada de SUB/FUNCTION (B$ENSA, STATIC, locais 10 bytes) (0x301
     DIM L_BP10%
     DIM L_BP12%
     DIM L_BP14%
-    ' ---- FUN_3000_013c @0x3013c  (03013c_FUN_3000_013c.lift.txt; evidence_id (assembly): ev_30bc33dc81a4e7047d8460dc6def14f0e0e8b18f85923106091ebc25f0caa335)
-    V_126c! = -(V_0dcc$ = "HER") * FX##(V_0dc0!)   '@30180 DS:3170
-    LOCATE 21, RT_CINT%(FX##(V_19f0!) + 3.0)   '@301ab DS:3178
+    ' ---- FUN_3000_013c @0x3013c  (03013c_FUN_3000_013c.lift.txt; evidence_id (assembly): ev_34646e113f3c4dc8c6f48bf0ee146651206537bfbb91da4c1f4a8cb2ae74f25e)
+    V_126c! = -(V_0dcc$ = "HER") * FX##(V_0dc0!)   '@30180 DS:3180
+    LOCATE 21, RT_CINT%(FX##(V_19fc!) + 3.0)   '@301ab DS:3188
     COLOR RT_CINT%(FX##(V_0dc0!))   '@301d5
     CALL MIXT_07f1_LimpaTeclado   '@301f2
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    RT_LINEINPUTPV "Imprimo as verificacoes S/*N* ", V_199c$   '@301fc DS:317c (LINE INPUT ; (B$LNIN 3))
+    RT_LINEINPUTPV "Imprimo as verificacoes S/*N* ", V_19a8$   '@301fc DS:318c (LINE INPUT ; (B$LNIN 3))
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    V_1a20! = 0.0   '@30216 DS:319e
-    IF NOT (UCASE$(V_199c$) = "S") THEN GOTO L_30255   '@30227 DS:31a2
-    V_1a20! = 1.0   '@30244 DS:31a8
+    V_1a2c! = 0.0   '@30216 DS:31ae
+    IF NOT (UCASE$(V_19a8$) = "S") THEN GOTO L_30255   '@30227 DS:31b2
+    V_1a2c! = 1.0   '@30244 DS:31b8
 L_30255:
-    LOCATE 21, RT_CINT%(FX##(V_19f0!) + 3.0)   '@30255 DS:3178
+    LOCATE 21, RT_CINT%(FX##(V_19fc!) + 3.0)   '@30255 DS:3188
     CALL MIXT_07f1_LimpaTeclado   '@3027f
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    RT_LINEINPUTPV "Desenho a Secao comprimida N/*S* ", V_1278$   '@30289 DS:31ac (LINE INPUT ; (B$LNIN 3))
+    RT_LINEINPUTPV "Desenho a Secao comprimida N/*S* ", V_1278$   '@30289 DS:31bc (LINE INPUT ; (B$LNIN 3))
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
     V_1278$ = UCASE$(V_1278$)   '@302a3
-    V_127c! = 0.0   '@302bb DS:319e
-    V_1280! = 0.0   '@302cc DS:319e
+    V_127c! = 0.0   '@302bb DS:31ae
+    V_1280! = 0.0   '@302cc DS:31ae
 L_302e2:
-    GOSUB L_3c522   '@302e7
-    V_1284! = 0.0   '@302f4 DS:319e
-    V_1288! = 1.0   '@30306 DS:31a8
+    GOSUB L_3c406   '@302e7
+    V_1284! = 0.0   '@302f4 DS:31ae
+    V_1288! = 1.0   '@30306 DS:31b8
     CALL MIXT_0dbe_GuardaTela(V_1284!, V_1288!, V_0dcc$)   '@30311
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
 L_30327:
-    V_128c! = 1.0   '@3032c DS:31a8
-    V_1290! = 0.0   '@3033e DS:319e
+    V_128c! = 1.0   '@3032c DS:31b8
+    V_1290! = 0.0   '@3033e DS:31ae
     CALL MIXT_0dbe_GuardaTela(V_128c!, V_1290!, V_0dcc$)   '@30349
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
     LOCATE 5, 4   '@3035a
     COLOR RT_CINT%(FX##(V_126c!))   '@30375
-    PRINT "Forca Normal Nk("; V_0ddc$;   '@30392 DS:31d2
+    PRINT "Forca Normal Nk("; V_0ddc$;   '@30392 DS:31e2
     CALL MIXT_07f1_LimpaTeclado   '@303a9
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    RT_LINEINPUT ") *FIM* ", V_199c$   '@303b3 DS:31e6
+    RT_LINEINPUT ") *FIM* ", V_19a8$   '@303b3 DS:31f6
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    IF NOT (LEN(V_199c$) = 0) THEN GOTO L_303ea   '@303cd
-    GOTO L_3c8b8   '@303e2
+    IF NOT (LEN(V_19a8$) = 0) THEN GOTO L_303ea   '@303cd
+    GOTO L_3c79c   '@303e2
 L_303ea:
-    V_1ab8! = VAL(V_199c$)   '@303ea
+    V_1ac4! = VAL(V_19a8$)   '@303ea
     LOCATE 6, 4   '@3040e
-    PRINT "Momento inicial Mxk("; V_0ddc$; V_0dd8$;   '@30429 DS:31f2
+    PRINT "Momento inicial Mxk("; V_0ddc$; V_0dd8$;   '@30429 DS:3202
     CALL MIXT_07f1_LimpaTeclado   '@30449
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    RT_LINEINPUT ") *0* ", V_199c$   '@30453 DS:320a
+    RT_LINEINPUT ") *0* ", V_19a8$   '@30453 DS:321a
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    V_11b6! = VAL(V_199c$)   '@3046d
+    V_11b6! = VAL(V_19a8$)   '@3046d
     LOCATE 6, 40   '@30491
-    PRINT "Momento inicial Myk("; V_0ddc$; V_0dd8$;   '@304af DS:3214
+    PRINT "Momento inicial Myk("; V_0ddc$; V_0dd8$;   '@304af DS:3224
     CALL MIXT_07f1_LimpaTeclado   '@304cf
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    RT_LINEINPUT ") *0* ", V_199c$   '@304d9 DS:320a
+    RT_LINEINPUT ") *0* ", V_19a8$   '@304d9 DS:321a
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    V_11ba! = VAL(V_199c$)   '@304f3
+    V_11ba! = VAL(V_19a8$)   '@304f3
 L_30512:
     LOCATE 7, 4   '@30517
-    PRINT "Compr. flambagem Lxe(m) ";   '@30532 DS:322c
-    IF NOT (V_127c! > 0.0) THEN GOTO L_3058b   '@30540 DS:319e
-    PRINT "*"; LTRIM$(STR$(V_127c!)); "* ";   '@3055b DS:3248,324e
+    PRINT "Compr. flambagem Lxe(m) ";   '@30532 DS:323c
+    IF NOT (V_127c! > 0.0) THEN GOTO L_3058b   '@30540 DS:31ae
+    PRINT "*"; LTRIM$(STR$(V_127c!)); "* ";   '@3055b DS:3258,325e
 L_3058b:
     CALL MIXT_07f1_LimpaTeclado   '@3058b
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    RT_LINEINPUT "", V_199c$   '@30595 DS:3254
+    RT_LINEINPUT "", V_19a8$   '@30595 DS:3264
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    L_BP0c% = (V_127c! = 0.0)   '@305af DS:319e
-    IF NOT ((LEN(V_199c$) = 0 AND L_BP0c%) <> 0) THEN GOTO L_305fd   '@305d4
+    L_BP0c% = (V_127c! = 0.0)   '@305af DS:31ae
+    IF NOT ((LEN(V_19a8$) = 0 AND L_BP0c%) <> 0) THEN GOTO L_305fd   '@305d4
     BEEP   '@305eb
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_30512   '@305f5
 L_305fd:
-    L_BP0e% = (V_127c! > 0.0)   '@305fd DS:319e
-    IF NOT ((LEN(V_199c$) = 0 AND L_BP0e%) <> 0) THEN GOTO L_3064a   '@30622
+    L_BP0e% = (V_127c! > 0.0)   '@305fd DS:31ae
+    IF NOT ((LEN(V_19a8$) = 0 AND L_BP0e%) <> 0) THEN GOTO L_3064a   '@30622
     V_1186! = V_127c!   '@30639
 L_3064a:
-    IF NOT (VAL(V_199c$) > 0.0#) THEN GOTO L_30688   '@3064a DS:3258
-    V_1186! = VAL(V_199c$)   '@3066e
+    IF NOT (VAL(V_19a8$) > 0.0#) THEN GOTO L_30688   '@3064a DS:3268
+    V_1186! = VAL(V_19a8$)   '@3066e
 L_30688:
-    IF NOT (V_1186! <= 0.0 OR V_1186! > 500.0) THEN GOTO L_306d8   '@30688 DS:319e,3260
+    IF NOT (V_1186! <= 0.0 OR V_1186! > 500.0) THEN GOTO L_306d8   '@30688 DS:31ae,3270
     BEEP   '@306c6
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_30512   '@306d0
@@ -4655,28 +4661,28 @@ L_306d8:
     V_127c! = V_1186!   '@306d8
 L_306ee:
     LOCATE 7, 40   '@306f3
-    PRINT "Compr. flambagem Lye(m) ";   '@30711 DS:3264
-    IF NOT (V_1280! > 0.0) THEN GOTO L_3076a   '@3071f DS:319e
-    PRINT "*"; LTRIM$(STR$(V_1280!)); "* ";   '@3073a DS:3248,324e
+    PRINT "Compr. flambagem Lye(m) ";   '@30711 DS:3274
+    IF NOT (V_1280! > 0.0) THEN GOTO L_3076a   '@3071f DS:31ae
+    PRINT "*"; LTRIM$(STR$(V_1280!)); "* ";   '@3073a DS:3258,325e
 L_3076a:
     CALL MIXT_07f1_LimpaTeclado   '@3076a
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    RT_LINEINPUT "", V_199c$   '@30774 DS:3254
+    RT_LINEINPUT "", V_19a8$   '@30774 DS:3264
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    L_BP10% = (V_1280! = 0.0)   '@3078e DS:319e
-    IF NOT ((LEN(V_199c$) = 0 AND L_BP10%) <> 0) THEN GOTO L_307dc   '@307b3
+    L_BP10% = (V_1280! = 0.0)   '@3078e DS:31ae
+    IF NOT ((LEN(V_19a8$) = 0 AND L_BP10%) <> 0) THEN GOTO L_307dc   '@307b3
     BEEP   '@307ca
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_306ee   '@307d4
 L_307dc:
-    L_BP12% = (V_1280! > 0.0)   '@307dc DS:319e
-    IF NOT ((LEN(V_199c$) = 0 AND L_BP12%) <> 0) THEN GOTO L_30829   '@30801
+    L_BP12% = (V_1280! > 0.0)   '@307dc DS:31ae
+    IF NOT ((LEN(V_19a8$) = 0 AND L_BP12%) <> 0) THEN GOTO L_30829   '@30801
     V_118a! = V_1280!   '@30818
 L_30829:
-    IF NOT (VAL(V_199c$) > 0.0#) THEN GOTO L_30867   '@30829 DS:3258
-    V_118a! = VAL(V_199c$)   '@3084d
+    IF NOT (VAL(V_19a8$) > 0.0#) THEN GOTO L_30867   '@30829 DS:3268
+    V_118a! = VAL(V_19a8$)   '@3084d
 L_30867:
-    IF NOT (V_118a! <= 0.0 OR V_118a! > 500.0) THEN GOTO L_308b7   '@30867 DS:319e,3260
+    IF NOT (V_118a! <= 0.0 OR V_118a! > 500.0) THEN GOTO L_308b7   '@30867 DS:31ae,3270
     BEEP   '@308a5
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_306ee   '@308af
@@ -4684,1752 +4690,1745 @@ L_308b7:
     V_1280! = V_118a!   '@308b7
     LOCATE 8, 4   '@308c8
     COLOR 4   '@308e3
-    PRINT "Dados Corretos  N/*S*";   '@308f9 DS:3280
+    PRINT "Dados Corretos  N/*S*";   '@308f9 DS:3290
     COLOR RT_CINT%(FX##(V_126c!))   '@30907
     CALL MIXT_07f1_LimpaTeclado   '@30924
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    RT_LINEINPUT " ", V_199c$   '@3092e DS:329a
+    RT_LINEINPUT " ", V_19a8$   '@3092e DS:32aa
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
     LOCATE 8, 4   '@30948
-    PRINT RT_TAB$(40); ""; " "   '@30963 DS:3254,329a
-    IF NOT (UCASE$(V_199c$) = "N") THEN GOTO L_309a8   '@30983 DS:32a0
+    PRINT RT_TAB$(40); ""; " "   '@30963 DS:3264,32aa
+    IF NOT (UCASE$(V_19a8$) = "N") THEN GOTO L_309a8   '@30983 DS:32b0
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_30327   '@309a0
 L_309a8:
-    IF NOT (V_1a20! = 1.0) THEN GOTO L_3199e   '@309a8 DS:31a8
+    IF NOT (V_1a2c! = 1.0) THEN GOTO L_3199e   '@309a8 DS:31b8
     RT_LPTABRE: RT_LPS CHR$(12): RT_LPFIM   '@309c3
     RT_LPTABRE: RT_LPS V_0e08$: RT_LPFIM   '@309dc
     RT_LPTABRE: RT_LPS V_0e0c$: RT_LPFIM   '@309ef
-    RT_LPTABRE: RT_LPTAB 15: RT_LPS "": RT_LPS RT_STRINGC$((60), (45)): RT_LPFIM   '@30a02 DS:3254
-    RT_LPTABRE: RT_LPTAB 15: RT_LPS "": RT_LPS " Verificacao de Pilares segundo a Norma Brasileira - NB1/78": RT_LPFIM   '@30a31 DS:3254,32a6
-    RT_LPTABRE: RT_LPTAB 15: RT_LPS "": RT_LPS RT_STRINGC$((60), (45)): RT_LPFIM   '@30a56 DS:3254
-    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS V_168a$: RT_LPFIM   '@30a85 DS:3254
-    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Concreto Fck ": RT_LPS STR$(V_0e5e!) + " ": RT_LPS V_0de0$: RT_LPFIM   '@30aaa DS:3254,32e6
-    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Aco      Fyk ": RT_LPS STR$(V_0e62!) + " ": RT_LPS V_0de0$: RT_LPS " do Tipo ": RT_LPS V_0e7e$: RT_LPFIM   '@30ae5 DS:3254,32f8,330a
-    RT_LPTABRE: RT_LPS "": RT_LPFIM   '@30b32 DS:3254
-    IF NOT (V_19e8! = 1.0) THEN GOTO L_30d42   '@30b45 DS:31a8
-    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Secao Retangular": RT_LPFIM   '@30b60 DS:3254,3318
-    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "B=": RT_LPS STR$(A_1746!(3, 0)) + " ": RT_LPS "cm    H=": RT_LPS STR$(A_1746!(2, 1)) + " ": RT_LPS "cm    c'=": RT_LPS STR$(V_19f8!) + " ": RT_LPS "cm": RT_LPFIM   '@30b85 DS:3254,332c,3332,333e,334c
-    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Barras na borda superior=": RT_LPS STR$(V_1a74!) + " ": RT_LPFIM   '@30c11 DS:3254,3352
-    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Barras na borda inferior=": RT_LPS STR$(V_1a78!) + " ": RT_LPFIM   '@30c43 DS:3254,3370
-    IF NOT (V_1a7c! > 0.0) THEN GOTO L_30d3d   '@30c75 DS:319e
-    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Barras nas bordas laterais =": RT_LPS STR$(V_1a7c!) + " ": RT_LPFIM   '@30c90 DS:3254,338e
-    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Posicao da primeira barra =": RT_LPS STR$(V_1a8c!) + " ": RT_LPS "cm": RT_LPFIM   '@30cc2 DS:3254,334c,33ae
-    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Posicao da  ultima  barra =": RT_LPS STR$(V_1a90!) + " ": RT_LPS "cm": RT_LPFIM   '@30cfd DS:3254,334c,33ce
+    RT_LPTABRE: RT_LPTAB 15: RT_LPS "": RT_LPS RT_STRINGC$((60), (45)): RT_LPFIM   '@30a02 DS:3264
+    RT_LPTABRE: RT_LPTAB 15: RT_LPS "": RT_LPS " Verificacao de Pilares segundo a Norma Brasileira - NB1/78": RT_LPFIM   '@30a31 DS:3264,32b6
+    RT_LPTABRE: RT_LPTAB 15: RT_LPS "": RT_LPS RT_STRINGC$((60), (45)): RT_LPFIM   '@30a56 DS:3264
+    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS V_1696$: RT_LPFIM   '@30a85 DS:3264
+    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Concreto Fck ": RT_LPS STR$(V_0e5e!) + " ": RT_LPS V_0de0$: RT_LPFIM   '@30aaa DS:3264,32f6
+    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Aco      Fyk ": RT_LPS STR$(V_0e62!) + " ": RT_LPS V_0de0$: RT_LPS " do Tipo ": RT_LPS V_0e7e$: RT_LPFIM   '@30ae5 DS:3264,3308,331a
+    RT_LPTABRE: RT_LPS "": RT_LPFIM   '@30b32 DS:3264
+    IF NOT (V_19f4! = 1.0) THEN GOTO L_30d42   '@30b45 DS:31b8
+    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Secao Retangular": RT_LPFIM   '@30b60 DS:3264,3328
+    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "B=": RT_LPS STR$(A_1752!(3, 0)) + " ": RT_LPS "cm    H=": RT_LPS STR$(A_1752!(2, 1)) + " ": RT_LPS "cm    c'=": RT_LPS STR$(V_1a04!) + " ": RT_LPS "cm": RT_LPFIM   '@30b85 DS:3264,333c,3342,334e,335c
+    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Barras na borda superior=": RT_LPS STR$(V_1a80!) + " ": RT_LPFIM   '@30c11 DS:3264,3362
+    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Barras na borda inferior=": RT_LPS STR$(V_1a84!) + " ": RT_LPFIM   '@30c43 DS:3264,3380
+    IF NOT (V_1a88! > 0.0) THEN GOTO L_30d3d   '@30c75 DS:31ae
+    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Barras nas bordas laterais =": RT_LPS STR$(V_1a88!) + " ": RT_LPFIM   '@30c90 DS:3264,339e
+    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Posicao da primeira barra =": RT_LPS STR$(V_1a98!) + " ": RT_LPS "cm": RT_LPFIM   '@30cc2 DS:3264,335c,33be
+    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Posicao da  ultima  barra =": RT_LPS STR$(V_1a9c!) + " ": RT_LPS "cm": RT_LPFIM   '@30cfd DS:3264,335c,33de
 L_30d3d:
 L_30d42:
-    IF NOT (V_19e8! = 2.0) THEN GOTO L_30e4a   '@30d42 DS:33ee
-    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Secao Circular": RT_LPFIM   '@30d5d DS:3254,33f2
-    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Diametro=": RT_LPS STR$(A_1746!(1, 0)) + " ": RT_LPS "cm": RT_LPFIM   '@30d82 DS:3254,334c,3404
-    IF NOT (A_1746!(1, 1) > 0.0) THEN GOTO L_30e45   '@30dcf DS:319e
-    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Dinterno=": RT_LPS STR$(A_1746!(1, 1)) + " ": RT_LPS "cm": RT_LPFIM   '@30dfa DS:3254,334c,3412
+    IF NOT (V_19f4! = 2.0) THEN GOTO L_30e4a   '@30d42 DS:33fe
+    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Secao Circular": RT_LPFIM   '@30d5d DS:3264,3402
+    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Diametro=": RT_LPS STR$(A_1752!(1, 0)) + " ": RT_LPS "cm": RT_LPFIM   '@30d82 DS:3264,335c,3414
+    IF NOT (A_1752!(1, 1) > 0.0) THEN GOTO L_30e45   '@30dcf DS:31ae
+    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Dinterno=": RT_LPS STR$(A_1752!(1, 1)) + " ": RT_LPS "cm": RT_LPFIM   '@30dfa DS:3264,335c,3422
 L_30e45:
 L_30e4a:
-    IF NOT (V_19e8! = 3.0) THEN GOTO L_31123   '@30e4a DS:3178
-    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Secao Poligonal": RT_LPFIM   '@30e65 DS:3254,3420
-    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Numero de vertices": RT_LPS STR$(A_1746!(0, 0)) + " ": RT_LPFIM   '@30e8a DS:3254,3434
-    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Coordenadas dos Vertices da Poligonal": RT_LPFIM   '@30ecb DS:3254,344a
-    V_1294! = A_1746!(0, 0)   '@30ef0
-    FOR V_1a1c! = 1.0 TO V_1294! STEP 3.0   '@30f11 DS:3178,31a8
-    RT_LPTABRE: RT_LPTAB 20: RT_LPS ""   '@30f18 DS:3254
-    V_1298! = FX##(V_1a1c!) + 2.0   '@30f39 DS:33ee
-    V_129c! = A_1746!(0, 0)   '@30f4f
+    IF NOT (V_19f4! = 3.0) THEN GOTO L_31123   '@30e4a DS:3188
+    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Secao Poligonal": RT_LPFIM   '@30e65 DS:3264,3430
+    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Numero de vertices": RT_LPS STR$(A_1752!(0, 0)) + " ": RT_LPFIM   '@30e8a DS:3264,3444
+    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Coordenadas dos Vertices da Poligonal": RT_LPFIM   '@30ecb DS:3264,345a
+    V_1294! = A_1752!(0, 0)   '@30ef0
+    FOR V_1a28! = 1.0 TO V_1294! STEP 3.0   '@30f11 DS:3188,31b8
+    RT_LPTABRE: RT_LPTAB 20: RT_LPS ""   '@30f18 DS:3264
+    V_1298! = FX##(V_1a28!) + 2.0   '@30f39 DS:33fe
+    V_129c! = A_1752!(0, 0)   '@30f4f
     CALL MIXT_0877_Menor(V_1298!, V_129c!, V_12a0!)   '@30f6a
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    A_1746!(0, 0) = V_129c!   '@30f7c
+    A_1752!(0, 0) = V_129c!   '@30f7c
     V_12a4! = V_12a0!   '@30f97
-    FOR V_1a0c! = V_1a1c! TO V_12a4!   '@30fa3 DS:31a8
-    V_199c$ = " ###(###.##,###.##)"   '@30faa DS:3474
-    IF NOT (A_1746!(RT_CINT%(FX##(V_1a0c!)), 1) > 999.0 OR A_1746!(RT_CINT%(FX##(V_1a0c!)), 0) > 999.0) THEN GOTO L_31041   '@30fbc DS:348c
-    V_199c$ = " ###(####.#,####.#)"   '@3102f DS:3490
+    FOR V_1a18! = V_1a28! TO V_12a4!   '@30fa3 DS:31b8
+    V_19a8$ = " ###(###.##,###.##)"   '@30faa DS:3484
+    IF NOT (A_1752!(RT_CINT%(FX##(V_1a18!)), 1) > 999.0 OR A_1752!(RT_CINT%(FX##(V_1a18!)), 0) > 999.0) THEN GOTO L_31041   '@30fbc DS:349c
+    V_19a8$ = " ###(####.#,####.#)"   '@3102f DS:34a0
 L_31041:
-    RT_LPTABRE: PRINT #RT_LPT, USING V_199c$; RT_PU#(V_1a0c!, V_199c$, 1); RT_PU#(A_1746!(RT_CINT%(FX##(V_1a0c!)), 0), V_199c$, 2); RT_PU#(A_1746!(RT_CINT%(FX##(V_1a0c!)), 1), V_199c$, 3);: RT_LPTQUEBRA 0   '@31041
+    RT_LPTABRE: PRINT #RT_LPT, USING V_19a8$; RT_PU#(V_1a18!, V_19a8$, 1); RT_PU#(A_1752!(RT_CINT%(FX##(V_1a18!)), 0), V_19a8$, 2); RT_PU#(A_1752!(RT_CINT%(FX##(V_1a18!)), 1), V_19a8$, 3);: RT_LPTQUEBRA 0   '@31041
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a0c!   '@310b3 DS:31a8
-    RT_LPTABRE: RT_LPS "": RT_LPFIM   '@310df DS:3254
+    NEXT V_1a18!   '@310b3 DS:31b8
+    RT_LPTABRE: RT_LPS "": RT_LPFIM   '@310df DS:3264
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a1c!   '@310f2 DS:3178
+    NEXT V_1a28!   '@310f2 DS:3188
 L_31123:
-    IF NOT (V_19e8! = 3.0 OR V_19e8! = 2.0) THEN GOTO L_313cc   '@31123 DS:3178,33ee
-    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Coordenada das Barras": RT_LPFIM   '@31161 DS:3254,34a8
-    V_12a8! = A_1774!(0, 0)   '@31186
-    FOR V_1a1c! = 1.0 TO V_12a8! STEP 3.0   '@311a7 DS:3178,31a8
-    RT_LPTABRE: RT_LPTAB 20: RT_LPS ""   '@311ae DS:3254
-    V_12ac! = FX##(V_1a1c!) + 2.0   '@311cf DS:33ee
-    V_12b0! = A_1774!(0, 0)   '@311e5
+    IF NOT (V_19f4! = 3.0 OR V_19f4! = 2.0) THEN GOTO L_313cc   '@31123 DS:3188,33fe
+    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Coordenada das Barras": RT_LPFIM   '@31161 DS:3264,34b8
+    V_12a8! = A_1780!(0, 0)   '@31186
+    FOR V_1a28! = 1.0 TO V_12a8! STEP 3.0   '@311a7 DS:3188,31b8
+    RT_LPTABRE: RT_LPTAB 20: RT_LPS ""   '@311ae DS:3264
+    V_12ac! = FX##(V_1a28!) + 2.0   '@311cf DS:33fe
+    V_12b0! = A_1780!(0, 0)   '@311e5
     CALL MIXT_0877_Menor(V_12ac!, V_12b0!, V_12b4!)   '@31200
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    A_1774!(0, 0) = V_12b0!   '@31212
+    A_1780!(0, 0) = V_12b0!   '@31212
     V_12b8! = V_12b4!   '@3122d
-    FOR V_1a0c! = V_1a1c! TO V_12b8!   '@31239 DS:31a8
-    V_199c$ = " ###(###.##,###.##)"   '@31240 DS:3474
-    IF NOT (A_1774!(RT_CINT%(FX##(V_1a0c!)), 1) > 999.0 OR A_1774!(RT_CINT%(FX##(V_1a0c!)), 0) > 999.0) THEN GOTO L_312d7   '@31252 DS:348c
-    V_199c$ = " ###(####.#,####.#)"   '@312c5 DS:3490
+    FOR V_1a18! = V_1a28! TO V_12b8!   '@31239 DS:31b8
+    V_19a8$ = " ###(###.##,###.##)"   '@31240 DS:3484
+    IF NOT (A_1780!(RT_CINT%(FX##(V_1a18!)), 1) > 999.0 OR A_1780!(RT_CINT%(FX##(V_1a18!)), 0) > 999.0) THEN GOTO L_312d7   '@31252 DS:349c
+    V_19a8$ = " ###(####.#,####.#)"   '@312c5 DS:34a0
 L_312d7:
-    RT_LPTABRE: PRINT #RT_LPT, USING V_199c$; RT_PU#(V_1a0c!, V_199c$, 1); RT_PU#(A_1774!(RT_CINT%(FX##(V_1a0c!)), 0), V_199c$, 2); RT_PU#(A_1774!(RT_CINT%(FX##(V_1a0c!)), 1), V_199c$, 3);: RT_LPTQUEBRA 0   '@312d7
+    RT_LPTABRE: PRINT #RT_LPT, USING V_19a8$; RT_PU#(V_1a18!, V_19a8$, 1); RT_PU#(A_1780!(RT_CINT%(FX##(V_1a18!)), 0), V_19a8$, 2); RT_PU#(A_1780!(RT_CINT%(FX##(V_1a18!)), 1), V_19a8$, 3);: RT_LPTQUEBRA 0   '@312d7
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a0c!   '@31349 DS:31a8
-    RT_LPTABRE: RT_LPS "": RT_LPFIM   '@31375 DS:3254
+    NEXT V_1a18!   '@31349 DS:31b8
+    RT_LPTABRE: RT_LPS "": RT_LPFIM   '@31375 DS:3264
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a1c!   '@31388 DS:3178
-    RT_LPTABRE: RT_LPS "": RT_LPFIM   '@313b4 DS:3254
+    NEXT V_1a28!   '@31388 DS:3188
+    RT_LPTABRE: RT_LPS "": RT_LPFIM   '@313b4 DS:3264
 L_313cc:
-    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Bitola ": RT_LPS STR$(A_182c!(0)) + " ": RT_LPS "mm": RT_LPFIM   '@313cc DS:3254,34c2,34ce
-    IF NOT (A_182c!(1) <> A_182c!(0)) THEN GOTO L_31577   '@31415
-    V_199c$ = ""   '@31447 DS:3254
-    V_12bc! = A_1774!(0, 0)   '@31459
-    FOR V_1a0c! = 1.0 TO V_12bc!   '@3147a DS:31a8
-    IF NOT (A_1774!(RT_CINT%(FX##(V_1a0c!)), 2) = A_182c!(1)) THEN GOTO L_314f6   '@31482
-    V_199c$ = V_199c$ + LTRIM$(STR$(V_1a0c!)) + "\"   '@314c0 DS:34d4
+    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Bitola ": RT_LPS STR$(A_1838!(0)) + " ": RT_LPS "mm": RT_LPFIM   '@313cc DS:3264,34d2,34de
+    IF NOT (A_1838!(1) <> A_1838!(0)) THEN GOTO L_31577   '@31415
+    V_19a8$ = ""   '@31447 DS:3264
+    V_12bc! = A_1780!(0, 0)   '@31459
+    FOR V_1a18! = 1.0 TO V_12bc!   '@3147a DS:31b8
+    IF NOT (A_1780!(RT_CINT%(FX##(V_1a18!)), 2) = A_1838!(1)) THEN GOTO L_314f6   '@31482
+    V_19a8$ = V_19a8$ + LTRIM$(STR$(V_1a18!)) + "\"   '@314c0 DS:34e4
 L_314f6:
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a0c!   '@314f6 DS:31a8
-    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Bitola ": RT_LPS STR$(A_182c!(1)) + " ": RT_LPS "mm   ": RT_LPS V_199c$: RT_LPFIM   '@31522 DS:3254,34c2,34da
+    NEXT V_1a18!   '@314f6 DS:31b8
+    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Bitola ": RT_LPS STR$(A_1838!(1)) + " ": RT_LPS "mm   ": RT_LPS V_19a8$: RT_LPFIM   '@31522 DS:3264,34d2,34ea
 L_31577:
-    IF NOT (A_182c!(2) <> A_182c!(0)) THEN GOTO L_316e5   '@31577
-    V_199c$ = ""   '@315af DS:3254
-    V_12c0! = A_1774!(0, 0)   '@315c1
-    FOR V_1a0c! = 1.0 TO V_12c0!   '@315e2 DS:31a8
-    IF NOT (A_1774!(RT_CINT%(FX##(V_1a0c!)), 2) = A_182c!(2)) THEN GOTO L_31661   '@315ea
-    V_199c$ = V_199c$ + LTRIM$(STR$(V_1a0c!)) + "\"   '@3162b DS:34d4
+    IF NOT (A_1838!(2) <> A_1838!(0)) THEN GOTO L_316e5   '@31577
+    V_19a8$ = ""   '@315af DS:3264
+    V_12c0! = A_1780!(0, 0)   '@315c1
+    FOR V_1a18! = 1.0 TO V_12c0!   '@315e2 DS:31b8
+    IF NOT (A_1780!(RT_CINT%(FX##(V_1a18!)), 2) = A_1838!(2)) THEN GOTO L_31661   '@315ea
+    V_19a8$ = V_19a8$ + LTRIM$(STR$(V_1a18!)) + "\"   '@3162b DS:34e4
 L_31661:
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a0c!   '@31661 DS:31a8
-    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Bitola ": RT_LPS STR$(A_182c!(2)) + " ": RT_LPS "mm   ": RT_LPS V_199c$: RT_LPFIM   '@3168d DS:3254,34c2,34da
+    NEXT V_1a18!   '@31661 DS:31b8
+    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Bitola ": RT_LPS STR$(A_1838!(2)) + " ": RT_LPS "mm   ": RT_LPS V_19a8$: RT_LPFIM   '@3168d DS:3264,34d2,34ea
 L_316e5:
-    IF NOT (FX##(V_0e24!) <> 1.14999997615814208984375## OR (FX##(V_0e20!) <> 1.39999997615814208984375## OR FX##(V_0e1c!) <> 1.39999997615814208984375##)) THEN GOTO L_317a1   '@316e5 DS:34e4,34e8
-    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Csf=": RT_LPS STR$(V_0e1c!) + " ": RT_LPS "   Csc=": RT_LPS STR$(V_0e20!) + " ": RT_LPS "   Csa=": RT_LPS STR$(V_0e24!) + " ": RT_LPFIM   '@3173e DS:3254,34ec,34f4,3500
+    IF NOT (FX##(V_0e24!) <> 1.14999997615814208984375## OR (FX##(V_0e20!) <> 1.39999997615814208984375## OR FX##(V_0e1c!) <> 1.39999997615814208984375##)) THEN GOTO L_317a1   '@316e5 DS:34f4,34f8
+    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Csf=": RT_LPS STR$(V_0e1c!) + " ": RT_LPS "   Csc=": RT_LPS STR$(V_0e20!) + " ": RT_LPS "   Csa=": RT_LPS STR$(V_0e24!) + " ": RT_LPFIM   '@3173e DS:3264,34fc,3504,3510
 L_317a1:
-    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Jx =": RT_LPS STR$(V_1a48!) + " ": RT_LPS "cm4": RT_LPFIM   '@317a1 DS:3254,350c,3514
-    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Jy =": RT_LPS STR$(V_1a4c!) + " ": RT_LPS "cm4": RT_LPFIM   '@317dc DS:3254,3514,351c
-    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Fluencia =": RT_LPS STR$(V_0e42!) + " ": RT_LPFIM   '@31817 DS:3254,3524
+    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Jx =": RT_LPS STR$(V_1a54!) + " ": RT_LPS "cm4": RT_LPFIM   '@317a1 DS:3264,351c,3524
+    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Jy =": RT_LPS STR$(V_1a58!) + " ": RT_LPS "cm4": RT_LPFIM   '@317dc DS:3264,3524,352c
+    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Fluencia =": RT_LPS STR$(V_0e42!) + " ": RT_LPFIM   '@31817 DS:3264,3534
     RT_LPTABRE: RT_LPS V_0e04$   '@31849
     RT_LPTABRE: RT_LPS V_0e0c$: RT_LPFIM   '@31861
-    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Nk=": RT_LPS STR$(V_1ab8!) + " ": RT_LPS V_0ddc$: RT_LPFIM   '@31874 DS:3254,3532
-    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Mxk inicial =": RT_LPS STR$(V_11b6!) + " ": RT_LPS V_0ddc$: RT_LPS V_0dd8$: RT_LPTAB 50: RT_LPS "": RT_LPS "Myk inicial =": RT_LPS STR$(V_11ba!) + " ": RT_LPS V_0ddc$: RT_LPS V_0dd8$: RT_LPFIM   '@318af DS:3254,353a,354c
-    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Lxe =": RT_LPS STR$(V_1186!) + " ": RT_LPS "m": RT_LPTAB 50: RT_LPS "": RT_LPS "Lye =": RT_LPS STR$(V_118a!) + " ": RT_LPS "m": RT_LPFIM   '@3192d DS:3254,355e,3568,356e
+    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Nk=": RT_LPS STR$(V_1ac4!) + " ": RT_LPS V_0ddc$: RT_LPFIM   '@31874 DS:3264,3542
+    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Mxk inicial =": RT_LPS STR$(V_11b6!) + " ": RT_LPS V_0ddc$: RT_LPS V_0dd8$: RT_LPTAB 50: RT_LPS "": RT_LPS "Myk inicial =": RT_LPS STR$(V_11ba!) + " ": RT_LPS V_0ddc$: RT_LPS V_0dd8$: RT_LPFIM   '@318af DS:3264,354a,355c
+    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Lxe =": RT_LPS STR$(V_1186!) + " ": RT_LPS "m": RT_LPTAB 50: RT_LPS "": RT_LPS "Lye =": RT_LPS STR$(V_118a!) + " ": RT_LPS "m": RT_LPFIM   '@3192d DS:3264,356e,3578,357e
 L_3199e:
-    V_1ab8! = FX##(V_1ab8!) * V_0de8!   '@3199e
+    V_1ac4! = FX##(V_1ac4!) * V_0de8!   '@3199e
     V_11b6! = FX##(V_11b6!) * V_0de8! * V_0de4!   '@319b4
     V_11ba! = FX##(V_11ba!) * V_0de8! * V_0de4!   '@319cf
-    GOSUB L_37269   '@319ea
-    IF NOT (V_199c$ = "LAMB") THEN GOTO L_31a16   '@319f7 DS:3578
+    GOSUB L_3714d   '@319ea
+    IF NOT (V_19a8$ = "LAMB") THEN GOTO L_31a16   '@319f7 DS:3588
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_30327   '@31a0e
 L_31a16:
-    REDIM A_3580!(-32768 TO -32768)   '@31a16
+    REDIM A_3590!(-32768 TO -32768)   '@31a16
     V_12c4$ = V_0e82$   '@31a24
-    IF NOT (V_12c4$ = "I") THEN GOTO L_31da3   '@31a36 DS:3596
-    IF NOT (V_11ba! = 0.0 AND V_11b6! = 0.0) THEN GOTO L_31b4b   '@31a4d DS:319e
-    V_1234! = 4.0   '@31a8b DS:359c
-    IF NOT ((V_19e8! = 2.0 OR V_19e8! = 1.0) AND V_0e86$ = "S") THEN GOTO L_31b02   '@31a9c DS:31a2,31a8,33ee
-    V_1234! = 2.0   '@31af1 DS:33ee
+    IF NOT (V_12c4$ = "I") THEN GOTO L_31da3   '@31a36 DS:35a6
+    IF NOT (V_11ba! = 0.0 AND V_11b6! = 0.0) THEN GOTO L_31b4b   '@31a4d DS:31ae
+    V_1234! = 4.0   '@31a8b DS:35ac
+    IF NOT ((V_19f4! = 2.0 OR V_19f4! = 1.0) AND V_0e86$ = "S") THEN GOTO L_31b02   '@31a9c DS:31b2,31b8,33fe
+    V_1234! = 2.0   '@31af1 DS:33fe
 L_31b02:
-    ST_123c!(4) = 1.0   '@31b02 DS:31a8
-    ST_123c!(9) = 1.0   '@31b13 DS:31a8
-    ST_123c!(6) = -1.0   '@31b24 DS:35a0
-    ST_123c!(11) = -1.0   '@31b35 DS:35a0
+    ST_123c!(4) = 1.0   '@31b02 DS:31b8
+    ST_123c!(9) = 1.0   '@31b13 DS:31b8
+    ST_123c!(6) = -1.0   '@31b24 DS:35b0
+    ST_123c!(11) = -1.0   '@31b35 DS:35b0
 L_31b4b:
-    IF NOT (V_11ba! <> 0.0 AND V_11b6! = 0.0) THEN GOTO L_31c38   '@31b4b DS:319e
-    V_1234! = 3.0   '@31b89 DS:3178
-    IF NOT ((V_19e8! = 2.0 OR V_19e8! = 1.0) AND V_0e86$ = "S") THEN GOTO L_31c00   '@31b9a DS:31a2,31a8,33ee
-    V_1234! = 2.0   '@31bef DS:33ee
+    IF NOT (V_11ba! <> 0.0 AND V_11b6! = 0.0) THEN GOTO L_31c38   '@31b4b DS:31ae
+    V_1234! = 3.0   '@31b89 DS:3188
+    IF NOT ((V_19f4! = 2.0 OR V_19f4! = 1.0) AND V_0e86$ = "S") THEN GOTO L_31c00   '@31b9a DS:31b2,31b8,33fe
+    V_1234! = 2.0   '@31bef DS:33fe
 L_31c00:
-    ST_123c!(8) = 1.0   '@31c00 DS:31a8
-    ST_123c!(5) = 1.0   '@31c11 DS:31a8
-    ST_123c!(6) = -1.0   '@31c22 DS:35a0
+    ST_123c!(8) = 1.0   '@31c00 DS:31b8
+    ST_123c!(5) = 1.0   '@31c11 DS:31b8
+    ST_123c!(6) = -1.0   '@31c22 DS:35b0
 L_31c38:
-    IF NOT (V_11ba! = 0.0 AND V_11b6! <> 0.0) THEN GOTO L_31d25   '@31c38 DS:319e
-    V_1234! = 3.0   '@31c76 DS:3178
-    IF NOT ((V_19e8! = 2.0 OR V_19e8! = 1.0) AND V_0e86$ = "S") THEN GOTO L_31ced   '@31c87 DS:31a2,31a8,33ee
-    V_1234! = 2.0   '@31cdc DS:33ee
+    IF NOT (V_11ba! = 0.0 AND V_11b6! <> 0.0) THEN GOTO L_31d25   '@31c38 DS:31ae
+    V_1234! = 3.0   '@31c76 DS:3188
+    IF NOT ((V_19f4! = 2.0 OR V_19f4! = 1.0) AND V_0e86$ = "S") THEN GOTO L_31ced   '@31c87 DS:31b2,31b8,33fe
+    V_1234! = 2.0   '@31cdc DS:33fe
 L_31ced:
-    ST_123c!(4) = 1.0   '@31ced DS:31a8
-    ST_123c!(9) = 1.0   '@31cfe DS:31a8
-    ST_123c!(10) = -1.0   '@31d0f DS:35a0
+    ST_123c!(4) = 1.0   '@31ced DS:31b8
+    ST_123c!(9) = 1.0   '@31cfe DS:31b8
+    ST_123c!(10) = -1.0   '@31d0f DS:35b0
 L_31d25:
-    IF NOT (V_11ba! <> 0.0 AND V_11b6! <> 0.0) THEN GOTO L_31d9b   '@31d25 DS:319e
-    V_1234! = 2.0   '@31d63 DS:33ee
-    ST_123c!(4) = 1.0   '@31d74 DS:31a8
-    ST_123c!(9) = 1.0   '@31d85 DS:31a8
+    IF NOT (V_11ba! <> 0.0 AND V_11b6! <> 0.0) THEN GOTO L_31d9b   '@31d25 DS:31ae
+    V_1234! = 2.0   '@31d63 DS:33fe
+    ST_123c!(4) = 1.0   '@31d74 DS:31b8
+    ST_123c!(9) = 1.0   '@31d85 DS:31b8
 L_31d9b:
     GOTO L_32171   '@31d9b
 L_31da3:
-    IF NOT (V_12c4$ = "S") THEN GOTO L_32171   '@31da3 DS:31a2
-    IF NOT (V_11ba! = 0.0 AND V_11b6! = 0.0) THEN GOTO L_31ef7   '@31db5 DS:319e
-    V_1234! = 4.0   '@31df3 DS:359c
-    IF NOT ((V_19e8! = 2.0 OR V_19e8! = 1.0) AND V_0e86$ = "S") THEN GOTO L_31e6a   '@31e04 DS:31a2,31a8,33ee
-    V_1234! = 1.0   '@31e59 DS:31a8
+    IF NOT (V_12c4$ = "S") THEN GOTO L_32171   '@31da3 DS:31b2
+    IF NOT (V_11ba! = 0.0 AND V_11b6! = 0.0) THEN GOTO L_31ef7   '@31db5 DS:31ae
+    V_1234! = 4.0   '@31df3 DS:35ac
+    IF NOT ((V_19f4! = 2.0 OR V_19f4! = 1.0) AND V_0e86$ = "S") THEN GOTO L_31e6a   '@31e04 DS:31b2,31b8,33fe
+    V_1234! = 1.0   '@31e59 DS:31b8
 L_31e6a:
-    ST_123c!(4) = 1.0   '@31e6a DS:31a8
-    ST_123c!(8) = 1.0   '@31e7b DS:31a8
-    ST_123c!(5) = 1.0   '@31e8c DS:31a8
-    ST_123c!(9) = -1.0   '@31e9d DS:35a0
-    ST_123c!(6) = -1.0   '@31eae DS:35a0
-    ST_123c!(10) = 1.0   '@31ebf DS:31a8
-    ST_123c!(7) = -1.0   '@31ed0 DS:35a0
-    ST_123c!(11) = -1.0   '@31ee1 DS:35a0
+    ST_123c!(4) = 1.0   '@31e6a DS:31b8
+    ST_123c!(8) = 1.0   '@31e7b DS:31b8
+    ST_123c!(5) = 1.0   '@31e8c DS:31b8
+    ST_123c!(9) = -1.0   '@31e9d DS:35b0
+    ST_123c!(6) = -1.0   '@31eae DS:35b0
+    ST_123c!(10) = 1.0   '@31ebf DS:31b8
+    ST_123c!(7) = -1.0   '@31ed0 DS:35b0
+    ST_123c!(11) = -1.0   '@31ee1 DS:35b0
 L_31ef7:
-    IF NOT (V_11ba! <> 0.0 AND V_11b6! = 0.0) THEN GOTO L_31ff5   '@31ef7 DS:319e
-    V_1234! = 2.0   '@31f35 DS:33ee
-    IF NOT ((V_19e8! = 2.0 OR V_19e8! = 1.0) AND V_0e86$ = "S") THEN GOTO L_31fac   '@31f46 DS:31a2,31a8,33ee
-    V_1234! = 1.0   '@31f9b DS:31a8
+    IF NOT (V_11ba! <> 0.0 AND V_11b6! = 0.0) THEN GOTO L_31ff5   '@31ef7 DS:31ae
+    V_1234! = 2.0   '@31f35 DS:33fe
+    IF NOT ((V_19f4! = 2.0 OR V_19f4! = 1.0) AND V_0e86$ = "S") THEN GOTO L_31fac   '@31f46 DS:31b2,31b8,33fe
+    V_1234! = 1.0   '@31f9b DS:31b8
 L_31fac:
-    ST_123c!(4) = 1.0   '@31fac DS:31a8
-    ST_123c!(8) = 1.0   '@31fbd DS:31a8
-    ST_123c!(5) = -1.0   '@31fce DS:35a0
-    ST_123c!(9) = 1.0   '@31fdf DS:31a8
+    ST_123c!(4) = 1.0   '@31fac DS:31b8
+    ST_123c!(8) = 1.0   '@31fbd DS:31b8
+    ST_123c!(5) = -1.0   '@31fce DS:35b0
+    ST_123c!(9) = 1.0   '@31fdf DS:31b8
 L_31ff5:
-    IF NOT (V_11ba! = 0.0 AND V_11b6! <> 0.0) THEN GOTO L_320f3   '@31ff5 DS:319e
-    V_1234! = 2.0   '@32033 DS:33ee
-    IF NOT ((V_19e8! = 2.0 OR V_19e8! = 1.0) AND V_0e86$ = "S") THEN GOTO L_320aa   '@32044 DS:31a2,31a8,33ee
-    V_1234! = 1.0   '@32099 DS:31a8
+    IF NOT (V_11ba! = 0.0 AND V_11b6! <> 0.0) THEN GOTO L_320f3   '@31ff5 DS:31ae
+    V_1234! = 2.0   '@32033 DS:33fe
+    IF NOT ((V_19f4! = 2.0 OR V_19f4! = 1.0) AND V_0e86$ = "S") THEN GOTO L_320aa   '@32044 DS:31b2,31b8,33fe
+    V_1234! = 1.0   '@32099 DS:31b8
 L_320aa:
-    ST_123c!(4) = 1.0   '@320aa DS:31a8
-    ST_123c!(8) = 1.0   '@320bb DS:31a8
-    ST_123c!(5) = 1.0   '@320cc DS:31a8
-    ST_123c!(9) = -1.0   '@320dd DS:35a0
+    ST_123c!(4) = 1.0   '@320aa DS:31b8
+    ST_123c!(8) = 1.0   '@320bb DS:31b8
+    ST_123c!(5) = 1.0   '@320cc DS:31b8
+    ST_123c!(9) = -1.0   '@320dd DS:35b0
 L_320f3:
-    IF NOT (V_11ba! <> 0.0 AND V_11b6! <> 0.0) THEN GOTO L_32169   '@320f3 DS:319e
-    V_1234! = 1.0   '@32131 DS:31a8
-    ST_123c!(4) = 1.0   '@32142 DS:31a8
-    ST_123c!(8) = 1.0   '@32153 DS:31a8
+    IF NOT (V_11ba! <> 0.0 AND V_11b6! <> 0.0) THEN GOTO L_32169   '@320f3 DS:31ae
+    V_1234! = 1.0   '@32131 DS:31b8
+    ST_123c!(4) = 1.0   '@32142 DS:31b8
+    ST_123c!(8) = 1.0   '@32153 DS:31b8
 L_32169:
     GOTO L_32171   '@32169
 L_32171:
     V_12c8! = V_1234!   '@32171
-    FOR V_1238! = 1.0 TO V_12c8!   '@32183 DS:31a8
+    FOR V_1238! = 1.0 TO V_12c8!   '@32183 DS:31b8
     GOSUB L_32225   '@3218a
     GOSUB L_33b0f   '@32197
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1238!   '@321a4 DS:31a8
-    IF NOT (V_1a20! = 1.0) THEN GOTO L_32218   '@321cd DS:31a8
+    NEXT V_1238!   '@321a4 DS:31b8
+    IF NOT (V_1a2c! = 1.0) THEN GOTO L_32218   '@321cd DS:31b8
     RT_LPTABRE: RT_LPS V_0e08$   '@321e8
     RT_LPTABRE: RT_LPS V_0e10$: RT_LPFIM   '@32200
 L_32218:
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_302e2   '@32218
-    ' ---- F_32220 @0x32220  (032220_F_32220.lift.txt; evidence_id (assembly): ev_81bf6e03959b6b2fdba57953eba315ba94269d5a9ad67e2058ba93371d527913)
+    ' ---- F_32220 @0x32220  (032220_F_32220.lift.txt; evidence_id (assembly): ev_440d8d44c806afb36b1105e31bbc9e84f4d0ccdadc7172ccff58e73b6ab4a895)
 L_32225:   ' sub-rotina (alvo de GOSUB); entrada vinda de 03013c_FUN_3000_013c
     LOCATE 10, 4   '@3222a
-    IF NOT (V_1ab8! < 0.0) THEN GOTO L_322bb   '@32245 DS:319e
-    PRINT "Situacao - Flexo Tracao";   '@32260 DS:35a4
-    IF NOT (V_1a20! = 1.0) THEN GOTO L_322b3   '@3226e DS:31a8
-    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Situacao - Flexo Tracao"   '@32289 DS:3254,35a4
+    IF NOT (V_1ac4! < 0.0) THEN GOTO L_322bb   '@32245 DS:31ae
+    PRINT "Situacao - Flexo Tracao";   '@32260 DS:35b4
+    IF NOT (V_1a2c! = 1.0) THEN GOTO L_322b3   '@3226e DS:31b8
+    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Situacao - Flexo Tracao"   '@32289 DS:3264,35b4
 L_322b3:
     GOTO L_324b8   '@322b3
 L_322bb:
-    IF NOT (V_11ba! = 0.0 AND V_11b6! = 0.0) THEN GOTO L_32351   '@322bb DS:319e
-    PRINT "Situacao - Compressao Centrada";   '@322f9 DS:35c0
-    IF NOT (V_1a20! = 1.0) THEN GOTO L_3234c   '@32307 DS:31a8
-    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Situacao - Compressao Centrada"   '@32322 DS:3254,35c0
+    IF NOT (V_11ba! = 0.0 AND V_11b6! = 0.0) THEN GOTO L_32351   '@322bb DS:31ae
+    PRINT "Situacao - Compressao Centrada";   '@322f9 DS:35d0
+    IF NOT (V_1a2c! = 1.0) THEN GOTO L_3234c   '@32307 DS:31b8
+    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Situacao - Compressao Centrada"   '@32322 DS:3264,35d0
 L_3234c:
 L_32351:
-    IF NOT (V_11ba! <> 0.0 AND V_11b6! = 0.0 OR V_11ba! = 0.0 AND V_11b6! <> 0.0) THEN GOTO L_3241d   '@32351 DS:319e
-    PRINT "Situacao - Flexo Compressao";   '@323c5 DS:35e2
-    IF NOT (V_1a20! = 1.0) THEN GOTO L_32418   '@323d3 DS:31a8
-    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Situacao - Flexo Compressao"   '@323ee DS:3254,35e2
+    IF NOT (V_11ba! <> 0.0 AND V_11b6! = 0.0 OR V_11ba! = 0.0 AND V_11b6! <> 0.0) THEN GOTO L_3241d   '@32351 DS:31ae
+    PRINT "Situacao - Flexo Compressao";   '@323c5 DS:35f2
+    IF NOT (V_1a2c! = 1.0) THEN GOTO L_32418   '@323d3 DS:31b8
+    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Situacao - Flexo Compressao"   '@323ee DS:3264,35f2
 L_32418:
 L_3241d:
-    IF NOT (V_11ba! <> 0.0 AND V_11b6! <> 0.0) THEN GOTO L_324b3   '@3241d DS:319e
-    PRINT "Situacao - Flexao Obliqua";   '@3245b DS:3602
-    IF NOT (V_1a20! = 1.0) THEN GOTO L_324ae   '@32469 DS:31a8
-    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Situacao - Flexao Obliqua"   '@32484 DS:3254,3602
+    IF NOT (V_11ba! <> 0.0 AND V_11b6! <> 0.0) THEN GOTO L_324b3   '@3241d DS:31ae
+    PRINT "Situacao - Flexao Obliqua";   '@3245b DS:3612
+    IF NOT (V_1a2c! = 1.0) THEN GOTO L_324ae   '@32469 DS:31b8
+    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Situacao - Flexao Obliqua"   '@32484 DS:3264,3612
 L_324ae:
 L_324b3:
 L_324b8:
     COLOR 4   '@324b8
-    PRINT RT_TAB$(40); ""; "caso "; LTRIM$(STR$(V_1238!)); "/"; LTRIM$(STR$(V_1234!))   '@324ce DS:3254,3620,362a
+    PRINT RT_TAB$(40); ""; "caso "; LTRIM$(STR$(V_1238!)); "/"; LTRIM$(STR$(V_1234!))   '@324ce DS:3264,3630,363a
     COLOR RT_CINT%(FX##(V_126c!))   '@32529
-    IF NOT (V_1a20! = 1.0) THEN GOTO L_325c1   '@32546 DS:31a8
-    RT_LPTABRE: RT_LPTAB 60: RT_LPS "": RT_LPS "caso ": RT_LPS LTRIM$(STR$(V_1238!)): RT_LPS "/": RT_LPS LTRIM$(STR$(V_1234!)): RT_LPFIM   '@32561 DS:3254,3620,362a
+    IF NOT (V_1a2c! = 1.0) THEN GOTO L_325c1   '@32546 DS:31b8
+    RT_LPTABRE: RT_LPTAB 60: RT_LPS "": RT_LPS "caso ": RT_LPS LTRIM$(STR$(V_1238!)): RT_LPS "/": RT_LPS LTRIM$(STR$(V_1234!)): RT_LPFIM   '@32561 DS:3264,3630,363a
 L_325c1:
-    V_19f4! = 90.0   '@325c1 DS:3630
-    IF NOT (V_11b6! >= 0.0) THEN GOTO L_325fe   '@325d2 DS:319e
-    V_19f4! = 270.0   '@325ed DS:3634
+    V_1a00! = 90.0   '@325c1 DS:3640
+    IF NOT (V_11b6! >= 0.0) THEN GOTO L_325fe   '@325d2 DS:31ae
+    V_1a00! = 270.0   '@325ed DS:3644
 L_325fe:
     CALL S_2552e   '@325fe
     IF RT_EVENTO THEN EXIT SUB   ' ON KEY que sai da SUB
-    V_12cc! = FX##(V_0e52!) / 100.0   '@32608 DS:3638
-    V_12d0! = -(FX##(V_1a54!) / 3000.0) * (V_0e56$ = "S")   '@3261f DS:31a2,363c
+    V_12cc! = FX##(V_0e52!) / 100.0   '@32608 DS:3648
+    V_12d0! = -(FX##(V_1a60!) / 3000.0) * (V_0e56$ = "S")   '@3261f DS:31b2,364c
     CALL MIXT_082a_Maior(V_12cc!, V_12d0!, V_12d4!)   '@3264d
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    V_11be! = FX##(ST_123c!(RT_CINT%(FX##(V_1238!)) + 3)) * (RT_CLNG&(100.0 * FX##(V_12d4!) * V_1ab8!) \ 1&) / 100.0#   '@3265f DS:3638,3640
-    IF NOT (V_11b6! <> 0.0) THEN GOTO L_326e6   '@326ae DS:319e
+    V_11be! = FX##(ST_123c!(RT_CINT%(FX##(V_1238!)) + 3)) * (RT_CLNG&(100.0 * FX##(V_12d4!) * V_1ac4!) \ 1&) / 100.0#   '@3265f DS:3648,3650
+    IF NOT (V_11b6! <> 0.0) THEN GOTO L_326e6   '@326ae DS:31ae
     V_11be! = FX##(SGN(V_11b6!)) * V_11be!   '@326c9
 L_326e6:
-    V_11c6! = 0.0   '@326e6 DS:319e
-    IF NOT (V_0e42! > 0.0 AND (V_11be! <> 0.0 AND V_1192! > V_0e76!)) THEN GOTO L_32825   '@326f7 DS:319e
-    V_12d8! = RT_POT##((FX##(V_0e5a!)), (2.0)) / RT_POT##((FX##(V_1186!) * 100.0), (2.0)) * V_118e! * V_1a4c!   '@32750 DS:33ee,3638
-    V_11c6! = (FX##(V_11b6!) + V_11be!) * RT_POT##((2.7182819843292236328125##), (ABS(FX##(V_1ab8!)) / (V_12d8! - ABS(FX##(V_1ab8!)) * V_0e4e! * V_0e4a!) * V_0e42! * V_0e4a! * V_0e4e! - 1.0))   '@32790 DS:35a0,3648
-    V_11c6! = FX##(RT_CLNG&(FX##(V_11c6!) * 100.0) \ 1&) / 100.0#   '@327ee DS:3638,3640
+    V_11c6! = 0.0   '@326e6 DS:31ae
+    IF NOT (V_0e42! > 0.0 AND (V_11be! <> 0.0 AND V_1192! > V_0e76!)) THEN GOTO L_32825   '@326f7 DS:31ae
+    V_12d8! = RT_POT##((FX##(V_0e5a!)), (2.0)) / RT_POT##((FX##(V_1186!) * 100.0), (2.0)) * V_118e! * V_1a58!   '@32750 DS:33fe,3648
+    V_11c6! = (FX##(V_11b6!) + V_11be!) * RT_POT##((2.7182819843292236328125##), (ABS(FX##(V_1ac4!)) / (V_12d8! - ABS(FX##(V_1ac4!)) * V_0e4e! * V_0e4a!) * V_0e42! * V_0e4a! * V_0e4e! - 1.0))   '@32790 DS:35b0,3658
+    V_11c6! = FX##(RT_CLNG&(FX##(V_11c6!) * 100.0) \ 1&) / 100.0#   '@327ee DS:3648,3650
 L_32825:
     V_12dc! = FX##(V_11b6!) + V_11be! + V_11c6!   '@32825
     LOCATE 11, 4   '@32840
-    PRINT " Mx=";   '@3285b DS:364c
-    IF NOT (V_1a20! = 1.0) THEN GOTO L_328ae   '@32869 DS:31a8
-    RT_LPTABRE: RT_LPTAB 22: RT_LPS "": RT_LPS "Mx ="   '@32884 DS:3254,3654
+    PRINT " Mx=";   '@3285b DS:365c
+    IF NOT (V_1a2c! = 1.0) THEN GOTO L_328ae   '@32869 DS:31b8
+    RT_LPTABRE: RT_LPTAB 22: RT_LPS "": RT_LPS "Mx ="   '@32884 DS:3264,3664
 L_328ae:
-    IF NOT (V_11b6! <> 0.0) THEN GOTO L_32a40   '@328ae DS:319e
-    V_12e0! = 1.0   '@328c9 DS:31a8
+    IF NOT (V_11b6! <> 0.0) THEN GOTO L_32a40   '@328ae DS:31ae
+    V_12e0! = 1.0   '@328c9 DS:31b8
     V_12e4! = LEN(STR$(RT_SNG!(INT(FX##(V_11b6!)))))   '@328db
     CALL MIXT_082a_Maior(V_12e0!, V_12e4!, V_12e8!)   '@32907
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    V_199c$ = RT_STRINGS$((RT_CINT%(FX##(V_12e8!))), ("#")) + ".##\ \"   '@32919 DS:365c,3662
-    PRINT USING V_199c$; RT_PU#(RT_SNG!(V_11b6! / (FX##(V_0de4!) * V_0de8!)), V_199c$, 1); "(i)";   '@32940 DS:366c
-    IF NOT (V_11b6! > 0.0) THEN GOTO L_329a6   '@3297d DS:319e
-    PRINT "+";   '@32998 DS:3674
+    V_19a8$ = RT_STRINGS$((RT_CINT%(FX##(V_12e8!))), ("#")) + ".##\ \"   '@32919 DS:366c,3672
+    PRINT USING V_19a8$; RT_PU#(RT_SNG!(V_11b6! / (FX##(V_0de4!) * V_0de8!)), V_19a8$, 1); "(i)";   '@32940 DS:367c
+    IF NOT (V_11b6! > 0.0) THEN GOTO L_329a6   '@3297d DS:31ae
+    PRINT "+";   '@32998 DS:3684
 L_329a6:
-    IF NOT (V_1a20! = 1.0) THEN GOTO L_32a3b   '@329a6 DS:31a8
-    RT_LPTABRE: PRINT #RT_LPT, USING V_199c$; RT_PU#(RT_SNG!(V_11b6! / (FX##(V_0de4!) * V_0de8!)), V_199c$, 1); "(i)";: RT_LPTQUEBRA 0   '@329c1 DS:366c
-    IF NOT (V_11b6! > 0.0) THEN GOTO L_32a36   '@32a03 DS:319e
-    RT_LPTABRE: RT_LPS "+"   '@32a1e DS:3674
+    IF NOT (V_1a2c! = 1.0) THEN GOTO L_32a3b   '@329a6 DS:31b8
+    RT_LPTABRE: PRINT #RT_LPT, USING V_19a8$; RT_PU#(RT_SNG!(V_11b6! / (FX##(V_0de4!) * V_0de8!)), V_19a8$, 1); "(i)";: RT_LPTQUEBRA 0   '@329c1 DS:367c
+    IF NOT (V_11b6! > 0.0) THEN GOTO L_32a36   '@32a03 DS:31ae
+    RT_LPTABRE: RT_LPS "+"   '@32a1e DS:3684
 L_32a36:
 L_32a3b:
 L_32a40:
-    V_12ec! = 1.0   '@32a40 DS:31a8
+    V_12ec! = 1.0   '@32a40 DS:31b8
     V_12f0! = LEN(STR$(RT_SNG!(INT(FX##(V_11be!)))))   '@32a52
     CALL MIXT_082a_Maior(V_12ec!, V_12f0!, V_12f4!)   '@32a7e
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    V_199c$ = RT_STRINGS$((RT_CINT%(FX##(V_12f4!))), ("#")) + ".##\ \"   '@32a90 DS:365c,3662
-    PRINT USING V_199c$; RT_PU#(RT_SNG!(V_11be! / (FX##(V_0de4!) * V_0de8!)), V_199c$, 1); "(a)";   '@32ab7 DS:367a
-    IF NOT (V_1a20! = 1.0) THEN GOTO L_32b51   '@32af4 DS:31a8
-    RT_LPTABRE: PRINT #RT_LPT, USING V_199c$; RT_PU#(RT_SNG!(V_11be! / (FX##(V_0de4!) * V_0de8!)), V_199c$, 1); "(a)";: RT_LPTQUEBRA 0   '@32b0f DS:367a
+    V_19a8$ = RT_STRINGS$((RT_CINT%(FX##(V_12f4!))), ("#")) + ".##\ \"   '@32a90 DS:366c,3672
+    PRINT USING V_19a8$; RT_PU#(RT_SNG!(V_11be! / (FX##(V_0de4!) * V_0de8!)), V_19a8$, 1); "(a)";   '@32ab7 DS:368a
+    IF NOT (V_1a2c! = 1.0) THEN GOTO L_32b51   '@32af4 DS:31b8
+    RT_LPTABRE: PRINT #RT_LPT, USING V_19a8$; RT_PU#(RT_SNG!(V_11be! / (FX##(V_0de4!) * V_0de8!)), V_19a8$, 1); "(a)";: RT_LPTQUEBRA 0   '@32b0f DS:368a
 L_32b51:
-    IF NOT (V_11c6! <> 0.0) THEN GOTO L_32ce3   '@32b51 DS:319e
-    IF NOT (V_11c6! > 0.0) THEN GOTO L_32b95   '@32b6c DS:319e
-    PRINT "+";   '@32b87 DS:3674
+    IF NOT (V_11c6! <> 0.0) THEN GOTO L_32ce3   '@32b51 DS:31ae
+    IF NOT (V_11c6! > 0.0) THEN GOTO L_32b95   '@32b6c DS:31ae
+    PRINT "+";   '@32b87 DS:3684
 L_32b95:
-    V_12f8! = 1.0   '@32b95 DS:31a8
+    V_12f8! = 1.0   '@32b95 DS:31b8
     V_12fc! = LEN(STR$(RT_SNG!(INT(FX##(V_11c6!)))))   '@32ba7
     CALL MIXT_082a_Maior(V_12f8!, V_12fc!, V_1300!)   '@32bd3
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    V_199c$ = RT_STRINGS$((RT_CINT%(FX##(V_1300!))), ("#")) + ".##\ \"   '@32be5 DS:365c,3662
-    PRINT USING V_199c$; RT_PU#(RT_SNG!(V_11c6! / (FX##(V_0de4!) * V_0de8!)), V_199c$, 1); "(f)";   '@32c0c DS:3682
-    IF NOT (V_1a20! = 1.0) THEN GOTO L_32cde   '@32c49 DS:31a8
-    IF NOT (V_11c6! > 0.0) THEN GOTO L_32c97   '@32c64 DS:319e
-    RT_LPTABRE: RT_LPS "+"   '@32c7f DS:3674
+    V_19a8$ = RT_STRINGS$((RT_CINT%(FX##(V_1300!))), ("#")) + ".##\ \"   '@32be5 DS:366c,3672
+    PRINT USING V_19a8$; RT_PU#(RT_SNG!(V_11c6! / (FX##(V_0de4!) * V_0de8!)), V_19a8$, 1); "(f)";   '@32c0c DS:3692
+    IF NOT (V_1a2c! = 1.0) THEN GOTO L_32cde   '@32c49 DS:31b8
+    IF NOT (V_11c6! > 0.0) THEN GOTO L_32c97   '@32c64 DS:31ae
+    RT_LPTABRE: RT_LPS "+"   '@32c7f DS:3684
 L_32c97:
-    RT_LPTABRE: PRINT #RT_LPT, USING V_199c$; RT_PU#(RT_SNG!(V_11c6! / (FX##(V_0de4!) * V_0de8!)), V_199c$, 1); "(f)";: RT_LPTQUEBRA 0   '@32c97 DS:3682
+    RT_LPTABRE: PRINT #RT_LPT, USING V_19a8$; RT_PU#(RT_SNG!(V_11c6! / (FX##(V_0de4!) * V_0de8!)), V_19a8$, 1); "(f)";: RT_LPTQUEBRA 0   '@32c97 DS:3692
 L_32cde:
 L_32ce3:
-    PRINT "= ";   '@32ce3 DS:368a
+    PRINT "= ";   '@32ce3 DS:369a
     COLOR 4   '@32cf1
-    V_1304! = 1.0   '@32d07 DS:31a8
+    V_1304! = 1.0   '@32d07 DS:31b8
     V_1308! = LEN(STR$(RT_SNG!(INT(FX##(V_12dc!)))))   '@32d19
     CALL MIXT_082a_Maior(V_1304!, V_1308!, V_130c!)   '@32d45
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    V_199c$ = RT_STRINGS$((RT_CINT%(FX##(V_130c!))), ("#")) + ".##"   '@32d57 DS:365c,3690
-    PRINT USING V_199c$; RT_PU#(RT_SNG!(V_12dc! / (FX##(V_0de4!) * V_0de8!)), V_199c$, 1);   '@32d7e
+    V_19a8$ = RT_STRINGS$((RT_CINT%(FX##(V_130c!))), ("#")) + ".##"   '@32d57 DS:366c,36a0
+    PRINT USING V_19a8$; RT_PU#(RT_SNG!(V_12dc! / (FX##(V_0de4!) * V_0de8!)), V_19a8$, 1);   '@32d7e
     COLOR RT_CINT%(FX##(V_126c!))   '@32db2
-    PRINT " "; V_0ddc$; V_0dd8$   '@32dcf DS:329a
-    IF NOT (V_1a20! = 1.0) THEN GOTO L_32ee2   '@32def DS:31a8
-    V_1310! = 1.0   '@32e0a DS:31a8
+    PRINT " "; V_0ddc$; V_0dd8$   '@32dcf DS:32aa
+    IF NOT (V_1a2c! = 1.0) THEN GOTO L_32ee2   '@32def DS:31b8
+    V_1310! = 1.0   '@32e0a DS:31b8
     V_1314! = LEN(STR$(RT_SNG!(INT(FX##(V_12dc!)))))   '@32e1c
     CALL MIXT_082a_Maior(V_1310!, V_1314!, V_1318!)   '@32e48
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    V_199c$ = "=" + RT_STRINGS$((RT_CINT%(FX##(V_1318!))), ("#")) + ".## (" + V_0ddc$ + V_0dd8$ + ")"   '@32e59 DS:365c,3698,369e,36a8
-    RT_LPTABRE: PRINT #RT_LPT, USING V_199c$; RT_PU#(RT_SNG!(V_12dc! / (FX##(V_0de4!) * V_0de8!)), V_199c$, 1): RT_LPTQUEBRA 0   '@32ea9
+    V_19a8$ = "=" + RT_STRINGS$((RT_CINT%(FX##(V_1318!))), ("#")) + ".## (" + V_0ddc$ + V_0dd8$ + ")"   '@32e59 DS:366c,36a8,36ae,36b8
+    RT_LPTABRE: PRINT #RT_LPT, USING V_19a8$; RT_PU#(RT_SNG!(V_12dc! / (FX##(V_0de4!) * V_0de8!)), V_19a8$, 1): RT_LPTQUEBRA 0   '@32ea9
 L_32ee2:
-    V_19f4! = 0.0   '@32ee2 DS:319e
-    IF NOT (V_11ba! < 0.0) THEN GOTO L_32f1f   '@32ef3 DS:319e
-    V_19f4! = 180.0   '@32f0e DS:36ae
+    V_1a00! = 0.0   '@32ee2 DS:31ae
+    IF NOT (V_11ba! < 0.0) THEN GOTO L_32f1f   '@32ef3 DS:31ae
+    V_1a00! = 180.0   '@32f0e DS:36be
 L_32f1f:
     CALL S_2552e   '@32f1f
     IF RT_EVENTO THEN EXIT SUB   ' ON KEY que sai da SUB
-    V_131c! = FX##(V_0e52!) / 100.0   '@32f29 DS:3638
-    V_1320! = -(FX##(V_1a54!) / 3000.0) * (V_0e56$ = "S")   '@32f40 DS:31a2,363c
+    V_131c! = FX##(V_0e52!) / 100.0   '@32f29 DS:3648
+    V_1320! = -(FX##(V_1a60!) / 3000.0) * (V_0e56$ = "S")   '@32f40 DS:31b2,364c
     CALL MIXT_082a_Maior(V_131c!, V_1320!, V_1324!)   '@32f6e
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    V_11c2! = FX##(ST_123c!(RT_CINT%(FX##(V_1238!)) + 7)) * (RT_CLNG&(100.0 * FX##(V_1324!) * V_1ab8!) \ 1&) / 100.0#   '@32f80 DS:3638,3640
-    IF NOT (V_11ba! <> 0.0) THEN GOTO L_33007   '@32fcf DS:319e
+    V_11c2! = FX##(ST_123c!(RT_CINT%(FX##(V_1238!)) + 7)) * (RT_CLNG&(100.0 * FX##(V_1324!) * V_1ac4!) \ 1&) / 100.0#   '@32f80 DS:3648,3650
+    IF NOT (V_11ba! <> 0.0) THEN GOTO L_33007   '@32fcf DS:31ae
     V_11c2! = FX##(SGN(V_11ba!)) * V_11c2!   '@32fea
 L_33007:
-    V_11ca! = 0.0   '@33007 DS:319e
-    IF NOT (V_0e42! > 0.0 AND (V_11c2! <> 0.0 AND V_1196! > V_0e76!)) THEN GOTO L_33146   '@33018 DS:319e
-    V_12d8! = RT_POT##((FX##(V_0e5a!)), (2.0)) / RT_POT##((FX##(V_118a!) * 100.0), (2.0)) * V_118e! * V_1a48!   '@33071 DS:33ee,3638
-    V_11ca! = (FX##(V_11ba!) + V_11c2!) * RT_POT##((2.7182819843292236328125##), (ABS(FX##(V_1ab8!)) / (V_12d8! - ABS(FX##(V_1ab8!)) * V_0e4e! * V_0e4a!) * V_0e42! * V_0e4a! * V_0e4e! - 1.0))   '@330b1 DS:35a0,3648
-    V_11ca! = FX##(RT_CLNG&(FX##(V_11ca!) * 100.0) \ 1&) / 100.0#   '@3310f DS:3638,3640
+    V_11ca! = 0.0   '@33007 DS:31ae
+    IF NOT (V_0e42! > 0.0 AND (V_11c2! <> 0.0 AND V_1196! > V_0e76!)) THEN GOTO L_33146   '@33018 DS:31ae
+    V_12d8! = RT_POT##((FX##(V_0e5a!)), (2.0)) / RT_POT##((FX##(V_118a!) * 100.0), (2.0)) * V_118e! * V_1a54!   '@33071 DS:33fe,3648
+    V_11ca! = (FX##(V_11ba!) + V_11c2!) * RT_POT##((2.7182819843292236328125##), (ABS(FX##(V_1ac4!)) / (V_12d8! - ABS(FX##(V_1ac4!)) * V_0e4e! * V_0e4a!) * V_0e42! * V_0e4a! * V_0e4e! - 1.0))   '@330b1 DS:35b0,3658
+    V_11ca! = FX##(RT_CLNG&(FX##(V_11ca!) * 100.0) \ 1&) / 100.0#   '@3310f DS:3648,3650
 L_33146:
     V_1328! = FX##(V_11ba!) + V_11c2! + V_11ca!   '@33146
     LOCATE 12, 4   '@33161
-    PRINT " My=";   '@3317c DS:36b2
-    IF NOT (V_1a20! = 1.0) THEN GOTO L_331cf   '@3318a DS:31a8
-    RT_LPTABRE: RT_LPTAB 22: RT_LPS "": RT_LPS "My ="   '@331a5 DS:3254,36ba
+    PRINT " My=";   '@3317c DS:36c2
+    IF NOT (V_1a2c! = 1.0) THEN GOTO L_331cf   '@3318a DS:31b8
+    RT_LPTABRE: RT_LPTAB 22: RT_LPS "": RT_LPS "My ="   '@331a5 DS:3264,36ca
 L_331cf:
-    IF NOT (V_11ba! <> 0.0) THEN GOTO L_33361   '@331cf DS:319e
-    V_132c! = 1.0   '@331ea DS:31a8
+    IF NOT (V_11ba! <> 0.0) THEN GOTO L_33361   '@331cf DS:31ae
+    V_132c! = 1.0   '@331ea DS:31b8
     V_1330! = LEN(STR$(RT_SNG!(INT(FX##(V_11ba!)))))   '@331fc
     CALL MIXT_082a_Maior(V_132c!, V_1330!, V_1334!)   '@33228
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    V_199c$ = RT_STRINGS$((RT_CINT%(FX##(V_1334!))), ("#")) + ".##\ \"   '@3323a DS:365c,3662
-    PRINT USING V_199c$; RT_PU#(RT_SNG!(V_11ba! / (FX##(V_0de4!) * V_0de8!)), V_199c$, 1); "(i)";   '@33261 DS:366c
-    IF NOT (V_11ba! > 0.0) THEN GOTO L_332c7   '@3329e DS:319e
-    PRINT "+";   '@332b9 DS:3674
+    V_19a8$ = RT_STRINGS$((RT_CINT%(FX##(V_1334!))), ("#")) + ".##\ \"   '@3323a DS:366c,3672
+    PRINT USING V_19a8$; RT_PU#(RT_SNG!(V_11ba! / (FX##(V_0de4!) * V_0de8!)), V_19a8$, 1); "(i)";   '@33261 DS:367c
+    IF NOT (V_11ba! > 0.0) THEN GOTO L_332c7   '@3329e DS:31ae
+    PRINT "+";   '@332b9 DS:3684
 L_332c7:
-    IF NOT (V_1a20! = 1.0) THEN GOTO L_3335c   '@332c7 DS:31a8
-    RT_LPTABRE: PRINT #RT_LPT, USING V_199c$; RT_PU#(RT_SNG!(V_11ba! / (FX##(V_0de4!) * V_0de8!)), V_199c$, 1); "(i)";: RT_LPTQUEBRA 0   '@332e2 DS:366c
-    IF NOT (V_11ba! > 0.0) THEN GOTO L_33357   '@33324 DS:319e
-    RT_LPTABRE: RT_LPS "+"   '@3333f DS:3674
+    IF NOT (V_1a2c! = 1.0) THEN GOTO L_3335c   '@332c7 DS:31b8
+    RT_LPTABRE: PRINT #RT_LPT, USING V_19a8$; RT_PU#(RT_SNG!(V_11ba! / (FX##(V_0de4!) * V_0de8!)), V_19a8$, 1); "(i)";: RT_LPTQUEBRA 0   '@332e2 DS:367c
+    IF NOT (V_11ba! > 0.0) THEN GOTO L_33357   '@33324 DS:31ae
+    RT_LPTABRE: RT_LPS "+"   '@3333f DS:3684
 L_33357:
 L_3335c:
 L_33361:
-    V_1338! = 1.0   '@33361 DS:31a8
+    V_1338! = 1.0   '@33361 DS:31b8
     V_133c! = LEN(STR$(RT_SNG!(INT(FX##(V_11c2!)))))   '@33373
     CALL MIXT_082a_Maior(V_1338!, V_133c!, V_1340!)   '@3339f
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    V_199c$ = RT_STRINGS$((RT_CINT%(FX##(V_1340!))), ("#")) + ".##\ \"   '@333b1 DS:365c,3662
-    PRINT USING V_199c$; RT_PU#(RT_SNG!(V_11c2! / (FX##(V_0de4!) * V_0de8!)), V_199c$, 1); "(a)";   '@333d8 DS:367a
-    IF NOT (V_1a20! = 1.0) THEN GOTO L_33472   '@33415 DS:31a8
-    RT_LPTABRE: PRINT #RT_LPT, USING V_199c$; RT_PU#(RT_SNG!(V_11c2! / (FX##(V_0de4!) * V_0de8!)), V_199c$, 1); "(a)";: RT_LPTQUEBRA 0   '@33430 DS:367a
+    V_19a8$ = RT_STRINGS$((RT_CINT%(FX##(V_1340!))), ("#")) + ".##\ \"   '@333b1 DS:366c,3672
+    PRINT USING V_19a8$; RT_PU#(RT_SNG!(V_11c2! / (FX##(V_0de4!) * V_0de8!)), V_19a8$, 1); "(a)";   '@333d8 DS:368a
+    IF NOT (V_1a2c! = 1.0) THEN GOTO L_33472   '@33415 DS:31b8
+    RT_LPTABRE: PRINT #RT_LPT, USING V_19a8$; RT_PU#(RT_SNG!(V_11c2! / (FX##(V_0de4!) * V_0de8!)), V_19a8$, 1); "(a)";: RT_LPTQUEBRA 0   '@33430 DS:368a
 L_33472:
-    IF NOT (V_11ca! <> 0.0) THEN GOTO L_33604   '@33472 DS:319e
-    IF NOT (V_11ca! > 0.0) THEN GOTO L_334b6   '@3348d DS:319e
-    PRINT "+";   '@334a8 DS:3674
+    IF NOT (V_11ca! <> 0.0) THEN GOTO L_33604   '@33472 DS:31ae
+    IF NOT (V_11ca! > 0.0) THEN GOTO L_334b6   '@3348d DS:31ae
+    PRINT "+";   '@334a8 DS:3684
 L_334b6:
-    V_1344! = 1.0   '@334b6 DS:31a8
+    V_1344! = 1.0   '@334b6 DS:31b8
     V_1348! = LEN(STR$(RT_SNG!(INT(FX##(V_11ca!)))))   '@334c8
     CALL MIXT_082a_Maior(V_1344!, V_1348!, V_134c!)   '@334f4
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    V_199c$ = RT_STRINGS$((RT_CINT%(FX##(V_134c!))), ("#")) + ".##\ \"   '@33506 DS:365c,3662
-    PRINT USING V_199c$; RT_PU#(RT_SNG!(V_11ca! / (FX##(V_0de4!) * V_0de8!)), V_199c$, 1); "(f)";   '@3352d DS:3682
-    IF NOT (V_1a20! = 1.0) THEN GOTO L_335ff   '@3356a DS:31a8
-    IF NOT (V_11ca! > 0.0) THEN GOTO L_335b8   '@33585 DS:319e
-    RT_LPTABRE: RT_LPS "+"   '@335a0 DS:3674
+    V_19a8$ = RT_STRINGS$((RT_CINT%(FX##(V_134c!))), ("#")) + ".##\ \"   '@33506 DS:366c,3672
+    PRINT USING V_19a8$; RT_PU#(RT_SNG!(V_11ca! / (FX##(V_0de4!) * V_0de8!)), V_19a8$, 1); "(f)";   '@3352d DS:3692
+    IF NOT (V_1a2c! = 1.0) THEN GOTO L_335ff   '@3356a DS:31b8
+    IF NOT (V_11ca! > 0.0) THEN GOTO L_335b8   '@33585 DS:31ae
+    RT_LPTABRE: RT_LPS "+"   '@335a0 DS:3684
 L_335b8:
-    RT_LPTABRE: PRINT #RT_LPT, USING V_199c$; RT_PU#(RT_SNG!(V_11ca! / (FX##(V_0de4!) * V_0de8!)), V_199c$, 1); "(f)";: RT_LPTQUEBRA 0   '@335b8 DS:3682
+    RT_LPTABRE: PRINT #RT_LPT, USING V_19a8$; RT_PU#(RT_SNG!(V_11ca! / (FX##(V_0de4!) * V_0de8!)), V_19a8$, 1); "(f)";: RT_LPTQUEBRA 0   '@335b8 DS:3692
 L_335ff:
 L_33604:
-    PRINT "= ";   '@33604 DS:368a
+    PRINT "= ";   '@33604 DS:369a
     COLOR 4   '@33612
-    V_1350! = 1.0   '@33628 DS:31a8
+    V_1350! = 1.0   '@33628 DS:31b8
     V_1354! = LEN(STR$(RT_SNG!(INT(FX##(V_1328!)))))   '@3363a
     CALL MIXT_082a_Maior(V_1350!, V_1354!, V_1358!)   '@33666
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    V_199c$ = RT_STRINGS$((RT_CINT%(FX##(V_1358!))), ("#")) + ".##"   '@33678 DS:365c,3690
-    PRINT USING V_199c$; RT_PU#(RT_SNG!(V_1328! / (FX##(V_0de4!) * V_0de8!)), V_199c$, 1);   '@3369f
+    V_19a8$ = RT_STRINGS$((RT_CINT%(FX##(V_1358!))), ("#")) + ".##"   '@33678 DS:366c,36a0
+    PRINT USING V_19a8$; RT_PU#(RT_SNG!(V_1328! / (FX##(V_0de4!) * V_0de8!)), V_19a8$, 1);   '@3369f
     COLOR RT_CINT%(FX##(V_126c!))   '@336d3
-    PRINT " "; V_0ddc$; V_0dd8$   '@336f0 DS:329a
-    IF NOT (V_1a20! = 1.0) THEN GOTO L_33803   '@33710 DS:31a8
-    V_135c! = 1.0   '@3372b DS:31a8
+    PRINT " "; V_0ddc$; V_0dd8$   '@336f0 DS:32aa
+    IF NOT (V_1a2c! = 1.0) THEN GOTO L_33803   '@33710 DS:31b8
+    V_135c! = 1.0   '@3372b DS:31b8
     V_1360! = LEN(STR$(RT_SNG!(INT(FX##(V_1328!)))))   '@3373d
     CALL MIXT_082a_Maior(V_135c!, V_1360!, V_1364!)   '@33769
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    V_199c$ = "=" + RT_STRINGS$((RT_CINT%(FX##(V_1364!))), ("#")) + ".## (" + V_0ddc$ + V_0dd8$ + ")"   '@3377a DS:365c,3698,369e,36a8
-    RT_LPTABRE: PRINT #RT_LPT, USING V_199c$; RT_PU#(RT_SNG!(V_1328! / (FX##(V_0de4!) * V_0de8!)), V_199c$, 1): RT_LPTQUEBRA 0   '@337ca
+    V_19a8$ = "=" + RT_STRINGS$((RT_CINT%(FX##(V_1364!))), ("#")) + ".## (" + V_0ddc$ + V_0dd8$ + ")"   '@3377a DS:366c,36a8,36ae,36b8
+    RT_LPTABRE: PRINT #RT_LPT, USING V_19a8$; RT_PU#(RT_SNG!(V_1328! / (FX##(V_0de4!) * V_0de8!)), V_19a8$, 1): RT_LPTQUEBRA 0   '@337ca
 L_33803:
     LOCATE 13, 4   '@33803
-    V_11b2! = RT_SQR##(RT_POT##((FX##(V_12dc!)), (2.0)) + RT_POT##((FX##(V_1328!)), (2.0)))   '@3381e DS:33ee
-    V_11b2! = FX##(RT_CLNG&(100.0 * FX##(V_11b2!)) \ 1&) / 100.0#   '@33852 DS:3638,3640
-    PRINT " Mtotal="; RT_SNG!(V_11b2! / (FX##(V_0de4!) * V_0de8!)); V_0ddc$; V_0dd8$;   '@33884 DS:36c2
-    IF NOT (V_12dc! >= 0.0) THEN GOTO L_339a2   '@338c5 DS:319e
-    IF NOT (V_1328! >= 0.0) THEN GOTO L_33963   '@338e0 DS:319e
-    IF NOT (V_12dc! = 0.0) THEN GOTO L_3392f   '@338fb DS:319e
-    V_1368! = 90.0   '@33916 DS:3630
+    V_11b2! = RT_SQR##(RT_POT##((FX##(V_12dc!)), (2.0)) + RT_POT##((FX##(V_1328!)), (2.0)))   '@3381e DS:33fe
+    V_11b2! = FX##(RT_CLNG&(100.0 * FX##(V_11b2!)) \ 1&) / 100.0#   '@33852 DS:3648,3650
+    PRINT " Mtotal="; RT_SNG!(V_11b2! / (FX##(V_0de4!) * V_0de8!)); V_0ddc$; V_0dd8$;   '@33884 DS:36d2
+    IF NOT (V_12dc! >= 0.0) THEN GOTO L_339a2   '@338c5 DS:31ae
+    IF NOT (V_1328! >= 0.0) THEN GOTO L_33963   '@338e0 DS:31ae
+    IF NOT (V_12dc! = 0.0) THEN GOTO L_3392f   '@338fb DS:31ae
+    V_1368! = 90.0   '@33916 DS:3640
     GOTO L_3395b   '@33927
 L_3392f:
-    V_1368! = ATN(FX##(V_1328!) / V_12dc!) * 180.0 / V_0e5a!   '@3392f DS:36ae
+    V_1368! = ATN(FX##(V_1328!) / V_12dc!) * 180.0 / V_0e5a!   '@3392f DS:36be
 L_3395b:
     GOTO L_3399a   '@3395b
 L_33963:
-    V_1368! = ATN(FX##(V_12dc!) / -V_1328!) * 180.0 / V_0e5a! + 270.0   '@33963 DS:3634,36ae
+    V_1368! = ATN(FX##(V_12dc!) / -V_1328!) * 180.0 / V_0e5a! + 270.0   '@33963 DS:3644,36be
 L_3399a:
     GOTO L_33a30   '@3399a
 L_339a2:
-    IF NOT (V_1328! >= 0.0) THEN GOTO L_339fa   '@339a2 DS:319e
-    V_1368! = 180.0 - ATN(FX##(V_1328!) / -V_12dc!) * 180.0 / V_0e5a!   '@339bd DS:36ae
+    IF NOT (V_1328! >= 0.0) THEN GOTO L_339fa   '@339a2 DS:31ae
+    V_1368! = 180.0 - ATN(FX##(V_1328!) / -V_12dc!) * 180.0 / V_0e5a!   '@339bd DS:36be
     GOTO L_33a2b   '@339f2
 L_339fa:
-    V_1368! = ATN(FX##(V_1328!) / V_12dc!) * 180.0 / V_0e5a! + 180.0   '@339fa DS:36ae
+    V_1368! = ATN(FX##(V_1328!) / V_12dc!) * 180.0 / V_0e5a! + 180.0   '@339fa DS:36be
 L_33a2b:
 L_33a30:
-    PRINT "   incl"; RT_CINT%(FX##(V_1368!)); "graus"   '@33a30 DS:36ce,36da
-    IF NOT (V_1a20! = 1.0) THEN GOTO L_33b00   '@33a57 DS:31a8
-    RT_LPTABRE: RT_LPTAB 22: RT_LPS "": RT_LPS "Mtotal=": RT_LPS STR$(RT_SNG!(V_11b2! / (FX##(V_0de4!) * V_0de8!))) + " ": RT_LPS V_0ddc$: RT_LPS V_0dd8$   '@33a72 DS:3254,36e4
-    RT_LPTABRE: RT_LPS "   incl": RT_LPS STR$(RT_CINT%(FX##(V_1368!))) + " ": RT_LPS "graus": RT_LPFIM   '@33acf DS:36ce,36da
+    PRINT "   incl"; RT_CINT%(FX##(V_1368!)); "graus"   '@33a30 DS:36de,36ea
+    IF NOT (V_1a2c! = 1.0) THEN GOTO L_33b00   '@33a57 DS:31b8
+    RT_LPTABRE: RT_LPTAB 22: RT_LPS "": RT_LPS "Mtotal=": RT_LPS STR$(RT_SNG!(V_11b2! / (FX##(V_0de4!) * V_0de8!))) + " ": RT_LPS V_0ddc$: RT_LPS V_0dd8$   '@33a72 DS:3264,36f4
+    RT_LPTABRE: RT_LPS "   incl": RT_LPS STR$(RT_CINT%(FX##(V_1368!))) + " ": RT_LPS "graus": RT_LPFIM   '@33acf DS:36de,36ea
 L_33b00:
     RETURN   '@33b00
 L_33b0f:   ' sub-rotina (alvo de GOSUB); entrada vinda de 03013c_FUN_3000_013c
-    V_199c$ = "Esforcos resistentes do Pilar"   '@33b14 DS:36f0
+    V_19a8$ = "Esforcos resistentes do Pilar"   '@33b14 DS:3700
     LOCATE 15, 4   '@33b26
-    PRINT V_199c$   '@33b41
-    IF NOT (V_1a20! = 1.0) THEN GOTO L_33b8f   '@33b4f DS:31a8
-    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS V_199c$: RT_LPFIM   '@33b6a DS:3254
+    PRINT V_19a8$   '@33b41
+    IF NOT (V_1a2c! = 1.0) THEN GOTO L_33b8f   '@33b4f DS:31b8
+    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS V_19a8$: RT_LPFIM   '@33b6a DS:3264
 L_33b8f:
-    V_19f4! = FX##(V_1368!) - 90.0   '@33b8f DS:3712
-    IF NOT (V_19f4! < 0.0) THEN GOTO L_33bd6   '@33ba5 DS:319e
-    V_19f4! = 360.0 + FX##(V_19f4!)   '@33bc0 DS:3716
+    V_1a00! = FX##(V_1368!) - 90.0   '@33b8f DS:3722
+    IF NOT (V_1a00! < 0.0) THEN GOTO L_33bd6   '@33ba5 DS:31ae
+    V_1a00! = 360.0 + FX##(V_1a00!)   '@33bc0 DS:3726
 L_33bd6:
-    V_136c! = V_19f4!   '@33bd6
-    V_11de! = -1000.0   '@33be7 DS:371a
-    V_11e2! = -1000.0   '@33bf8 DS:371a
-    V_11e6! = 1000.0   '@33c09 DS:371e
-    V_11ea! = 1000.0   '@33c1a DS:371e
-    V_11fa! = 10.0   '@33c2b DS:3722
+    V_136c! = V_1a00!   '@33bd6
+    V_11de! = -1000.0   '@33be7 DS:372a
+    V_11e2! = -1000.0   '@33bf8 DS:372a
+    V_11e6! = 1000.0   '@33c09 DS:372e
+    V_11ea! = 1000.0   '@33c1a DS:372e
+    V_11fa! = 10.0   '@33c2b DS:3732
     CALL S_2552e   '@33c3c
     IF RT_EVENTO THEN EXIT SUB   ' ON KEY que sai da SUB
-    GOSUB L_3709c   '@33c46
-    IF NOT (V_199c$ = "MAX") THEN GOTO L_33c72   '@33c53 DS:3726
-    GOTO L_37002   '@33c6a
+    GOSUB L_36f80   '@33c46
+    IF NOT (V_19a8$ = "MAX") THEN GOTO L_33c72   '@33c53 DS:3736
+    GOTO L_36ee6   '@33c6a
 L_33c72:
 L_33c77:
-    V_120e! = 2.0   '@33c7c DS:33ee
+    V_120e! = 2.0   '@33c7c DS:33fe
 L_33c92:
     V_1370! = V_120e!   '@33c97
-    IF NOT (V_1370! = 2.0) THEN GOTO L_33d14   '@33ca8 DS:33ee
-    V_1a38! = 0.013500000350177288055419921875## / V_19fc!   '@33cc3 DS:372e
-    V_1a3c! = 0.2592592537403106689453125##   '@33cd9 DS:3732
-    V_11fe! = 0.00999999977648258209228515625##   '@33cea DS:3736
-    V_1202! = V_1a3c!   '@33cfb
+    IF NOT (V_1370! = 2.0) THEN GOTO L_33d14   '@33ca8 DS:33fe
+    V_1a44! = 0.013500000350177288055419921875## / V_1a08!   '@33cc3 DS:373e
+    V_1a48! = 0.2592592537403106689453125##   '@33cd9 DS:3742
+    V_11fe! = 0.00999999977648258209228515625##   '@33cea DS:3746
+    V_1202! = V_1a48!   '@33cfb
     GOTO L_33fa5   '@33d0c
 L_33d14:
-    IF NOT (V_1370! = 3.0) THEN GOTO L_33df6   '@33d15 DS:3178
-    V_1a38! = ((V_0e7e$ = "B") * -0.00200000009499490261077880859375## + V_0dec! / (FX##(V_0e24!) * 2100.0) * V_0e62! + 0.0035000001080334186553955078125##) / V_19fc!   '@33d2a DS:373a,3740,3744,3748
-    V_1a3c! = 1.0 / (((V_0e7e$ = "B") * -0.00200000009499490261077880859375## + V_0dec! / (FX##(V_0e24!) * 2100.0) * V_0e62!) / 0.0035000001080334186553955078125## + 1.0)   '@33d77 DS:31a8,373a,3740,3744,3748
-    V_11fe! = 0.2592592537403106689453125##   '@33dcc DS:3732
-    V_1202! = V_1a3c!   '@33ddd
+    IF NOT (V_1370! = 3.0) THEN GOTO L_33df6   '@33d15 DS:3188
+    V_1a44! = ((V_0e7e$ = "B") * -0.00200000009499490261077880859375## + V_0dec! / (FX##(V_0e24!) * 2100.0) * V_0e62! + 0.0035000001080334186553955078125##) / V_1a08!   '@33d2a DS:374a,3750,3754,3758
+    V_1a48! = 1.0 / (((V_0e7e$ = "B") * -0.00200000009499490261077880859375## + V_0dec! / (FX##(V_0e24!) * 2100.0) * V_0e62!) / 0.0035000001080334186553955078125## + 1.0)   '@33d77 DS:31b8,374a,3750,3754,3758
+    V_11fe! = 0.2592592537403106689453125##   '@33dcc DS:3742
+    V_1202! = V_1a48!   '@33ddd
     GOTO L_33fa5   '@33dee
 L_33df6:
-    IF NOT (V_1370! = 4.0) THEN GOTO L_33ea1   '@33df7 DS:359c
-    V_1a38! = 0.0035000001080334186553955078125## / V_19fc!   '@33e0c DS:3748
-    V_1a3c! = 1.0   '@33e22 DS:31a8
-    V_11fe! = 1.0 / (((V_0e7e$ = "B") * -0.00200000009499490261077880859375## + V_0dec! / (FX##(V_0e24!) * 2100.0) * V_0e62!) / 0.0035000001080334186553955078125## + 1.0)   '@33e33 DS:31a8,373a,3740,3744,3748
-    V_1202! = V_1a3c!   '@33e88
+    IF NOT (V_1370! = 4.0) THEN GOTO L_33ea1   '@33df7 DS:35ac
+    V_1a44! = 0.0035000001080334186553955078125## / V_1a08!   '@33e0c DS:3758
+    V_1a48! = 1.0   '@33e22 DS:31b8
+    V_11fe! = 1.0 / (((V_0e7e$ = "B") * -0.00200000009499490261077880859375## + V_0dec! / (FX##(V_0e24!) * 2100.0) * V_0e62!) / 0.0035000001080334186553955078125## + 1.0)   '@33e33 DS:31b8,374a,3750,3754,3758
+    V_1202! = V_1a48!   '@33e88
     GOTO L_33fa5   '@33e99
 L_33ea1:
-    IF NOT (V_1370! = 5.0) THEN GOTO L_33f0d   '@33ea2 DS:374c
-    V_1a38! = 0.0035000001080334186553955078125## / V_1a54!   '@33eb7 DS:3748
-    V_1a3c! = FX##(V_1a54!) / V_19fc!   '@33ecd
-    V_11fe! = 1.0   '@33ee3 DS:31a8
-    V_1202! = V_1a3c!   '@33ef4
+    IF NOT (V_1370! = 5.0) THEN GOTO L_33f0d   '@33ea2 DS:375c
+    V_1a44! = 0.0035000001080334186553955078125## / V_1a60!   '@33eb7 DS:3758
+    V_1a48! = FX##(V_1a60!) / V_1a08!   '@33ecd
+    V_11fe! = 1.0   '@33ee3 DS:31b8
+    V_1202! = V_1a48!   '@33ef4
     GOTO L_33fa5   '@33f05
 L_33f0d:
-    IF NOT (V_1370! = 6.0) THEN GOTO L_33fa5   '@33f0e DS:3750
-    V_1a38! = (0.00200000009499490261077880859375## / (13.0 / (V_1a54! * 0.4285714328289031982421875##) * V_19fc! - 1.0) + 0.00200000009499490261077880859375##) / (FX##(V_19fc!) * 13.0)   '@33f23 DS:35a0,3754,3758,375c
-    V_1a3c! = 13.0   '@33f65 DS:3758
-    V_11fe! = FX##(V_1a54!) / V_19fc!   '@33f76
-    V_1202! = V_1a3c!   '@33f8c
+    IF NOT (V_1370! = 6.0) THEN GOTO L_33fa5   '@33f0e DS:3760
+    V_1a44! = (0.00200000009499490261077880859375## / (13.0 / (V_1a60! * 0.4285714328289031982421875##) * V_1a08! - 1.0) + 0.00200000009499490261077880859375##) / (FX##(V_1a08!) * 13.0)   '@33f23 DS:35b0,3764,3768,376c
+    V_1a48! = 13.0   '@33f65 DS:3768
+    V_11fe! = FX##(V_1a60!) / V_1a08!   '@33f76
+    V_1202! = V_1a48!   '@33f8c
     GOTO L_33fa5   '@33f9d
 L_33fa5:
-    V_11ce! = (FX##(V_1202!) - V_11fe!) / 5.0   '@33fa5 DS:374c
-    V_1206! = 0.0   '@33fc0 DS:319e
+    V_11ce! = (FX##(V_1202!) - V_11fe!) / 5.0   '@33fa5 DS:375c
+    V_1206! = 0.0   '@33fc0 DS:31ae
 L_33fd6:
     CALL S_206fb   '@33fdb
     IF RT_EVENTO THEN EXIT SUB   ' ON KEY que sai da SUB
     CALL S_2012d   '@33fe5
     IF RT_EVENTO THEN EXIT SUB   ' ON KEY que sai da SUB
-    IF NOT (V_1206! = 1.0 OR FX##(A_18b6!(0)) + A_18e4!(0) > FX##(V_1ab8!)) THEN GOTO L_342c5   '@33fef DS:31a8
-    IF NOT (ABS(FX##(A_18e4!(0)) - V_1ab8! + A_18b6!(0)) / ABS(FX##(V_1ab8!)) > 0.004999999888241291046142578125##) THEN GOTO L_342bd   '@3404e DS:3760
-    IF NOT (FX##(A_18b6!(0)) + A_18e4!(0) > FX##(V_1ab8!)) THEN GOTO L_34123   '@3409d
-    V_1a3c! = FX##(V_1a3c!) - V_11ce!   '@340d9
-    IF NOT (V_1a3c! < V_11fe!) THEN GOTO L_3411b   '@340ef
-    V_1a3c! = V_11fe!   '@3410a
+    IF NOT (V_1206! = 1.0 OR FX##(A_18c2!(0)) + A_18f0!(0) > FX##(V_1ac4!)) THEN GOTO L_342c5   '@33fef DS:31b8
+    IF NOT (ABS(FX##(A_18f0!(0)) - V_1ac4! + A_18c2!(0)) / ABS(FX##(V_1ac4!)) > 0.004999999888241291046142578125##) THEN GOTO L_342bd   '@3404e DS:3770
+    IF NOT (FX##(A_18c2!(0)) + A_18f0!(0) > FX##(V_1ac4!)) THEN GOTO L_34123   '@3409d
+    V_1a48! = FX##(V_1a48!) - V_11ce!   '@340d9
+    IF NOT (V_1a48! < V_11fe!) THEN GOTO L_3411b   '@340ef
+    V_1a48! = V_11fe!   '@3410a
 L_3411b:
     GOTO L_34180   '@3411b
 L_34123:
-    V_11ce! = FX##(V_11ce!) / 2.0   '@34123 DS:33ee
-    V_1a3c! = FX##(V_1a3c!) + V_11ce!   '@34139
-    IF NOT (V_1a3c! > V_1202!) THEN GOTO L_3417b   '@3414f
-    V_1a3c! = V_1202!   '@3416a
+    V_11ce! = FX##(V_11ce!) / 2.0   '@34123 DS:33fe
+    V_1a48! = FX##(V_1a48!) + V_11ce!   '@34139
+    IF NOT (V_1a48! > V_1202!) THEN GOTO L_3417b   '@3414f
+    V_1a48! = V_1202!   '@3416a
 L_3417b:
 L_34180:
     V_1374! = V_120e!   '@34180
-    IF NOT (V_1374! = 2.0) THEN GOTO L_341d7   '@34191 DS:33ee
-    V_1a38! = 0.00999999977648258209228515625## / ((1.0 - FX##(V_1a3c!)) * V_19fc!)   '@341ac DS:31a8,3736
+    IF NOT (V_1374! = 2.0) THEN GOTO L_341d7   '@34191 DS:33fe
+    V_1a44! = 0.00999999977648258209228515625## / ((1.0 - FX##(V_1a48!)) * V_1a08!)   '@341ac DS:31b8,3746
     GOTO L_3429f   '@341cf
 L_341d7:
-    IF NOT (V_1374! <> 3.0) THEN GOTO L_34219   '@341d8 DS:3178
-    IF NOT (V_1374! <> 4.0) THEN GOTO L_34219   '@341ee DS:359c
-    IF NOT (V_1374! = 5.0) THEN GOTO L_3423f   '@34204 DS:374c
+    IF NOT (V_1374! <> 3.0) THEN GOTO L_34219   '@341d8 DS:3188
+    IF NOT (V_1374! <> 4.0) THEN GOTO L_34219   '@341ee DS:35ac
+    IF NOT (V_1374! = 5.0) THEN GOTO L_3423f   '@34204 DS:375c
 L_34219:
-    V_1a38! = 0.0035000001080334186553955078125## / (FX##(V_1a3c!) * V_19fc!)   '@34219 DS:3748
+    V_1a44! = 0.0035000001080334186553955078125## / (FX##(V_1a48!) * V_1a08!)   '@34219 DS:3758
     GOTO L_3429f   '@34237
 L_3423f:
-    IF NOT (V_1374! = 6.0) THEN GOTO L_3429f   '@34240 DS:3750
-    V_1a38! = (0.00200000009499490261077880859375## / (V_19fc! / (V_1a54! * 0.4285714328289031982421875##) * V_1a3c! - 1.0) + 0.00200000009499490261077880859375##) / (FX##(V_1a3c!) * V_19fc!)   '@34255 DS:35a0,3754,375c
+    IF NOT (V_1374! = 6.0) THEN GOTO L_3429f   '@34240 DS:3760
+    V_1a44! = (0.00200000009499490261077880859375## / (V_1a08! / (V_1a60! * 0.4285714328289031982421875##) * V_1a48! - 1.0) + 0.00200000009499490261077880859375##) / (FX##(V_1a48!) * V_1a08!)   '@34255 DS:35b0,3764,376c
     GOTO L_3429f   '@34297
 L_3429f:
-    V_1206! = 1.0   '@3429f DS:31a8
+    V_1206! = 1.0   '@3429f DS:31b8
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_33fd6   '@342b0
 L_342bd:
     GOTO L_34310   '@342bd
 L_342c5:
-    IF NOT (V_120e! < 6.0) THEN GOTO L_34303   '@342c5 DS:3750
-    V_120e! = FX##(V_120e!) + 1.0   '@342e0 DS:31a8
+    IF NOT (V_120e! < 6.0) THEN GOTO L_34303   '@342c5 DS:3760
+    V_120e! = FX##(V_120e!) + 1.0   '@342e0 DS:31b8
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_33c92   '@342f6
 L_34303:
-    GOTO L_34740   '@34303
+    GOTO L_349c2   '@34303
 L_34310:
-    V_1206! = FX##(V_1a38!) / 10.0   '@34310 DS:3722
-    V_120a! = V_1a38!   '@34326
-    V_1212! = (FX##(V_120a!) - V_1206!) / 8.0   '@34337 DS:3764
-    V_1a38! = V_1206!   '@34352
-    V_1216! = 0.0   '@34363 DS:319e
-    V_121a! = 0.0   '@34374 DS:319e
-    V_121e! = -1.0   '@34385 DS:35a0
-    V_1222% = 0   '@34396
-L_343a6:
-    V_11fe! = 0.00999999977648258209228515625##   '@343ab DS:3736
-    V_1378! = 0.00999999977648258209228515625##   '@343bc DS:3736
-    CALL MIXT_082a_Maior(V_1378!, V_11fe!, V_137c!)   '@343cd
+    V_1206! = 0.0035000001080334186553955078125## / (FX##(V_1a08!) * 13.0)   '@34310 DS:3758,3768
+    V_120a! = V_1a44!   '@3432e
+    V_1212! = (FX##(V_120a!) - V_1206!) / 8.0   '@3433f DS:3774
+    V_1a44! = V_1206!   '@3435a
+    V_1216! = 0.0   '@3436b DS:31ae
+    V_121a! = 0.0   '@3437c DS:31ae
+    V_121e! = -1.0   '@3438d DS:35b0
+    V_1222% = 0   '@3439e
+L_343ae:
+    V_1378! = 1.0 / ((FX##(V_1a08!) * V_1a44! - 0.00200000009499490261077880859375##) / 0.00200000009499490261077880859375## + 1.0)   '@343b3 DS:31b8,3750,3764
+    V_137c! = 1.0 / (0.00999999977648258209228515625## / (FX##(V_1a08!) * V_1a44! - 0.00999999977648258209228515625##) + 1.0)   '@343e1 DS:31b8,3746,3778
+    CALL MIXT_082a_Maior(V_1378!, V_137c!, V_1380!)   '@3440b
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    V_11fe! = V_137c!   '@343df
-    V_1202! = 1.0 / ((FX##(V_19fc!) * V_1a38! - 0.0035000001080334186553955078125##) / 0.0035000001080334186553955078125## + 1.0)   '@343ea DS:31a8,3748,3768
-    V_1a3c! = V_11fe!   '@34417
-    V_1380! = 1.0   '@34428 DS:31a8
-    V_11ce! = (FX##(V_1202!) - V_11fe!) / 5.0   '@34439 DS:374c
-    V_1a1c! = 0.0   '@34454 DS:319e
-    COLOR 4   '@34465
-    LOCATE 16, 4   '@3447b
-    PRINT "Aguarde ..."   '@34496 DS:376c
-    COLOR RT_CINT%(FX##(V_126c!))   '@344a4
-L_344c6:
-    CALL S_206fb   '@344cb
+    V_11fe! = V_1380!   '@3441d
+    V_1384! = 0.00999999977648258209228515625##   '@34428 DS:3746
+    CALL MIXT_082a_Maior(V_1384!, V_11fe!, V_1388!)   '@34439
+    IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
+    V_11fe! = V_1388!   '@3444b
+    V_1202! = 1.0 / ((FX##(V_1a08!) * V_1a44! - 0.0035000001080334186553955078125##) / 0.0035000001080334186553955078125## + 1.0)   '@34456 DS:31b8,3758,377c
+    V_1a48! = V_11fe!   '@34483
+    V_138c! = 1.0   '@34494 DS:31b8
+    V_11ce! = (FX##(V_1202!) - V_11fe!) / 5.0   '@344a5 DS:375c
+    V_1a28! = 0.0   '@344c0 DS:31ae
+    COLOR 4   '@344d1
+    LOCATE 16, 4   '@344e7
+    PRINT "Aguarde ..."   '@34502 DS:3780
+    COLOR RT_CINT%(FX##(V_126c!))   '@34510
+L_34532:
+    CALL S_206fb   '@34537
     IF RT_EVENTO THEN EXIT SUB   ' ON KEY que sai da SUB
-    CALL S_2012d   '@344d5
+    CALL S_2012d   '@34541
     IF RT_EVENTO THEN EXIT SUB   ' ON KEY que sai da SUB
-    IF NOT (ABS(FX##(A_18e4!(0)) - V_1ab8! + A_18b6!(0)) / ABS(FX##(V_1ab8!)) > 0.004999999888241291046142578125##) THEN GOTO L_3473b   '@344df DS:3760
-    IF NOT (FX##(A_18b6!(0)) + A_18e4!(0) > FX##(V_1ab8!)) THEN GOTO L_34641   '@3452e
-    IF NOT (V_1a3c! = V_11fe!) THEN GOTO L_345f7   '@3456a
-    IF NOT (V_1a38! = V_120a!) THEN GOTO L_345a8   '@34585
-    GOTO L_34740   '@345a0
-L_345a8:
-    V_1a38! = FX##(V_1a38!) + V_1212!   '@345a8
-    IF NOT (V_1a38! > V_120a!) THEN GOTO L_345ea   '@345be
-    V_1a38! = V_120a!   '@345d9
-L_345ea:
+    IF NOT (ABS(FX##(A_18f0!(0)) - V_1ac4! + A_18c2!(0)) / ABS(FX##(V_1ac4!)) > 0.004999999888241291046142578125##) THEN GOTO L_347a7   '@3454b DS:3770
+    IF NOT (FX##(A_18c2!(0)) + A_18f0!(0) > FX##(V_1ac4!)) THEN GOTO L_346ad   '@3459a
+    IF NOT (V_1a48! = V_11fe!) THEN GOTO L_34663   '@345d6
+    IF NOT (V_1a44! = V_120a!) THEN GOTO L_34614   '@345f1
+    GOTO L_349c2   '@3460c
+L_34614:
+    V_1a44! = FX##(V_1a44!) + V_1212!   '@34614
+    IF NOT (V_1a44! > V_120a!) THEN GOTO L_34656   '@3462a
+    V_1a44! = V_120a!   '@34645
+L_34656:
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    GOTO L_343a6   '@345ea
-L_345f7:
-    V_1a3c! = FX##(V_1a3c!) - V_11ce!   '@345f7
-    IF NOT (V_1a3c! < V_11fe!) THEN GOTO L_34639   '@3460d
-    V_1a3c! = V_11fe!   '@34628
-L_34639:
-    GOTO L_3472e   '@34639
-L_34641:
-    IF NOT (V_1a3c! = V_1202!) THEN GOTO L_34664   '@34641
-    GOTO L_34740   '@3465c
-L_34664:
-    IF NOT (V_1380! = 1.0 AND V_1a3c! = V_11fe!) THEN GOTO L_346cc   '@34664 DS:31a8
-    V_1a3c! = V_1202!   '@346a2
-    V_1380! = 0.0   '@346b3 DS:319e
-    GOTO L_34729   '@346c4
-L_346cc:
-    V_11ce! = FX##(V_11ce!) / 2.0   '@346cc DS:33ee
-    V_1a3c! = FX##(V_1a3c!) + V_11ce!   '@346e2
-    IF NOT (V_1a3c! > V_1202!) THEN GOTO L_34724   '@346f8
-    V_1a3c! = V_1202!   '@34713
-L_34724:
-L_34729:
-L_3472e:
+    GOTO L_343ae   '@34656
+L_34663:
+    V_1a48! = FX##(V_1a48!) - V_11ce!   '@34663
+    IF NOT (V_1a48! < V_11fe!) THEN GOTO L_346a5   '@34679
+    V_1a48! = V_11fe!   '@34694
+L_346a5:
+    GOTO L_3479a   '@346a5
+L_346ad:
+    IF NOT (V_1a48! = V_1202!) THEN GOTO L_346d0   '@346ad
+    GOTO L_349c2   '@346c8
+L_346d0:
+    IF NOT (V_138c! = 1.0 AND V_1a48! = V_11fe!) THEN GOTO L_34738   '@346d0 DS:31b8
+    V_1a48! = V_1202!   '@3470e
+    V_138c! = 0.0   '@3471f DS:31ae
+    GOTO L_34795   '@34730
+L_34738:
+    V_11ce! = FX##(V_11ce!) / 2.0   '@34738 DS:33fe
+    V_1a48! = FX##(V_1a48!) + V_11ce!   '@3474e
+    IF NOT (V_1a48! > V_1202!) THEN GOTO L_34790   '@34764
+    V_1a48! = V_1202!   '@3477f
+L_34790:
+L_34795:
+L_3479a:
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    GOTO L_344c6   '@3472e
-L_3473b:
-L_34740:
-    V_119a! = (FX##(A_1912!(0, 1)) + A_1940!(0, 1)) * RT_COS##(FX##(V_19f4!) * V_0e5a! / 180.0) - (FX##(A_1912!(0, 0)) + A_1940!(0, 0)) * RT_SIN##(FX##(V_19f4!) * V_0e5a! / 180.0)   '@34745 DS:36ae
-    V_119e! = (FX##(A_1912!(0, 0)) + A_1940!(0, 0)) * RT_COS##(FX##(V_19f4!) * V_0e5a! / 180.0) + (FX##(A_1912!(0, 1)) + A_1940!(0, 1)) * RT_SIN##(FX##(V_19f4!) * V_0e5a! / 180.0)   '@347dc DS:36ae
-    V_11a2! = 0.0   '@34873 DS:319e
-    V_11a6! = 0.0   '@34884 DS:319e
-    IF NOT (RT_SQR##(RT_POT##((FX##(V_119a!)), (2.0)) + RT_POT##((FX##(V_119e!)), (2.0))) > FX##(V_121e!)) THEN GOTO L_3495b   '@34895 DS:33ee
-    V_1216! = V_1a3c!   '@348d3
-    V_121a! = V_1a38!   '@348e4
-    V_1224! = V_119a!   '@348f5
-    V_1228! = V_119e!   '@34906
-    V_121e! = RT_SQR##(RT_POT##((FX##(V_119a!)), (2.0)) + RT_POT##((FX##(V_119e!)), (2.0)))   '@34917 DS:33ee
-    V_1222% = 1   '@3494b
-L_3495b:
-    IF NOT ((V_119e! <> V_1228! OR (V_119a! <> V_1224! OR (V_1a3c! <> V_1216! OR V_1a38! <> V_121a!))) AND V_121e! <> -1.0) THEN GOTO L_34a52   '@3495b DS:35a0
-    V_119a! = V_1224!   '@349ea
-    V_119e! = V_1228!   '@349fb
-    V_1a38! = V_121a!   '@34a0c
-    V_1a3c! = V_1216!   '@34a1d
-    CALL S_206fb   '@34a2e
+    GOTO L_34532   '@3479a
+L_347a7:
+    V_119a! = (FX##(A_191e!(0, 1)) + A_194c!(0, 1)) * RT_COS##(FX##(V_1a00!) * V_0e5a! / 180.0) - (FX##(A_191e!(0, 0)) + A_194c!(0, 0)) * RT_SIN##(FX##(V_1a00!) * V_0e5a! / 180.0)   '@347a7 DS:36be
+    V_119e! = (FX##(A_191e!(0, 0)) + A_194c!(0, 0)) * RT_COS##(FX##(V_1a00!) * V_0e5a! / 180.0) + (FX##(A_191e!(0, 1)) + A_194c!(0, 1)) * RT_SIN##(FX##(V_1a00!) * V_0e5a! / 180.0)   '@3483e DS:36be
+    V_11a2! = 0.0   '@348d5 DS:31ae
+    V_11a6! = 0.0   '@348e6 DS:31ae
+    IF NOT (RT_SQR##(RT_POT##((FX##(V_119a!)), (2.0)) + RT_POT##((FX##(V_119e!)), (2.0))) > FX##(V_121e!)) THEN GOTO L_349bd   '@348f7 DS:33fe
+    V_1216! = V_1a48!   '@34935
+    V_121a! = V_1a44!   '@34946
+    V_1224! = V_119a!   '@34957
+    V_1228! = V_119e!   '@34968
+    V_121e! = RT_SQR##(RT_POT##((FX##(V_119a!)), (2.0)) + RT_POT##((FX##(V_119e!)), (2.0)))   '@34979 DS:33fe
+    V_1222% = 1   '@349ad
+L_349bd:
+L_349c2:
+    IF NOT ((V_119e! <> V_1228! OR (V_119a! <> V_1224! OR (V_1a48! <> V_1216! OR V_1a44! <> V_121a!))) AND V_121e! <> -1.0) THEN GOTO L_34abe   '@349c7 DS:35b0
+    V_119a! = V_1224!   '@34a56
+    V_119e! = V_1228!   '@34a67
+    V_1a44! = V_121a!   '@34a78
+    V_1a48! = V_1216!   '@34a89
+    CALL S_206fb   '@34a9a
     IF RT_EVENTO THEN EXIT SUB   ' ON KEY que sai da SUB
-    CALL S_2012d   '@34a38
+    CALL S_2012d   '@34aa4
     IF RT_EVENTO THEN EXIT SUB   ' ON KEY que sai da SUB
-    V_1222% = 0   '@34a42
-L_34a52:
-    IF NOT (V_1196! >= V_0e72! OR V_1192! >= V_0e72!) THEN GOTO L_34b8f   '@34a52
-    V_11d2! = (FX##(V_19f4!) - 270.0) * V_0e5a! / 180.0   '@34a90 DS:36ae,377c
-    IF NOT (V_1192! >= V_0e72!) THEN GOTO L_34b1d   '@34ab0
-    V_11a2! = ABS(RT_POT##((100.0 * FX##(V_1186!)), (2.0)) * RT_COS##(FX##(V_11d2!)) / RT_POT##((FX##(V_0e5a!)), (2.0)) * V_1ab8! * V_1a38!)   '@34acb DS:33ee,3638
-L_34b1d:
-    IF NOT (V_1196! >= V_0e72!) THEN GOTO L_34b8a   '@34b1d
-    V_11a6! = ABS(RT_POT##((100.0 * FX##(V_118a!)), (2.0)) * RT_SIN##(FX##(V_11d2!)) / RT_POT##((FX##(V_0e5a!)), (2.0)) * V_1ab8! * V_1a38!)   '@34b38 DS:33ee,3638
-L_34b8a:
-L_34b8f:
-    IF NOT (V_119a! < 0.0) THEN GOTO L_34bc8   '@34b8f DS:319e
-    V_11aa! = FX##(V_119a!) + V_11a2!   '@34baa
-    GOTO L_34be3   '@34bc0
-L_34bc8:
-    V_11aa! = FX##(V_119a!) - V_11a2!   '@34bc8
-L_34be3:
-    IF NOT (V_119e! < 0.0) THEN GOTO L_34c1c   '@34be3 DS:319e
-    V_11ae! = FX##(V_119e!) + V_11a6!   '@34bfe
-    GOTO L_34c37   '@34c14
-L_34c1c:
-    V_11ae! = FX##(V_119e!) - V_11a6!   '@34c1c
-L_34c37:
-    IF NOT (V_11ae! > 0.0 AND V_11aa! >= 0.0) THEN GOTO L_34ca4   '@34c37 DS:319e
-    V_11d6! = 2.0 * FX##(V_0e5a!) - ATN(FX##(V_11aa!) / V_11ae!)   '@34c75 DS:33ee
-L_34ca4:
-    IF NOT (V_11ae! > 0.0 AND V_11aa! < 0.0) THEN GOTO L_34d07   '@34ca4 DS:319e
-    V_11d6! = ATN(ABS(FX##(V_11aa!)) / V_11ae!)   '@34ce2
-L_34d07:
-    IF NOT (V_11ae! <= 0.0 AND V_11aa! <= 0.0) THEN GOTO L_34dad   '@34d07 DS:319e
-    IF NOT (V_11aa! = 0.0) THEN GOTO L_34d79   '@34d45 DS:319e
-    V_11d6! = V_0e5a!   '@34d60
-    GOTO L_34da8   '@34d71
-L_34d79:
-    V_11d6! = FX##(V_0e5a!) / 2.0 + ATN(FX##(V_11ae!) / V_11aa!)   '@34d79 DS:33ee
-L_34da8:
-L_34dad:
-    IF NOT (V_11ae! <= 0.0 AND V_11aa! > 0.0) THEN GOTO L_34e22   '@34dad DS:319e
-    V_11d6! = 3.0 * FX##(V_0e5a!) / 2.0 - ATN(ABS(FX##(V_11ae!)) / V_11aa!)   '@34deb DS:3178,33ee
-L_34e22:
-    IF NOT (FX##(V_119e!) * V_11ae! < FX##(0.0) OR FX##(V_119a!) * V_11aa! < FX##(0.0)) THEN GOTO L_34e85   '@34e22 DS:319e
-    V_11d6! = FX##(V_136c!) * V_0e5a! / 180.0   '@34e6a DS:36ae
-L_34e85:
-    V_11d6! = 180.0 * FX##(V_11d6!) / V_0e5a!   '@34e85 DS:36ae
-    IF NOT (V_136c! < 180.0 AND V_136c! >= 0.0) THEN GOTO L_34f19   '@34ea0 DS:319e,36ae
-    IF NOT (FX##(V_136c!) + 180.0 < FX##(V_11d6!)) THEN GOTO L_34f14   '@34ede DS:36ae
-    V_11d6! = FX##(V_11d6!) - 360.0   '@34efe DS:3780
-L_34f14:
-L_34f19:
-    IF NOT (V_136c! < 360.0 AND V_136c! >= 180.0) THEN GOTO L_34f92   '@34f19 DS:36ae,3716
-    IF NOT (FX##(V_11d6!) + 180.0 < FX##(V_136c!)) THEN GOTO L_34f8d   '@34f57 DS:36ae
-    V_11d6! = FX##(V_11d6!) + 360.0   '@34f77 DS:3716
-L_34f8d:
-L_34f92:
-    IF NOT (ABS(FX##(V_11d6!) - V_136c!) > FX##(2.0)) THEN GOTO L_353b1   '@34f92 DS:33ee
-    IF NOT (V_11d6! > V_136c!) THEN GOTO L_35015   '@34fb5
-    IF NOT (V_11ea! > V_11d6!) THEN GOTO L_3500d   '@34fd0
-    V_11ea! = V_11d6!   '@34feb
-    V_11e6! = V_19f4!   '@34ffc
-L_3500d:
-    GOTO L_35057   '@3500d
-L_35015:
-    IF NOT (V_11e2! < V_11d6!) THEN GOTO L_35052   '@35015
-    V_11e2! = V_11d6!   '@35030
-    V_11de! = V_19f4!   '@35041
-L_35052:
-L_35057:
-    V_1270! = 0.0   '@35057 DS:319e
-    IF NOT (FX##(V_11e6!) + 180.0 < FX##(V_11de!) AND (V_11e6! < 180.0 AND V_11e6! >= 0.0)) THEN GOTO L_350d7   '@35068 DS:319e,36ae
-    V_1270! = 360.0   '@350c6 DS:3716
-L_350d7:
-    V_1274! = 0.0   '@350d7 DS:319e
-    IF NOT (FX##(V_11ea!) + 180.0 < FX##(V_11e2!) AND (V_11ea! < 180.0 AND V_11ea! >= 0.0)) THEN GOTO L_35157   '@350e8 DS:319e,36ae
-    V_1274! = 360.0   '@35146 DS:3716
-L_35157:
-    IF NOT (ABS(V_11ea! - (FX##(V_11e2!) - V_1274!)) > FX##(2.0) AND ABS(V_11e6! - (FX##(V_11de!) - V_1270!)) > FX##(1.0)) THEN GOTO L_353ac   '@35157 DS:31a8,33ee
-    COLOR 3   '@351b5
-    LOCATE 16, 4   '@351cb
-    PRINT "Aguarde ..."   '@351e6 DS:376c
-    IF NOT (V_11d6! > V_136c!) THEN GOTO L_352bb   '@351f4
-    IF NOT (V_11de! <> -1000.0) THEN GOTO L_35240   '@3520f DS:371a
-    V_11fa! = FX##(V_11fa!) * 0.5   '@3522a DS:3784
-L_35240:
-    V_1384! = ABS(FX##(V_11e6!) - V_11de!) * 0.89999997615814208984375##   '@35240 DS:3788
-    CALL MIXT_0877_Menor(V_11fa!, V_1384!, V_1388!)   '@3525e
+    V_1222% = 0   '@34aae
+L_34abe:
+    IF NOT (V_1196! >= V_0e72! OR V_1192! >= V_0e72!) THEN GOTO L_34bfb   '@34abe
+    V_11d2! = (FX##(V_1a00!) - 270.0) * V_0e5a! / 180.0   '@34afc DS:36be,3790
+    IF NOT (V_1192! >= V_0e72!) THEN GOTO L_34b89   '@34b1c
+    V_11a2! = ABS(RT_POT##((100.0 * FX##(V_1186!)), (2.0)) * RT_COS##(FX##(V_11d2!)) / RT_POT##((FX##(V_0e5a!)), (2.0)) * V_1ac4! * V_1a44!)   '@34b37 DS:33fe,3648
+L_34b89:
+    IF NOT (V_1196! >= V_0e72!) THEN GOTO L_34bf6   '@34b89
+    V_11a6! = ABS(RT_POT##((100.0 * FX##(V_118a!)), (2.0)) * RT_SIN##(FX##(V_11d2!)) / RT_POT##((FX##(V_0e5a!)), (2.0)) * V_1ac4! * V_1a44!)   '@34ba4 DS:33fe,3648
+L_34bf6:
+L_34bfb:
+    IF NOT (V_119a! < 0.0) THEN GOTO L_34c34   '@34bfb DS:31ae
+    V_11aa! = FX##(V_119a!) + V_11a2!   '@34c16
+    GOTO L_34c4f   '@34c2c
+L_34c34:
+    V_11aa! = FX##(V_119a!) - V_11a2!   '@34c34
+L_34c4f:
+    IF NOT (V_119e! < 0.0) THEN GOTO L_34c88   '@34c4f DS:31ae
+    V_11ae! = FX##(V_119e!) + V_11a6!   '@34c6a
+    GOTO L_34ca3   '@34c80
+L_34c88:
+    V_11ae! = FX##(V_119e!) - V_11a6!   '@34c88
+L_34ca3:
+    IF NOT (V_11ae! > 0.0 AND V_11aa! >= 0.0) THEN GOTO L_34d10   '@34ca3 DS:31ae
+    V_11d6! = 2.0 * FX##(V_0e5a!) - ATN(FX##(V_11aa!) / V_11ae!)   '@34ce1 DS:33fe
+L_34d10:
+    IF NOT (V_11ae! > 0.0 AND V_11aa! < 0.0) THEN GOTO L_34d73   '@34d10 DS:31ae
+    V_11d6! = ATN(ABS(FX##(V_11aa!)) / V_11ae!)   '@34d4e
+L_34d73:
+    IF NOT (V_11ae! <= 0.0 AND V_11aa! <= 0.0) THEN GOTO L_34e19   '@34d73 DS:31ae
+    IF NOT (V_11aa! = 0.0) THEN GOTO L_34de5   '@34db1 DS:31ae
+    V_11d6! = V_0e5a!   '@34dcc
+    GOTO L_34e14   '@34ddd
+L_34de5:
+    V_11d6! = FX##(V_0e5a!) / 2.0 + ATN(FX##(V_11ae!) / V_11aa!)   '@34de5 DS:33fe
+L_34e14:
+L_34e19:
+    IF NOT (V_11ae! <= 0.0 AND V_11aa! > 0.0) THEN GOTO L_34e8e   '@34e19 DS:31ae
+    V_11d6! = 3.0 * FX##(V_0e5a!) / 2.0 - ATN(ABS(FX##(V_11ae!)) / V_11aa!)   '@34e57 DS:3188,33fe
+L_34e8e:
+    IF NOT (FX##(V_119e!) * V_11ae! < FX##(0.0) OR FX##(V_119a!) * V_11aa! < FX##(0.0)) THEN GOTO L_34ef1   '@34e8e DS:31ae
+    V_11d6! = FX##(V_136c!) * V_0e5a! / 180.0   '@34ed6 DS:36be
+L_34ef1:
+    V_11d6! = 180.0 * FX##(V_11d6!) / V_0e5a!   '@34ef1 DS:36be
+    IF NOT (V_136c! < 180.0 AND V_136c! >= 0.0) THEN GOTO L_34f85   '@34f0c DS:31ae,36be
+    IF NOT (FX##(V_136c!) + 180.0 < FX##(V_11d6!)) THEN GOTO L_34f80   '@34f4a DS:36be
+    V_11d6! = FX##(V_11d6!) - 360.0   '@34f6a DS:3794
+L_34f80:
+L_34f85:
+    IF NOT (V_136c! < 360.0 AND V_136c! >= 180.0) THEN GOTO L_34ffe   '@34f85 DS:36be,3726
+    IF NOT (FX##(V_11d6!) + 180.0 < FX##(V_136c!)) THEN GOTO L_34ff9   '@34fc3 DS:36be
+    V_11d6! = FX##(V_11d6!) + 360.0   '@34fe3 DS:3726
+L_34ff9:
+L_34ffe:
+    IF NOT (ABS(FX##(V_11d6!) - V_136c!) > FX##(2.0)) THEN GOTO L_3541d   '@34ffe DS:33fe
+    IF NOT (V_11d6! > V_136c!) THEN GOTO L_35081   '@35021
+    IF NOT (V_11ea! > V_11d6!) THEN GOTO L_35079   '@3503c
+    V_11ea! = V_11d6!   '@35057
+    V_11e6! = V_1a00!   '@35068
+L_35079:
+    GOTO L_350c3   '@35079
+L_35081:
+    IF NOT (V_11e2! < V_11d6!) THEN GOTO L_350be   '@35081
+    V_11e2! = V_11d6!   '@3509c
+    V_11de! = V_1a00!   '@350ad
+L_350be:
+L_350c3:
+    V_1270! = 0.0   '@350c3 DS:31ae
+    IF NOT (FX##(V_11e6!) + 180.0 < FX##(V_11de!) AND (V_11e6! < 180.0 AND V_11e6! >= 0.0)) THEN GOTO L_35143   '@350d4 DS:31ae,36be
+    V_1270! = 360.0   '@35132 DS:3726
+L_35143:
+    V_1274! = 0.0   '@35143 DS:31ae
+    IF NOT (FX##(V_11ea!) + 180.0 < FX##(V_11e2!) AND (V_11ea! < 180.0 AND V_11ea! >= 0.0)) THEN GOTO L_351c3   '@35154 DS:31ae,36be
+    V_1274! = 360.0   '@351b2 DS:3726
+L_351c3:
+    IF NOT (ABS(V_11ea! - (FX##(V_11e2!) - V_1274!)) > FX##(2.0) AND ABS(V_11e6! - (FX##(V_11de!) - V_1270!)) > FX##(1.0)) THEN GOTO L_35418   '@351c3 DS:31b8,33fe
+    COLOR 3   '@35221
+    LOCATE 16, 4   '@35237
+    PRINT "Aguarde ..."   '@35252 DS:3780
+    IF NOT (V_11d6! > V_136c!) THEN GOTO L_35327   '@35260
+    IF NOT (V_11de! <> -1000.0) THEN GOTO L_352ac   '@3527b DS:372a
+    V_11fa! = FX##(V_11fa!) * 0.5   '@35296 DS:3798
+L_352ac:
+    V_1390! = ABS(FX##(V_11e6!) - V_11de!) * 0.89999997615814208984375##   '@352ac DS:379c
+    CALL MIXT_0877_Menor(V_11fa!, V_1390!, V_1394!)   '@352ca
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    V_11fa! = V_1388!   '@35270
-    V_138c! = FX##(V_11d6!) - V_136c!   '@3527b
-    CALL MIXT_0877_Menor(V_11fa!, V_138c!, V_1390!)   '@35291
+    V_11fa! = V_1394!   '@352dc
+    V_1398! = FX##(V_11d6!) - V_136c!   '@352e7
+    CALL MIXT_0877_Menor(V_11fa!, V_1398!, V_139c!)   '@352fd
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    V_19f4! = FX##(V_19f4!) - V_1390!   '@352a3
-    GOTO L_35333   '@352b3
-L_352bb:
-    V_1394! = ABS(FX##(V_11e6!) - V_11de!) * 0.89999997615814208984375##   '@352bb DS:3788
-    CALL MIXT_0877_Menor(V_11fa!, V_1394!, V_1398!)   '@352d9
+    V_1a00! = FX##(V_1a00!) - V_139c!   '@3530f
+    GOTO L_3539f   '@3531f
+L_35327:
+    V_13a0! = ABS(FX##(V_11e6!) - V_11de!) * 0.89999997615814208984375##   '@35327 DS:379c
+    CALL MIXT_0877_Menor(V_11fa!, V_13a0!, V_13a4!)   '@35345
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    V_11fa! = V_1398!   '@352eb
-    V_139c! = FX##(V_136c!) - V_11d6!   '@352f6
-    CALL MIXT_0877_Menor(V_11fa!, V_139c!, V_13a0!)   '@3530c
+    V_11fa! = V_13a4!   '@35357
+    V_13a8! = FX##(V_136c!) - V_11d6!   '@35362
+    CALL MIXT_0877_Menor(V_11fa!, V_13a8!, V_13ac!)   '@35378
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    V_19f4! = FX##(V_19f4!) + V_13a0!   '@3531e
-L_35333:
-    IF NOT (V_19f4! < 0.0) THEN GOTO L_35364   '@35333 DS:319e
-    V_19f4! = 360.0 + FX##(V_19f4!)   '@3534e DS:3716
-L_35364:
-    IF NOT (V_19f4! > 360.0) THEN GOTO L_35395   '@35364 DS:3716
-    V_19f4! = FX##(V_19f4!) - 360.0   '@3537f DS:3780
-L_35395:
-    CALL S_2552e   '@35395
+    V_1a00! = FX##(V_1a00!) + V_13ac!   '@3538a
+L_3539f:
+    IF NOT (V_1a00! < 0.0) THEN GOTO L_353d0   '@3539f DS:31ae
+    V_1a00! = 360.0 + FX##(V_1a00!)   '@353ba DS:3726
+L_353d0:
+    IF NOT (V_1a00! > 360.0) THEN GOTO L_35401   '@353d0 DS:3726
+    V_1a00! = FX##(V_1a00!) - 360.0   '@353eb DS:3794
+L_35401:
+    CALL S_2552e   '@35401
     IF RT_EVENTO THEN EXIT SUB   ' ON KEY que sai da SUB
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    GOTO L_33c77   '@3539f
-L_353ac:
-L_353b1:
-    IF NOT (V_19f4! < 0.0) THEN GOTO L_353ec   '@353bb DS:319e
-    V_19f4! = 360.0 + FX##(V_19f4!)   '@353d6 DS:3716
-L_353ec:
-    IF NOT (V_19f4! > 360.0) THEN GOTO L_3541d   '@353ec DS:3716
-    V_19f4! = FX##(V_19f4!) - 360.0   '@35407 DS:3780
+    GOTO L_33c77   '@3540b
+L_35418:
 L_3541d:
-    IF NOT (V_1222% = 1 AND RT_SQR##(RT_POT##((FX##(V_119a!)), (2.0)) + RT_POT##((FX##(V_119e!)), (2.0))) / 100.0 < FX##(V_11b2!)) THEN GOTO L_354e7   '@3541d DS:33ee,3638
-    IF NOT (V_1a38! < V_120a!) THEN GOTO L_354df   '@35475
-    V_1a38! = FX##(V_1a38!) + V_1212!   '@35490
-    IF NOT (V_1a38! > V_120a!) THEN GOTO L_354d2   '@354a6
-    V_1a38! = V_120a!   '@354c1
-L_354d2:
+    IF NOT (V_1a00! < 0.0) THEN GOTO L_35458   '@35427 DS:31ae
+    V_1a00! = 360.0 + FX##(V_1a00!)   '@35442 DS:3726
+L_35458:
+    IF NOT (V_1a00! > 360.0) THEN GOTO L_35489   '@35458 DS:3726
+    V_1a00! = FX##(V_1a00!) - 360.0   '@35473 DS:3794
+L_35489:
+    IF NOT ((V_1196! >= V_0e72! OR V_1192! >= V_0e72!) AND (RT_SQR##(RT_POT##((FX##(V_119a!)), (2.0)) + RT_POT##((FX##(V_119e!)), (2.0))) - RT_SQR##(RT_POT##((FX##(V_11a2!)), (2.0)) + RT_POT##((FX##(V_11a6!)), (2.0)))) * 1.0299999713897705078125## / 100.0 < FX##(V_11b2!)) THEN GOTO L_35542   '@35489 DS:33fe,3648,37a0
+    GOTO L_3573a   '@3553a
+L_35542:
+    IF NOT (V_1222% = 1 AND RT_SQR##(RT_POT##((FX##(V_119a!)), (2.0)) + RT_POT##((FX##(V_119e!)), (2.0))) / 100.0 < FX##(V_11b2!)) THEN GOTO L_35609   '@35542 DS:33fe,3648
+    IF NOT (V_1a44! < V_120a!) THEN GOTO L_35604   '@3559a
+    V_1a44! = FX##(V_1a44!) + V_1212!   '@355b5
+    IF NOT (V_1a44! > V_120a!) THEN GOTO L_355f7   '@355cb
+    V_1a44! = V_120a!   '@355e6
+L_355f7:
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    GOTO L_343a6   '@354d2
-L_354df:
-    GOTO L_3560f   '@354df
-L_354e7:
-    IF NOT (V_1222% = 1 AND ((ABS(FX##(V_119e!)) - V_11a6!) / 100.0 < ABS(FX##(V_1328!)) OR ((ABS(FX##(V_119a!)) - V_11a2!) / 100.0 < ABS(FX##(V_12dc!)) OR RT_SQR##(RT_POT##((ABS(FX##(V_119a!)) - V_11a2!), (2.0)) + RT_POT##((ABS(FX##(V_119e!)) - V_11a6!), (2.0))) / 100.0 < FX##(V_11b2!)))) THEN GOTO L_3560f   '@354e8 DS:33ee,3638
-    IF NOT (V_1a38! < V_120a!) THEN GOTO L_3560a   '@355a0
-    V_1a38! = FX##(V_1a38!) + V_1212!   '@355bb
-    IF NOT (V_1a38! > V_120a!) THEN GOTO L_355fd   '@355d1
-    V_1a38! = V_120a!   '@355ec
-L_355fd:
-    IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    GOTO L_343a6   '@355fd
-L_3560a:
-L_3560f:
-    IF NOT ((V_1196! >= V_0e72! OR V_1192! >= V_0e72!) AND RT_SQR##(RT_POT##((ABS(FX##(V_119a!)) - V_11a2!), (2.0)) + RT_POT##((ABS(FX##(V_119e!)) - V_11a6!), (2.0))) * 1.0299999713897705078125## / 100.0 < FX##(V_11b2!)) THEN GOTO L_356ad   '@3560f DS:33ee,3638,378c
-    GOTO L_357de   '@356a5
-L_356ad:
-    V_19a0$ = ""   '@356ad DS:3254
-    IF NOT (ABS(FX##(V_11a6!)) - ABS(FX##(V_119e!)) > FX##(1.0) OR (ABS(FX##(V_11a2!)) - ABS(FX##(V_119a!)) > FX##(1.0) OR (RT_POT##((FX##(V_11a2!)), (2.0)) + RT_POT##((FX##(V_11a6!)), (2.0))) * 1.0299999713897705078125## > RT_POT##((FX##(V_119a!)), (2.0)) + RT_POT##((FX##(V_119e!)), (2.0)))) THEN GOTO L_35d12   '@356bf DS:31a8,33ee,378c
-    IF NOT ((RT_POT##((FX##(V_11a2!)), (2.0)) + RT_POT##((FX##(V_11a6!)), (2.0))) * 1.0299999713897705078125## > RT_POT##((FX##(V_119a!)), (2.0)) + RT_POT##((FX##(V_119e!)), (2.0))) THEN GOTO L_35876   '@35779 DS:33ee,378c
-L_357de:
-    V_1a04! = RT_SQR##(RT_POT##((FX##(V_119a!)), (2.0)) + RT_POT##((FX##(V_119e!)), (2.0)))   '@357e3 DS:33ee
-    V_1a08! = RT_SQR##(RT_POT##((FX##(V_11a2!)), (2.0)) + RT_POT##((FX##(V_11a6!)), (2.0)))   '@35817 DS:33ee
-    V_13a4! = V_11b2!   '@3584b
-    V_19a0$ = " "   '@3585c DS:329a
-    GOTO L_3593b   '@3586e
-L_35876:
-    IF NOT (ABS(FX##(V_11a2!)) - ABS(FX##(V_119a!)) > FX##(1.0)) THEN GOTO L_358ec   '@35876 DS:31a8
-    V_1a04! = V_119a!   '@3589f
-    V_1a08! = V_11a2!   '@358b0
-    V_13a4! = V_12dc!   '@358c1
-    V_19a0$ = "x "   '@358d2 DS:3790
-    GOTO L_35936   '@358e4
-L_358ec:
-    V_1a04! = V_119e!   '@358ec
-    V_1a08! = V_11a6!   '@358fd
-    V_13a4! = V_1328!   '@3590e
-    V_19a0$ = "y "   '@3591f DS:3796
-L_35936:
-L_3593b:
-    BEEP   '@3593b
-    COLOR 4   '@35945
-    LOCATE 16, 4   '@3595b
-    PRINT "SITUACAO DE INSTABILIDADE"   '@35976 DS:379c
-    LOCATE 18, 4   '@35984
-    COLOR RT_CINT%(FX##(V_126c!))   '@3599f
-    PRINT "M(1a)"; V_19a0$;   '@359bc DS:37ba
-    COLOR 4   '@359d3
-    PRINT LTRIM$(RT_STR8$(RT_DBL#(FX##(RT_CLNG&(V_1a04! / (FX##(V_0de4!) * V_0de8!)) \ 1&) / 100.0#)));   '@359e9 DS:3640
-    COLOR RT_CINT%(FX##(V_126c!))   '@35a37
-    PRINT " - M(2a)"; V_19a0$;   '@35a54 DS:37c4
-    COLOR 4   '@35a6b
-    PRINT LTRIM$(RT_STR8$(RT_DBL#(FX##(RT_CLNG&(V_1a08! / (FX##(V_0de4!) * V_0de8!)) \ 1&) / 100.0#)));   '@35a81 DS:3640
-    COLOR RT_CINT%(FX##(V_126c!))   '@35acf
-    PRINT " < M(Atuante)"; V_19a0$;   '@35aec DS:37d0
-    COLOR 4   '@35b03
-    PRINT LTRIM$(STR$(RT_SNG!(INT(100.0 / (FX##(V_0de4!) * V_0de8!) * V_13a4!) / 100.0)))   '@35b19 DS:3638
-    IF NOT (V_1a20! = 1.0) THEN GOTO L_35cf3   '@35b5c DS:31a8
-    RT_LPTABRE: RT_LPTAB 25: RT_LPS "": RT_LPS "SITUACAO DE INSTABILIDADE": RT_LPFIM   '@35b77 DS:3254,379c
-    RT_LPTABRE: RT_LPTAB 25: RT_LPS "": RT_LPS "M(1a)": RT_LPS V_19a0$: RT_LPS LTRIM$(RT_STR8$(RT_DBL#(FX##(RT_CLNG&(V_1a04! / (FX##(V_0de4!) * V_0de8!)) \ 1&) / 100.0#))): RT_LPS " - "   '@35b9c DS:3254,3640,37ba,37e2
-    RT_LPTABRE: RT_LPS "M(2a)": RT_LPS V_19a0$: RT_LPS LTRIM$(RT_STR8$(RT_DBL#(FX##(RT_CLNG&(V_1a08! / (FX##(V_0de4!) * V_0de8!)) \ 1&) / 100.0#))): RT_LPS " < "   '@35c21 DS:3640,37ea,37f4
-    RT_LPTABRE: RT_LPS "M(Atuante)": RT_LPS V_19a0$: RT_LPS LTRIM$(STR$(RT_SNG!(INT(100.0 / (FX##(V_0de4!) * V_0de8!) * V_13a4!) / 100.0))): RT_LPFIM   '@35c94 DS:3638,37fc
-L_35cf3:
-    V_19a0$ = "INSTABILIDADE"   '@35cf3 DS:380a
-    GOTO L_36f09   '@35d05
-L_35d12:
-    SOUND 2000, 5.0   '@35d12 DS:374c
-    IF NOT (V_19f4! < 0.0) THEN GOTO L_35d59   '@35d28 DS:319e
-    V_19f4! = 360.0 + FX##(V_19f4!)   '@35d43 DS:3716
-L_35d59:
-    IF NOT (V_19f4! > 360.0) THEN GOTO L_35d8a   '@35d59 DS:3716
-    V_19f4! = FX##(V_19f4!) - 360.0   '@35d74 DS:3780
-L_35d8a:
-    V_13a8! = 1.0   '@35d8a DS:31a8
-    V_13ac! = LEN(STR$(RT_SNG!(INT(V_119a! / (FX##(V_0de4!) * V_0de8! * 100.0)))))   '@35d9c DS:3638
-    CALL MIXT_082a_Maior(V_13a8!, V_13ac!, V_13b0!)   '@35dda
+    GOTO L_343ae   '@355f7
+L_35604:
+L_35609:
+    V_19ac$ = ""   '@35609 DS:3264
+    IF NOT (ABS(FX##(V_11a6!)) - ABS(FX##(V_119e!)) > FX##(1.0) OR (ABS(FX##(V_11a2!)) - ABS(FX##(V_119a!)) > FX##(1.0) OR (RT_POT##((FX##(V_11a2!)), (2.0)) + RT_POT##((FX##(V_11a6!)), (2.0))) * 1.0299999713897705078125## > RT_POT##((FX##(V_119a!)), (2.0)) + RT_POT##((FX##(V_119e!)), (2.0)))) THEN GOTO L_35c54   '@3561b DS:31b8,33fe,37a0
+    IF NOT ((RT_POT##((FX##(V_11a2!)), (2.0)) + RT_POT##((FX##(V_11a6!)), (2.0))) * 1.0299999713897705078125## > RT_POT##((FX##(V_119a!)), (2.0)) + RT_POT##((FX##(V_119e!)), (2.0))) THEN GOTO L_357d2   '@356d5 DS:33fe,37a0
+L_3573a:
+    V_1a10! = RT_SQR##(RT_POT##((FX##(V_119a!)), (2.0)) + RT_POT##((FX##(V_119e!)), (2.0)))   '@3573f DS:33fe
+    V_1a14! = RT_SQR##(RT_POT##((FX##(V_11a2!)), (2.0)) + RT_POT##((FX##(V_11a6!)), (2.0)))   '@35773 DS:33fe
+    V_13b0! = V_11b2!   '@357a7
+    V_19ac$ = " "   '@357b8 DS:32aa
+    GOTO L_35897   '@357ca
+L_357d2:
+    IF NOT (ABS(FX##(V_11a2!)) - ABS(FX##(V_119a!)) > FX##(1.0)) THEN GOTO L_35848   '@357d2 DS:31b8
+    V_1a10! = V_119a!   '@357fb
+    V_1a14! = V_11a2!   '@3580c
+    V_13b0! = V_12dc!   '@3581d
+    V_19ac$ = "x "   '@3582e DS:37a4
+    GOTO L_35892   '@35840
+L_35848:
+    V_1a10! = V_119e!   '@35848
+    V_1a14! = V_11a6!   '@35859
+    V_13b0! = V_1328!   '@3586a
+    V_19ac$ = "y "   '@3587b DS:37aa
+L_35892:
+L_35897:
+    BEEP   '@35897
+    COLOR 4   '@358a1
+    LOCATE 16, 4   '@358b7
+    PRINT "SITUACAO DE INSTABILIDADE"   '@358d2 DS:37b0
+    LOCATE 18, 4   '@358e0
+    COLOR RT_CINT%(FX##(V_126c!))   '@358fb
+    PRINT "M(1a)"; V_19ac$;   '@35918 DS:37ce
+    COLOR 4   '@3592f
+    PRINT LTRIM$(RT_STR8$(RT_DBL#(FX##(RT_CLNG&(V_1a10! / (FX##(V_0de4!) * V_0de8!)) \ 1&) / 100.0#)));   '@35945 DS:3650
+    COLOR RT_CINT%(FX##(V_126c!))   '@35993
+    PRINT " - M(2a)"; V_19ac$;   '@359b0 DS:37d8
+    COLOR 4   '@359c7
+    PRINT LTRIM$(RT_STR8$(RT_DBL#(FX##(RT_CLNG&(V_1a14! / (FX##(V_0de4!) * V_0de8!)) \ 1&) / 100.0#)));   '@359dd DS:3650
+    COLOR RT_CINT%(FX##(V_126c!))   '@35a2b
+    PRINT " < M(Atuante)"; V_19ac$;   '@35a48 DS:37e4
+    COLOR 4   '@35a5f
+    PRINT LTRIM$(STR$(RT_SNG!(INT(100.0 * FX##(V_13b0!)) / 100.0)))   '@35a75 DS:3648
+    IF NOT (V_1a2c! = 1.0) THEN GOTO L_35c35   '@35aab DS:31b8
+    RT_LPTABRE: RT_LPTAB 25: RT_LPS "": RT_LPS "SITUACAO DE INSTABILIDADE": RT_LPFIM   '@35ac6 DS:3264,37b0
+    RT_LPTABRE: RT_LPTAB 25: RT_LPS "": RT_LPS "M(1a)": RT_LPS V_19ac$: RT_LPS LTRIM$(RT_STR8$(RT_DBL#(FX##(RT_CLNG&(V_1a10! / (FX##(V_0de4!) * V_0de8!)) \ 1&) / 100.0#))): RT_LPS " - "   '@35aeb DS:3264,3650,37ce,37f6
+    RT_LPTABRE: RT_LPS "M(2a)": RT_LPS V_19ac$: RT_LPS LTRIM$(RT_STR8$(RT_DBL#(FX##(RT_CLNG&(V_1a14! / (FX##(V_0de4!) * V_0de8!)) \ 1&) / 100.0#))): RT_LPS " < "   '@35b70 DS:3650,37fe,3808
+    RT_LPTABRE: RT_LPS "M(Atuante)": RT_LPS V_19ac$: RT_LPS LTRIM$(STR$(RT_SNG!(INT(100.0 * FX##(V_13b0!)) / 100.0))): RT_LPFIM   '@35be3 DS:3648,3810
+L_35c35:
+    V_19ac$ = "INSTABILIDADE"   '@35c35 DS:381e
+    GOTO L_36ded   '@35c47
+L_35c54:
+    SOUND 2000, 5.0   '@35c54 DS:375c
+    IF NOT (V_1a00! < 0.0) THEN GOTO L_35c9b   '@35c6a DS:31ae
+    V_1a00! = 360.0 + FX##(V_1a00!)   '@35c85 DS:3726
+L_35c9b:
+    IF NOT (V_1a00! > 360.0) THEN GOTO L_35ccc   '@35c9b DS:3726
+    V_1a00! = FX##(V_1a00!) - 360.0   '@35cb6 DS:3794
+L_35ccc:
+    V_13b4! = 1.0   '@35ccc DS:31b8
+    V_13b8! = LEN(STR$(RT_SNG!(INT(V_119a! / (FX##(V_0de4!) * V_0de8! * 100.0)))))   '@35cde DS:3648
+    CALL MIXT_082a_Maior(V_13b4!, V_13b8!, V_13bc!)   '@35d1c
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    V_199c$ = "\  \" + RT_STRINGS$((RT_CINT%(FX##(V_13b0!))), ("#")) + ".##\  \"   '@35deb DS:365c,381c,3824
-    V_13b4! = 1.0   '@35e1d DS:31a8
-    V_13b8! = LEN(STR$(RT_SNG!(INT(V_11be! / (FX##(V_0de4!) * V_0de8! * 100.0)))))   '@35e2f DS:3638
-    CALL MIXT_082a_Maior(V_13b4!, V_13b8!, V_13bc!)   '@35e6d
+    V_19a8$ = "\  \" + RT_STRINGS$((RT_CINT%(FX##(V_13bc!))), ("#")) + ".##\  \"   '@35d2d DS:366c,3830,3838
+    V_13c0! = 1.0   '@35d5f DS:31b8
+    V_13c4! = LEN(STR$(RT_SNG!(INT(V_11be! / (FX##(V_0de4!) * V_0de8! * 100.0)))))   '@35d71 DS:3648
+    CALL MIXT_082a_Maior(V_13c0!, V_13c4!, V_13c8!)   '@35daf
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    V_19a0$ = RT_STRINGS$((RT_CINT%(FX##(V_13bc!))), ("#")) + ".##\  \"   '@35e7f DS:365c,3824
-    V_13c0! = 1.0   '@35ea6 DS:31a8
-    V_13c4! = LEN(STR$(RT_SNG!(INT(V_11aa! / (FX##(V_0de4!) * V_0de8! * 100.0)))))   '@35eb8 DS:3638
-    CALL MIXT_082a_Maior(V_13c0!, V_13c4!, V_13c8!)   '@35ef6
+    V_19ac$ = RT_STRINGS$((RT_CINT%(FX##(V_13c8!))), ("#")) + ".##\  \"   '@35dc1 DS:366c,3838
+    V_13cc! = 1.0   '@35de8 DS:31b8
+    V_13d0! = LEN(STR$(RT_SNG!(INT(V_11aa! / (FX##(V_0de4!) * V_0de8! * 100.0)))))   '@35dfa DS:3648
+    CALL MIXT_082a_Maior(V_13cc!, V_13d0!, V_13d4!)   '@35e38
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    V_19a4$ = RT_STRINGS$((RT_CINT%(FX##(V_13c8!))), ("#")) + ".##"   '@35f08 DS:365c,3690
-    LOCATE 16, 4   '@35f2f
-    COLOR RT_CINT%(FX##(V_126c!))   '@35f4a
-    PRINT USING V_199c$; " Mx="; RT_PU#(RT_SNG!(V_119a! / (FX##(V_0de4!) * V_0de8! * 100.0)), V_199c$, 1); "(1a)";   '@35f67 DS:3638,364c,3830
-    IF NOT (V_1a20! = 1.0) THEN GOTO L_3602f   '@35fb2 DS:31a8
-    RT_LPTABRE: RT_LPTAB 22: RT_LPS "": PRINT #RT_LPT, USING V_199c$; "Mx="; RT_PU#(RT_SNG!(V_119a! / (FX##(V_0de4!) * V_0de8! * 100.0)), V_199c$, 1); "(1a)";: RT_LPTQUEBRA 0   '@35fcd DS:3254,3638,3830,3838
-L_3602f:
-    IF NOT (V_11a2! > 0.0) THEN GOTO L_3618a   '@3602f DS:319e
-    IF NOT (V_119a! >= 0.0) THEN GOTO L_3607b   '@3604a DS:319e
-    PRINT "-";   '@36065 DS:3840
-    GOTO L_36089   '@36073
+    V_19b0$ = RT_STRINGS$((RT_CINT%(FX##(V_13d4!))), ("#")) + ".##"   '@35e4a DS:366c,36a0
+    LOCATE 16, 4   '@35e71
+    COLOR RT_CINT%(FX##(V_126c!))   '@35e8c
+    PRINT USING V_19a8$; " Mx="; RT_PU#(RT_SNG!(V_119a! / (FX##(V_0de4!) * V_0de8! * 100.0)), V_19a8$, 1); "(1a)";   '@35ea9 DS:3648,365c,3844
+    IF NOT (V_1a2c! = 1.0) THEN GOTO L_35f71   '@35ef4 DS:31b8
+    RT_LPTABRE: RT_LPTAB 22: RT_LPS "": PRINT #RT_LPT, USING V_19a8$; "Mx="; RT_PU#(RT_SNG!(V_119a! / (FX##(V_0de4!) * V_0de8! * 100.0)), V_19a8$, 1); "(1a)";: RT_LPTQUEBRA 0   '@35f0f DS:3264,3648,3844,384c
+L_35f71:
+    IF NOT (V_11a2! > 0.0) THEN GOTO L_360cc   '@35f71 DS:31ae
+    IF NOT (V_119a! >= 0.0) THEN GOTO L_35fbd   '@35f8c DS:31ae
+    PRINT "-";   '@35fa7 DS:3854
+    GOTO L_35fcb   '@35fb5
+L_35fbd:
+    PRINT "+";   '@35fbd DS:3684
+L_35fcb:
+    PRINT USING V_19ac$; RT_PU#(RT_SNG!(V_11a2! / (FX##(V_0de4!) * V_0de8! * 100.0)), V_19ac$, 1); "(2a)";   '@35fcb DS:3648,385a
+    IF NOT (V_1a2c! = 1.0) THEN GOTO L_360c7   '@3600d DS:31b8
+    IF NOT (V_119a! >= 0.0) THEN GOTO L_36063   '@36028 DS:31ae
+    RT_LPTABRE: RT_LPS "-"   '@36043 DS:3854
+    GOTO L_3607b   '@3605b
+L_36063:
+    RT_LPTABRE: RT_LPS "+"   '@36063 DS:3684
 L_3607b:
-    PRINT "+";   '@3607b DS:3674
-L_36089:
-    PRINT USING V_19a0$; RT_PU#(RT_SNG!(V_11a2! / (FX##(V_0de4!) * V_0de8! * 100.0)), V_19a0$, 1); "(2a)";   '@36089 DS:3638,3846
-    IF NOT (V_1a20! = 1.0) THEN GOTO L_36185   '@360cb DS:31a8
-    IF NOT (V_119a! >= 0.0) THEN GOTO L_36121   '@360e6 DS:319e
-    RT_LPTABRE: RT_LPS "-"   '@36101 DS:3840
-    GOTO L_36139   '@36119
-L_36121:
-    RT_LPTABRE: RT_LPS "+"   '@36121 DS:3674
-L_36139:
-    RT_LPTABRE: PRINT #RT_LPT, USING V_19a0$; RT_PU#(RT_SNG!(V_11a2! / (FX##(V_0de4!) * V_0de8! * 100.0)), V_19a0$, 1); "(2a)";: RT_LPTQUEBRA 0   '@36139 DS:3638,3846
-L_36185:
-L_3618a:
-    PRINT "= ";   '@3618a DS:368a
-    COLOR 4   '@36198
-    PRINT USING V_19a4$; RT_PU#(RT_SNG!(V_11aa! / (FX##(V_0de4!) * V_0de8! * 100.0)), V_19a4$, 1);   '@361ae DS:3638
-    COLOR RT_CINT%(FX##(V_126c!))   '@361e7
-    PRINT " "; V_0ddc$; V_0dd8$   '@36204 DS:329a
-    IF NOT (V_1a20! = 1.0) THEN GOTO L_362bf   '@36224 DS:31a8
-    RT_LPTABRE: RT_LPS "="   '@3623f DS:3698
-    RT_LPTABRE: PRINT #RT_LPT, USING V_19a4$; RT_PU#(RT_SNG!(V_11aa! / (FX##(V_0de4!) * V_0de8! * 100.0)), V_19a4$, 1);: RT_LPTQUEBRA 0   '@36257 DS:3638
-    RT_LPTABRE: RT_LPS " ": RT_LPS V_0ddc$: RT_LPS V_0dd8$: RT_LPFIM   '@36295 DS:329a
-L_362bf:
-    V_13cc! = 1.0   '@362bf DS:31a8
-    V_13d0! = LEN(STR$(RT_SNG!(INT(V_119e! / (FX##(V_0de4!) * V_0de8! * 100.0)))))   '@362d1 DS:3638
-    CALL MIXT_082a_Maior(V_13cc!, V_13d0!, V_13d4!)   '@3630f
+    RT_LPTABRE: PRINT #RT_LPT, USING V_19ac$; RT_PU#(RT_SNG!(V_11a2! / (FX##(V_0de4!) * V_0de8! * 100.0)), V_19ac$, 1); "(2a)";: RT_LPTQUEBRA 0   '@3607b DS:3648,385a
+L_360c7:
+L_360cc:
+    PRINT "= ";   '@360cc DS:369a
+    COLOR 4   '@360da
+    PRINT USING V_19b0$; RT_PU#(RT_SNG!(V_11aa! / (FX##(V_0de4!) * V_0de8! * 100.0)), V_19b0$, 1);   '@360f0 DS:3648
+    COLOR RT_CINT%(FX##(V_126c!))   '@36129
+    PRINT " "; V_0ddc$; V_0dd8$   '@36146 DS:32aa
+    IF NOT (V_1a2c! = 1.0) THEN GOTO L_36201   '@36166 DS:31b8
+    RT_LPTABRE: RT_LPS "="   '@36181 DS:36a8
+    RT_LPTABRE: PRINT #RT_LPT, USING V_19b0$; RT_PU#(RT_SNG!(V_11aa! / (FX##(V_0de4!) * V_0de8! * 100.0)), V_19b0$, 1);: RT_LPTQUEBRA 0   '@36199 DS:3648
+    RT_LPTABRE: RT_LPS " ": RT_LPS V_0ddc$: RT_LPS V_0dd8$: RT_LPFIM   '@361d7 DS:32aa
+L_36201:
+    V_13d8! = 1.0   '@36201 DS:31b8
+    V_13dc! = LEN(STR$(RT_SNG!(INT(V_119e! / (FX##(V_0de4!) * V_0de8! * 100.0)))))   '@36213 DS:3648
+    CALL MIXT_082a_Maior(V_13d8!, V_13dc!, V_13e0!)   '@36251
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    V_199c$ = "\  \" + RT_STRINGS$((RT_CINT%(FX##(V_13d4!))), ("#")) + ".##\  \"   '@36320 DS:365c,381c,3824
-    V_13d8! = 1.0   '@36352 DS:31a8
-    V_13dc! = LEN(STR$(RT_SNG!(INT(V_11a6! / (FX##(V_0de4!) * V_0de8! * 100.0)))))   '@36364 DS:3638
-    CALL MIXT_082a_Maior(V_13d8!, V_13dc!, V_13e0!)   '@363a2
+    V_19a8$ = "\  \" + RT_STRINGS$((RT_CINT%(FX##(V_13e0!))), ("#")) + ".##\  \"   '@36262 DS:366c,3830,3838
+    V_13e4! = 1.0   '@36294 DS:31b8
+    V_13e8! = LEN(STR$(RT_SNG!(INT(V_11a6! / (FX##(V_0de4!) * V_0de8! * 100.0)))))   '@362a6 DS:3648
+    CALL MIXT_082a_Maior(V_13e4!, V_13e8!, V_13ec!)   '@362e4
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    V_19a0$ = RT_STRINGS$((RT_CINT%(FX##(V_13e0!))), ("#")) + ".##\  \"   '@363b4 DS:365c,3824
-    V_13e4! = 1.0   '@363db DS:31a8
-    V_13e8! = LEN(STR$(RT_SNG!(INT(V_11ae! / (FX##(V_0de4!) * V_0de8! * 100.0)))))   '@363ed DS:3638
-    CALL MIXT_082a_Maior(V_13e4!, V_13e8!, V_13ec!)   '@3642b
+    V_19ac$ = RT_STRINGS$((RT_CINT%(FX##(V_13ec!))), ("#")) + ".##\  \"   '@362f6 DS:366c,3838
+    V_13f0! = 1.0   '@3631d DS:31b8
+    V_13f4! = LEN(STR$(RT_SNG!(INT(V_11ae! / (FX##(V_0de4!) * V_0de8! * 100.0)))))   '@3632f DS:3648
+    CALL MIXT_082a_Maior(V_13f0!, V_13f4!, V_13f8!)   '@3636d
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    V_19a4$ = RT_STRINGS$((RT_CINT%(FX##(V_13ec!))), ("#")) + ".##"   '@3643d DS:365c,3690
-    LOCATE 17, 4   '@36464
-    PRINT USING V_199c$; " My="; RT_PU#(RT_SNG!(V_119e! / (FX##(V_0de4!) * V_0de8! * 100.0)), V_199c$, 1); "(1a)";   '@3647f DS:3638,36b2,3830
-    IF NOT (V_1a20! = 1.0) THEN GOTO L_36547   '@364ca DS:31a8
-    RT_LPTABRE: RT_LPTAB 22: RT_LPS "": PRINT #RT_LPT, USING V_199c$; "My="; RT_PU#(RT_SNG!(V_119e! / (FX##(V_0de4!) * V_0de8! * 100.0)), V_199c$, 1); "(1a)";: RT_LPTQUEBRA 0   '@364e5 DS:3254,3638,3830,384e
-L_36547:
-    IF NOT (V_11a6! > 0.0) THEN GOTO L_366a2   '@36547 DS:319e
-    IF NOT (V_119e! >= 0.0) THEN GOTO L_36593   '@36562 DS:319e
-    PRINT "-";   '@3657d DS:3840
-    GOTO L_365a1   '@3658b
+    V_19b0$ = RT_STRINGS$((RT_CINT%(FX##(V_13f8!))), ("#")) + ".##"   '@3637f DS:366c,36a0
+    LOCATE 17, 4   '@363a6
+    PRINT USING V_19a8$; " My="; RT_PU#(RT_SNG!(V_119e! / (FX##(V_0de4!) * V_0de8! * 100.0)), V_19a8$, 1); "(1a)";   '@363c1 DS:3648,36c2,3844
+    IF NOT (V_1a2c! = 1.0) THEN GOTO L_36489   '@3640c DS:31b8
+    RT_LPTABRE: RT_LPTAB 22: RT_LPS "": PRINT #RT_LPT, USING V_19a8$; "My="; RT_PU#(RT_SNG!(V_119e! / (FX##(V_0de4!) * V_0de8! * 100.0)), V_19a8$, 1); "(1a)";: RT_LPTQUEBRA 0   '@36427 DS:3264,3648,3844,3862
+L_36489:
+    IF NOT (V_11a6! > 0.0) THEN GOTO L_365e4   '@36489 DS:31ae
+    IF NOT (V_119e! >= 0.0) THEN GOTO L_364d5   '@364a4 DS:31ae
+    PRINT "-";   '@364bf DS:3854
+    GOTO L_364e3   '@364cd
+L_364d5:
+    PRINT "+";   '@364d5 DS:3684
+L_364e3:
+    PRINT USING V_19ac$; RT_PU#(RT_SNG!(V_11a6! / (FX##(V_0de4!) * V_0de8! * 100.0)), V_19ac$, 1); "(2a)";   '@364e3 DS:3648,385a
+    IF NOT (V_1a2c! = 1.0) THEN GOTO L_365df   '@36525 DS:31b8
+    IF NOT (V_119e! >= 0.0) THEN GOTO L_3657b   '@36540 DS:31ae
+    RT_LPTABRE: RT_LPS "-"   '@3655b DS:3854
+    GOTO L_36593   '@36573
+L_3657b:
+    RT_LPTABRE: RT_LPS "+"   '@3657b DS:3684
 L_36593:
-    PRINT "+";   '@36593 DS:3674
-L_365a1:
-    PRINT USING V_19a0$; RT_PU#(RT_SNG!(V_11a6! / (FX##(V_0de4!) * V_0de8! * 100.0)), V_19a0$, 1); "(2a)";   '@365a1 DS:3638,3846
-    IF NOT (V_1a20! = 1.0) THEN GOTO L_3669d   '@365e3 DS:31a8
-    IF NOT (V_119e! >= 0.0) THEN GOTO L_36639   '@365fe DS:319e
-    RT_LPTABRE: RT_LPS "-"   '@36619 DS:3840
-    GOTO L_36651   '@36631
-L_36639:
-    RT_LPTABRE: RT_LPS "+"   '@36639 DS:3674
-L_36651:
-    RT_LPTABRE: PRINT #RT_LPT, USING V_19a0$; RT_PU#(RT_SNG!(V_11a6! / (FX##(V_0de4!) * V_0de8! * 100.0)), V_19a0$, 1); "(2a)";: RT_LPTQUEBRA 0   '@36651 DS:3638,3846
-L_3669d:
-L_366a2:
-    PRINT "= ";   '@366a2 DS:368a
-    COLOR 4   '@366b0
-    PRINT USING V_19a4$; RT_PU#(RT_SNG!(V_11ae! / (FX##(V_0de4!) * V_0de8! * 100.0)), V_19a4$, 1);   '@366c6 DS:3638
-    COLOR RT_CINT%(FX##(V_126c!))   '@366ff
-    PRINT " "; V_0ddc$; V_0dd8$   '@3671c DS:329a
-    LOCATE 18, 4   '@3673c
-    IF NOT (V_1a20! = 1.0) THEN GOTO L_367f2   '@36757 DS:31a8
-    RT_LPTABRE: RT_LPS "="   '@36772 DS:3698
-    RT_LPTABRE: PRINT #RT_LPT, USING V_19a4$; RT_PU#(RT_SNG!(V_11ae! / (FX##(V_0de4!) * V_0de8! * 100.0)), V_19a4$, 1);: RT_LPTQUEBRA 0   '@3678a DS:3638
-    RT_LPTABRE: RT_LPS " ": RT_LPS V_0ddc$: RT_LPS V_0dd8$: RT_LPFIM   '@367c8 DS:329a
-L_367f2:
-    V_19a4$ = "#" + V_19a4$   '@367f2 DS:365c
-    PRINT " Mtotal=";   '@3680e DS:36c2
-    PRINT USING V_19a4$; RT_PU#(RT_SNG!(RT_SQR##(RT_POT##((FX##(V_11ae!)), (2.0)) + RT_POT##((FX##(V_11aa!)), (2.0))) / (FX##(V_0de4!) * V_0de8! * 100.0)), V_19a4$, 1);   '@3681c DS:33ee,3638
-    PRINT " "; V_0ddc$; V_0dd8$   '@36878 DS:329a
-    LOCATE 19, 4   '@36898
-    PRINT " ln="; RT_SNG!(FX##(RT_CINT%(10.0 * FX##(V_19f4!))) / 10.0); "graus";   '@368b3 DS:36da,3722,3856
-    V_13f0! = 1.0   '@368f2 DS:31a8
-    V_13f4! = LEN(STR$(RT_SNG!(INT(FX##(V_1a3c!) * V_19fc!))))   '@36904
-    CALL MIXT_082a_Maior(V_13f0!, V_13f4!, V_13f8!)   '@36935
+    RT_LPTABRE: PRINT #RT_LPT, USING V_19ac$; RT_PU#(RT_SNG!(V_11a6! / (FX##(V_0de4!) * V_0de8! * 100.0)), V_19ac$, 1); "(2a)";: RT_LPTQUEBRA 0   '@36593 DS:3648,385a
+L_365df:
+L_365e4:
+    PRINT "= ";   '@365e4 DS:369a
+    COLOR 4   '@365f2
+    PRINT USING V_19b0$; RT_PU#(RT_SNG!(V_11ae! / (FX##(V_0de4!) * V_0de8! * 100.0)), V_19b0$, 1);   '@36608 DS:3648
+    COLOR RT_CINT%(FX##(V_126c!))   '@36641
+    PRINT " "; V_0ddc$; V_0dd8$   '@3665e DS:32aa
+    LOCATE 18, 4   '@3667e
+    IF NOT (V_1a2c! = 1.0) THEN GOTO L_36734   '@36699 DS:31b8
+    RT_LPTABRE: RT_LPS "="   '@366b4 DS:36a8
+    RT_LPTABRE: PRINT #RT_LPT, USING V_19b0$; RT_PU#(RT_SNG!(V_11ae! / (FX##(V_0de4!) * V_0de8! * 100.0)), V_19b0$, 1);: RT_LPTQUEBRA 0   '@366cc DS:3648
+    RT_LPTABRE: RT_LPS " ": RT_LPS V_0ddc$: RT_LPS V_0dd8$: RT_LPFIM   '@3670a DS:32aa
+L_36734:
+    V_19b0$ = "#" + V_19b0$   '@36734 DS:366c
+    PRINT " Mtotal=";   '@36750 DS:36d2
+    PRINT USING V_19b0$; RT_PU#(RT_SNG!(RT_SQR##(RT_POT##((FX##(V_11ae!)), (2.0)) + RT_POT##((FX##(V_11aa!)), (2.0))) / (FX##(V_0de4!) * V_0de8! * 100.0)), V_19b0$, 1);   '@3675e DS:33fe,3648
+    PRINT " "; V_0ddc$; V_0dd8$   '@367ba DS:32aa
+    LOCATE 19, 4   '@367da
+    PRINT " ln="; RT_SNG!(FX##(RT_CINT%(10.0 * FX##(V_1a00!))) / 10.0); "graus";   '@367f5 DS:36ea,3732,386a
+    V_13fc! = 1.0   '@36834 DS:31b8
+    V_1400! = LEN(STR$(RT_SNG!(INT(FX##(V_1a48!) * V_1a08!))))   '@36846
+    CALL MIXT_082a_Maior(V_13fc!, V_1400!, V_1404!)   '@36877
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    V_19a8$ = "   Xln=" + RT_STRINGS$((RT_CINT%(FX##(V_13f8!))), ("#")) + ".## cm"   '@36946 DS:365c,385e,386a
-    PRINT USING V_19a8$; RT_PU#(RT_SNG!(FX##(V_1a3c!) * V_19fc!), V_19a8$, 1);   '@36978
-    V_19a8$ = "   1/r=##.##### x 10-3"   '@369a4 DS:3874
-    PRINT USING V_19a8$; RT_PU#(RT_SNG!(RT_POT##((FX##(10.0)), (3.0)) * V_1a38!), V_19a8$, 1)   '@369b6 DS:3178,3722
-    V_19a8$ = " Def con ##.#### x 10-3        Def aco ##.#### x 10-3"   '@369e9 DS:388e
-    LOCATE 20, 4   '@369fb
-    PRINT USING V_19a8$; RT_PU#(RT_SNG!(RT_POT##((FX##(10.0)), (3.0)) * V_1a30!), V_19a8$, 1); RT_PU#(RT_SNG!(RT_POT##((FX##(10.0)), (3.0)) * V_1a00!), V_19a8$, 2)   '@36a16 DS:3178,3722
-    IF NOT (V_1a20! = 1.0) THEN GOTO L_36d12   '@36a6e DS:31a8
-    RT_LPTABRE: RT_LPTAB 22: RT_LPS "": RT_LPS "Mtotal="   '@36a89 DS:3254,36e4
-    RT_LPTABRE: PRINT #RT_LPT, USING V_19a4$; RT_PU#(RT_SNG!(RT_SQR##(RT_POT##((FX##(V_11ae!)), (2.0)) + RT_POT##((FX##(V_11aa!)), (2.0))) / (FX##(V_0de4!) * V_0de8! * 100.0)), V_19a4$, 1);: RT_LPTQUEBRA 0   '@36ab3 DS:33ee,3638
-    RT_LPTABRE: RT_LPS V_0ddc$: RT_LPS V_0dd8$: RT_LPFIM   '@36b14
-    RT_LPTABRE: RT_LPTAB 22: RT_LPS "": RT_LPS "ln=": RT_LPS STR$(RT_SNG!(FX##(RT_CINT%(10.0 * FX##(V_19f4!))) / 10.0)) + " ": RT_LPS "graus"   '@36b30 DS:3254,36da,3722,38c8
-    V_13fc! = 1.0   '@36b8b DS:31a8
-    V_1400! = LEN(STR$(RT_SNG!(INT(FX##(V_1a3c!) * V_19fc!))))   '@36b9d
-    CALL MIXT_082a_Maior(V_13fc!, V_1400!, V_1404!)   '@36bce
+    V_19b4$ = "   Xln=" + RT_STRINGS$((RT_CINT%(FX##(V_1404!))), ("#")) + ".## cm"   '@36888 DS:366c,3872,387e
+    PRINT USING V_19b4$; RT_PU#(RT_SNG!(FX##(V_1a48!) * V_1a08!), V_19b4$, 1);   '@368ba
+    V_19b4$ = "   1/r=##.##### x 10-3"   '@368e6 DS:3888
+    PRINT USING V_19b4$; RT_PU#(RT_SNG!(RT_POT##((FX##(10.0)), (3.0)) * V_1a44!), V_19b4$, 1)   '@368f8 DS:3188,3732
+    V_19b4$ = " Def con ##.#### x 10-3        Def aco ##.#### x 10-3"   '@3692b DS:38a2
+    LOCATE 20, 4   '@3693d
+    PRINT USING V_19b4$; RT_PU#(RT_SNG!(RT_POT##((FX##(10.0)), (3.0)) * V_1a3c!), V_19b4$, 1); RT_PU#(RT_SNG!(RT_POT##((FX##(10.0)), (3.0)) * V_1a0c!), V_19b4$, 2)   '@36958 DS:3188,3732
+    IF NOT (V_1a2c! = 1.0) THEN GOTO L_36c54   '@369b0 DS:31b8
+    RT_LPTABRE: RT_LPTAB 22: RT_LPS "": RT_LPS "Mtotal="   '@369cb DS:3264,36f4
+    RT_LPTABRE: PRINT #RT_LPT, USING V_19b0$; RT_PU#(RT_SNG!(RT_SQR##(RT_POT##((FX##(V_11ae!)), (2.0)) + RT_POT##((FX##(V_11aa!)), (2.0))) / (FX##(V_0de4!) * V_0de8! * 100.0)), V_19b0$, 1);: RT_LPTQUEBRA 0   '@369f5 DS:33fe,3648
+    RT_LPTABRE: RT_LPS V_0ddc$: RT_LPS V_0dd8$: RT_LPFIM   '@36a56
+    RT_LPTABRE: RT_LPTAB 22: RT_LPS "": RT_LPS "ln=": RT_LPS STR$(RT_SNG!(FX##(RT_CINT%(10.0 * FX##(V_1a00!))) / 10.0)) + " ": RT_LPS "graus"   '@36a72 DS:3264,36ea,3732,38dc
+    V_1408! = 1.0   '@36acd DS:31b8
+    V_140c! = LEN(STR$(RT_SNG!(INT(FX##(V_1a48!) * V_1a08!))))   '@36adf
+    CALL MIXT_082a_Maior(V_1408!, V_140c!, V_1410!)   '@36b10
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    V_19a8$ = "   Xln=" + RT_STRINGS$((RT_CINT%(FX##(V_1404!))), ("#")) + ".## cm"   '@36bdf DS:365c,385e,386a
-    RT_LPTABRE: PRINT #RT_LPT, USING V_19a8$; RT_PU#(RT_SNG!(FX##(V_1a3c!) * V_19fc!), V_19a8$, 1);: RT_LPTQUEBRA 0   '@36c11
-    V_19a8$ = "   1/r=##.##### x 10-3"   '@36c42 DS:3874
-    RT_LPTABRE: PRINT #RT_LPT, USING V_19a8$; RT_PU#(RT_SNG!(RT_POT##((FX##(10.0)), (3.0)) * V_1a38!), V_19a8$, 1): RT_LPTQUEBRA 0   '@36c54 DS:3178,3722
-    V_19a8$ = "Def con ##.#### /oo     Def aco ##.#### /oo"   '@36c8c DS:38d0
-    RT_LPTABRE: RT_LPTAB 22: RT_LPS "": PRINT #RT_LPT, USING V_19a8$; RT_PU#(RT_SNG!(RT_POT##((FX##(10.0)), (3.0)) * V_1a30!), V_19a8$, 1); RT_PU#(RT_SNG!(RT_POT##((FX##(10.0)), (3.0)) * V_1a00!), V_19a8$, 2): RT_LPTQUEBRA 0   '@36c9e DS:3178,3254,3722
-L_36d12:
-    LOCATE RT_CINT%(FX##(V_1238!) + 10.0), 60   '@36d12 DS:3722
-    PRINT LTRIM$(STR$(V_1238!)); ")";   '@36d3c DS:36a8
-    IF NOT ((ABS(FX##(V_119e!)) - V_11a6!) / 100.0 > ABS(FX##(V_1328!)) AND ((ABS(FX##(V_119a!)) - V_11a2!) / 100.0 > ABS(FX##(V_12dc!)) AND RT_SQR##(RT_POT##((FX##(V_11ae!)), (2.0)) + RT_POT##((FX##(V_11aa!)), (2.0))) / 100.0 > FX##(V_11b2!))) THEN GOTO L_36e7e   '@36d63 DS:33ee,3638
-    ST_123c!(RT_CINT%(FX##(V_1238!)) - 1) = 1.0   '@36e04 DS:31a8
-    PRINT " ok"   '@36e28 DS:3900
-    IF NOT (V_1a20! = 1.0) THEN GOTO L_36e76   '@36e36 DS:31a8
-    RT_LPTABRE: RT_LPTAB 22: RT_LPS "": RT_LPS "ok": RT_LPFIM   '@36e51 DS:3254,3908
-L_36e76:
-    GOTO L_36f04   '@36e76
-L_36e7e:
-    COLOR 4   '@36e7e
-    PRINT " NAO"   '@36e94 DS:390e
-    COLOR RT_CINT%(FX##(V_126c!))   '@36ea2
-    IF NOT (V_1a20! = 1.0) THEN GOTO L_36eff   '@36ebf DS:31a8
-    RT_LPTABRE: RT_LPTAB 22: RT_LPS "": RT_LPS "NAO": RT_LPFIM   '@36eda DS:3254,3916
-L_36eff:
-L_36f04:
-L_36f09:
-    LOCATE 20, 60   '@36f0e
-    COLOR 4   '@36f2c
-    PRINT " segue .. "   '@36f42 DS:391e
-    COLOR RT_CINT%(FX##(V_126c!))   '@36f50
-    CALL MIXT_07f1_LimpaTeclado   '@36f6d
+    V_19b4$ = "   Xln=" + RT_STRINGS$((RT_CINT%(FX##(V_1410!))), ("#")) + ".## cm"   '@36b21 DS:366c,3872,387e
+    RT_LPTABRE: PRINT #RT_LPT, USING V_19b4$; RT_PU#(RT_SNG!(FX##(V_1a48!) * V_1a08!), V_19b4$, 1);: RT_LPTQUEBRA 0   '@36b53
+    V_19b4$ = "   1/r=##.##### x 10-3"   '@36b84 DS:3888
+    RT_LPTABRE: PRINT #RT_LPT, USING V_19b4$; RT_PU#(RT_SNG!(RT_POT##((FX##(10.0)), (3.0)) * V_1a44!), V_19b4$, 1): RT_LPTQUEBRA 0   '@36b96 DS:3188,3732
+    V_19b4$ = "Def con ##.#### /oo     Def aco ##.#### /oo"   '@36bce DS:38e4
+    RT_LPTABRE: RT_LPTAB 22: RT_LPS "": PRINT #RT_LPT, USING V_19b4$; RT_PU#(RT_SNG!(RT_POT##((FX##(10.0)), (3.0)) * V_1a3c!), V_19b4$, 1); RT_PU#(RT_SNG!(RT_POT##((FX##(10.0)), (3.0)) * V_1a0c!), V_19b4$, 2): RT_LPTQUEBRA 0   '@36be0 DS:3188,3264,3732
+L_36c54:
+    LOCATE RT_CINT%(FX##(V_1238!) + 10.0), 60   '@36c54 DS:3732
+    PRINT LTRIM$(STR$(V_1238!)); ")";   '@36c7e DS:36b8
+    IF NOT (RT_SQR##(RT_POT##((FX##(V_11ae!)), (2.0)) + RT_POT##((FX##(V_11aa!)), (2.0))) / 100.0 > FX##(V_11b2!)) THEN GOTO L_36d62   '@36ca5 DS:33fe,3648
+    ST_123c!(RT_CINT%(FX##(V_1238!)) - 1) = 1.0   '@36ce8 DS:31b8
+    PRINT " ok"   '@36d0c DS:3914
+    IF NOT (V_1a2c! = 1.0) THEN GOTO L_36d5a   '@36d1a DS:31b8
+    RT_LPTABRE: RT_LPTAB 22: RT_LPS "": RT_LPS "ok": RT_LPFIM   '@36d35 DS:3264,391c
+L_36d5a:
+    GOTO L_36de8   '@36d5a
+L_36d62:
+    COLOR 4   '@36d62
+    PRINT " NAO"   '@36d78 DS:3922
+    COLOR RT_CINT%(FX##(V_126c!))   '@36d86
+    IF NOT (V_1a2c! = 1.0) THEN GOTO L_36de3   '@36da3 DS:31b8
+    RT_LPTABRE: RT_LPTAB 22: RT_LPS "": RT_LPS "NAO": RT_LPFIM   '@36dbe DS:3264,392a
+L_36de3:
+L_36de8:
+L_36ded:
+    LOCATE 20, 60   '@36df2
+    COLOR 4   '@36e10
+    PRINT " segue .. "   '@36e26 DS:3932
+    COLOR RT_CINT%(FX##(V_126c!))   '@36e34
+    CALL MIXT_07f1_LimpaTeclado   '@36e51
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    IF NOT (V_1a20! = 0.0) THEN GOTO L_36fae   '@36f77 DS:319e
-    V_199c$ = RT_INPUT$(1)   '@36f92
+    IF NOT (V_1a2c! = 0.0) THEN GOTO L_36e92   '@36e5b DS:31ae
+    V_19a8$ = RT_INPUT$(1)   '@36e76
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-L_36fae:
-    L_BP14% = (V_19a0$ <> "INSTABILIDADE")   '@36fae DS:380a
-    IF NOT ((V_1278$ <> "N" AND L_BP14%) <> 0) THEN GOTO L_36ffd   '@36fd3 DS:32a0
-    GOSUB L_37ebb   '@36fe8
-    GOTO L_3708d   '@36ff5
-L_36ffd:
-L_37002:
-    V_1a14! = 11.0   '@37007 DS:392c
-L_3701e:
-    LOCATE RT_CINT%(FX##(V_1a14!)), 3   '@3701e
-    PRINT RT_TAB$(60); "";   '@37043 DS:3254
-    V_1a14! = FX##(V_1a14!) + 1.0   '@3705a DS:31a8
+L_36e92:
+    L_BP14% = (V_19ac$ <> "INSTABILIDADE")   '@36e92 DS:381e
+    IF NOT ((V_1278$ <> "N" AND L_BP14%) <> 0) THEN GOTO L_36ee1   '@36eb7 DS:32b0
+    GOSUB L_37d9f   '@36ecc
+    GOTO L_36f71   '@36ed9
+L_36ee1:
+L_36ee6:
+    V_1a20! = 11.0   '@36eeb DS:3940
+L_36f02:
+    LOCATE RT_CINT%(FX##(V_1a20!)), 3   '@36f02
+    PRINT RT_TAB$(60); "";   '@36f27 DS:3264
+    V_1a20! = FX##(V_1a20!) + 1.0   '@36f3e DS:31b8
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    IF V_1a14! <> 22.0 THEN GOTO L_3701e   '@37070 DS:3930
-L_3708d:
-    RETURN   '@3708d
-L_3709c:   ' sub-rotina (alvo de GOSUB)
-    V_1a1c! = 0.0   '@370a1 DS:319e
-    V_1a38! = 0.0   '@370b2 DS:319e
-    V_1a3c! = 12.0   '@370c3 DS:3934
-    CALL S_206fb   '@370d4
+    IF V_1a20! <> 22.0 THEN GOTO L_36f02   '@36f54 DS:3944
+L_36f71:
+    RETURN   '@36f71
+L_36f80:   ' sub-rotina (alvo de GOSUB)
+    V_1a28! = 0.0   '@36f85 DS:31ae
+    V_1a44! = 0.0   '@36f96 DS:31ae
+    V_1a48! = 12.0   '@36fa7 DS:3948
+    CALL S_206fb   '@36fb8
     IF RT_EVENTO THEN EXIT SUB   ' ON KEY que sai da SUB
-    CALL S_2012d   '@370de
+    CALL S_2012d   '@36fc2
     IF RT_EVENTO THEN EXIT SUB   ' ON KEY que sai da SUB
-    IF NOT (FX##(A_18b6!(0)) + A_18e4!(0) < FX##(V_1ab8!)) THEN GOTO L_3725a   '@370e8
-    BEEP   '@37124
-    COLOR 4   '@3712e
-    LOCATE 17, 4   '@37144
-    PRINT "OS ESFORCOS APLICADOS NO PILAR"   '@3715f DS:3938
-    LOCATE 18, 4   '@3716d
-    PRINT "SAO SUPERIORES AOS MAXIMOS ESFORCOS RESISTENTES DA SECAO ";   '@37188 DS:395a
-    COLOR RT_CINT%(FX##(V_126c!))   '@37196
-    IF NOT (V_1a20! = 1.0) THEN GOTO L_3721d   '@371b3 DS:31a8
-    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "OS ESFORCOS APLICADOS NO PILAR": RT_LPFIM   '@371ce DS:3254,3938
-    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "SAO SUPERIORES AOS MAXIMOS ESFORCOS RESISTENTES DA SECAO ": RT_LPFIM   '@371f3 DS:3254,395a
-L_3721d:
-    CALL MIXT_07f1_LimpaTeclado   '@3721d
+    IF NOT (FX##(A_18c2!(0)) + A_18f0!(0) < FX##(V_1ac4!)) THEN GOTO L_3713e   '@36fcc
+    BEEP   '@37008
+    COLOR 4   '@37012
+    LOCATE 17, 4   '@37028
+    PRINT "OS ESFORCOS APLICADOS NO PILAR"   '@37043 DS:394c
+    LOCATE 18, 4   '@37051
+    PRINT "SAO SUPERIORES AOS MAXIMOS ESFORCOS RESISTENTES DA SECAO ";   '@3706c DS:396e
+    COLOR RT_CINT%(FX##(V_126c!))   '@3707a
+    IF NOT (V_1a2c! = 1.0) THEN GOTO L_37101   '@37097 DS:31b8
+    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "OS ESFORCOS APLICADOS NO PILAR": RT_LPFIM   '@370b2 DS:3264,394c
+    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "SAO SUPERIORES AOS MAXIMOS ESFORCOS RESISTENTES DA SECAO ": RT_LPFIM   '@370d7 DS:3264,396e
+L_37101:
+    CALL MIXT_07f1_LimpaTeclado   '@37101
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    V_199c$ = RT_INPUT$(1)   '@37227
+    V_19a8$ = RT_INPUT$(1)   '@3710b
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    V_199c$ = "MAX"   '@37243 DS:3726
-L_3725a:
-    RETURN   '@3725a
-L_37269:   ' sub-rotina (alvo de GOSUB); entrada vinda de 03013c_FUN_3000_013c
-    IF NOT (V_19e8! = 3.0 OR V_19e8! = 1.0) THEN GOTO L_3789b   '@3726e DS:3178,31a8
-    V_19f4! = 0.0   '@372ac DS:319e
-    CALL S_2552e   '@372bd
+    V_19a8$ = "MAX"   '@37127 DS:3736
+L_3713e:
+    RETURN   '@3713e
+L_3714d:   ' sub-rotina (alvo de GOSUB); entrada vinda de 03013c_FUN_3000_013c
+    IF NOT (V_19f4! = 3.0 OR V_19f4! = 1.0) THEN GOTO L_3777f   '@37152 DS:3188,31b8
+    V_1a00! = 0.0   '@37190 DS:31ae
+    CALL S_2552e   '@371a1
     IF RT_EVENTO THEN EXIT SUB   ' ON KEY que sai da SUB
-    V_1a48! = 0.0   '@372c7 DS:319e
-    V_1408! = A_17a2!(0, 0)   '@372d8
-    FOR V_1a0c! = 1.0 TO V_1408!   '@372f9 DS:31a8
-    V_1a48! = (FX##(A_17a2!(RT_CINT%(FX##(V_1a0c!)), 0)) - A_17a2!(RT_CINT%(FX##(V_1a0c!) + 1.0), 0)) * (RT_POT##((FX##(A_17a2!(RT_CINT%(FX##(V_1a0c!)), 1))), (3.0)) / 3.0 + RT_POT##((FX##(A_17a2!(RT_CINT%(FX##(V_1a0c!) + 1.0), 1)) - A_17a2!(RT_CINT%(FX##(V_1a0c!)), 1)), (3.0)) / 12.0) + V_1a48!   '@37300 DS:3178,31a8,3934
-    V_1a48! = (FX##(A_17a2!(RT_CINT%(FX##(V_1a0c!)), 0)) - A_17a2!(RT_CINT%(FX##(V_1a0c!) + 1.0), 0)) * (FX##(A_17a2!(RT_CINT%(FX##(V_1a0c!) + 1.0), 1)) - A_17a2!(RT_CINT%(FX##(V_1a0c!)), 1)) * (RT_POT##(((FX##(A_17a2!(RT_CINT%(FX##(V_1a0c!) + 1.0), 1)) - A_17a2!(RT_CINT%(FX##(V_1a0c!)), 1)) / 3.0 + A_17a2!(RT_CINT%(FX##(V_1a0c!)), 1)), (2.0)) - RT_POT##(((FX##(A_17a2!(RT_CINT%(FX##(V_1a0c!) + 1.0), 1)) - A_17a2!(RT_CINT%(FX##(V_1a0c!)), 1)) / 3.0), (2.0))) / 2.0 + V_1a48!   '@373dc DS:3178,31a8,33ee
+    V_1a54! = 0.0   '@371ab DS:31ae
+    V_1414! = A_17ae!(0, 0)   '@371bc
+    FOR V_1a18! = 1.0 TO V_1414!   '@371dd DS:31b8
+    V_1a54! = (FX##(A_17ae!(RT_CINT%(FX##(V_1a18!)), 0)) - A_17ae!(RT_CINT%(FX##(V_1a18!) + 1.0), 0)) * (RT_POT##((FX##(A_17ae!(RT_CINT%(FX##(V_1a18!)), 1))), (3.0)) / 3.0 + RT_POT##((FX##(A_17ae!(RT_CINT%(FX##(V_1a18!) + 1.0), 1)) - A_17ae!(RT_CINT%(FX##(V_1a18!)), 1)), (3.0)) / 12.0) + V_1a54!   '@371e4 DS:3188,31b8,3948
+    V_1a54! = (FX##(A_17ae!(RT_CINT%(FX##(V_1a18!)), 0)) - A_17ae!(RT_CINT%(FX##(V_1a18!) + 1.0), 0)) * (FX##(A_17ae!(RT_CINT%(FX##(V_1a18!) + 1.0), 1)) - A_17ae!(RT_CINT%(FX##(V_1a18!)), 1)) * (RT_POT##(((FX##(A_17ae!(RT_CINT%(FX##(V_1a18!) + 1.0), 1)) - A_17ae!(RT_CINT%(FX##(V_1a18!)), 1)) / 3.0 + A_17ae!(RT_CINT%(FX##(V_1a18!)), 1)), (2.0)) - RT_POT##(((FX##(A_17ae!(RT_CINT%(FX##(V_1a18!) + 1.0), 1)) - A_17ae!(RT_CINT%(FX##(V_1a18!)), 1)) / 3.0), (2.0))) / 2.0 + V_1a54!   '@372c0 DS:3188,31b8,33fe
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a0c!   '@37546 DS:31a8
-    V_1a48! = ABS(FX##(V_1a48!)) - RT_POT##((FX##(V_19c4!)), (2.0)) * V_19cc!   '@37572 DS:33ee
-    V_19f4! = 90.0   '@3759f DS:3630
-    CALL S_2552e   '@375b0
+    NEXT V_1a18!   '@3742a DS:31b8
+    V_1a54! = ABS(FX##(V_1a54!)) - RT_POT##((FX##(V_19d0!)), (2.0)) * V_19d8!   '@37456 DS:33fe
+    V_1a00! = 90.0   '@37483 DS:3640
+    CALL S_2552e   '@37494
     IF RT_EVENTO THEN EXIT SUB   ' ON KEY que sai da SUB
-    V_1a4c! = 0.0   '@375ba DS:319e
-    V_140c! = A_17a2!(0, 0)   '@375cb
-    FOR V_1a0c! = 1.0 TO V_140c!   '@375ec DS:31a8
-    V_1a4c! = (FX##(A_17a2!(RT_CINT%(FX##(V_1a0c!)), 0)) - A_17a2!(RT_CINT%(FX##(V_1a0c!) + 1.0), 0)) * (RT_POT##((FX##(A_17a2!(RT_CINT%(FX##(V_1a0c!)), 1))), (3.0)) / 3.0 + RT_POT##((FX##(A_17a2!(RT_CINT%(FX##(V_1a0c!) + 1.0), 1)) - A_17a2!(RT_CINT%(FX##(V_1a0c!)), 1)), (3.0)) / 12.0) + V_1a4c!   '@375f4 DS:3178,31a8,3934
-    V_1a4c! = (FX##(A_17a2!(RT_CINT%(FX##(V_1a0c!)), 0)) - A_17a2!(RT_CINT%(FX##(V_1a0c!) + 1.0), 0)) * (FX##(A_17a2!(RT_CINT%(FX##(V_1a0c!) + 1.0), 1)) - A_17a2!(RT_CINT%(FX##(V_1a0c!)), 1)) * (RT_POT##(((FX##(A_17a2!(RT_CINT%(FX##(V_1a0c!) + 1.0), 1)) - A_17a2!(RT_CINT%(FX##(V_1a0c!)), 1)) / 3.0 + A_17a2!(RT_CINT%(FX##(V_1a0c!)), 1)), (2.0)) - RT_POT##(((FX##(A_17a2!(RT_CINT%(FX##(V_1a0c!) + 1.0), 1)) - A_17a2!(RT_CINT%(FX##(V_1a0c!)), 1)) / 3.0), (2.0))) / 2.0 + V_1a4c!   '@376d0 DS:3178,31a8,33ee
+    V_1a58! = 0.0   '@3749e DS:31ae
+    V_1418! = A_17ae!(0, 0)   '@374af
+    FOR V_1a18! = 1.0 TO V_1418!   '@374d0 DS:31b8
+    V_1a58! = (FX##(A_17ae!(RT_CINT%(FX##(V_1a18!)), 0)) - A_17ae!(RT_CINT%(FX##(V_1a18!) + 1.0), 0)) * (RT_POT##((FX##(A_17ae!(RT_CINT%(FX##(V_1a18!)), 1))), (3.0)) / 3.0 + RT_POT##((FX##(A_17ae!(RT_CINT%(FX##(V_1a18!) + 1.0), 1)) - A_17ae!(RT_CINT%(FX##(V_1a18!)), 1)), (3.0)) / 12.0) + V_1a58!   '@374d8 DS:3188,31b8,3948
+    V_1a58! = (FX##(A_17ae!(RT_CINT%(FX##(V_1a18!)), 0)) - A_17ae!(RT_CINT%(FX##(V_1a18!) + 1.0), 0)) * (FX##(A_17ae!(RT_CINT%(FX##(V_1a18!) + 1.0), 1)) - A_17ae!(RT_CINT%(FX##(V_1a18!)), 1)) * (RT_POT##(((FX##(A_17ae!(RT_CINT%(FX##(V_1a18!) + 1.0), 1)) - A_17ae!(RT_CINT%(FX##(V_1a18!)), 1)) / 3.0 + A_17ae!(RT_CINT%(FX##(V_1a18!)), 1)), (2.0)) - RT_POT##(((FX##(A_17ae!(RT_CINT%(FX##(V_1a18!) + 1.0), 1)) - A_17ae!(RT_CINT%(FX##(V_1a18!)), 1)) / 3.0), (2.0))) / 2.0 + V_1a58!   '@375b4 DS:3188,31b8,33fe
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a0c!   '@3783a DS:31a8
-    V_1a4c! = ABS(FX##(V_1a4c!)) - RT_POT##((FX##(V_19c4!)), (2.0)) * V_19cc!   '@37866 DS:33ee
-    GOTO L_37929   '@37893
-L_3789b:
-    V_19f4! = 0.0   '@3789b DS:319e
-    CALL S_2552e   '@378ac
+    NEXT V_1a18!   '@3771e DS:31b8
+    V_1a58! = ABS(FX##(V_1a58!)) - RT_POT##((FX##(V_19d0!)), (2.0)) * V_19d8!   '@3774a DS:33fe
+    GOTO L_3780d   '@37777
+L_3777f:
+    V_1a00! = 0.0   '@3777f DS:31ae
+    CALL S_2552e   '@37790
     IF RT_EVENTO THEN EXIT SUB   ' ON KEY que sai da SUB
-    V_1a48! = (RT_POT##((FX##(A_1746!(1, 0))), (4.0)) - RT_POT##((FX##(A_1746!(1, 1))), (4.0))) * V_0e5a! / 64.0   '@378b6 DS:359c,3998
-    V_1a4c! = V_1a48!   '@37913
-L_37929:
-    V_1192! = RT_CINT%(V_1186! / RT_SQR##(FX##(V_1a4c!) / V_19cc!) * 100.0)   '@37929 DS:3638
-    V_1196! = RT_CINT%(V_118a! / RT_SQR##(FX##(V_1a48!) / V_19cc!) * 100.0)   '@37959 DS:3638
-    V_118e! = RT_SQR##(FX##(V_0dec!) * V_0e5e! * 1000.0 + 35.0) * V_0e46! * 21.0   '@37989 DS:371e,399c,39a0
-    V_0e6e! = RT_SQR##(RT_POT##((FX##(V_0e5a!)), (2.0)) / (FX##(V_0dec!) * V_0e5e! * 0.85000002384185791015625##) * V_118e! * V_0e20!)   '@379b6 DS:33ee,39a4
-    V_1410! = RT_POT##((FX##(V_0e5a!)), (2.0)) / RT_POT##((FX##(V_1186!) * 100.0), (2.0)) * V_118e! * V_1a4c!   '@379f2 DS:33ee,3638
-    V_1414! = RT_POT##((FX##(V_0e5a!)), (2.0)) / RT_POT##((FX##(V_118a!) * 100.0), (2.0)) * V_118e! * V_1a48!   '@37a33 DS:33ee,3638
-    CALL MIXT_0877_Menor(V_1410!, V_1414!, V_1418!)   '@37a6d
+    V_1a54! = (RT_POT##((FX##(A_1752!(1, 0))), (4.0)) - RT_POT##((FX##(A_1752!(1, 1))), (4.0))) * V_0e5a! / 64.0   '@3779a DS:35ac,39ac
+    V_1a58! = V_1a54!   '@377f7
+L_3780d:
+    V_1192! = RT_CINT%(V_1186! / RT_SQR##(FX##(V_1a58!) / V_19d8!) * 100.0)   '@3780d DS:3648
+    V_1196! = RT_CINT%(V_118a! / RT_SQR##(FX##(V_1a54!) / V_19d8!) * 100.0)   '@3783d DS:3648
+    V_118e! = RT_SQR##(FX##(V_0dec!) * V_0e5e! * 1000.0 + 35.0) * V_0e46! * 21.0   '@3786d DS:372e,39b0,39b4
+    V_0e6e! = RT_SQR##(RT_POT##((FX##(V_0e5a!)), (2.0)) / (FX##(V_0dec!) * V_0e5e! * 0.85000002384185791015625##) * V_118e! * V_0e20!)   '@3789a DS:33fe,39b8
+    V_141c! = RT_POT##((FX##(V_0e5a!)), (2.0)) / RT_POT##((FX##(V_1186!) * 100.0), (2.0)) * V_118e! * V_1a58!   '@378d6 DS:33fe,3648
+    V_1420! = RT_POT##((FX##(V_0e5a!)), (2.0)) / RT_POT##((FX##(V_118a!) * 100.0), (2.0)) * V_118e! * V_1a54!   '@37917 DS:33fe,3648
+    CALL MIXT_0877_Menor(V_141c!, V_1420!, V_1424!)   '@37951
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    V_141c! = V_1418!   '@37a7f
-    COLOR RT_CINT%(FX##(V_126c!))   '@37a8a
-    LOCATE 8, 11   '@37aa7
-    PRINT " Lambda x ="; V_1192!   '@37ac5 DS:39a8
-    LOCATE 8, 47   '@37ae0
-    PRINT "Lambda y ="; V_1196!   '@37afe DS:39b8
-    IF NOT (V_1196! > 140.0 OR V_1192! > 140.0) THEN GOTO L_37bd9   '@37b19 DS:39c6
-    LOCATE 9, 25   '@37b57
-    COLOR 14   '@37b75
-    PRINT "RECOMENDA-SE Csf=";   '@37b8b DS:39ca
-    CALL MIXT_082a_Maior(V_1192!, V_1196!, V_1420!)   '@37ba5
+    V_1428! = V_1424!   '@37963
+    COLOR RT_CINT%(FX##(V_126c!))   '@3796e
+    LOCATE 8, 11   '@3798b
+    PRINT " Lambda x ="; V_1192!   '@379a9 DS:39bc
+    LOCATE 8, 47   '@379c4
+    PRINT "Lambda y ="; V_1196!   '@379e2 DS:39cc
+    IF NOT (V_1196! > 140.0 OR V_1192! > 140.0) THEN GOTO L_37abd   '@379fd DS:39da
+    LOCATE 9, 25   '@37a3b
+    COLOR 14   '@37a59
+    PRINT "RECOMENDA-SE Csf=";   '@37a6f DS:39de
+    CALL MIXT_082a_Maior(V_1192!, V_1196!, V_142c!)   '@37a89
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    PRINT RT_SNG!(INT(FX##(V_1420!) - 140.0) / 100.0 + 1.39999997615814208984375##)   '@37bab DS:34e4,3638,39e0
-L_37bd9:
-    IF NOT (V_1196! > V_0e6e! OR V_1192! > V_0e6e!) THEN GOTO L_37c8a   '@37bd9
-    LOCATE 5, 44   '@37c17
-    COLOR 4   '@37c35
-    PRINT "F critico euler ="; RT_CLNG&(FX##(V_141c!) / V_0de8!) \ 1&; V_0ddc$   '@37c4b DS:39e4
-L_37c8a:
-    COLOR RT_CINT%(FX##(V_126c!))   '@37c8a
-    IF NOT (V_1a20! = 1.0) THEN GOTO L_37dc3   '@37ca7 DS:31a8
-    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Lambda x =": RT_LPS STR$(V_1192!) + " ": RT_LPTAB 50: RT_LPS "": RT_LPS "Lambda y =": RT_LPS STR$(V_1196!) + " ": RT_LPFIM   '@37cc2 DS:3254,39b8,39fa
-    IF NOT (V_1196! > V_0e6e! OR V_1192! > V_0e6e!) THEN GOTO L_37dab   '@37d1c
-    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "F critico euler =": RT_LPS STR$(RT_CLNG&(FX##(V_141c!) / V_0de8!) \ 1&) + " ": RT_LPS V_0ddc$: RT_LPFIM   '@37d5a DS:3254,39e4
-L_37dab:
-    RT_LPTABRE: RT_LPS "": RT_LPFIM   '@37dab DS:3254
-L_37dc3:
-    IF NOT (V_1196! <= 200.0 AND V_1192! <= 200.0) THEN GOTO L_37e0b   '@37dc3 DS:3a08
-    RETURN   '@37e01
-L_37e0b:
-    BEEP   '@37e0b
-    COLOR 4   '@37e15
-    LOCATE 10, 8   '@37e2b
-    PRINT "ESTE APLICATIVO NAO ACEITA PILARES COM ESBELTEZ MAIOR QUE 200 ";   '@37e49 DS:3a0c
-    COLOR RT_CINT%(FX##(V_126c!))   '@37e57
-    CALL MIXT_07f1_LimpaTeclado   '@37e74
+    PRINT RT_SNG!(INT(FX##(V_142c!) - 140.0) / 100.0 + 1.39999997615814208984375##)   '@37a8f DS:34f4,3648,39f4
+L_37abd:
+    IF NOT (V_1196! > V_0e6e! OR V_1192! > V_0e6e!) THEN GOTO L_37b6e   '@37abd
+    LOCATE 5, 44   '@37afb
+    COLOR 4   '@37b19
+    PRINT "F critico euler ="; RT_CLNG&(FX##(V_1428!) / V_0de8!) \ 1&; V_0ddc$   '@37b2f DS:39f8
+L_37b6e:
+    COLOR RT_CINT%(FX##(V_126c!))   '@37b6e
+    IF NOT (V_1a2c! = 1.0) THEN GOTO L_37ca7   '@37b8b DS:31b8
+    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "Lambda x =": RT_LPS STR$(V_1192!) + " ": RT_LPTAB 50: RT_LPS "": RT_LPS "Lambda y =": RT_LPS STR$(V_1196!) + " ": RT_LPFIM   '@37ba6 DS:3264,39cc,3a0e
+    IF NOT (V_1196! > V_0e6e! OR V_1192! > V_0e6e!) THEN GOTO L_37c8f   '@37c00
+    RT_LPTABRE: RT_LPTAB 20: RT_LPS "": RT_LPS "F critico euler =": RT_LPS STR$(RT_CLNG&(FX##(V_1428!) / V_0de8!) \ 1&) + " ": RT_LPS V_0ddc$: RT_LPFIM   '@37c3e DS:3264,39f8
+L_37c8f:
+    RT_LPTABRE: RT_LPS "": RT_LPFIM   '@37c8f DS:3264
+L_37ca7:
+    IF NOT (V_1196! <= 200.0 AND V_1192! <= 200.0) THEN GOTO L_37cef   '@37ca7 DS:3a1c
+    RETURN   '@37ce5
+L_37cef:
+    BEEP   '@37cef
+    COLOR 4   '@37cf9
+    LOCATE 10, 8   '@37d0f
+    PRINT "ESTE APLICATIVO NAO ACEITA PILARES COM ESBELTEZ MAIOR QUE 200 ";   '@37d2d DS:3a20
+    COLOR RT_CINT%(FX##(V_126c!))   '@37d3b
+    CALL MIXT_07f1_LimpaTeclado   '@37d58
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    V_199c$ = RT_INPUT$(1)   '@37e7e
+    V_19a8$ = RT_INPUT$(1)   '@37d62
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    V_199c$ = "LAMB"   '@37e9a DS:3578
-    RETURN   '@37eac
-L_37ebb:   ' sub-rotina (alvo de GOSUB)
-    V_1424$ = V_0dcc$   '@37ec0
-    IF NOT (V_1424$ = "HER") THEN GOTO L_37f4b   '@37ed2 DS:3170
-    RT_SCREEN 3   '@37ee9
-    V_1a98! = 7.0   '@37eff DS:3a4e
-    V_1a9c! = 7.0   '@37f10 DS:3a4e
-    V_1aa0! = 7.0   '@37f21 DS:3a4e
-    V_1aa4! = 7.0   '@37f32 DS:3a4e
-    GOTO L_38043   '@37f43
-L_37f4b:
-    IF NOT (V_1424$ <> "EGA") THEN GOTO L_37f6f   '@37f4b DS:3a52
-    IF NOT (V_1424$ = "VGA") THEN GOTO L_37fe7   '@37f5d DS:3a5a
-L_37f6f:
-    RT_SCREEN 9   '@37f6f
-    COLOR , 1   '@37f85
-    V_1a98! = 11.0   '@37f9b DS:392c
-    V_1a9c! = 14.0   '@37fac DS:3a62
-    V_1aa0! = 12.0   '@37fbd DS:3934
-    V_1aa4! = 15.0   '@37fce DS:3a66
-    GOTO L_38043   '@37fdf
-L_37fe7:
-    RT_SCREEN 2   '@37fe7
-    V_1a98! = 15.0   '@37ffa DS:3a66
-    V_1a9c! = 15.0   '@3800b DS:3a66
-    V_1aa0! = 15.0   '@3801c DS:3a66
-    V_1aa4! = 15.0   '@3802d DS:3a66
-L_38043:
-    RT_WINDOW 1, (0), (0), (639), (199)   '@38043 DS:319e,31a0,3a6a,3a6c,3a6e,3a70 (B$WIND decodificado)
-    RT_CLS -1   '@38071
-    IF NOT (V_19e8! = 3.0 OR V_19e8! = 1.0) THEN GOTO L_38216   '@3807f DS:3178,31a8
-    V_1a04! = 0.0   '@380bd DS:319e
-    V_1a08! = 0.0   '@380ce DS:319e
-    V_1428! = A_1746!(0, 0)   '@380df
-    FOR V_1a14! = 1.0 TO V_1428!   '@38100 DS:31a8
-    V_142c! = A_1746!(RT_CINT%(FX##(V_1a14!)), 1)   '@38108
-    CALL MIXT_082a_Maior(V_1a08!, V_142c!, V_1430!)   '@38133
+    V_19a8$ = "LAMB"   '@37d7e DS:3588
+    RETURN   '@37d90
+L_37d9f:   ' sub-rotina (alvo de GOSUB)
+    V_1430$ = V_0dcc$   '@37da4
+    IF NOT (V_1430$ = "HER") THEN GOTO L_37e2f   '@37db6 DS:3180
+    RT_SCREEN 3   '@37dcd
+    V_1aa4! = 7.0   '@37de3 DS:3a62
+    V_1aa8! = 7.0   '@37df4 DS:3a62
+    V_1aac! = 7.0   '@37e05 DS:3a62
+    V_1ab0! = 7.0   '@37e16 DS:3a62
+    GOTO L_37f27   '@37e27
+L_37e2f:
+    IF NOT (V_1430$ <> "EGA") THEN GOTO L_37e53   '@37e2f DS:3a66
+    IF NOT (V_1430$ = "VGA") THEN GOTO L_37ecb   '@37e41 DS:3a6e
+L_37e53:
+    RT_SCREEN 9   '@37e53
+    COLOR , 1   '@37e69
+    V_1aa4! = 11.0   '@37e7f DS:3940
+    V_1aa8! = 14.0   '@37e90 DS:3a76
+    V_1aac! = 12.0   '@37ea1 DS:3948
+    V_1ab0! = 15.0   '@37eb2 DS:3a7a
+    GOTO L_37f27   '@37ec3
+L_37ecb:
+    RT_SCREEN 2   '@37ecb
+    V_1aa4! = 15.0   '@37ede DS:3a7a
+    V_1aa8! = 15.0   '@37eef DS:3a7a
+    V_1aac! = 15.0   '@37f00 DS:3a7a
+    V_1ab0! = 15.0   '@37f11 DS:3a7a
+L_37f27:
+    RT_WINDOW 1, (0), (0), (639), (199)   '@37f27 DS:31ae,31b0,3a7e,3a80,3a82,3a84 (B$WIND decodificado)
+    RT_CLS -1   '@37f55
+    IF NOT (V_19f4! = 3.0 OR V_19f4! = 1.0) THEN GOTO L_380fa   '@37f63 DS:3188,31b8
+    V_1a10! = 0.0   '@37fa1 DS:31ae
+    V_1a14! = 0.0   '@37fb2 DS:31ae
+    V_1434! = A_1752!(0, 0)   '@37fc3
+    FOR V_1a20! = 1.0 TO V_1434!   '@37fe4 DS:31b8
+    V_1438! = A_1752!(RT_CINT%(FX##(V_1a20!)), 1)   '@37fec
+    CALL MIXT_082a_Maior(V_1a14!, V_1438!, V_143c!)   '@38017
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    A_1746!(RT_CINT%(FX##(V_1a14!)), 1) = V_142c!   '@38145
-    V_1a08! = V_1430!   '@3816b
-    V_1434! = A_1746!(RT_CINT%(FX##(V_1a14!)), 0)   '@38176
-    CALL MIXT_082a_Maior(V_1a04!, V_1434!, V_1438!)   '@381a0
+    A_1752!(RT_CINT%(FX##(V_1a20!)), 1) = V_1438!   '@38029
+    V_1a14! = V_143c!   '@3804f
+    V_1440! = A_1752!(RT_CINT%(FX##(V_1a20!)), 0)   '@3805a
+    CALL MIXT_082a_Maior(V_1a10!, V_1440!, V_1444!)   '@38084
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    A_1746!(RT_CINT%(FX##(V_1a14!)), 0) = V_1434!   '@381b2
-    V_1a04! = V_1438!   '@381d7
+    A_1752!(RT_CINT%(FX##(V_1a20!)), 0) = V_1440!   '@38096
+    V_1a10! = V_1444!   '@380bb
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a14!   '@381e2 DS:31a8
-    GOTO L_38261   '@3820e
-L_38216:
-    V_1a08! = A_1746!(1, 0)   '@38216
-    V_1a04! = A_1746!(1, 0)   '@38239
-L_38261:
-    V_1a00! = 140.0 / FX##(V_1a08!)   '@38261 DS:39c6
-    V_1ace! = 500.0 / FX##(V_1a04!)   '@38277 DS:3260
-    IF NOT (V_1a04! > V_1a08!) THEN GOTO L_382c6   '@3828d
-    V_1a00! = V_1ace! / 2.3863999843597412109375##   '@382a8 DS:3a72
-    GOTO L_382e1   '@382be
-L_382c6:
-    V_1ace! = V_1a00! * 2.3863999843597412109375##   '@382c6 DS:3a72
-L_382e1:
-    V_143c! = 320.0 - FX##(V_1a04!) * V_1ace! / 2.0   '@382e1 DS:33ee,3a76
-    V_1440! = FX##(V_1a08!) * V_1a00! / 2.0 + 100.0   '@38304 DS:33ee,3638
-    RT_LINE 60.0, V_1440!, 580.0, V_1440!, 9, RT_CINT%(FX##(V_1aa4!)), 0   '@38324 DS:3a7a,3a7e
-    V_1444! = 585.0   '@3836a DS:3a82
-    V_1448$ = "X"   '@3837b DS:3a86
-    V_144c$ = "CGA"   '@38388 DS:3a8c
-    CALL MIXT_08c4_TextoGrafico(V_1444!, V_1440!, V_1448$, V_144c$)   '@38395
+    NEXT V_1a20!   '@380c6 DS:31b8
+    GOTO L_38145   '@380f2
+L_380fa:
+    V_1a14! = A_1752!(1, 0)   '@380fa
+    V_1a10! = A_1752!(1, 0)   '@3811d
+L_38145:
+    V_1a0c! = 140.0 / FX##(V_1a14!)   '@38145 DS:39da
+    V_1ada! = 500.0 / FX##(V_1a10!)   '@3815b DS:3270
+    IF NOT (V_1a10! > V_1a14!) THEN GOTO L_381aa   '@38171
+    V_1a0c! = V_1ada! / 2.3863999843597412109375##   '@3818c DS:3a86
+    GOTO L_381c5   '@381a2
+L_381aa:
+    V_1ada! = V_1a0c! * 2.3863999843597412109375##   '@381aa DS:3a86
+L_381c5:
+    V_1448! = 320.0 - FX##(V_1a10!) * V_1ada! / 2.0   '@381c5 DS:33fe,3a8a
+    V_144c! = FX##(V_1a14!) * V_1a0c! / 2.0 + 100.0   '@381e8 DS:33fe,3648
+    RT_LINE 60.0, V_144c!, 580.0, V_144c!, 9, RT_CINT%(FX##(V_1ab0!)), 0   '@38208 DS:3a8e,3a92
+    V_1450! = 585.0   '@3824e DS:3a96
+    V_1454$ = "X"   '@3825f DS:3a9a
+    V_1458$ = "CGA"   '@3826c DS:3aa0
+    CALL MIXT_08c4_TextoGrafico(V_1450!, V_144c!, V_1454$, V_1458$)   '@38279
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    ' @383aa libera strings locais (V_1448)
-    ' @383b3 libera strings locais (V_144c)
-    RT_LINE V_143c!, 20.0, V_143c!, 180.0, 9, RT_CINT%(FX##(V_1aa4!)), 0   '@383bc DS:36ae,3a94
-    V_1450! = 16.0   '@38402 DS:3a98
-    V_1454$ = "Y"   '@38413 DS:3a9c
-    V_1458$ = "CGA"   '@38420 DS:3a8c
-    CALL MIXT_08c4_TextoGrafico(V_143c!, V_1450!, V_1454$, V_1458$)   '@3842d
+    ' @3828e libera strings locais (V_1454)
+    ' @38297 libera strings locais (V_1458)
+    RT_LINE V_1448!, 20.0, V_1448!, 180.0, 9, RT_CINT%(FX##(V_1ab0!)), 0   '@382a0 DS:36be,3aa8
+    V_145c! = 16.0   '@382e6 DS:3aac
+    V_1460$ = "Y"   '@382f7 DS:3ab0
+    V_1464$ = "CGA"   '@38304 DS:3aa0
+    CALL MIXT_08c4_TextoGrafico(V_1448!, V_145c!, V_1460$, V_1464$)   '@38311
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    ' @38442 libera strings locais (V_1454)
-    ' @3844b libera strings locais (V_1458)
-    IF NOT (V_19e8! = 3.0 OR V_19e8! = 1.0) THEN GOTO L_385ee   '@38454 DS:3178,31a8
-    V_145c! = A_1746!(0, 0)   '@38492
-    FOR V_1a14! = 1.0 TO V_145c!   '@384b3 DS:31a8
-    RT_LINE RT_SNG!(FX##(A_1746!(RT_CINT%(FX##(V_1a14!)), 0)) * V_1ace! + V_143c!), RT_SNG!(V_1440! - FX##(A_1746!(RT_CINT%(FX##(V_1a14!)), 1)) * V_1a00!), RT_SNG!(FX##(A_1746!(RT_CINT%(FX##(V_1a14!) + 1.0), 0)) * V_1ace! + V_143c!), RT_SNG!(V_1440! - FX##(A_1746!(RT_CINT%(FX##(V_1a14!) + 1.0), 1)) * V_1a00!), 9, RT_CINT%(FX##(V_1a98!)), 0   '@384ba DS:31a8
+    ' @38326 libera strings locais (V_1460)
+    ' @3832f libera strings locais (V_1464)
+    IF NOT (V_19f4! = 3.0 OR V_19f4! = 1.0) THEN GOTO L_384d2   '@38338 DS:3188,31b8
+    V_1468! = A_1752!(0, 0)   '@38376
+    FOR V_1a20! = 1.0 TO V_1468!   '@38397 DS:31b8
+    RT_LINE RT_SNG!(FX##(A_1752!(RT_CINT%(FX##(V_1a20!)), 0)) * V_1ada! + V_1448!), RT_SNG!(V_144c! - FX##(A_1752!(RT_CINT%(FX##(V_1a20!)), 1)) * V_1a0c!), RT_SNG!(FX##(A_1752!(RT_CINT%(FX##(V_1a20!) + 1.0), 0)) * V_1ada! + V_1448!), RT_SNG!(V_144c! - FX##(A_1752!(RT_CINT%(FX##(V_1a20!) + 1.0), 1)) * V_1a0c!), 9, RT_CINT%(FX##(V_1aa4!)), 0   '@3839e DS:31b8
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a14!   '@385ba DS:31a8
-    GOTO L_386b6   '@385e6
+    NEXT V_1a20!   '@3849e DS:31b8
+    GOTO L_3859a   '@384ca
+L_384d2:
+    RT_CIRCLE 320, 100, RT_SNG!(FX##(A_1752!(1, 0)) * V_1ada! / 2.0), 8, RT_CINT%(FX##(V_1aa4!)), 0, 0, 0   '@384d2 DS:33fe
+    IF NOT (A_1752!(1, 1) > 0.0) THEN GOTO L_38595   '@3851f DS:31ae
+    RT_CIRCLE 320, 100, RT_SNG!(FX##(A_1752!(1, 1)) * V_1ada! / 2.0), 8, RT_CINT%(FX##(V_1aa4!)), 0, 0, 0   '@3854a DS:33fe
+L_38595:
+L_3859a:
+    IF NOT (V_19f4! = 3.0 OR V_19f4! = 1.0) THEN GOTO L_389a7   '@3859a DS:3188,31b8
+    V_1a20! = 0.0   '@385d8 DS:31ae
 L_385ee:
-    RT_CIRCLE 320, 100, RT_SNG!(FX##(A_1746!(1, 0)) * V_1ace! / 2.0), 8, RT_CINT%(FX##(V_1a98!)), 0, 0, 0   '@385ee DS:33ee
-    IF NOT (A_1746!(1, 1) > 0.0) THEN GOTO L_386b1   '@3863b DS:319e
-    RT_CIRCLE 320, 100, RT_SNG!(FX##(A_1746!(1, 1)) * V_1ace! / 2.0), 8, RT_CINT%(FX##(V_1a98!)), 0, 0, 0   '@38666 DS:33ee
-L_386b1:
-L_386b6:
-    IF NOT (V_19e8! = 3.0 OR V_19e8! = 1.0) THEN GOTO L_38ac3   '@386b6 DS:3178,31a8
-    V_1a14! = 0.0   '@386f4 DS:319e
-L_3870a:
-    V_1a88! = A_1746!(RT_CINT%(FX##(A_1746!(0, 0))), 0)   '@3870a
-    V_1460! = A_1746!(RT_CINT%(FX##(A_1746!(0, 0))), 1)   '@38743
-    V_1464! = FX##(A_1746!(0, 0)) + 1.0   '@3877d DS:31a8
-    FOR V_1a0c! = 1.0 TO V_1464!   '@387a3 DS:31a8
-    V_1468! = A_1746!(RT_CINT%(FX##(V_1a0c!)), 0)   '@387aa
-    V_146c! = A_1746!(RT_CINT%(FX##(V_1a0c!)), 1)   '@387d5
-    V_1470! = A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 0)   '@387fb DS:31a8
-    V_1474! = A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 1)   '@38825 DS:31a8
-    V_1478! = V_19f8! - FX##(A_182c!(0)) / 20.0 - V_1a14!   '@38850 DS:3a94
-    CALL S_26731(V_1a88!, V_1460!, V_1468!, V_146c!, V_1470!, V_1474!, V_1478!)   '@3887b
+    V_1a94! = A_1752!(RT_CINT%(FX##(A_1752!(0, 0))), 0)   '@385ee
+    V_146c! = A_1752!(RT_CINT%(FX##(A_1752!(0, 0))), 1)   '@38627
+    V_1470! = FX##(A_1752!(0, 0)) + 1.0   '@38661 DS:31b8
+    FOR V_1a18! = 1.0 TO V_1470!   '@38687 DS:31b8
+    V_1474! = A_1752!(RT_CINT%(FX##(V_1a18!)), 0)   '@3868e
+    V_1478! = A_1752!(RT_CINT%(FX##(V_1a18!)), 1)   '@386b9
+    V_147c! = A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 0)   '@386df DS:31b8
+    V_1480! = A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 1)   '@38709 DS:31b8
+    V_1484! = V_1a04! - FX##(A_1838!(0)) / 20.0 - V_1a20!   '@38734 DS:3aa8
+    CALL S_26731(V_1a94!, V_146c!, V_1474!, V_1478!, V_147c!, V_1480!, V_1484!)   '@3875f
     IF RT_EVENTO THEN EXIT SUB   ' ON KEY que sai da SUB
-    A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 1) = V_1474!   '@3889d DS:31a8
-    A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 0) = V_1470!   '@388c8 DS:31a8
-    A_1746!(RT_CINT%(FX##(V_1a0c!)), 1) = V_146c!   '@388f2
-    A_1746!(RT_CINT%(FX##(V_1a0c!)), 0) = V_1468!   '@38918
-    IF NOT (V_1a0c! = 1.0) THEN GOTO L_389ae   '@3893c DS:31a8
-    RT_PSET RT_SNG!(FX##(V_1a04!) * V_1ace! + V_143c!), RT_SNG!(V_1440! - FX##(V_1a08!) * V_1a00!), 0, 0   '@38957
-    GOTO L_38a09   '@389a6
-L_389ae:
-    RT_LINE 0, 0, RT_SNG!(FX##(V_1a04!) * V_1ace! + V_143c!), RT_SNG!(V_1440! - FX##(V_1a08!) * V_1a00!), 8, RT_CINT%(FX##(V_1a9c!)), 0   '@389ae
-L_38a09:
-    V_1a88! = A_1746!(RT_CINT%(FX##(V_1a0c!)), 0)   '@38a09
-    V_1460! = A_1746!(RT_CINT%(FX##(V_1a0c!)), 1)   '@38a33
+    A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 1) = V_1480!   '@38781 DS:31b8
+    A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 0) = V_147c!   '@387ac DS:31b8
+    A_1752!(RT_CINT%(FX##(V_1a18!)), 1) = V_1478!   '@387d6
+    A_1752!(RT_CINT%(FX##(V_1a18!)), 0) = V_1474!   '@387fc
+    IF NOT (V_1a18! = 1.0) THEN GOTO L_38892   '@38820 DS:31b8
+    RT_PSET RT_SNG!(FX##(V_1a10!) * V_1ada! + V_1448!), RT_SNG!(V_144c! - FX##(V_1a14!) * V_1a0c!), 0, 0   '@3883b
+    GOTO L_388ed   '@3888a
+L_38892:
+    RT_LINE 0, 0, RT_SNG!(FX##(V_1a10!) * V_1ada! + V_1448!), RT_SNG!(V_144c! - FX##(V_1a14!) * V_1a0c!), 8, RT_CINT%(FX##(V_1aa8!)), 0   '@38892
+L_388ed:
+    V_1a94! = A_1752!(RT_CINT%(FX##(V_1a18!)), 0)   '@388ed
+    V_146c! = A_1752!(RT_CINT%(FX##(V_1a18!)), 1)   '@38917
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a0c!   '@38a5e DS:31a8
-    V_1a14! = V_1a14! + 0.60000002384185791015625##   '@38a8a DS:3aa2
+    NEXT V_1a18!   '@38942 DS:31b8
+    V_1a20! = V_1a20! + 0.60000002384185791015625##   '@3896e DS:3ab6
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    IF NOT (V_1a14! >= 1.0) THEN GOTO L_3870a   '@38aa0 DS:31a8
-    GOTO L_38c88   '@38abb
-L_38ac3:
-    RT_CIRCLE 320, 100, RT_SNG!((FX##(A_1746!(1, 0)) / 2.0 - V_19f8! + FX##(A_182c!(0)) / 20.0) * V_1ace!), 8, RT_CINT%(FX##(V_1a9c!)), 0, 0, 0   '@38ac3 DS:33ee,3a94
-    RT_CIRCLE 320, 100, RT_SNG!((FX##(A_1746!(1, 0)) / 2.0 - V_19f8! + FX##(A_182c!(0)) / 20.0 + 0.60000002384185791015625##) * V_1ace!), 8, RT_CINT%(FX##(V_1a9c!)), 0, 0, 0   '@38b30 DS:33ee,3a94,3aa2
-    IF NOT (V_1a58! > 0.0) THEN GOTO L_38c83   '@38ba2 DS:319e
-    RT_CIRCLE 320, 100, RT_SNG!((FX##(V_1a58!) / 2.0 + (V_19f8! - FX##(A_182c!(0)) / 20.0)) * V_1ace!), 8, RT_CINT%(FX##(V_1a9c!)), 0, 0, 0   '@38bbd DS:33ee,3a94
-    RT_CIRCLE 320, 100, RT_SNG!((FX##(V_1a58!) / 2.0 + (V_19f8! - FX##(A_182c!(0)) / 20.0) + 0.60000002384185791015625##) * V_1ace!), 8, RT_CINT%(FX##(V_1a9c!)), 0, 0, 0   '@38c1b DS:33ee,3a94,3aa2
-L_38c83:
-L_38c88:
-    V_147c! = A_1774!(0, 0)   '@38c88
-    FOR V_1a14! = 1.0 TO V_147c!   '@38ca9 DS:31a8
-    V_1a04! = FX##(A_1774!(RT_CINT%(FX##(V_1a14!)), 0)) * V_1ace! + V_143c!   '@38cb0
-    V_1a08! = V_1440! - FX##(A_1774!(RT_CINT%(FX##(V_1a14!)), 1)) * V_1a00!   '@38ce4
-    RT_CIRCLE V_1a04!, V_1a08!, RT_SNG!(FX##(A_182c!(0)) * V_1ace! / 20.0), 8, RT_CINT%(FX##(V_1a9c!)), 0, 0, 0   '@38d1c DS:3a94
+    IF NOT (V_1a20! >= 1.0) THEN GOTO L_385ee   '@38984 DS:31b8
+    GOTO L_38b6c   '@3899f
+L_389a7:
+    RT_CIRCLE 320, 100, RT_SNG!((FX##(A_1752!(1, 0)) / 2.0 - V_1a04! + FX##(A_1838!(0)) / 20.0) * V_1ada!), 8, RT_CINT%(FX##(V_1aa8!)), 0, 0, 0   '@389a7 DS:33fe,3aa8
+    RT_CIRCLE 320, 100, RT_SNG!((FX##(A_1752!(1, 0)) / 2.0 - V_1a04! + FX##(A_1838!(0)) / 20.0 + 0.60000002384185791015625##) * V_1ada!), 8, RT_CINT%(FX##(V_1aa8!)), 0, 0, 0   '@38a14 DS:33fe,3aa8,3ab6
+    IF NOT (V_1a64! > 0.0) THEN GOTO L_38b67   '@38a86 DS:31ae
+    RT_CIRCLE 320, 100, RT_SNG!((FX##(V_1a64!) / 2.0 + (V_1a04! - FX##(A_1838!(0)) / 20.0)) * V_1ada!), 8, RT_CINT%(FX##(V_1aa8!)), 0, 0, 0   '@38aa1 DS:33fe,3aa8
+    RT_CIRCLE 320, 100, RT_SNG!((FX##(V_1a64!) / 2.0 + (V_1a04! - FX##(A_1838!(0)) / 20.0) + 0.60000002384185791015625##) * V_1ada!), 8, RT_CINT%(FX##(V_1aa8!)), 0, 0, 0   '@38aff DS:33fe,3aa8,3ab6
+L_38b67:
+L_38b6c:
+    V_1488! = A_1780!(0, 0)   '@38b6c
+    FOR V_1a20! = 1.0 TO V_1488!   '@38b8d DS:31b8
+    V_1a10! = FX##(A_1780!(RT_CINT%(FX##(V_1a20!)), 0)) * V_1ada! + V_1448!   '@38b94
+    V_1a14! = V_144c! - FX##(A_1780!(RT_CINT%(FX##(V_1a20!)), 1)) * V_1a0c!   '@38bc8
+    RT_CIRCLE V_1a10!, V_1a14!, RT_SNG!(FX##(A_1838!(0)) * V_1ada! / 20.0), 8, RT_CINT%(FX##(V_1aa8!)), 0, 0, 0   '@38c00 DS:3aa8
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a14!   '@38d6d DS:31a8
-    IF NOT (V_19e8! = 3.0 OR V_19e8! = 1.0) THEN GOTO L_39106   '@38d99 DS:3178,31a8
-    V_1480! = 0.0   '@38dd7 DS:319e
-    V_1484! = 0.0   '@38de8 DS:319e
-    V_1488! = FX##(A_17fe!(0, 0)) + 1.0   '@38df9 DS:31a8
-    FOR V_1a14! = 1.0 TO V_1488!   '@38e1f DS:31a8
-    V_1a04! = (FX##(A_17fe!(RT_CINT%(FX##(V_1a14!)), 0)) + V_19bc!) * RT_COS##(FX##(V_0e5a!) * V_19f4! / 180.0) - (FX##(A_17fe!(RT_CINT%(FX##(V_1a14!)), 1)) + V_19c0!) * RT_SIN##(FX##(V_0e5a!) * V_19f4! / 180.0)   '@38e26 DS:36ae
-    V_148c! = A_17fe!(RT_CINT%(FX##(V_1a14!)), 0)   '@38eae
-    CALL MIXT_082a_Maior(V_1480!, V_148c!, V_1490!)   '@38ed8
+    NEXT V_1a20!   '@38c51 DS:31b8
+    IF NOT (V_19f4! = 3.0 OR V_19f4! = 1.0) THEN GOTO L_38fea   '@38c7d DS:3188,31b8
+    V_148c! = 0.0   '@38cbb DS:31ae
+    V_1490! = 0.0   '@38ccc DS:31ae
+    V_1494! = FX##(A_180a!(0, 0)) + 1.0   '@38cdd DS:31b8
+    FOR V_1a20! = 1.0 TO V_1494!   '@38d03 DS:31b8
+    V_1a10! = (FX##(A_180a!(RT_CINT%(FX##(V_1a20!)), 0)) + V_19c8!) * RT_COS##(FX##(V_0e5a!) * V_1a00! / 180.0) - (FX##(A_180a!(RT_CINT%(FX##(V_1a20!)), 1)) + V_19cc!) * RT_SIN##(FX##(V_0e5a!) * V_1a00! / 180.0)   '@38d0a DS:36be
+    V_1498! = A_180a!(RT_CINT%(FX##(V_1a20!)), 0)   '@38d92
+    CALL MIXT_082a_Maior(V_148c!, V_1498!, V_149c!)   '@38dbc
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    A_17fe!(RT_CINT%(FX##(V_1a14!)), 0) = V_148c!   '@38eea
-    V_1480! = V_1490!   '@38f0f
-    V_1a08! = (FX##(A_17fe!(RT_CINT%(FX##(V_1a14!)), 0)) + V_19bc!) * RT_SIN##(FX##(V_0e5a!) * V_19f4! / 180.0) + (FX##(A_17fe!(RT_CINT%(FX##(V_1a14!)), 1)) + V_19c0!) * RT_COS##(FX##(V_0e5a!) * V_19f4! / 180.0)   '@38f1a DS:36ae
-    V_1494! = A_17fe!(RT_CINT%(FX##(V_1a14!)), 1)   '@38fa2
-    CALL MIXT_082a_Maior(V_1484!, V_1494!, V_1498!)   '@38fcd
+    A_180a!(RT_CINT%(FX##(V_1a20!)), 0) = V_1498!   '@38dce
+    V_148c! = V_149c!   '@38df3
+    V_1a14! = (FX##(A_180a!(RT_CINT%(FX##(V_1a20!)), 0)) + V_19c8!) * RT_SIN##(FX##(V_0e5a!) * V_1a00! / 180.0) + (FX##(A_180a!(RT_CINT%(FX##(V_1a20!)), 1)) + V_19cc!) * RT_COS##(FX##(V_0e5a!) * V_1a00! / 180.0)   '@38dfe DS:36be
+    V_14a0! = A_180a!(RT_CINT%(FX##(V_1a20!)), 1)   '@38e86
+    CALL MIXT_082a_Maior(V_1490!, V_14a0!, V_14a4!)   '@38eb1
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    A_17fe!(RT_CINT%(FX##(V_1a14!)), 1) = V_1494!   '@38fdf
-    V_1484! = V_1498!   '@39005
-    IF NOT (V_1a14! = 1.0) THEN GOTO L_39077   '@39010 DS:31a8
-    RT_PSET RT_SNG!(FX##(V_1a04!) * V_1ace! + V_143c!), RT_SNG!(V_1440! - FX##(V_1a08!) * V_1a00!), 0, 0   '@3902b
-    GOTO L_390d2   '@3906f
-L_39077:
-    RT_LINE 0, 0, RT_SNG!(FX##(V_1a04!) * V_1ace! + V_143c!), RT_SNG!(V_1440! - FX##(V_1a08!) * V_1a00!), 8, RT_CINT%(FX##(V_1aa0!)), 0   '@39077
-L_390d2:
+    A_180a!(RT_CINT%(FX##(V_1a20!)), 1) = V_14a0!   '@38ec3
+    V_1490! = V_14a4!   '@38ee9
+    IF NOT (V_1a20! = 1.0) THEN GOTO L_38f5b   '@38ef4 DS:31b8
+    RT_PSET RT_SNG!(FX##(V_1a10!) * V_1ada! + V_1448!), RT_SNG!(V_144c! - FX##(V_1a14!) * V_1a0c!), 0, 0   '@38f0f
+    GOTO L_38fb6   '@38f53
+L_38f5b:
+    RT_LINE 0, 0, RT_SNG!(FX##(V_1a10!) * V_1ada! + V_1448!), RT_SNG!(V_144c! - FX##(V_1a14!) * V_1a0c!), 8, RT_CINT%(FX##(V_1aac!)), 0   '@38f5b
+L_38fb6:
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a14!   '@390d2 DS:31a8
-    GOTO L_39d22   '@390fe
-L_39106:
-    V_1480! = FX##(V_0e5a!) / 2.0 - V_19b4! + FX##(V_0e5a!) * V_19f4! / 180.0   '@39106 DS:33ee,36ae
-    IF NOT (V_1480! < 0.0) THEN GOTO L_39169   '@39133 DS:319e
-    V_1480! = 2.0 * FX##(V_0e5a!) + V_1480!   '@3914e DS:33ee
-L_39169:
-    IF NOT (2.0 * FX##(V_0e5a!) < FX##(V_1480!)) THEN GOTO L_391a7   '@39169 DS:33ee
-    V_1480! = V_1480! - 2.0 * FX##(V_0e5a!)   '@39189 DS:33ee
-L_391a7:
-    V_1484! = FX##(V_0e5a!) / 2.0 + V_19b4! + FX##(V_0e5a!) * V_19f4! / 180.0   '@391a7 DS:33ee,36ae
-    IF NOT (2.0 * FX##(V_0e5a!) < FX##(V_1484!)) THEN GOTO L_39212   '@391d4 DS:33ee
-    V_1484! = V_1484! - 2.0 * FX##(V_0e5a!)   '@391f4 DS:33ee
-L_39212:
-    IF NOT (V_1484! < 0.0) THEN GOTO L_39248   '@39212 DS:319e
-    V_1484! = 2.0 * FX##(V_0e5a!) + V_1484!   '@3922d DS:33ee
-L_39248:
-    ' @39248 CIRCLE angulo inicial V_1480!   ' DS:33ee
-    ' @392c2 CIRCLE angulo final V_1484!
-    RT_CIRCLE RT_SNG!(FX##(A_1746!(1, 0)) * V_1ace! / 2.0 + V_143c!), RT_SNG!(V_1440! - FX##(A_1746!(1, 0)) * V_1a00! / 2.0), RT_SNG!(FX##(A_1746!(1, 0)) * V_1ace! / 2.0), 776, RT_CINT%(FX##(V_1aa0!)), V_1480!, V_1484!, 0   '@392cf DS:33ee
-    IF NOT (V_19b8! > 0.0 AND A_1746!(1, 1) > 0.0) THEN GOTO L_395a1   '@3930a DS:319e
-    V_1480! = FX##(V_0e5a!) / 2.0 - V_19b8! + FX##(V_0e5a!) * V_19f4! / 180.0   '@39358 DS:33ee,36ae
-    IF NOT (V_1480! < 0.0) THEN GOTO L_393bb   '@39385 DS:319e
-    V_1480! = 2.0 * FX##(V_0e5a!) + V_1480!   '@393a0 DS:33ee
-L_393bb:
-    IF NOT (2.0 * FX##(V_0e5a!) < FX##(V_1480!)) THEN GOTO L_393f9   '@393bb DS:33ee
-    V_1480! = V_1480! - 2.0 * FX##(V_0e5a!)   '@393db DS:33ee
-L_393f9:
-    V_1484! = FX##(V_0e5a!) / 2.0 + V_19b8! + FX##(V_0e5a!) * V_19f4! / 180.0   '@393f9 DS:33ee,36ae
-    IF NOT (2.0 * FX##(V_0e5a!) < FX##(V_1484!)) THEN GOTO L_39464   '@39426 DS:33ee
-    V_1484! = V_1484! - 2.0 * FX##(V_0e5a!)   '@39446 DS:33ee
-L_39464:
-    IF NOT (V_1484! < 0.0) THEN GOTO L_3949a   '@39464 DS:319e
-    V_1484! = 2.0 * FX##(V_0e5a!) + V_1484!   '@3947f DS:33ee
-L_3949a:
-    IF NOT (V_19b8! = V_0e5a!) THEN GOTO L_394dc   '@3949a
-    V_1480! = 0.0   '@394b5 DS:319e
-    V_1484! = 2.0 * FX##(V_0e5a!)   '@394c6 DS:33ee
-L_394dc:
-    ' @394dc CIRCLE angulo inicial V_1480!   ' DS:33ee
-    ' @39556 CIRCLE angulo final V_1484!
-    RT_CIRCLE RT_SNG!(FX##(A_1746!(1, 0)) * V_1ace! / 2.0 + V_143c!), RT_SNG!(V_1440! - FX##(A_1746!(1, 0)) * V_1a00! / 2.0), RT_SNG!(FX##(A_1746!(1, 1)) * V_1ace! / 2.0), 776, RT_CINT%(FX##(V_1aa0!)), V_1480!, V_1484!, 0   '@39563 DS:33ee
-L_395a1:
-    V_1480! = FX##(A_1746!(1, 0)) / 2.0 + RT_COS##(ABS(FX##(V_0e5a!) / 2.0 - V_19b4!)) * A_1746!(1, 0) / 2.0   '@395a1 DS:33ee
-    V_1484! = FX##(A_1746!(1, 0)) / 2.0 + RT_SIN##(FX##(V_0e5a!) / 2.0 - V_19b4!) * A_1746!(1, 0) / 2.0   '@39601 DS:33ee
-    V_1a04! = (FX##(V_1480!) + V_19bc!) * RT_COS##(FX##(V_0e5a!) * V_19f4! / 180.0) - (FX##(V_1484!) + V_19c0!) * RT_SIN##(FX##(V_0e5a!) * V_19f4! / 180.0)   '@3965e DS:36ae
-    V_1a08! = (FX##(V_1480!) + V_19bc!) * RT_SIN##(FX##(V_0e5a!) * V_19f4! / 180.0) + (FX##(V_1484!) + V_19c0!) * RT_COS##(FX##(V_0e5a!) * V_19f4! / 180.0)   '@396b3 DS:36ae
-    RT_PSET RT_SNG!(FX##(V_1a04!) * V_1ace! + V_143c!), RT_SNG!(V_1440! - FX##(V_1a08!) * V_1a00!), 0, 0   '@39708
-    IF NOT (V_19b8! < V_0e5a! AND (V_19b8! > 0.0 AND A_1746!(1, 1) > 0.0)) THEN GOTO L_39b1a   '@3974c DS:319e
-    V_1480! = FX##(A_1746!(1, 0)) / 2.0 + RT_COS##(ABS(FX##(V_0e5a!) / 2.0 - V_19b8!)) * A_1746!(1, 1) / 2.0   '@397b5 DS:33ee
-    V_1484! = FX##(A_1746!(1, 0)) / 2.0 + RT_SIN##(FX##(V_0e5a!) / 2.0 + V_19b8!) * A_1746!(1, 1) / 2.0   '@39813 DS:33ee
-    V_1a04! = (FX##(V_1480!) + V_19bc!) * RT_COS##(FX##(V_0e5a!) * V_19f4! / 180.0) - (FX##(V_1484!) + V_19c0!) * RT_SIN##(FX##(V_0e5a!) * V_19f4! / 180.0)   '@3986e DS:36ae
-    V_1a08! = (FX##(V_1480!) + V_19bc!) * RT_SIN##(FX##(V_0e5a!) * V_19f4! / 180.0) + (FX##(V_1484!) + V_19c0!) * RT_COS##(FX##(V_0e5a!) * V_19f4! / 180.0)   '@398c3 DS:36ae
-    RT_LINE 0, 0, RT_SNG!(FX##(V_1a04!) * V_1ace! + V_143c!), RT_SNG!(V_1440! - FX##(V_1a08!) * V_1a00!), 8, RT_CINT%(FX##(V_1aa0!)), 0   '@39918
-    V_1480! = FX##(A_1746!(1, 0)) / 2.0 - RT_COS##(ABS(FX##(V_0e5a!) / 2.0 - V_19b8!)) * A_1746!(1, 1) / 2.0   '@3996e DS:33ee
-    V_1484! = FX##(A_1746!(1, 0)) / 2.0 + RT_SIN##(FX##(V_0e5a!) / 2.0 + V_19b8!) * A_1746!(1, 1) / 2.0   '@399cc DS:33ee
-    V_1a04! = (FX##(V_1480!) + V_19bc!) * RT_COS##(FX##(V_0e5a!) * V_19f4! / 180.0) - (FX##(V_1484!) + V_19c0!) * RT_SIN##(FX##(V_0e5a!) * V_19f4! / 180.0)   '@39a27 DS:36ae
-    V_1a08! = (FX##(V_1480!) + V_19bc!) * RT_SIN##(FX##(V_0e5a!) * V_19f4! / 180.0) + (FX##(V_1484!) + V_19c0!) * RT_COS##(FX##(V_0e5a!) * V_19f4! / 180.0)   '@39a7c DS:36ae
-    RT_PSET RT_SNG!(FX##(V_1a04!) * V_1ace! + V_143c!), RT_SNG!(V_1440! - FX##(V_1a08!) * V_1a00!), 0, 0   '@39ad1
-L_39b1a:
-    V_1480! = FX##(A_1746!(1, 0)) / 2.0 - RT_COS##(ABS(FX##(V_0e5a!) / 2.0 - V_19b4!)) * A_1746!(1, 0) / 2.0   '@39b1a DS:33ee
-    V_1484! = FX##(A_1746!(1, 0)) / 2.0 + RT_SIN##(FX##(V_0e5a!) / 2.0 + V_19b4!) * A_1746!(1, 0) / 2.0   '@39b7a DS:33ee
-    V_1a04! = (FX##(V_1480!) + V_19bc!) * RT_COS##(FX##(V_0e5a!) * V_19f4! / 180.0) - (FX##(V_1484!) + V_19c0!) * RT_SIN##(FX##(V_0e5a!) * V_19f4! / 180.0)   '@39bd7 DS:36ae
-    V_1a08! = (FX##(V_1480!) + V_19bc!) * RT_SIN##(FX##(V_0e5a!) * V_19f4! / 180.0) + (FX##(V_1484!) + V_19c0!) * RT_COS##(FX##(V_0e5a!) * V_19f4! / 180.0)   '@39c2c DS:36ae
-    RT_LINE 0, 0, RT_SNG!(FX##(V_1a04!) * V_1ace! + V_143c!), RT_SNG!(V_1440! - FX##(V_1a08!) * V_1a00!), 8, RT_CINT%(FX##(V_1aa0!)), 0   '@39c81
-    V_1480! = A_1746!(1, 0)   '@39cd7
-    V_1484! = A_1746!(1, 0)   '@39cfa
-L_39d22:
-    IF NOT (V_19e8! = 3.0 OR V_19e8! = 1.0) THEN GOTO L_3a577   '@39d22 DS:3178,31a8
-    V_149c! = V_1484! - FX##(V_1a3c!) * V_19fc! * 0.800000011920928955078125##   '@39d60 DS:3aa6
-    V_14a0! = 0.0   '@39d84 DS:319e
-    CALL MIXT_082a_Maior(V_149c!, V_14a0!, V_14a4!)   '@39d8f
+    NEXT V_1a20!   '@38fb6 DS:31b8
+    GOTO L_39c06   '@38fe2
+L_38fea:
+    V_148c! = FX##(V_0e5a!) / 2.0 - V_19c0! + FX##(V_0e5a!) * V_1a00! / 180.0   '@38fea DS:33fe,36be
+    IF NOT (V_148c! < 0.0) THEN GOTO L_3904d   '@39017 DS:31ae
+    V_148c! = 2.0 * FX##(V_0e5a!) + V_148c!   '@39032 DS:33fe
+L_3904d:
+    IF NOT (2.0 * FX##(V_0e5a!) < FX##(V_148c!)) THEN GOTO L_3908b   '@3904d DS:33fe
+    V_148c! = V_148c! - 2.0 * FX##(V_0e5a!)   '@3906d DS:33fe
+L_3908b:
+    V_1490! = FX##(V_0e5a!) / 2.0 + V_19c0! + FX##(V_0e5a!) * V_1a00! / 180.0   '@3908b DS:33fe,36be
+    IF NOT (2.0 * FX##(V_0e5a!) < FX##(V_1490!)) THEN GOTO L_390f6   '@390b8 DS:33fe
+    V_1490! = V_1490! - 2.0 * FX##(V_0e5a!)   '@390d8 DS:33fe
+L_390f6:
+    IF NOT (V_1490! < 0.0) THEN GOTO L_3912c   '@390f6 DS:31ae
+    V_1490! = 2.0 * FX##(V_0e5a!) + V_1490!   '@39111 DS:33fe
+L_3912c:
+    ' @3912c CIRCLE angulo inicial V_148c!   ' DS:33fe
+    ' @391a6 CIRCLE angulo final V_1490!
+    RT_CIRCLE RT_SNG!(FX##(A_1752!(1, 0)) * V_1ada! / 2.0 + V_1448!), RT_SNG!(V_144c! - FX##(A_1752!(1, 0)) * V_1a0c! / 2.0), RT_SNG!(FX##(A_1752!(1, 0)) * V_1ada! / 2.0), 776, RT_CINT%(FX##(V_1aac!)), V_148c!, V_1490!, 0   '@391b3 DS:33fe
+    IF NOT (V_19c4! > 0.0 AND A_1752!(1, 1) > 0.0) THEN GOTO L_39485   '@391ee DS:31ae
+    V_148c! = FX##(V_0e5a!) / 2.0 - V_19c4! + FX##(V_0e5a!) * V_1a00! / 180.0   '@3923c DS:33fe,36be
+    IF NOT (V_148c! < 0.0) THEN GOTO L_3929f   '@39269 DS:31ae
+    V_148c! = 2.0 * FX##(V_0e5a!) + V_148c!   '@39284 DS:33fe
+L_3929f:
+    IF NOT (2.0 * FX##(V_0e5a!) < FX##(V_148c!)) THEN GOTO L_392dd   '@3929f DS:33fe
+    V_148c! = V_148c! - 2.0 * FX##(V_0e5a!)   '@392bf DS:33fe
+L_392dd:
+    V_1490! = FX##(V_0e5a!) / 2.0 + V_19c4! + FX##(V_0e5a!) * V_1a00! / 180.0   '@392dd DS:33fe,36be
+    IF NOT (2.0 * FX##(V_0e5a!) < FX##(V_1490!)) THEN GOTO L_39348   '@3930a DS:33fe
+    V_1490! = V_1490! - 2.0 * FX##(V_0e5a!)   '@3932a DS:33fe
+L_39348:
+    IF NOT (V_1490! < 0.0) THEN GOTO L_3937e   '@39348 DS:31ae
+    V_1490! = 2.0 * FX##(V_0e5a!) + V_1490!   '@39363 DS:33fe
+L_3937e:
+    IF NOT (V_19c4! = V_0e5a!) THEN GOTO L_393c0   '@3937e
+    V_148c! = 0.0   '@39399 DS:31ae
+    V_1490! = 2.0 * FX##(V_0e5a!)   '@393aa DS:33fe
+L_393c0:
+    ' @393c0 CIRCLE angulo inicial V_148c!   ' DS:33fe
+    ' @3943a CIRCLE angulo final V_1490!
+    RT_CIRCLE RT_SNG!(FX##(A_1752!(1, 0)) * V_1ada! / 2.0 + V_1448!), RT_SNG!(V_144c! - FX##(A_1752!(1, 0)) * V_1a0c! / 2.0), RT_SNG!(FX##(A_1752!(1, 1)) * V_1ada! / 2.0), 776, RT_CINT%(FX##(V_1aac!)), V_148c!, V_1490!, 0   '@39447 DS:33fe
+L_39485:
+    V_148c! = FX##(A_1752!(1, 0)) / 2.0 + RT_COS##(ABS(FX##(V_0e5a!) / 2.0 - V_19c0!)) * A_1752!(1, 0) / 2.0   '@39485 DS:33fe
+    V_1490! = FX##(A_1752!(1, 0)) / 2.0 + RT_SIN##(FX##(V_0e5a!) / 2.0 - V_19c0!) * A_1752!(1, 0) / 2.0   '@394e5 DS:33fe
+    V_1a10! = (FX##(V_148c!) + V_19c8!) * RT_COS##(FX##(V_0e5a!) * V_1a00! / 180.0) - (FX##(V_1490!) + V_19cc!) * RT_SIN##(FX##(V_0e5a!) * V_1a00! / 180.0)   '@39542 DS:36be
+    V_1a14! = (FX##(V_148c!) + V_19c8!) * RT_SIN##(FX##(V_0e5a!) * V_1a00! / 180.0) + (FX##(V_1490!) + V_19cc!) * RT_COS##(FX##(V_0e5a!) * V_1a00! / 180.0)   '@39597 DS:36be
+    RT_PSET RT_SNG!(FX##(V_1a10!) * V_1ada! + V_1448!), RT_SNG!(V_144c! - FX##(V_1a14!) * V_1a0c!), 0, 0   '@395ec
+    IF NOT (V_19c4! < V_0e5a! AND (V_19c4! > 0.0 AND A_1752!(1, 1) > 0.0)) THEN GOTO L_399fe   '@39630 DS:31ae
+    V_148c! = FX##(A_1752!(1, 0)) / 2.0 + RT_COS##(ABS(FX##(V_0e5a!) / 2.0 - V_19c4!)) * A_1752!(1, 1) / 2.0   '@39699 DS:33fe
+    V_1490! = FX##(A_1752!(1, 0)) / 2.0 + RT_SIN##(FX##(V_0e5a!) / 2.0 + V_19c4!) * A_1752!(1, 1) / 2.0   '@396f7 DS:33fe
+    V_1a10! = (FX##(V_148c!) + V_19c8!) * RT_COS##(FX##(V_0e5a!) * V_1a00! / 180.0) - (FX##(V_1490!) + V_19cc!) * RT_SIN##(FX##(V_0e5a!) * V_1a00! / 180.0)   '@39752 DS:36be
+    V_1a14! = (FX##(V_148c!) + V_19c8!) * RT_SIN##(FX##(V_0e5a!) * V_1a00! / 180.0) + (FX##(V_1490!) + V_19cc!) * RT_COS##(FX##(V_0e5a!) * V_1a00! / 180.0)   '@397a7 DS:36be
+    RT_LINE 0, 0, RT_SNG!(FX##(V_1a10!) * V_1ada! + V_1448!), RT_SNG!(V_144c! - FX##(V_1a14!) * V_1a0c!), 8, RT_CINT%(FX##(V_1aac!)), 0   '@397fc
+    V_148c! = FX##(A_1752!(1, 0)) / 2.0 - RT_COS##(ABS(FX##(V_0e5a!) / 2.0 - V_19c4!)) * A_1752!(1, 1) / 2.0   '@39852 DS:33fe
+    V_1490! = FX##(A_1752!(1, 0)) / 2.0 + RT_SIN##(FX##(V_0e5a!) / 2.0 + V_19c4!) * A_1752!(1, 1) / 2.0   '@398b0 DS:33fe
+    V_1a10! = (FX##(V_148c!) + V_19c8!) * RT_COS##(FX##(V_0e5a!) * V_1a00! / 180.0) - (FX##(V_1490!) + V_19cc!) * RT_SIN##(FX##(V_0e5a!) * V_1a00! / 180.0)   '@3990b DS:36be
+    V_1a14! = (FX##(V_148c!) + V_19c8!) * RT_SIN##(FX##(V_0e5a!) * V_1a00! / 180.0) + (FX##(V_1490!) + V_19cc!) * RT_COS##(FX##(V_0e5a!) * V_1a00! / 180.0)   '@39960 DS:36be
+    RT_PSET RT_SNG!(FX##(V_1a10!) * V_1ada! + V_1448!), RT_SNG!(V_144c! - FX##(V_1a14!) * V_1a0c!), 0, 0   '@399b5
+L_399fe:
+    V_148c! = FX##(A_1752!(1, 0)) / 2.0 - RT_COS##(ABS(FX##(V_0e5a!) / 2.0 - V_19c0!)) * A_1752!(1, 0) / 2.0   '@399fe DS:33fe
+    V_1490! = FX##(A_1752!(1, 0)) / 2.0 + RT_SIN##(FX##(V_0e5a!) / 2.0 + V_19c0!) * A_1752!(1, 0) / 2.0   '@39a5e DS:33fe
+    V_1a10! = (FX##(V_148c!) + V_19c8!) * RT_COS##(FX##(V_0e5a!) * V_1a00! / 180.0) - (FX##(V_1490!) + V_19cc!) * RT_SIN##(FX##(V_0e5a!) * V_1a00! / 180.0)   '@39abb DS:36be
+    V_1a14! = (FX##(V_148c!) + V_19c8!) * RT_SIN##(FX##(V_0e5a!) * V_1a00! / 180.0) + (FX##(V_1490!) + V_19cc!) * RT_COS##(FX##(V_0e5a!) * V_1a00! / 180.0)   '@39b10 DS:36be
+    RT_LINE 0, 0, RT_SNG!(FX##(V_1a10!) * V_1ada! + V_1448!), RT_SNG!(V_144c! - FX##(V_1a14!) * V_1a0c!), 8, RT_CINT%(FX##(V_1aac!)), 0   '@39b65
+    V_148c! = A_1752!(1, 0)   '@39bbb
+    V_1490! = A_1752!(1, 0)   '@39bde
+L_39c06:
+    IF NOT (V_19f4! = 3.0 OR V_19f4! = 1.0) THEN GOTO L_3a45b   '@39c06 DS:3188,31b8
+    V_14a8! = V_1490! - FX##(V_1a48!) * V_1a08! * 0.800000011920928955078125##   '@39c44 DS:3aba
+    V_14ac! = 0.0   '@39c68 DS:31ae
+    CALL MIXT_082a_Maior(V_14a8!, V_14ac!, V_14b0!)   '@39c73
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    V_14a8! = V_14a4!   '@39da1
-    V_14ac! = FX##(V_1a3c!) * V_19fc! * 0.800000011920928955078125## / 15.0   '@39dad DS:3a66,3aa6
-    V_14b0! = FX##(V_1484!) / 25.0   '@39dc8 DS:3aaa
-    CALL MIXT_082a_Maior(V_14ac!, V_14b0!, V_14b4!)   '@39dd8
+    V_14b4! = V_14b0!   '@39c85
+    V_14b8! = FX##(V_1a48!) * V_1a08! * 0.800000011920928955078125## / 15.0   '@39c91 DS:3a7a,3aba
+    V_14bc! = FX##(V_1490!) / 25.0   '@39cac DS:3abe
+    CALL MIXT_082a_Maior(V_14b8!, V_14bc!, V_14c0!)   '@39cbc
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    V_14b8! = -V_14b4!   '@39dea
-    V_1a0c! = V_1484!   '@39df9
-    GOTO L_3a524_v   '@39df9
-L_39e00:
-    V_11f2! = V_1a0c!   '@39e00
-    V_11f6! = -1.0   '@39e11 DS:35a0
-L_39e27:
-    V_1230! = FX##(V_1480!) + 1.0   '@39e2c DS:31a8
-    V_122c! = FX##(V_1480!) + 1.0   '@39e42 DS:31a8
-    V_14bc! = A_17fe!(0, 0)   '@39e58
-    FOR V_1a14! = 1.0 TO V_14bc!   '@39e79 DS:31a8
-    IF NOT (A_17fe!(RT_CINT%(FX##(V_1a14!) + 1.0), 1) <= V_11f2! AND A_17fe!(RT_CINT%(FX##(V_1a14!)), 1) > V_11f2! OR A_17fe!(RT_CINT%(FX##(V_1a14!) + 1.0), 1) >= V_11f2! AND A_17fe!(RT_CINT%(FX##(V_1a14!)), 1) < V_11f2!) THEN GOTO L_3a098   '@39e80 DS:31a8
-    V_11ee! = (FX##(V_11f2!) - A_17fe!(RT_CINT%(FX##(V_1a14!)), 1)) * (FX##(A_17fe!(RT_CINT%(FX##(V_1a14!) + 1.0), 0)) - A_17fe!(RT_CINT%(FX##(V_1a14!)), 0)) / (FX##(A_17fe!(RT_CINT%(FX##(V_1a14!) + 1.0), 1)) - A_17fe!(RT_CINT%(FX##(V_1a14!)), 1)) + A_17fe!(RT_CINT%(FX##(V_1a14!)), 0)   '@39f6c DS:31a8
-    IF NOT (V_11ee! < V_122c! AND V_11ee! > V_11f6!) THEN GOTO L_3a093   '@3a044
-    V_122c! = V_11ee!   '@3a082
-L_3a093:
-L_3a098:
+    V_14c4! = -V_14c0!   '@39cce
+    V_1a18! = V_1490!   '@39cdd
+    GOTO L_3a408_v   '@39cdd
+L_39ce4:
+    V_11f2! = V_1a18!   '@39ce4
+    V_11f6! = -1.0   '@39cf5 DS:35b0
+L_39d0b:
+    V_1230! = FX##(V_148c!) + 1.0   '@39d10 DS:31b8
+    V_122c! = FX##(V_148c!) + 1.0   '@39d26 DS:31b8
+    V_14c8! = A_180a!(0, 0)   '@39d3c
+    FOR V_1a20! = 1.0 TO V_14c8!   '@39d5d DS:31b8
+    IF NOT (A_180a!(RT_CINT%(FX##(V_1a20!) + 1.0), 1) <= V_11f2! AND A_180a!(RT_CINT%(FX##(V_1a20!)), 1) > V_11f2! OR A_180a!(RT_CINT%(FX##(V_1a20!) + 1.0), 1) >= V_11f2! AND A_180a!(RT_CINT%(FX##(V_1a20!)), 1) < V_11f2!) THEN GOTO L_39f7c   '@39d64 DS:31b8
+    V_11ee! = (FX##(V_11f2!) - A_180a!(RT_CINT%(FX##(V_1a20!)), 1)) * (FX##(A_180a!(RT_CINT%(FX##(V_1a20!) + 1.0), 0)) - A_180a!(RT_CINT%(FX##(V_1a20!)), 0)) / (FX##(A_180a!(RT_CINT%(FX##(V_1a20!) + 1.0), 1)) - A_180a!(RT_CINT%(FX##(V_1a20!)), 1)) + A_180a!(RT_CINT%(FX##(V_1a20!)), 0)   '@39e50 DS:31b8
+    IF NOT (V_11ee! < V_122c! AND V_11ee! > V_11f6!) THEN GOTO L_39f77   '@39f28
+    V_122c! = V_11ee!   '@39f66
+L_39f77:
+L_39f7c:
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a14!   '@3a098 DS:31a8
-    V_14c0! = A_17fe!(0, 0)   '@3a0c4
-    FOR V_1a14! = 1.0 TO V_14c0!   '@3a0e5 DS:31a8
-    IF NOT (A_17fe!(RT_CINT%(FX##(V_1a14!) + 1.0), 1) <= V_11f2! AND A_17fe!(RT_CINT%(FX##(V_1a14!)), 1) > V_11f2! OR A_17fe!(RT_CINT%(FX##(V_1a14!) + 1.0), 1) >= V_11f2! AND A_17fe!(RT_CINT%(FX##(V_1a14!)), 1) < V_11f2!) THEN GOTO L_3a304   '@3a0ec DS:31a8
-    V_11ee! = (FX##(V_11f2!) - A_17fe!(RT_CINT%(FX##(V_1a14!)), 1)) * (FX##(A_17fe!(RT_CINT%(FX##(V_1a14!) + 1.0), 0)) - A_17fe!(RT_CINT%(FX##(V_1a14!)), 0)) / (FX##(A_17fe!(RT_CINT%(FX##(V_1a14!) + 1.0), 1)) - A_17fe!(RT_CINT%(FX##(V_1a14!)), 1)) + A_17fe!(RT_CINT%(FX##(V_1a14!)), 0)   '@3a1d8 DS:31a8
-    IF NOT (V_11ee! < V_1230! AND V_11ee! > V_122c!) THEN GOTO L_3a2ff   '@3a2b0
-    V_1230! = V_11ee!   '@3a2ee
-L_3a2ff:
-L_3a304:
+    NEXT V_1a20!   '@39f7c DS:31b8
+    V_14cc! = A_180a!(0, 0)   '@39fa8
+    FOR V_1a20! = 1.0 TO V_14cc!   '@39fc9 DS:31b8
+    IF NOT (A_180a!(RT_CINT%(FX##(V_1a20!) + 1.0), 1) <= V_11f2! AND A_180a!(RT_CINT%(FX##(V_1a20!)), 1) > V_11f2! OR A_180a!(RT_CINT%(FX##(V_1a20!) + 1.0), 1) >= V_11f2! AND A_180a!(RT_CINT%(FX##(V_1a20!)), 1) < V_11f2!) THEN GOTO L_3a1e8   '@39fd0 DS:31b8
+    V_11ee! = (FX##(V_11f2!) - A_180a!(RT_CINT%(FX##(V_1a20!)), 1)) * (FX##(A_180a!(RT_CINT%(FX##(V_1a20!) + 1.0), 0)) - A_180a!(RT_CINT%(FX##(V_1a20!)), 0)) / (FX##(A_180a!(RT_CINT%(FX##(V_1a20!) + 1.0), 1)) - A_180a!(RT_CINT%(FX##(V_1a20!)), 1)) + A_180a!(RT_CINT%(FX##(V_1a20!)), 0)   '@3a0bc DS:31b8
+    IF NOT (V_11ee! < V_1230! AND V_11ee! > V_122c!) THEN GOTO L_3a1e3   '@3a194
+    V_1230! = V_11ee!   '@3a1d2
+L_3a1e3:
+L_3a1e8:
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a14!   '@3a304 DS:31a8
-    IF NOT (FX##(V_1480!) + 1.0 > FX##(V_1230!) AND FX##(V_1480!) + 1.0 > FX##(V_122c!)) THEN GOTO L_3a514   '@3a330 DS:31a8
-    V_14c4! = V_1230!   '@3a378
-    V_14c8! = FX##(V_1480!) / 25.0   '@3a38a DS:3aaa
-    V_1a14! = V_122c!   '@3a39b
-    GOTO L_3a4ab_v   '@3a39b
-L_3a3a2:
-    V_1a04! = (FX##(V_1a14!) + V_19bc!) * RT_COS##(FX##(V_0e5a!) * V_19f4! / 180.0) - (FX##(V_11f2!) + V_19c0!) * RT_SIN##(FX##(V_0e5a!) * V_19f4! / 180.0)   '@3a3a2 DS:36ae
-    V_1a08! = (FX##(V_1a14!) + V_19bc!) * RT_SIN##(FX##(V_0e5a!) * V_19f4! / 180.0) + (FX##(V_11f2!) + V_19c0!) * RT_COS##(FX##(V_0e5a!) * V_19f4! / 180.0)   '@3a3f7 DS:36ae
-    RT_PSET RT_SNG!(FX##(V_1a04!) * V_1ace! + V_143c!), RT_SNG!(V_1440! - FX##(V_1a08!) * V_1a00!), 0, 0   '@3a44c
-L_3a4aa:
-    V_1a14! = FX##(V_1a14!) + V_14c8!   '@3a4ab
-L_3a4ab_v:   ' juncao: valor vindo dos GOTO 'leva'
-    IF NOT (V_14c8! < 0.0) THEN GOTO L_3a4e0   '@3a4b2 DS:319e
+    NEXT V_1a20!   '@3a1e8 DS:31b8
+    IF NOT (FX##(V_148c!) + 1.0 > FX##(V_1230!) AND FX##(V_148c!) + 1.0 > FX##(V_122c!)) THEN GOTO L_3a3f8   '@3a214 DS:31b8
+    V_14d0! = V_1230!   '@3a25c
+    V_14d4! = FX##(V_148c!) / 25.0   '@3a26e DS:3abe
+    V_1a20! = V_122c!   '@3a27f
+    GOTO L_3a38f_v   '@3a27f
+L_3a286:
+    V_1a10! = (FX##(V_1a20!) + V_19c8!) * RT_COS##(FX##(V_0e5a!) * V_1a00! / 180.0) - (FX##(V_11f2!) + V_19cc!) * RT_SIN##(FX##(V_0e5a!) * V_1a00! / 180.0)   '@3a286 DS:36be
+    V_1a14! = (FX##(V_1a20!) + V_19c8!) * RT_SIN##(FX##(V_0e5a!) * V_1a00! / 180.0) + (FX##(V_11f2!) + V_19cc!) * RT_COS##(FX##(V_0e5a!) * V_1a00! / 180.0)   '@3a2db DS:36be
+    RT_PSET RT_SNG!(FX##(V_1a10!) * V_1ada! + V_1448!), RT_SNG!(V_144c! - FX##(V_1a14!) * V_1a0c!), 0, 0   '@3a330
+L_3a38e:
+    V_1a20! = FX##(V_1a20!) + V_14d4!   '@3a38f
+L_3a38f_v:   ' juncao: valor vindo dos GOTO 'leva'
+    IF NOT (V_14d4! < 0.0) THEN GOTO L_3a3c4   '@3a396 DS:31ae
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    IF NOT (V_1a14! < V_14c4!) THEN GOTO L_3a3a2   '@3a4c8
-    GOTO L_3a4f6   '@3a4dd
-L_3a4e0:
+    IF NOT (V_1a20! < V_14d0!) THEN GOTO L_3a286   '@3a3ac
+    GOTO L_3a3da   '@3a3c1
+L_3a3c4:
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    IF NOT (V_1a14! > V_14c4!) THEN GOTO L_3a3a2   '@3a4e1
-L_3a4f6:
-    V_11f6! = V_1230!   '@3a4f6
+    IF NOT (V_1a20! > V_14d0!) THEN GOTO L_3a286   '@3a3c5
+L_3a3da:
+    V_11f6! = V_1230!   '@3a3da
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    GOTO L_39e27   '@3a507
-L_3a514:
-L_3a523:
-    V_1a0c! = FX##(V_1a0c!) + V_14b8!   '@3a524
-L_3a524_v:   ' juncao: valor vindo dos GOTO 'leva'
-    IF NOT (V_14b8! < 0.0) THEN GOTO L_3a559   '@3a52b DS:319e
+    GOTO L_39d0b   '@3a3eb
+L_3a3f8:
+L_3a407:
+    V_1a18! = FX##(V_1a18!) + V_14c4!   '@3a408
+L_3a408_v:   ' juncao: valor vindo dos GOTO 'leva'
+    IF NOT (V_14c4! < 0.0) THEN GOTO L_3a43d   '@3a40f DS:31ae
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    IF NOT (V_1a0c! < V_14a8!) THEN GOTO L_39e00   '@3a541
-    GOTO L_3a56f   '@3a556
-L_3a559:
+    IF NOT (V_1a18! < V_14b4!) THEN GOTO L_39ce4   '@3a425
+    GOTO L_3a453   '@3a43a
+L_3a43d:
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    IF NOT (V_1a0c! > V_14a8!) THEN GOTO L_39e00   '@3a55a
-L_3a56f:
-    GOTO L_3a8f8   '@3a56f
-L_3a577:
-    V_14cc! = V_1484! - FX##(V_1a3c!) * V_19fc! * 0.800000011920928955078125##   '@3a577 DS:3aa6
-    V_14d0! = 0.0   '@3a59b DS:319e
-    CALL MIXT_082a_Maior(V_14cc!, V_14d0!, V_14d4!)   '@3a5a6
+    IF NOT (V_1a18! > V_14b4!) THEN GOTO L_39ce4   '@3a43e
+L_3a453:
+    GOTO L_3a7dc   '@3a453
+L_3a45b:
+    V_14d8! = V_1490! - FX##(V_1a48!) * V_1a08! * 0.800000011920928955078125##   '@3a45b DS:3aba
+    V_14dc! = 0.0   '@3a47f DS:31ae
+    CALL MIXT_082a_Maior(V_14d8!, V_14dc!, V_14e0!)   '@3a48a
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    V_14d8! = V_14d4!   '@3a5b8
-    V_14dc! = -V_1a3c! * FX##(V_19fc!) * 0.800000011920928955078125## / 15.0   '@3a5c4 DS:3a66,3aa6
-    V_1a0c! = V_1484!   '@3a5e2
-    GOTO L_3a8a8_v   '@3a5e2
-L_3a5ea:
-    V_14e0! = V_1480! - FX##(V_1480!) / 50.0   '@3a5ea DS:3aae
-    V_14e4! = FX##(V_1480!) / 25.0   '@3a609 DS:3aaa
-    V_1a1c! = FX##(V_1480!) / 50.0   '@3a61a DS:3aae
-    GOTO L_3a84d_v   '@3a61a
-L_3a626:
-    V_11ee! = V_1a1c!   '@3a626
-    V_11f2! = V_1a0c!   '@3a637
-    IF NOT (RT_SQR##(RT_POT##((V_11ee! - FX##(V_1a50!) / 2.0), (2.0)) + RT_POT##((V_11f2! - FX##(V_1a50!) / 2.0), (2.0))) > FX##(V_1a50!) / 2.0) THEN GOTO L_3a6b6   '@3a648 DS:33ee
-    V_11ee! = 0.0   '@3a6a5 DS:319e
-L_3a6b6:
-    IF NOT (RT_SQR##(RT_POT##((V_11ee! - FX##(V_1a50!) / 2.0), (2.0)) + RT_POT##((V_11f2! - FX##(V_1a50!) / 2.0), (2.0))) < FX##(V_1a58!) / 2.0) THEN GOTO L_3a724   '@3a6b6 DS:33ee
-    V_11ee! = 0.0   '@3a713 DS:319e
-L_3a724:
-    IF NOT (V_11ee! > 0.0) THEN GOTO L_3a83d   '@3a724 DS:319e
-    V_1a04! = (FX##(V_11ee!) + V_19bc!) * RT_COS##(FX##(V_0e5a!) * V_19f4! / 180.0) - (FX##(V_11f2!) + V_19c0!) * RT_SIN##(FX##(V_0e5a!) * V_19f4! / 180.0)   '@3a73f DS:36ae
-    V_1a08! = (FX##(V_11ee!) + V_19bc!) * RT_SIN##(FX##(V_0e5a!) * V_19f4! / 180.0) + (FX##(V_11f2!) + V_19c0!) * RT_COS##(FX##(V_0e5a!) * V_19f4! / 180.0)   '@3a794 DS:36ae
-    RT_PSET RT_SNG!(FX##(V_1a04!) * V_1ace! + V_143c!), RT_SNG!(V_1440! - FX##(V_1a08!) * V_1a00!), 0, 0   '@3a7e9
-L_3a83d:
-L_3a84c:
-    V_1a1c! = FX##(V_1a1c!) + V_14e4!   '@3a84d
-L_3a84d_v:   ' juncao: valor vindo dos GOTO 'leva'
-    IF NOT (V_14e4! < 0.0) THEN GOTO L_3a882   '@3a854 DS:319e
+    V_14e4! = V_14e0!   '@3a49c
+    V_14e8! = -V_1a48! * FX##(V_1a08!) * 0.800000011920928955078125## / 15.0   '@3a4a8 DS:3a7a,3aba
+    V_1a18! = V_1490!   '@3a4c6
+    GOTO L_3a78c_v   '@3a4c6
+L_3a4ce:
+    V_14ec! = V_148c! - FX##(V_148c!) / 50.0   '@3a4ce DS:3ac2
+    V_14f0! = FX##(V_148c!) / 25.0   '@3a4ed DS:3abe
+    V_1a28! = FX##(V_148c!) / 50.0   '@3a4fe DS:3ac2
+    GOTO L_3a731_v   '@3a4fe
+L_3a50a:
+    V_11ee! = V_1a28!   '@3a50a
+    V_11f2! = V_1a18!   '@3a51b
+    IF NOT (RT_SQR##(RT_POT##((V_11ee! - FX##(V_1a5c!) / 2.0), (2.0)) + RT_POT##((V_11f2! - FX##(V_1a5c!) / 2.0), (2.0))) > FX##(V_1a5c!) / 2.0) THEN GOTO L_3a59a   '@3a52c DS:33fe
+    V_11ee! = 0.0   '@3a589 DS:31ae
+L_3a59a:
+    IF NOT (RT_SQR##(RT_POT##((V_11ee! - FX##(V_1a5c!) / 2.0), (2.0)) + RT_POT##((V_11f2! - FX##(V_1a5c!) / 2.0), (2.0))) < FX##(V_1a64!) / 2.0) THEN GOTO L_3a608   '@3a59a DS:33fe
+    V_11ee! = 0.0   '@3a5f7 DS:31ae
+L_3a608:
+    IF NOT (V_11ee! > 0.0) THEN GOTO L_3a721   '@3a608 DS:31ae
+    V_1a10! = (FX##(V_11ee!) + V_19c8!) * RT_COS##(FX##(V_0e5a!) * V_1a00! / 180.0) - (FX##(V_11f2!) + V_19cc!) * RT_SIN##(FX##(V_0e5a!) * V_1a00! / 180.0)   '@3a623 DS:36be
+    V_1a14! = (FX##(V_11ee!) + V_19c8!) * RT_SIN##(FX##(V_0e5a!) * V_1a00! / 180.0) + (FX##(V_11f2!) + V_19cc!) * RT_COS##(FX##(V_0e5a!) * V_1a00! / 180.0)   '@3a678 DS:36be
+    RT_PSET RT_SNG!(FX##(V_1a10!) * V_1ada! + V_1448!), RT_SNG!(V_144c! - FX##(V_1a14!) * V_1a0c!), 0, 0   '@3a6cd
+L_3a721:
+L_3a730:
+    V_1a28! = FX##(V_1a28!) + V_14f0!   '@3a731
+L_3a731_v:   ' juncao: valor vindo dos GOTO 'leva'
+    IF NOT (V_14f0! < 0.0) THEN GOTO L_3a766   '@3a738 DS:31ae
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    IF NOT (V_1a1c! < V_14e0!) THEN GOTO L_3a626   '@3a86a
-    GOTO L_3a898   '@3a87f
-L_3a882:
+    IF NOT (V_1a28! < V_14ec!) THEN GOTO L_3a50a   '@3a74e
+    GOTO L_3a77c   '@3a763
+L_3a766:
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    IF NOT (V_1a1c! > V_14e0!) THEN GOTO L_3a626   '@3a883
-L_3a898:
-L_3a8a7:
-    V_1a0c! = FX##(V_1a0c!) + V_14dc!   '@3a8a8
-L_3a8a8_v:   ' juncao: valor vindo dos GOTO 'leva'
-    IF NOT (V_14dc! < 0.0) THEN GOTO L_3a8dd   '@3a8af DS:319e
+    IF NOT (V_1a28! > V_14ec!) THEN GOTO L_3a50a   '@3a767
+L_3a77c:
+L_3a78b:
+    V_1a18! = FX##(V_1a18!) + V_14e8!   '@3a78c
+L_3a78c_v:   ' juncao: valor vindo dos GOTO 'leva'
+    IF NOT (V_14e8! < 0.0) THEN GOTO L_3a7c1   '@3a793 DS:31ae
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    IF NOT (V_1a0c! < V_14d8!) THEN GOTO L_3a5ea   '@3a8c5
-    GOTO L_3a8f3   '@3a8da
-L_3a8dd:
+    IF NOT (V_1a18! < V_14e4!) THEN GOTO L_3a4ce   '@3a7a9
+    GOTO L_3a7d7   '@3a7be
+L_3a7c1:
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    IF NOT (V_1a0c! > V_14d8!) THEN GOTO L_3a5ea   '@3a8de
-L_3a8f3:
-L_3a8f8:
-    V_1a04! = (-V_1480! * 0.1500000059604644775390625## + V_19bc!) * RT_COS##(FX##(V_0e5a!) * V_19f4! / 180.0) - (V_1484! - FX##(V_1a3c!) * V_19fc! + V_19c0!) * RT_SIN##(FX##(V_0e5a!) * V_19f4! / 180.0)   '@3a8f8 DS:36ae,3ab2
-    V_1a08! = (-V_1480! * 0.1500000059604644775390625## + V_19bc!) * RT_SIN##(FX##(V_0e5a!) * V_19f4! / 180.0) + (V_1484! - FX##(V_1a3c!) * V_19fc! + V_19c0!) * RT_COS##(FX##(V_0e5a!) * V_19f4! / 180.0)   '@3a962 DS:36ae,3ab2
-    RT_PSET RT_SNG!(FX##(V_1a04!) * V_1ace! + V_143c!), RT_SNG!(V_1440! - FX##(V_1a08!) * V_1a00!), 0, 0   '@3a9cc
-    V_1a04! = (V_1480! * 1.14999997615814208984375## + V_19bc!) * RT_COS##(FX##(V_0e5a!) * V_19f4! / 180.0) - (V_1484! - FX##(V_1a3c!) * V_19fc! + V_19c0!) * RT_SIN##(FX##(V_0e5a!) * V_19f4! / 180.0)   '@3aa10 DS:34e8,36ae
-    V_1a08! = (V_1480! * 1.14999997615814208984375## + V_19bc!) * RT_SIN##(FX##(V_0e5a!) * V_19f4! / 180.0) + (V_1484! - FX##(V_1a3c!) * V_19fc! + V_19c0!) * RT_COS##(FX##(V_0e5a!) * V_19f4! / 180.0)   '@3aa77 DS:34e8,36ae
-    RT_LINE 0, 0, RT_SNG!(FX##(V_1a04!) * V_1ace! + V_143c!), RT_SNG!(V_1440! - FX##(V_1a08!) * V_1a00!), 72, RT_CINT%(FX##(V_1aa0!)), -3856   '@3aade
-    V_1a04! = (FX##(V_1480!) * 0.75 + V_19bc!) * RT_COS##(FX##(V_0e5a!) * V_19f4! / 180.0) - (V_1484! - FX##(V_1a3c!) * V_19fc! + V_19c0!) * RT_SIN##(FX##(V_0e5a!) * V_19f4! / 180.0)   '@3ab34 DS:36ae,3ab6
-    V_1a08! = (FX##(V_1480!) * 0.75 + V_19bc!) * RT_SIN##(FX##(V_0e5a!) * V_19f4! / 180.0) + (V_1484! - FX##(V_1a3c!) * V_19fc! + V_19c0!) * RT_COS##(FX##(V_0e5a!) * V_19f4! / 180.0)   '@3ab9b DS:36ae,3ab6
-    V_14e8! = FX##(V_1a04!) * V_1ace! + V_143c!   '@3ac02
-    V_14ec! = V_1440! - FX##(V_1a08!) * V_1a00!   '@3ac1e
-    V_14f0$ = "ln"   '@3ac36 DS:3aba
-    V_14f4$ = "CGA"   '@3ac43 DS:3a8c
-    CALL MIXT_08c4_TextoGrafico(V_14e8!, V_14ec!, V_14f0$, V_14f4$)   '@3ac50
+    IF NOT (V_1a18! > V_14e4!) THEN GOTO L_3a4ce   '@3a7c2
+L_3a7d7:
+L_3a7dc:
+    V_1a10! = (-V_148c! * 0.1500000059604644775390625## + V_19c8!) * RT_COS##(FX##(V_0e5a!) * V_1a00! / 180.0) - (V_1490! - FX##(V_1a48!) * V_1a08! + V_19cc!) * RT_SIN##(FX##(V_0e5a!) * V_1a00! / 180.0)   '@3a7dc DS:36be,3ac6
+    V_1a14! = (-V_148c! * 0.1500000059604644775390625## + V_19c8!) * RT_SIN##(FX##(V_0e5a!) * V_1a00! / 180.0) + (V_1490! - FX##(V_1a48!) * V_1a08! + V_19cc!) * RT_COS##(FX##(V_0e5a!) * V_1a00! / 180.0)   '@3a846 DS:36be,3ac6
+    RT_PSET RT_SNG!(FX##(V_1a10!) * V_1ada! + V_1448!), RT_SNG!(V_144c! - FX##(V_1a14!) * V_1a0c!), 0, 0   '@3a8b0
+    V_1a10! = (V_148c! * 1.14999997615814208984375## + V_19c8!) * RT_COS##(FX##(V_0e5a!) * V_1a00! / 180.0) - (V_1490! - FX##(V_1a48!) * V_1a08! + V_19cc!) * RT_SIN##(FX##(V_0e5a!) * V_1a00! / 180.0)   '@3a8f4 DS:34f8,36be
+    V_1a14! = (V_148c! * 1.14999997615814208984375## + V_19c8!) * RT_SIN##(FX##(V_0e5a!) * V_1a00! / 180.0) + (V_1490! - FX##(V_1a48!) * V_1a08! + V_19cc!) * RT_COS##(FX##(V_0e5a!) * V_1a00! / 180.0)   '@3a95b DS:34f8,36be
+    RT_LINE 0, 0, RT_SNG!(FX##(V_1a10!) * V_1ada! + V_1448!), RT_SNG!(V_144c! - FX##(V_1a14!) * V_1a0c!), 72, RT_CINT%(FX##(V_1aac!)), -3856   '@3a9c2
+    V_1a10! = (FX##(V_148c!) * 0.75 + V_19c8!) * RT_COS##(FX##(V_0e5a!) * V_1a00! / 180.0) - (V_1490! - FX##(V_1a48!) * V_1a08! + V_19cc!) * RT_SIN##(FX##(V_0e5a!) * V_1a00! / 180.0)   '@3aa18 DS:36be,3aca
+    V_1a14! = (FX##(V_148c!) * 0.75 + V_19c8!) * RT_SIN##(FX##(V_0e5a!) * V_1a00! / 180.0) + (V_1490! - FX##(V_1a48!) * V_1a08! + V_19cc!) * RT_COS##(FX##(V_0e5a!) * V_1a00! / 180.0)   '@3aa7f DS:36be,3aca
+    V_14f4! = FX##(V_1a10!) * V_1ada! + V_1448!   '@3aae6
+    V_14f8! = V_144c! - FX##(V_1a14!) * V_1a0c!   '@3ab02
+    V_14fc$ = "ln"   '@3ab1a DS:3ace
+    V_1500$ = "CGA"   '@3ab27 DS:3aa0
+    CALL MIXT_08c4_TextoGrafico(V_14f4!, V_14f8!, V_14fc$, V_1500$)   '@3ab34
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    ' @3ac65 libera strings locais (V_14f0)
-    ' @3ac6e libera strings locais (V_14f4)
-    IF NOT (V_19e8! = 3.0 OR V_19e8! = 1.0) THEN GOTO L_3ad67   '@3ac77 DS:3178,31a8
-    V_1480! = (FX##(V_19c8!) + V_19bc!) * RT_COS##(FX##(V_0e5a!) * V_19f4! / 180.0) - (FX##(V_19c4!) + V_19c0!) * RT_SIN##(FX##(V_0e5a!) * V_19f4! / 180.0)   '@3acb5 DS:36ae
-    V_1484! = (FX##(V_19c8!) + V_19bc!) * RT_SIN##(FX##(V_0e5a!) * V_19f4! / 180.0) + (FX##(V_19c4!) + V_19c0!) * RT_COS##(FX##(V_0e5a!) * V_19f4! / 180.0)   '@3ad0a DS:36ae
-    GOTO L_3adbc   '@3ad5f
-L_3ad67:
-    V_1480! = FX##(A_1746!(1, 0)) / 2.0   '@3ad67 DS:33ee
-    V_1484! = FX##(A_1746!(1, 0)) / 2.0   '@3ad8f DS:33ee
-L_3adbc:
-    RT_LINE RT_SNG!(FX##(V_1480!) * V_1ace! - 15.0 + V_143c!), RT_SNG!(V_1440! - FX##(V_1484!) * V_1a00!), RT_SNG!(FX##(V_1480!) * V_1ace! + V_143c! + 15.0), RT_SNG!(V_1440! - FX##(V_1484!) * V_1a00!), 9, RT_CINT%(FX##(V_1aa0!)), 0   '@3adbc DS:3a66,3ac0
-    RT_LINE RT_SNG!(FX##(V_1480!) * V_1ace! + V_143c!), RT_SNG!(V_1440! - FX##(V_1484!) * V_1a00! - 10.0), RT_SNG!(FX##(V_1480!) * V_1ace! + V_143c!), RT_SNG!(V_1440! - FX##(V_1484!) * V_1a00! + 10.0), 9, RT_CINT%(FX##(V_1aa0!)), 0   '@3ae56 DS:3722,3ac4
-    V_199c$ = LTRIM$(STR$(V_1484!))   '@3aef0
-    IF NOT (INSTR(V_199c$, ".") > 0) THEN GOTO L_3af70   '@3af12 DS:3ac8
-    V_199c$ = RT_MID$((V_199c$), (1), (INSTR(V_199c$, ".") + 2)) + CHR$(24)   '@3af2b DS:3ac8
-    GOTO L_3af97   '@3af68
-L_3af70:
-    V_199c$ = V_199c$ + CHR$(24)   '@3af70
-L_3af97:
-    V_14f8! = 10.0   '@3af97 DS:3722
-    V_14fc! = V_1440! - FX##(V_1484!) * V_1a00! + 8.0   '@3afa9 DS:3764
-    V_1500$ = "CGA"   '@3afc6 DS:3a8c
-    CALL MIXT_08c4_TextoGrafico(V_14f8!, V_14fc!, V_199c$, V_1500$)   '@3afd3
+    ' @3ab49 libera strings locais (V_14fc)
+    ' @3ab52 libera strings locais (V_1500)
+    IF NOT (V_19f4! = 3.0 OR V_19f4! = 1.0) THEN GOTO L_3ac4b   '@3ab5b DS:3188,31b8
+    V_148c! = (FX##(V_19d4!) + V_19c8!) * RT_COS##(FX##(V_0e5a!) * V_1a00! / 180.0) - (FX##(V_19d0!) + V_19cc!) * RT_SIN##(FX##(V_0e5a!) * V_1a00! / 180.0)   '@3ab99 DS:36be
+    V_1490! = (FX##(V_19d4!) + V_19c8!) * RT_SIN##(FX##(V_0e5a!) * V_1a00! / 180.0) + (FX##(V_19d0!) + V_19cc!) * RT_COS##(FX##(V_0e5a!) * V_1a00! / 180.0)   '@3abee DS:36be
+    GOTO L_3aca0   '@3ac43
+L_3ac4b:
+    V_148c! = FX##(A_1752!(1, 0)) / 2.0   '@3ac4b DS:33fe
+    V_1490! = FX##(A_1752!(1, 0)) / 2.0   '@3ac73 DS:33fe
+L_3aca0:
+    RT_LINE RT_SNG!(FX##(V_148c!) * V_1ada! - 15.0 + V_1448!), RT_SNG!(V_144c! - FX##(V_1490!) * V_1a0c!), RT_SNG!(FX##(V_148c!) * V_1ada! + V_1448! + 15.0), RT_SNG!(V_144c! - FX##(V_1490!) * V_1a0c!), 9, RT_CINT%(FX##(V_1aac!)), 0   '@3aca0 DS:3a7a,3ad4
+    RT_LINE RT_SNG!(FX##(V_148c!) * V_1ada! + V_1448!), RT_SNG!(V_144c! - FX##(V_1490!) * V_1a0c! - 10.0), RT_SNG!(FX##(V_148c!) * V_1ada! + V_1448!), RT_SNG!(V_144c! - FX##(V_1490!) * V_1a0c! + 10.0), 9, RT_CINT%(FX##(V_1aac!)), 0   '@3ad3a DS:3732,3ad8
+    V_19a8$ = LTRIM$(STR$(V_1490!))   '@3add4
+    IF NOT (INSTR(V_19a8$, ".") > 0) THEN GOTO L_3ae54   '@3adf6 DS:3adc
+    V_19a8$ = RT_MID$((V_19a8$), (1), (INSTR(V_19a8$, ".") + 2)) + CHR$(24)   '@3ae0f DS:3adc
+    GOTO L_3ae7b   '@3ae4c
+L_3ae54:
+    V_19a8$ = V_19a8$ + CHR$(24)   '@3ae54
+L_3ae7b:
+    V_1504! = 10.0   '@3ae7b DS:3732
+    V_1508! = V_144c! - FX##(V_1490!) * V_1a0c! + 8.0   '@3ae8d DS:3774
+    V_150c$ = "CGA"   '@3aeaa DS:3aa0
+    CALL MIXT_08c4_TextoGrafico(V_1504!, V_1508!, V_19a8$, V_150c$)   '@3aeb7
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    ' @3afe8 libera strings locais (V_1500)
-    V_199c$ = LTRIM$(STR$(V_1480!))   '@3aff1
-    IF NOT (INSTR(V_199c$, ".") > 0) THEN GOTO L_3b071   '@3b013 DS:3ac8
-    V_199c$ = RT_MID$((V_199c$), (1), (INSTR(V_199c$, ".") + 2)) + CHR$(26)   '@3b02c DS:3ac8
-    GOTO L_3b098   '@3b069
-L_3b071:
-    V_199c$ = V_199c$ + CHR$(26)   '@3b071
-L_3b098:
-    V_1504! = FX##(V_1480!) * V_1ace! - LEN(V_199c$) * 8 + V_143c!   '@3b098
-    V_1508! = 196.0   '@3b0cb DS:3ace
-    V_150c$ = "CGA"   '@3b0d6 DS:3a8c
-    CALL MIXT_08c4_TextoGrafico(V_1504!, V_1508!, V_199c$, V_150c$)   '@3b0e3
+    ' @3aecc libera strings locais (V_150c)
+    V_19a8$ = LTRIM$(STR$(V_148c!))   '@3aed5
+    IF NOT (INSTR(V_19a8$, ".") > 0) THEN GOTO L_3af55   '@3aef7 DS:3adc
+    V_19a8$ = RT_MID$((V_19a8$), (1), (INSTR(V_19a8$, ".") + 2)) + CHR$(26)   '@3af10 DS:3adc
+    GOTO L_3af7c   '@3af4d
+L_3af55:
+    V_19a8$ = V_19a8$ + CHR$(26)   '@3af55
+L_3af7c:
+    V_1510! = FX##(V_148c!) * V_1ada! - LEN(V_19a8$) * 8 + V_1448!   '@3af7c
+    V_1514! = 196.0   '@3afaf DS:3ae2
+    V_1518$ = "CGA"   '@3afba DS:3aa0
+    CALL MIXT_08c4_TextoGrafico(V_1510!, V_1514!, V_19a8$, V_1518$)   '@3afc7
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    ' @3b0f8 libera strings locais (V_150c)
-    V_1510! = ABS(FX##(V_119a!))   '@3b101
-    V_1514! = ABS(FX##(V_11b6!) + V_11be! + V_11c6!) * 100.0 + 0.001000000047497451305389404296875##   '@3b116 DS:3638,3ad2
-    CALL MIXT_082a_Maior(V_1510!, V_1514!, V_1518!)   '@3b138
+    ' @3afdc libera strings locais (V_1518)
+    V_151c! = ABS(FX##(V_119a!))   '@3afe5
+    V_1520! = ABS(FX##(V_11b6!) + V_11be! + V_11c6!) * 100.0 + 0.001000000047497451305389404296875##   '@3affa DS:3648,3ae6
+    CALL MIXT_082a_Maior(V_151c!, V_1520!, V_1524!)   '@3b01c
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    V_1a04! = V_1518!   '@3b14a
-    IF NOT (V_11b6! >= 0.0) THEN GOTO L_3b1ad   '@3b155 DS:319e
-    V_1a04! = (630.0 - (FX##(V_1480!) * V_1ace! + V_143c!)) / (FX##(V_1ace!) * V_1a04!) * V_1ab8!   '@3b170 DS:3ad6
-    GOTO L_3b1e4   '@3b1a5
-L_3b1ad:
-    V_1a04! = (FX##(V_1480!) * V_1ace! - 10.0 + V_143c!) / (FX##(V_1ace!) * V_1a04!) * V_1ab8!   '@3b1ad DS:3ac4
-L_3b1e4:
-    V_151c! = ABS(FX##(V_119e!))   '@3b1e4
-    V_1520! = ABS(FX##(V_11ba!) + V_11c2! + V_11ca!) * 100.0 + 0.001000000047497451305389404296875##   '@3b1f9 DS:3638,3ad2
-    CALL MIXT_082a_Maior(V_151c!, V_1520!, V_1524!)   '@3b21b
+    V_1a10! = V_1524!   '@3b02e
+    IF NOT (V_11b6! >= 0.0) THEN GOTO L_3b091   '@3b039 DS:31ae
+    V_1a10! = (630.0 - (FX##(V_148c!) * V_1ada! + V_1448!)) / (FX##(V_1ada!) * V_1a10!) * V_1ac4!   '@3b054 DS:3aea
+    GOTO L_3b0c8   '@3b089
+L_3b091:
+    V_1a10! = (FX##(V_148c!) * V_1ada! - 10.0 + V_1448!) / (FX##(V_1ada!) * V_1a10!) * V_1ac4!   '@3b091 DS:3ad8
+L_3b0c8:
+    V_1528! = ABS(FX##(V_119e!))   '@3b0c8
+    V_152c! = ABS(FX##(V_11ba!) + V_11c2! + V_11ca!) * 100.0 + 0.001000000047497451305389404296875##   '@3b0dd DS:3648,3ae6
+    CALL MIXT_082a_Maior(V_1528!, V_152c!, V_1530!)   '@3b0ff
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    V_1a08! = V_1524!   '@3b22d
-    IF NOT (V_11ba! >= 0.0) THEN GOTO L_3b290   '@3b238 DS:319e
-    V_1a08! = (V_1440! - FX##(V_1484!) * V_1a00! - 10.0) / (FX##(V_1a00!) * V_1a08!) * V_1ab8!   '@3b253 DS:3ac4
-    GOTO L_3b2cd   '@3b288
-L_3b290:
-    V_1a08! = (190.0 - (V_1440! - FX##(V_1484!) * V_1a00!)) / (FX##(V_1a00!) * V_1a08!) * V_1ab8!   '@3b290 DS:3ada
-L_3b2cd:
-    CALL MIXT_0877_Menor(V_1a04!, V_1a08!, V_1528!)   '@3b2cd
+    V_1a14! = V_1530!   '@3b111
+    IF NOT (V_11ba! >= 0.0) THEN GOTO L_3b174   '@3b11c DS:31ae
+    V_1a14! = (V_144c! - FX##(V_1490!) * V_1a0c! - 10.0) / (FX##(V_1a0c!) * V_1a14!) * V_1ac4!   '@3b137 DS:3ad8
+    GOTO L_3b1b1   '@3b16c
+L_3b174:
+    V_1a14! = (190.0 - (V_144c! - FX##(V_1490!) * V_1a0c!)) / (FX##(V_1a0c!) * V_1a14!) * V_1ac4!   '@3b174 DS:3aee
+L_3b1b1:
+    CALL MIXT_0877_Menor(V_1a10!, V_1a14!, V_1534!)   '@3b1b1
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    V_1a1c! = V_1528!   '@3b2e4
-    RT_PSET RT_SNG!(FX##(V_1480!) * V_1ace! + V_143c!), RT_SNG!(V_1440! - FX##(V_1484!) * V_1a00!), 0, 0   '@3b2ef
-    IF NOT (V_11ba! <> 0.0 OR V_11b6! <> 0.0) THEN GOTO L_3b5aa   '@3b333 DS:319e
-    V_1a04! = FX##(V_1480!) * V_1ace! + V_143c! + 100.0 * FX##(V_11b6!) * V_1ace! * V_1a1c! / V_1ab8!   '@3b371 DS:3638
-    V_1a08! = V_1440! - FX##(V_1484!) * V_1a00! - 100.0 * FX##(V_11ba!) * V_1a00! * V_1a1c! / V_1ab8!   '@3b3a8 DS:3638
-    RT_LINE 0, 0, V_1a04!, V_1a08!, 72, RT_CINT%(FX##(V_1a98!)), -256   '@3b3e2
-    RT_LINE RT_SNG!(FX##(V_1a04!) - 4.0), V_1a08!, RT_SNG!(FX##(V_1a04!) + 4.0), V_1a08!, 9, RT_CINT%(FX##(V_1a98!)), 0   '@3b413 DS:359c,3ade
-    RT_LINE V_1a04!, RT_SNG!(FX##(V_1a08!) - 3.0), V_1a04!, RT_SNG!(FX##(V_1a08!) + 3.0), 9, RT_CINT%(FX##(V_1a98!)), 0   '@3b471 DS:3178,3ae2
-    V_152c! = FX##(V_1480!) * V_1ace! + V_143c! + (50.0 * FX##(V_11b6!) * V_1ace! * V_1a1c! / V_1ab8! - 16.0)   '@3b4cf DS:3aae,3ae6
-    V_1530! = V_1440! - FX##(V_1484!) * V_1a00! - 50.0 * FX##(V_11ba!) * V_1a00! * V_1a1c! / V_1ab8! + 6.0   '@3b50c DS:3750,3aae
-    V_1534$ = "Mini"   '@3b545 DS:3aea
-    V_1538$ = "CGA"   '@3b552 DS:3a8c
-    CALL MIXT_08c4_TextoGrafico(V_152c!, V_1530!, V_1534$, V_1538$)   '@3b55f
+    V_1a28! = V_1534!   '@3b1c8
+    RT_PSET RT_SNG!(FX##(V_148c!) * V_1ada! + V_1448!), RT_SNG!(V_144c! - FX##(V_1490!) * V_1a0c!), 0, 0   '@3b1d3
+    IF NOT (V_11ba! <> 0.0 OR V_11b6! <> 0.0) THEN GOTO L_3b48e   '@3b217 DS:31ae
+    V_1a10! = FX##(V_148c!) * V_1ada! + V_1448! + 100.0 * FX##(V_11b6!) * V_1ada! * V_1a28! / V_1ac4!   '@3b255 DS:3648
+    V_1a14! = V_144c! - FX##(V_1490!) * V_1a0c! - 100.0 * FX##(V_11ba!) * V_1a0c! * V_1a28! / V_1ac4!   '@3b28c DS:3648
+    RT_LINE 0, 0, V_1a10!, V_1a14!, 72, RT_CINT%(FX##(V_1aa4!)), -256   '@3b2c6
+    RT_LINE RT_SNG!(FX##(V_1a10!) - 4.0), V_1a14!, RT_SNG!(FX##(V_1a10!) + 4.0), V_1a14!, 9, RT_CINT%(FX##(V_1aa4!)), 0   '@3b2f7 DS:35ac,3af2
+    RT_LINE V_1a10!, RT_SNG!(FX##(V_1a14!) - 3.0), V_1a10!, RT_SNG!(FX##(V_1a14!) + 3.0), 9, RT_CINT%(FX##(V_1aa4!)), 0   '@3b355 DS:3188,3af6
+    V_1538! = FX##(V_148c!) * V_1ada! + V_1448! + (50.0 * FX##(V_11b6!) * V_1ada! * V_1a28! / V_1ac4! - 16.0)   '@3b3b3 DS:3ac2,3afa
+    V_153c! = V_144c! - FX##(V_1490!) * V_1a0c! - 50.0 * FX##(V_11ba!) * V_1a0c! * V_1a28! / V_1ac4! + 6.0   '@3b3f0 DS:3760,3ac2
+    V_1540$ = "Mini"   '@3b429 DS:3afe
+    V_1544$ = "CGA"   '@3b436 DS:3aa0
+    CALL MIXT_08c4_TextoGrafico(V_1538!, V_153c!, V_1540$, V_1544$)   '@3b443
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    ' @3b574 libera strings locais (V_1534)
-    ' @3b57d libera strings locais (V_1538)
-    RT_PSET V_1a04!, V_1a08!, 0, 0   '@3b586
-L_3b5aa:
-    V_1a04! = FX##(V_1480!) * V_1ace! + V_143c! + (FX##(V_11b6!) + V_11be!) * 100.0 * V_1ace! * V_1a1c! / V_1ab8!   '@3b5aa DS:3638
-    V_1a08! = V_1440! - FX##(V_1484!) * V_1a00! - (FX##(V_11ba!) + V_11c2!) * 100.0 * V_1a00! * V_1a1c! / V_1ab8!   '@3b5e6 DS:3638
-    RT_LINE 0, 0, V_1a04!, V_1a08!, 72, RT_CINT%(FX##(V_1a98!)), -3856   '@3b625
-    RT_LINE RT_SNG!(FX##(V_1a04!) - 3.0), V_1a08!, RT_SNG!(FX##(V_1a04!) + 3.0), V_1a08!, 9, RT_CINT%(FX##(V_1a98!)), 0   '@3b656 DS:3178,3ae2
-    RT_LINE V_1a04!, RT_SNG!(FX##(V_1a08!) - 2.0), V_1a04!, RT_SNG!(FX##(V_1a08!) + 2.0), 9, RT_CINT%(FX##(V_1a98!)), 0   '@3b6b4 DS:33ee,3af2
-    V_153c! = FX##(V_1480!) * V_1ace! + V_143c! + ((0.5 * FX##(V_11be!) + V_11b6!) * 100.0 * V_1ace! * V_1a1c! / V_1ab8! - 12.0)   '@3b712 DS:3638,3784,3af6
-    V_1540! = V_1440! - FX##(V_1484!) * V_1a00! - (0.5 * FX##(V_11c2!) + V_11ba!) * 100.0 * V_1a00! * V_1a1c! / V_1ab8! + 6.0   '@3b759 DS:3638,3750,3784
-    V_1544$ = "Mac"   '@3b79c DS:3afa
-    V_1548$ = "CGA"   '@3b7a9 DS:3a8c
-    CALL MIXT_08c4_TextoGrafico(V_153c!, V_1540!, V_1544$, V_1548$)   '@3b7b6
+    ' @3b458 libera strings locais (V_1540)
+    ' @3b461 libera strings locais (V_1544)
+    RT_PSET V_1a10!, V_1a14!, 0, 0   '@3b46a
+L_3b48e:
+    V_1a10! = FX##(V_148c!) * V_1ada! + V_1448! + (FX##(V_11b6!) + V_11be!) * 100.0 * V_1ada! * V_1a28! / V_1ac4!   '@3b48e DS:3648
+    V_1a14! = V_144c! - FX##(V_1490!) * V_1a0c! - (FX##(V_11ba!) + V_11c2!) * 100.0 * V_1a0c! * V_1a28! / V_1ac4!   '@3b4ca DS:3648
+    RT_LINE 0, 0, V_1a10!, V_1a14!, 72, RT_CINT%(FX##(V_1aa4!)), -3856   '@3b509
+    RT_LINE RT_SNG!(FX##(V_1a10!) - 3.0), V_1a14!, RT_SNG!(FX##(V_1a10!) + 3.0), V_1a14!, 9, RT_CINT%(FX##(V_1aa4!)), 0   '@3b53a DS:3188,3af6
+    RT_LINE V_1a10!, RT_SNG!(FX##(V_1a14!) - 2.0), V_1a10!, RT_SNG!(FX##(V_1a14!) + 2.0), 9, RT_CINT%(FX##(V_1aa4!)), 0   '@3b598 DS:33fe,3b06
+    V_1548! = FX##(V_148c!) * V_1ada! + V_1448! + ((0.5 * FX##(V_11be!) + V_11b6!) * 100.0 * V_1ada! * V_1a28! / V_1ac4! - 12.0)   '@3b5f6 DS:3648,3798,3b0a
+    V_154c! = V_144c! - FX##(V_1490!) * V_1a0c! - (0.5 * FX##(V_11c2!) + V_11ba!) * 100.0 * V_1a0c! * V_1a28! / V_1ac4! + 6.0   '@3b63d DS:3648,3760,3798
+    V_1550$ = "Mac"   '@3b680 DS:3b0e
+    V_1554$ = "CGA"   '@3b68d DS:3aa0
+    CALL MIXT_08c4_TextoGrafico(V_1548!, V_154c!, V_1550$, V_1554$)   '@3b69a
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    ' @3b7cb libera strings locais (V_1544)
-    ' @3b7d4 libera strings locais (V_1548)
-    RT_PSET V_1a04!, V_1a08!, 0, 0   '@3b7dd
-    IF NOT (V_11ca! <> 0.0 OR V_11c6! <> 0.0) THEN GOTO L_3baab   '@3b7fc DS:319e
-    V_1a04! = FX##(V_1480!) * V_1ace! + V_143c! + (FX##(V_11b6!) + V_11be! + V_11c6!) * 100.0 * V_1ace! * V_1a1c! / V_1ab8!   '@3b83a DS:3638
-    V_1a08! = V_1440! - FX##(V_1484!) * V_1a00! - (FX##(V_11ba!) + V_11c2! + V_11ca!) * 100.0 * V_1a00! * V_1a1c! / V_1ab8!   '@3b87b DS:3638
-    RT_LINE 0, 0, V_1a04!, V_1a08!, 72, RT_CINT%(FX##(V_1a98!)), -3856   '@3b8bf
-    RT_LINE RT_SNG!(FX##(V_1a04!) - 3.0), V_1a08!, RT_SNG!(FX##(V_1a04!) + 3.0), V_1a08!, 9, RT_CINT%(FX##(V_1a98!)), 0   '@3b8f0 DS:3178,3ae2
-    RT_LINE V_1a04!, RT_SNG!(FX##(V_1a08!) - 2.0), V_1a04!, RT_SNG!(FX##(V_1a08!) + 2.0), 9, RT_CINT%(FX##(V_1a98!)), 0   '@3b94e DS:33ee,3af2
-    V_154c! = FX##(V_1480!) * V_1ace! + V_143c! + ((FX##(V_11b6!) + V_11be! + 0.5 * FX##(V_11c6!)) * 100.0 * V_1ace! * V_1a1c! / V_1ab8! - 16.0)   '@3b9ac DS:3638,3784,3ae6
-    V_1550! = V_1440! - FX##(V_1484!) * V_1a00! - (FX##(V_11ba!) + V_11c2! + 0.5 * FX##(V_11ca!)) * 100.0 * V_1a00! * V_1a1c! / V_1ab8! + 6.0   '@3b9fb DS:3638,3750,3784
-    V_1554$ = "Mflu"   '@3ba46 DS:3b02
-    V_1558$ = "CGA"   '@3ba53 DS:3a8c
-    CALL MIXT_08c4_TextoGrafico(V_154c!, V_1550!, V_1554$, V_1558$)   '@3ba60
+    ' @3b6af libera strings locais (V_1550)
+    ' @3b6b8 libera strings locais (V_1554)
+    RT_PSET V_1a10!, V_1a14!, 0, 0   '@3b6c1
+    IF NOT (V_11ca! <> 0.0 OR V_11c6! <> 0.0) THEN GOTO L_3b98f   '@3b6e0 DS:31ae
+    V_1a10! = FX##(V_148c!) * V_1ada! + V_1448! + (FX##(V_11b6!) + V_11be! + V_11c6!) * 100.0 * V_1ada! * V_1a28! / V_1ac4!   '@3b71e DS:3648
+    V_1a14! = V_144c! - FX##(V_1490!) * V_1a0c! - (FX##(V_11ba!) + V_11c2! + V_11ca!) * 100.0 * V_1a0c! * V_1a28! / V_1ac4!   '@3b75f DS:3648
+    RT_LINE 0, 0, V_1a10!, V_1a14!, 72, RT_CINT%(FX##(V_1aa4!)), -3856   '@3b7a3
+    RT_LINE RT_SNG!(FX##(V_1a10!) - 3.0), V_1a14!, RT_SNG!(FX##(V_1a10!) + 3.0), V_1a14!, 9, RT_CINT%(FX##(V_1aa4!)), 0   '@3b7d4 DS:3188,3af6
+    RT_LINE V_1a10!, RT_SNG!(FX##(V_1a14!) - 2.0), V_1a10!, RT_SNG!(FX##(V_1a14!) + 2.0), 9, RT_CINT%(FX##(V_1aa4!)), 0   '@3b832 DS:33fe,3b06
+    V_1558! = FX##(V_148c!) * V_1ada! + V_1448! + ((FX##(V_11b6!) + V_11be! + 0.5 * FX##(V_11c6!)) * 100.0 * V_1ada! * V_1a28! / V_1ac4! - 16.0)   '@3b890 DS:3648,3798,3afa
+    V_155c! = V_144c! - FX##(V_1490!) * V_1a0c! - (FX##(V_11ba!) + V_11c2! + 0.5 * FX##(V_11ca!)) * 100.0 * V_1a0c! * V_1a28! / V_1ac4! + 6.0   '@3b8df DS:3648,3760,3798
+    V_1560$ = "Mflu"   '@3b92a DS:3b16
+    V_1564$ = "CGA"   '@3b937 DS:3aa0
+    CALL MIXT_08c4_TextoGrafico(V_1558!, V_155c!, V_1560$, V_1564$)   '@3b944
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    ' @3ba75 libera strings locais (V_1554)
-    ' @3ba7e libera strings locais (V_1558)
-    RT_PSET V_1a04!, V_1a08!, 0, 0   '@3ba87
-L_3baab:
-    RT_PSET RT_SNG!(FX##(V_1480!) * V_1ace! + V_143c!), RT_SNG!(V_1440! - FX##(V_1484!) * V_1a00!), 0, 0   '@3baab
-    V_1a04! = FX##(V_1480!) * V_1ace! + V_143c! + FX##(V_119a!) * V_1ace! * V_1a1c! / V_1ab8!   '@3baef
-    V_1a08! = V_1440! - FX##(V_1484!) * V_1a00! - FX##(V_119e!) * V_1a00! * V_1a1c! / V_1ab8!   '@3bb21
-    RT_LINE 0, 0, V_1a04!, V_1a08!, 72, RT_CINT%(FX##(V_1a9c!)), -13108   '@3bb56
-    RT_LINE RT_SNG!(FX##(V_1a04!) - 3.0), V_1a08!, RT_SNG!(FX##(V_1a04!) + 3.0), V_1a08!, 9, RT_CINT%(FX##(V_1a9c!)), 0   '@3bb87 DS:3178,3ae2
-    RT_LINE V_1a04!, RT_SNG!(FX##(V_1a08!) - 2.0), V_1a04!, RT_SNG!(FX##(V_1a08!) + 2.0), 9, RT_CINT%(FX##(V_1a9c!)), 0   '@3bbe5 DS:33ee,3af2
-    V_155c! = FX##(V_1480!) * V_1ace! + V_143c! + (0.5 * FX##(V_119a!) * V_1ace! * V_1a1c! / V_1ab8! - 12.0)   '@3bc43 DS:3784,3af6
-    V_1560! = V_1440! - FX##(V_1484!) * V_1a00! - 0.5 * FX##(V_119e!) * V_1a00! * V_1a1c! / V_1ab8! + 6.0   '@3bc80 DS:3750,3784
-    V_1564$ = "M1a"   '@3bcb9 DS:3b0a
-    V_1568$ = "CGA"   '@3bcc6 DS:3a8c
-    CALL MIXT_08c4_TextoGrafico(V_155c!, V_1560!, V_1564$, V_1568$)   '@3bcd3
+    ' @3b959 libera strings locais (V_1560)
+    ' @3b962 libera strings locais (V_1564)
+    RT_PSET V_1a10!, V_1a14!, 0, 0   '@3b96b
+L_3b98f:
+    RT_PSET RT_SNG!(FX##(V_148c!) * V_1ada! + V_1448!), RT_SNG!(V_144c! - FX##(V_1490!) * V_1a0c!), 0, 0   '@3b98f
+    V_1a10! = FX##(V_148c!) * V_1ada! + V_1448! + FX##(V_119a!) * V_1ada! * V_1a28! / V_1ac4!   '@3b9d3
+    V_1a14! = V_144c! - FX##(V_1490!) * V_1a0c! - FX##(V_119e!) * V_1a0c! * V_1a28! / V_1ac4!   '@3ba05
+    RT_LINE 0, 0, V_1a10!, V_1a14!, 72, RT_CINT%(FX##(V_1aa8!)), -13108   '@3ba3a
+    RT_LINE RT_SNG!(FX##(V_1a10!) - 3.0), V_1a14!, RT_SNG!(FX##(V_1a10!) + 3.0), V_1a14!, 9, RT_CINT%(FX##(V_1aa8!)), 0   '@3ba6b DS:3188,3af6
+    RT_LINE V_1a10!, RT_SNG!(FX##(V_1a14!) - 2.0), V_1a10!, RT_SNG!(FX##(V_1a14!) + 2.0), 9, RT_CINT%(FX##(V_1aa8!)), 0   '@3bac9 DS:33fe,3b06
+    V_1568! = FX##(V_148c!) * V_1ada! + V_1448! + (0.5 * FX##(V_119a!) * V_1ada! * V_1a28! / V_1ac4! - 12.0)   '@3bb27 DS:3798,3b0a
+    V_156c! = V_144c! - FX##(V_1490!) * V_1a0c! - 0.5 * FX##(V_119e!) * V_1a0c! * V_1a28! / V_1ac4! + 6.0   '@3bb64 DS:3760,3798
+    V_1570$ = "M1a"   '@3bb9d DS:3b1e
+    V_1574$ = "CGA"   '@3bbaa DS:3aa0
+    CALL MIXT_08c4_TextoGrafico(V_1568!, V_156c!, V_1570$, V_1574$)   '@3bbb7
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    ' @3bce8 libera strings locais (V_1564)
-    ' @3bcf1 libera strings locais (V_1568)
-    RT_PSET V_1a04!, V_1a08!, 0, 0   '@3bcfa
-    IF NOT (V_11a6! <> 0.0 OR V_11a2! <> 0.0) THEN GOTO L_3bfba   '@3bd19 DS:319e
-    V_1a04! = FX##(V_1480!) * V_1ace! + V_143c! + FX##(V_11aa!) * V_1ace! * V_1a1c! / V_1ab8!   '@3bd57
-    V_1a08! = V_1440! - FX##(V_1484!) * V_1a00! - FX##(V_11ae!) * V_1a00! * V_1a1c! / V_1ab8!   '@3bd89
-    RT_LINE 0, 0, V_1a04!, V_1a08!, 72, RT_CINT%(FX##(V_1a9c!)), -13108   '@3bdbe
-    RT_LINE RT_SNG!(FX##(V_1a04!) - 3.0), V_1a08!, RT_SNG!(FX##(V_1a04!) + 3.0), V_1a08!, 9, RT_CINT%(FX##(V_1a9c!)), 0   '@3bdef DS:3178,3ae2
-    RT_LINE V_1a04!, RT_SNG!(FX##(V_1a08!) - 2.0), V_1a04!, RT_SNG!(FX##(V_1a08!) + 2.0), 9, RT_CINT%(FX##(V_1a9c!)), 0   '@3be4d DS:33ee,3af2
-    V_156c! = FX##(V_1480!) * V_1ace! + V_143c! + (SGN(V_119a!) * (ABS(FX##(V_119a!)) - 0.5 * FX##(V_11a2!)) * V_1ace! * V_1a1c! / V_1ab8! - 12.0)   '@3beab DS:3784,3af6
-    V_1570! = V_1440! - FX##(V_1484!) * V_1a00! - SGN(V_119e!) * (ABS(FX##(V_119e!)) - 0.5 * FX##(V_11a6!)) * V_1a00! * V_1a1c! / V_1ab8! + 6.0   '@3bf02 DS:3750,3784
-    V_1574$ = "M2a"   '@3bf55 DS:3b12
-    V_1578$ = "CGA"   '@3bf62 DS:3a8c
-    CALL MIXT_08c4_TextoGrafico(V_156c!, V_1570!, V_1574$, V_1578$)   '@3bf6f
+    ' @3bbcc libera strings locais (V_1570)
+    ' @3bbd5 libera strings locais (V_1574)
+    RT_PSET V_1a10!, V_1a14!, 0, 0   '@3bbde
+    IF NOT (V_11a6! <> 0.0 OR V_11a2! <> 0.0) THEN GOTO L_3be9e   '@3bbfd DS:31ae
+    V_1a10! = FX##(V_148c!) * V_1ada! + V_1448! + FX##(V_11aa!) * V_1ada! * V_1a28! / V_1ac4!   '@3bc3b
+    V_1a14! = V_144c! - FX##(V_1490!) * V_1a0c! - FX##(V_11ae!) * V_1a0c! * V_1a28! / V_1ac4!   '@3bc6d
+    RT_LINE 0, 0, V_1a10!, V_1a14!, 72, RT_CINT%(FX##(V_1aa8!)), -13108   '@3bca2
+    RT_LINE RT_SNG!(FX##(V_1a10!) - 3.0), V_1a14!, RT_SNG!(FX##(V_1a10!) + 3.0), V_1a14!, 9, RT_CINT%(FX##(V_1aa8!)), 0   '@3bcd3 DS:3188,3af6
+    RT_LINE V_1a10!, RT_SNG!(FX##(V_1a14!) - 2.0), V_1a10!, RT_SNG!(FX##(V_1a14!) + 2.0), 9, RT_CINT%(FX##(V_1aa8!)), 0   '@3bd31 DS:33fe,3b06
+    V_1578! = FX##(V_148c!) * V_1ada! + V_1448! + (SGN(V_119a!) * (ABS(FX##(V_119a!)) - 0.5 * FX##(V_11a2!)) * V_1ada! * V_1a28! / V_1ac4! - 12.0)   '@3bd8f DS:3798,3b0a
+    V_157c! = V_144c! - FX##(V_1490!) * V_1a0c! - SGN(V_119e!) * (ABS(FX##(V_119e!)) - 0.5 * FX##(V_11a6!)) * V_1a0c! * V_1a28! / V_1ac4! + 6.0   '@3bde6 DS:3760,3798
+    V_1580$ = "M2a"   '@3be39 DS:3b26
+    V_1584$ = "CGA"   '@3be46 DS:3aa0
+    CALL MIXT_08c4_TextoGrafico(V_1578!, V_157c!, V_1580$, V_1584$)   '@3be53
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    ' @3bf84 libera strings locais (V_1574)
-    ' @3bf8d libera strings locais (V_1578)
-    RT_PSET V_1a04!, V_1a08!, 0, 0   '@3bf96
-L_3bfba:
-    IF NOT (V_1a20! = 1.0) THEN GOTO L_3bffa   '@3bfba DS:31a8
-    RT_LPTABRE: RT_LPS V_0e10$: RT_LPFIM   '@3bfd5
-    RT_ROTINA_0F20   '@3bfe8 (rotina em assembly ligada ao EXE (SUB_70f20); gerada no fim do programa)
-    GOTO L_3c025   '@3bff2
-L_3bffa:
-    CALL MIXT_07f1_LimpaTeclado   '@3bffa
+    ' @3be68 libera strings locais (V_1580)
+    ' @3be71 libera strings locais (V_1584)
+    RT_PSET V_1a10!, V_1a14!, 0, 0   '@3be7a
+L_3be9e:
+    IF NOT (V_1a2c! = 1.0) THEN GOTO L_3bede   '@3be9e DS:31b8
+    RT_LPTABRE: RT_LPS V_0e10$: RT_LPFIM   '@3beb9
+    RT_ROTINA_0F20   '@3becc (rotina em assembly ligada ao EXE (SUB_70f20); gerada no fim do programa)
+    GOTO L_3bf09   '@3bed6
+L_3bede:
+    CALL MIXT_07f1_LimpaTeclado   '@3bede
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    V_199c$ = RT_INPUT$(1)   '@3c004
+    V_19a8$ = RT_INPUT$(1)   '@3bee8
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-L_3c025:
-    RT_SCREEN 0   '@3c025
-    RT_VIEWPRINT 1, 25   '@3c03a
-    COLOR RT_CINT%(FX##(V_0dc0!)), RT_CINT%(FX##(V_0dc8!)), RT_CINT%(FX##(V_0dc8!))   '@3c04c
-    RT_CLS 2   '@3c087
-    PRINT RT_STRINGC$((80), (205))   '@3c095
-    PRINT " Verificacao de Pilares segundo a Norma Brasileira - NB1/78"   '@3c0ad DS:32a6
-    PRINT RT_STRINGC$((80), (205))   '@3c0bb
-    IF NOT (V_1238! = V_1234!) THEN GOTO L_3c0f8   '@3c0d3
-    RETURN   '@3c0ee
-L_3c0f8:
-    GOSUB L_3c522   '@3c0f8
-    COLOR RT_CINT%(FX##(V_126c!))   '@3c105
-    LOCATE 5, 4   '@3c122
-    PRINT "Forca Normal Nk("; V_0ddc$; ") *FIM*"; RT_SNG!(FX##(V_1ab8!) / V_0de8!)   '@3c13d DS:31d2,3b1a
-    LOCATE 6, 4   '@3c176
-    PRINT "Momento inicial Mxk("; V_0ddc$; V_0dd8$; ") *0*"; RT_SNG!(V_11b6! / (FX##(V_0de8!) * V_0de4!))   '@3c191 DS:31f2,3b26
-    LOCATE 6, 40   '@3c1db
-    PRINT "Momento inicial Myk("; V_0ddc$; V_0dd8$; ") *0*"; RT_SNG!(V_11ba! / (FX##(V_0de8!) * V_0de4!))   '@3c1f9 DS:3214,3b26
-    LOCATE 7, 4   '@3c243
-    PRINT "Comprimento flambagem Lxe(m)"; V_1186!   '@3c25e DS:3b30
-    LOCATE 7, 40   '@3c279
-    PRINT "Comprimento flambagem Lye(m)"; V_118a!   '@3c297 DS:3b50
-    LOCATE 8, 11   '@3c2b2
-    PRINT " Lambda x ="; V_1192!   '@3c2d0 DS:39a8
-    LOCATE 8, 47   '@3c2eb
-    PRINT "Lambda y ="; V_1196!   '@3c309 DS:39b8
-    IF NOT (V_1196! > V_0e6e! OR V_1192! > V_0e6e!) THEN GOTO L_3c3d5   '@3c324
-    LOCATE 5, 44   '@3c362
-    COLOR 4   '@3c380
-    PRINT "F critico euler ="; RT_CLNG&(FX##(V_141c!) / V_0de8!) \ 1&; V_0ddc$   '@3c396 DS:39e4
-L_3c3d5:
-    COLOR RT_CINT%(FX##(V_126c!))   '@3c3d5
-    V_157c! = V_1238!   '@3c3f2
-    FOR V_1a14! = 1.0 TO V_157c!   '@3c404 DS:31a8
-    LOCATE RT_CINT%(FX##(V_1a14!) + 10.0), 60   '@3c40c DS:3722
-    PRINT LTRIM$(STR$(V_1a14!)); ")";   '@3c436 DS:36a8
-    IF NOT (ST_123c!(RT_CINT%(FX##(V_1a14!)) - 1) = 1.0) THEN GOTO L_3c4a1   '@3c45d DS:31a8
-    PRINT " ok"   '@3c48b DS:3900
-    GOTO L_3c4e7   '@3c499
-L_3c4a1:
-    COLOR 4   '@3c4a1
-    PRINT " NAO"   '@3c4b7 DS:390e
-    COLOR RT_CINT%(FX##(V_126c!))   '@3c4c5
-L_3c4e7:
+L_3bf09:
+    RT_SCREEN 0   '@3bf09
+    RT_VIEWPRINT 1, 25   '@3bf1e
+    COLOR RT_CINT%(FX##(V_0dc0!)), RT_CINT%(FX##(V_0dc8!)), RT_CINT%(FX##(V_0dc8!))   '@3bf30
+    RT_CLS 2   '@3bf6b
+    PRINT RT_STRINGC$((80), (205))   '@3bf79
+    PRINT " Verificacao de Pilares segundo a Norma Brasileira - NB1/78"   '@3bf91 DS:32b6
+    PRINT RT_STRINGC$((80), (205))   '@3bf9f
+    IF NOT (V_1238! = V_1234!) THEN GOTO L_3bfdc   '@3bfb7
+    RETURN   '@3bfd2
+L_3bfdc:
+    GOSUB L_3c406   '@3bfdc
+    COLOR RT_CINT%(FX##(V_126c!))   '@3bfe9
+    LOCATE 5, 4   '@3c006
+    PRINT "Forca Normal Nk("; V_0ddc$; ") *FIM*"; RT_SNG!(FX##(V_1ac4!) / V_0de8!)   '@3c021 DS:31e2,3b2e
+    LOCATE 6, 4   '@3c05a
+    PRINT "Momento inicial Mxk("; V_0ddc$; V_0dd8$; ") *0*"; RT_SNG!(V_11b6! / (FX##(V_0de8!) * V_0de4!))   '@3c075 DS:3202,3b3a
+    LOCATE 6, 40   '@3c0bf
+    PRINT "Momento inicial Myk("; V_0ddc$; V_0dd8$; ") *0*"; RT_SNG!(V_11ba! / (FX##(V_0de8!) * V_0de4!))   '@3c0dd DS:3224,3b3a
+    LOCATE 7, 4   '@3c127
+    PRINT "Comprimento flambagem Lxe(m)"; V_1186!   '@3c142 DS:3b44
+    LOCATE 7, 40   '@3c15d
+    PRINT "Comprimento flambagem Lye(m)"; V_118a!   '@3c17b DS:3b64
+    LOCATE 8, 11   '@3c196
+    PRINT " Lambda x ="; V_1192!   '@3c1b4 DS:39bc
+    LOCATE 8, 47   '@3c1cf
+    PRINT "Lambda y ="; V_1196!   '@3c1ed DS:39cc
+    IF NOT (V_1196! > V_0e6e! OR V_1192! > V_0e6e!) THEN GOTO L_3c2b9   '@3c208
+    LOCATE 5, 44   '@3c246
+    COLOR 4   '@3c264
+    PRINT "F critico euler ="; RT_CLNG&(FX##(V_1428!) / V_0de8!) \ 1&; V_0ddc$   '@3c27a DS:39f8
+L_3c2b9:
+    COLOR RT_CINT%(FX##(V_126c!))   '@3c2b9
+    V_1588! = V_1238!   '@3c2d6
+    FOR V_1a20! = 1.0 TO V_1588!   '@3c2e8 DS:31b8
+    LOCATE RT_CINT%(FX##(V_1a20!) + 10.0), 60   '@3c2f0 DS:3732
+    PRINT LTRIM$(STR$(V_1a20!)); ")";   '@3c31a DS:36b8
+    IF NOT (ST_123c!(RT_CINT%(FX##(V_1a20!)) - 1) = 1.0) THEN GOTO L_3c385   '@3c341 DS:31b8
+    PRINT " ok"   '@3c36f DS:3914
+    GOTO L_3c3cb   '@3c37d
+L_3c385:
+    COLOR 4   '@3c385
+    PRINT " NAO"   '@3c39b DS:3922
+    COLOR RT_CINT%(FX##(V_126c!))   '@3c3a9
+L_3c3cb:
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a14!   '@3c4e7 DS:31a8
-    RETURN   '@3c513
-L_3c522:   ' sub-rotina (alvo de GOSUB); entrada vinda de 03013c_FUN_3000_013c
-    RT_VIEWPRINT 1, 25   '@3c527
-    COLOR 1 - (V_0dcc$ = "HER") * 6, (V_0dcc$ = "HER") * 7 + 7   '@3c539 DS:3170
-    LOCATE 4, 2   '@3c588
-    PRINT CHR$(218); RT_STRINGC$((71), (196)); CHR$(191)   '@3c5a6
-    V_1a14! = 5.0   '@3c5dc DS:374c
-L_3c5f2:
-    LOCATE RT_CINT%(FX##(V_1a14!)), 2   '@3c5f2
-    COLOR 1 - (V_0dcc$ = "HER") * 6   '@3c617 DS:3170
-    PRINT CHR$(179); RT_STRINGC$((71), (32)); CHR$(179);   '@3c647
-    COLOR 0   '@3c67d
-    PRINT CHR$(219)   '@3c692
-    V_1a14! = FX##(V_1a14!) + 1.0   '@3c6a6 DS:31a8
+    NEXT V_1a20!   '@3c3cb DS:31b8
+    RETURN   '@3c3f7
+L_3c406:   ' sub-rotina (alvo de GOSUB); entrada vinda de 03013c_FUN_3000_013c
+    RT_VIEWPRINT 1, 25   '@3c40b
+    COLOR 1 - (V_0dcc$ = "HER") * 6, (V_0dcc$ = "HER") * 7 + 7   '@3c41d DS:3180
+    LOCATE 4, 2   '@3c46c
+    PRINT CHR$(218); RT_STRINGC$((71), (196)); CHR$(191)   '@3c48a
+    V_1a20! = 5.0   '@3c4c0 DS:375c
+L_3c4d6:
+    LOCATE RT_CINT%(FX##(V_1a20!)), 2   '@3c4d6
+    COLOR 1 - (V_0dcc$ = "HER") * 6   '@3c4fb DS:3180
+    PRINT CHR$(179); RT_STRINGC$((71), (32)); CHR$(179);   '@3c52b
+    COLOR 0   '@3c561
+    PRINT CHR$(219)   '@3c576
+    V_1a20! = FX##(V_1a20!) + 1.0   '@3c58a DS:31b8
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    IF NOT (V_1a14! = 23.0) THEN GOTO L_3c5f2   '@3c6bc DS:3b70
-    LOCATE 23, 2   '@3c6d7
-    COLOR 1 - (V_0dcc$ = "HER") * 6   '@3c6f5 DS:3170
-    PRINT CHR$(192); RT_STRINGC$((71), (196)); CHR$(217);   '@3c725
-    COLOR 0   '@3c75b
-    PRINT CHR$(219)   '@3c770
-    LOCATE 24, 4   '@3c784
-    PRINT RT_STRINGC$((72), (219));   '@3c79f
-    COLOR 1 - (V_0dcc$ = "HER") * 6   '@3c7b7 DS:3170
-    LOCATE 22, 4   '@3c7e7
-    PRINT "Csf="; V_0e1c!; "  Csc="; V_0e20!; "  Csa="; V_0e24!   '@3c802 DS:34ec,3b74,3b7e
-    LOCATE 22, 50   '@3c849
-    PRINT "Fluencia="; V_0e42!; RT_TAB$(RT_CINT%(FX##(V_19f0!) + 34.0)); ""; ""   '@3c867 DS:3254,3b88,3b96
-    RETURN   '@3c8a9
-L_3c8b8:   ' entrada vinda de 03013c_FUN_3000_013c
-    ' @3c8b8 libera strings locais (V_1424)
-    ' @3c8c1 libera strings locais (V_12c4)
-    ' END SUB   '@3c8ca
+    IF NOT (V_1a20! = 23.0) THEN GOTO L_3c4d6   '@3c5a0 DS:3b84
+    LOCATE 23, 2   '@3c5bb
+    COLOR 1 - (V_0dcc$ = "HER") * 6   '@3c5d9 DS:3180
+    PRINT CHR$(192); RT_STRINGC$((71), (196)); CHR$(217);   '@3c609
+    COLOR 0   '@3c63f
+    PRINT CHR$(219)   '@3c654
+    LOCATE 24, 4   '@3c668
+    PRINT RT_STRINGC$((72), (219));   '@3c683
+    COLOR 1 - (V_0dcc$ = "HER") * 6   '@3c69b DS:3180
+    LOCATE 22, 4   '@3c6cb
+    PRINT "Csf="; V_0e1c!; "  Csc="; V_0e20!; "  Csa="; V_0e24!   '@3c6e6 DS:34fc,3b88,3b92
+    LOCATE 22, 50   '@3c72d
+    PRINT "Fluencia="; V_0e42!; RT_TAB$(RT_CINT%(FX##(V_19fc!) + 34.0)); ""; ""   '@3c74b DS:3264,3b9c,3baa
+    RETURN   '@3c78d
+L_3c79c:   ' entrada vinda de 03013c_FUN_3000_013c
+    ' @3c79c libera strings locais (V_1430)
+    ' @3c7a5 libera strings locais (V_12c4)
+    ' END SUB   '@3c7ae
 END SUB
 
 SUB S_4045f   ' entrada de SUB/FUNCTION (B$ENRA, locais 448 bytes) (0x4045f)
@@ -6502,9 +6501,9 @@ SUB S_4045f   ' entrada de SUB/FUNCTION (B$ENRA, locais 448 bytes) (0x4045f)
     DIM L_BPf4!
     DIM L_BPf8!
     DIM L_BPfc!
-    ' ---- FUN_4000_045f @0x4045f  (04045f_FUN_4000_045f.lift.txt; evidence_id (assembly): ev_dfe2c58387ee9207a5690ba66b77913265f35146ed4e2916029e7ecf28cae9eb)
-    IF NOT (V_19a8$ = "CORRECAO") THEN GOTO L_404b8   '@40471 DS:3cce
-    IF NOT (V_19e8! = 2.0) THEN GOTO L_404ab   '@40488 DS:3cda
+    ' ---- FUN_4000_045f @0x4045f  (04045f_FUN_4000_045f.lift.txt; evidence_id (assembly): ev_0c86397511ddfcce391e621967f57567e77d734dbc4bfdbcf81c84e4e8b63f4f)
+    IF NOT (V_19b4$ = "CORRECAO") THEN GOTO L_404b8   '@40471 DS:3cde
+    IF NOT (V_19f4! = 2.0) THEN GOTO L_404ab   '@40488 DS:3cea
     GOTO L_4203a   '@404a3
 L_404ab:
     GOTO L_4607f   '@404ab
@@ -6513,153 +6512,153 @@ L_404bd:
     RT_VIEWPRINT 8, 25   '@404c2
     COLOR 7   '@404d4
     RT_CLS 2   '@404ea
-    PRINT "     1  -  ";   '@404f8 DS:3cde
+    PRINT "     1  -  ";   '@404f8 DS:3cee
     COLOR RT_CINT%(FX##(V_0dc4!))   '@40506
-    PRINT "R";   '@40523 DS:3cee
+    PRINT "R";   '@40523 DS:3cfe
     COLOR 7   '@40531
-    PRINT "etangular"   '@40547 DS:3cf4
-    PRINT "     2  -  ";   '@40555 DS:3d02
+    PRINT "etangular"   '@40547 DS:3d04
+    PRINT "     2  -  ";   '@40555 DS:3d12
     COLOR RT_CINT%(FX##(V_0dc4!))   '@40563
-    PRINT "C";   '@40580 DS:3d12
+    PRINT "C";   '@40580 DS:3d22
     COLOR 7   '@4058e
-    PRINT "ircular"   '@405a4 DS:3d18
-    PRINT "     3  -  ";   '@405b2 DS:3d24
+    PRINT "ircular"   '@405a4 DS:3d28
+    PRINT "     3  -  ";   '@405b2 DS:3d34
     COLOR RT_CINT%(FX##(V_0dc4!))   '@405c0
-    PRINT "P";   '@405dd DS:3d34
+    PRINT "P";   '@405dd DS:3d44
     COLOR 7   '@405eb
-    PRINT "oligonal fechada"   '@40601 DS:3d3a
-    PRINT ""   '@4060f DS:3bbe
-    IF NOT (V_1acc% > 0 AND V_1a24! = 2.0) THEN GOTO L_406af   '@4061d DS:3cda
-    PRINT "     4  -  ";   '@4064d DS:3d4e
+    PRINT "oligonal fechada"   '@40601 DS:3d4a
+    PRINT ""   '@4060f DS:3bce
+    IF NOT (V_1ad8% > 0 AND V_1a30! = 2.0) THEN GOTO L_406af   '@4061d DS:3cea
+    PRINT "     4  -  ";   '@4064d DS:3d5e
     COLOR RT_CINT%(FX##(V_0dc4!))   '@4065b
-    PRINT "S";   '@40678 DS:3c2a
+    PRINT "S";   '@40678 DS:3c3a
     COLOR 7   '@40686
-    PRINT "ecao previamente arquivada"   '@4069c DS:3d5e
+    PRINT "ecao previamente arquivada"   '@4069c DS:3d6e
 L_406af:
-    IF NOT (V_1a24! = 1.0) THEN GOTO L_40832   '@406af DS:3d7c
-    PRINT "     5  -  ";   '@406ca DS:3d80
+    IF NOT (V_1a30! = 1.0) THEN GOTO L_40832   '@406af DS:3d8c
+    PRINT "     5  -  ";   '@406ca DS:3d90
     COLOR RT_CINT%(FX##(V_0dc4!))   '@406d8
-    PRINT "L";   '@406f5 DS:3d90
+    PRINT "L";   '@406f5 DS:3da0
     COLOR 7   '@40703
-    PRINT "eitura  de Secao arquivada"   '@40719 DS:3d96
-    PRINT "     6  -  ";   '@40727 DS:3db4
+    PRINT "eitura  de Secao arquivada"   '@40719 DS:3da6
+    PRINT "     6  -  ";   '@40727 DS:3dc4
     COLOR RT_CINT%(FX##(V_0dc4!))   '@40735
-    PRINT "G";   '@40752 DS:3dc4
+    PRINT "G";   '@40752 DS:3dd4
     COLOR 7   '@40760
-    PRINT "ravacao de Secao arquivada"   '@40776 DS:3dca
-    PRINT "     7  -  ";   '@40784 DS:3de8
+    PRINT "ravacao de Secao arquivada"   '@40776 DS:3dda
+    PRINT "     7  -  ";   '@40784 DS:3df8
     COLOR RT_CINT%(FX##(V_0dc4!))   '@40792
-    PRINT "A";   '@407af DS:3df8
+    PRINT "A";   '@407af DS:3e08
     COLOR 7   '@407bd
-    PRINT "lterar Drive e Diretorio  ";   '@407d3 DS:3dfe
+    PRINT "lterar Drive e Diretorio  ";   '@407d3 DS:3e0e
     COLOR 3   '@407e1
-    PRINT V_0df8$; ":"; V_0dfc$   '@407f7 DS:3c16
+    PRINT V_0df8$; ":"; V_0dfc$   '@407f7 DS:3c26
     COLOR 7   '@40817
 L_40832:
-    PRINT ""   '@40832 DS:3bbe
-    PRINT "     Escolha o tipo de secao  *FIM* ";   '@40840 DS:3e1c
+    PRINT ""   '@40832 DS:3bce
+    PRINT "     Escolha o tipo de secao  *FIM* ";   '@40840 DS:3e2c
     CALL MIXT_07f1_LimpaTeclado   '@4084e
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    V_199c$ = RT_INPUT$(1)   '@40858
+    V_19a8$ = RT_INPUT$(1)   '@40858
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
     RT_CLS 2   '@40874
     RT_VIEWPRINT 6, 25   '@40882
-    L_BP22$ = V_199c$   '@40894
-    IF NOT (L_BP22$ <> "1") THEN GOTO L_408e1   '@408a6 DS:3e44
-    IF NOT (L_BP22$ <> "R") THEN GOTO L_408e1   '@408bd DS:3cee
-    IF NOT (L_BP22$ = "r") THEN GOTO L_408fa   '@408cf DS:3e4a
+    L_BP22$ = V_19a8$   '@40894
+    IF NOT (L_BP22$ <> "1") THEN GOTO L_408e1   '@408a6 DS:3e54
+    IF NOT (L_BP22$ <> "R") THEN GOTO L_408e1   '@408bd DS:3cfe
+    IF NOT (L_BP22$ = "r") THEN GOTO L_408fa   '@408cf DS:3e5a
 L_408e1:
-    V_19e8! = 1.0   '@408e1 DS:3d7c
+    V_19f4! = 1.0   '@408e1 DS:3d8c
     GOTO L_4180a   '@408f2
 L_408fa:
-    IF NOT (L_BP22$ <> "2") THEN GOTO L_40930   '@408fa DS:3e50
-    IF NOT (L_BP22$ <> "C") THEN GOTO L_40930   '@4090c DS:3d12
-    IF NOT (L_BP22$ = "c") THEN GOTO L_40949   '@4091e DS:3e56
+    IF NOT (L_BP22$ <> "2") THEN GOTO L_40930   '@408fa DS:3e60
+    IF NOT (L_BP22$ <> "C") THEN GOTO L_40930   '@4090c DS:3d22
+    IF NOT (L_BP22$ = "c") THEN GOTO L_40949   '@4091e DS:3e66
 L_40930:
-    V_19e8! = 2.0   '@40930 DS:3cda
+    V_19f4! = 2.0   '@40930 DS:3cea
     GOTO L_4180a   '@40941
 L_40949:
-    IF NOT (L_BP22$ <> "3") THEN GOTO L_4097f   '@40949 DS:3e5c
-    IF NOT (L_BP22$ <> "P") THEN GOTO L_4097f   '@4095b DS:3d34
-    IF NOT (L_BP22$ = "p") THEN GOTO L_40998   '@4096d DS:3e62
+    IF NOT (L_BP22$ <> "3") THEN GOTO L_4097f   '@40949 DS:3e6c
+    IF NOT (L_BP22$ <> "P") THEN GOTO L_4097f   '@4095b DS:3d44
+    IF NOT (L_BP22$ = "p") THEN GOTO L_40998   '@4096d DS:3e72
 L_4097f:
-    V_19e8! = 3.0   '@4097f DS:3e68
+    V_19f4! = 3.0   '@4097f DS:3e78
     GOTO L_4180a   '@40990
 L_40998:
-    IF NOT (L_BP22$ <> "4") THEN GOTO L_409ce   '@40998 DS:3e6c
-    IF NOT (L_BP22$ <> "S") THEN GOTO L_409ce   '@409aa DS:3c2a
-    IF NOT (L_BP22$ = "s") THEN GOTO L_4116a   '@409bc DS:3e72
+    IF NOT (L_BP22$ <> "4") THEN GOTO L_409ce   '@40998 DS:3e7c
+    IF NOT (L_BP22$ <> "S") THEN GOTO L_409ce   '@409aa DS:3c3a
+    IF NOT (L_BP22$ = "s") THEN GOTO L_4116a   '@409bc DS:3e82
 L_409ce:
-    IF NOT (V_1acc% = 0 OR V_1a24! = 1.0) THEN GOTO L_40a18   '@409ce DS:3d7c
-    V_199c$ = "FIM"   '@409fe DS:3e78
+    IF NOT (V_1ad8% = 0 OR V_1a30! = 1.0) THEN GOTO L_40a18   '@409ce DS:3d8c
+    V_19a8$ = "FIM"   '@409fe DS:3e88
     GOTO L_49e67   '@40a10
 L_40a18:
     RT_VIEWPRINT 7, 25   '@40a18
     RT_CLS 2   '@40a2a
     LOCATE 9, 1   '@40a38
     COLOR 3   '@40a53
-    PRINT " Arquivadas em memoria"; V_1acc%; "Secoes"   '@40a69 DS:3e80,3e9a
+    PRINT " Arquivadas em memoria"; V_1ad8%; "Secoes"   '@40a69 DS:3e90,3eaa
     COLOR 7   '@40a89
     LOCATE 8, 1   '@40a9f
     CALL MIXT_07f1_LimpaTeclado   '@40aba
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    RT_LINEINPUT " Numero da posicao arquivada a ser considerada *RETORNO* ", V_199c$   '@40ac4 DS:3ea4
+    RT_LINEINPUT " Numero da posicao arquivada a ser considerada *RETORNO* ", V_19a8$   '@40ac4 DS:3eb4
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    L_BP24% = (LEN(V_199c$) = 0)   '@40ade
-    IF NOT ((VAL(V_199c$) > V_1acc% OR L_BP24%) <> 0) THEN GOTO L_40b2c   '@40b03
+    L_BP24% = (LEN(V_19a8$) = 0)   '@40ade
+    IF NOT ((VAL(V_19a8$) > V_1ad8% OR L_BP24%) <> 0) THEN GOTO L_40b2c   '@40b03
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_404bd   '@40b24
 L_40b2c:
-    V_1a18! = INT(FX##(VAL(V_199c$)))   '@40b2c
-    IF NOT (A_185a!(RT_CINT%(FX##(V_1a18!)), 0) = 1.0) THEN GOTO L_40cec   '@40b4d DS:3d7c
-    V_19e8! = 1.0   '@40b81 DS:3d7c
-    V_1a50! = A_185a!(RT_CINT%(FX##(V_1a18!)), 1)   '@40b92
-    V_1a54! = A_185a!(RT_CINT%(FX##(V_1a18!)), 2)   '@40bbd
-    V_19f8! = A_185a!(RT_CINT%(FX##(V_1a18!)), 3)   '@40be5
-    V_1a74! = A_185a!(RT_CINT%(FX##(V_1a18!)), 4)   '@40c10
-    V_1a78! = A_185a!(RT_CINT%(FX##(V_1a18!)), 5)   '@40c3b
-    V_1a7c! = A_185a!(RT_CINT%(FX##(V_1a18!)), 6)   '@40c66
-    V_1a8c! = A_185a!(RT_CINT%(FX##(V_1a18!)), 7)   '@40c91
-    V_1a90! = A_185a!(RT_CINT%(FX##(V_1a18!)), 8)   '@40cbc
+    V_1a24! = INT(FX##(VAL(V_19a8$)))   '@40b2c
+    IF NOT (A_1866!(RT_CINT%(FX##(V_1a24!)), 0) = 1.0) THEN GOTO L_40cec   '@40b4d DS:3d8c
+    V_19f4! = 1.0   '@40b81 DS:3d8c
+    V_1a5c! = A_1866!(RT_CINT%(FX##(V_1a24!)), 1)   '@40b92
+    V_1a60! = A_1866!(RT_CINT%(FX##(V_1a24!)), 2)   '@40bbd
+    V_1a04! = A_1866!(RT_CINT%(FX##(V_1a24!)), 3)   '@40be5
+    V_1a80! = A_1866!(RT_CINT%(FX##(V_1a24!)), 4)   '@40c10
+    V_1a84! = A_1866!(RT_CINT%(FX##(V_1a24!)), 5)   '@40c3b
+    V_1a88! = A_1866!(RT_CINT%(FX##(V_1a24!)), 6)   '@40c66
+    V_1a98! = A_1866!(RT_CINT%(FX##(V_1a24!)), 7)   '@40c91
+    V_1a9c! = A_1866!(RT_CINT%(FX##(V_1a24!)), 8)   '@40cbc
 L_40cec:
-    IF NOT (A_185a!(RT_CINT%(FX##(V_1a18!)), 0) = 2.0) THEN GOTO L_40e9c   '@40cec DS:3cda
-    V_19e8! = 2.0   '@40d20 DS:3cda
-    V_1a50! = A_185a!(RT_CINT%(FX##(V_1a18!)), 1)   '@40d31
-    V_1a54! = V_1a50!   '@40d5c
-    V_1a58! = A_185a!(RT_CINT%(FX##(V_1a18!)), 2)   '@40d6d
-    V_19f8! = A_185a!(RT_CINT%(FX##(V_1a18!)), 3)   '@40d95
-    V_1a74! = A_185a!(RT_CINT%(FX##(V_1a18!)), 4)   '@40dc0
-    V_1a78! = A_185a!(RT_CINT%(FX##(V_1a18!)), 5)   '@40deb
-    V_1a7c! = A_185a!(RT_CINT%(FX##(V_1a18!)), 6)   '@40e16
-    V_1a8c! = A_185a!(RT_CINT%(FX##(V_1a18!)), 7)   '@40e41
-    V_1a90! = A_185a!(RT_CINT%(FX##(V_1a18!)), 8)   '@40e6c
+    IF NOT (A_1866!(RT_CINT%(FX##(V_1a24!)), 0) = 2.0) THEN GOTO L_40e9c   '@40cec DS:3cea
+    V_19f4! = 2.0   '@40d20 DS:3cea
+    V_1a5c! = A_1866!(RT_CINT%(FX##(V_1a24!)), 1)   '@40d31
+    V_1a60! = V_1a5c!   '@40d5c
+    V_1a64! = A_1866!(RT_CINT%(FX##(V_1a24!)), 2)   '@40d6d
+    V_1a04! = A_1866!(RT_CINT%(FX##(V_1a24!)), 3)   '@40d95
+    V_1a80! = A_1866!(RT_CINT%(FX##(V_1a24!)), 4)   '@40dc0
+    V_1a84! = A_1866!(RT_CINT%(FX##(V_1a24!)), 5)   '@40deb
+    V_1a88! = A_1866!(RT_CINT%(FX##(V_1a24!)), 6)   '@40e16
+    V_1a98! = A_1866!(RT_CINT%(FX##(V_1a24!)), 7)   '@40e41
+    V_1a9c! = A_1866!(RT_CINT%(FX##(V_1a24!)), 8)   '@40e6c
 L_40e9c:
-    IF NOT (A_185a!(RT_CINT%(FX##(V_1a18!)), 0) = 3.0) THEN GOTO L_40f11   '@40e9c DS:3e68
-    V_19e8! = 3.0   '@40ed0 DS:3e68
-    V_19f8! = A_185a!(RT_CINT%(FX##(V_1a18!)), 3)   '@40ee1
+    IF NOT (A_1866!(RT_CINT%(FX##(V_1a24!)), 0) = 3.0) THEN GOTO L_40f11   '@40e9c DS:3e78
+    V_19f4! = 3.0   '@40ed0 DS:3e78
+    V_1a04! = A_1866!(RT_CINT%(FX##(V_1a24!)), 3)   '@40ee1
 L_40f11:
-    L_BP28! = FX##(A_16ea!(RT_CINT%(FX##(V_1a18!)), 0, 0)) + 2.0   '@40f11 DS:3cda
-    FOR V_1a14! = 0.0 TO L_BP28!   '@40f41 DS:3d7c,3ee2
-    A_1746!(RT_CINT%(FX##(V_1a14!)), 0) = A_16ea!(RT_CINT%(FX##(V_1a18!)), RT_CINT%(FX##(V_1a14!)), 0)   '@40f48
-    A_1746!(RT_CINT%(FX##(V_1a14!)), 1) = A_16ea!(RT_CINT%(FX##(V_1a18!)), RT_CINT%(FX##(V_1a14!)), 1)   '@40f96
+    L_BP28! = FX##(A_16f6!(RT_CINT%(FX##(V_1a24!)), 0, 0)) + 2.0   '@40f11 DS:3cea
+    FOR V_1a20! = 0.0 TO L_BP28!   '@40f41 DS:3d8c,3ef2
+    A_1752!(RT_CINT%(FX##(V_1a20!)), 0) = A_16f6!(RT_CINT%(FX##(V_1a24!)), RT_CINT%(FX##(V_1a20!)), 0)   '@40f48
+    A_1752!(RT_CINT%(FX##(V_1a20!)), 1) = A_16f6!(RT_CINT%(FX##(V_1a24!)), RT_CINT%(FX##(V_1a20!)), 1)   '@40f96
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a14!   '@40fe6 DS:3d7c
-    L_BP2c! = A_1718!(RT_CINT%(FX##(V_1a18!)), 0, 0)   '@41011
-    FOR V_1a14! = 0.0 TO L_BP2c!   '@4103c DS:3d7c,3ee2
-    A_1774!(RT_CINT%(FX##(V_1a14!)), 0) = A_1718!(RT_CINT%(FX##(V_1a18!)), RT_CINT%(FX##(V_1a14!)), 0)   '@41044
-    A_1774!(RT_CINT%(FX##(V_1a14!)), 1) = A_1718!(RT_CINT%(FX##(V_1a18!)), RT_CINT%(FX##(V_1a14!)), 1)   '@41092
-    A_1774!(RT_CINT%(FX##(V_1a14!)), 2) = A_1718!(RT_CINT%(FX##(V_1a18!)), RT_CINT%(FX##(V_1a14!)), 2)   '@410e2
+    NEXT V_1a20!   '@40fe6 DS:3d8c
+    L_BP2c! = A_1724!(RT_CINT%(FX##(V_1a24!)), 0, 0)   '@41011
+    FOR V_1a20! = 0.0 TO L_BP2c!   '@4103c DS:3d8c,3ef2
+    A_1780!(RT_CINT%(FX##(V_1a20!)), 0) = A_1724!(RT_CINT%(FX##(V_1a24!)), RT_CINT%(FX##(V_1a20!)), 0)   '@41044
+    A_1780!(RT_CINT%(FX##(V_1a20!)), 1) = A_1724!(RT_CINT%(FX##(V_1a24!)), RT_CINT%(FX##(V_1a20!)), 1)   '@41092
+    A_1780!(RT_CINT%(FX##(V_1a20!)), 2) = A_1724!(RT_CINT%(FX##(V_1a24!)), RT_CINT%(FX##(V_1a20!)), 2)   '@410e2
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a14!   '@4112f DS:3d7c
+    NEXT V_1a20!   '@4112f DS:3d8c
     GOTO L_47742   '@4115a
 L_4116a:
-    IF NOT (L_BP22$ <> "5") THEN GOTO L_411a0   '@4116a DS:3ee6
-    IF NOT (L_BP22$ <> "L") THEN GOTO L_411a0   '@4117c DS:3d90
-    IF NOT (L_BP22$ = "l") THEN GOTO L_413bf   '@4118e DS:3eec
+    IF NOT (L_BP22$ <> "5") THEN GOTO L_411a0   '@4116a DS:3ef6
+    IF NOT (L_BP22$ <> "L") THEN GOTO L_411a0   '@4117c DS:3da0
+    IF NOT (L_BP22$ = "l") THEN GOTO L_413bf   '@4118e DS:3efc
 L_411a0:
 L_411a5:
     GOSUB L_488b2   '@411aa
-    IF NOT (V_199c$ = "ERRPIL") THEN GOTO L_411db   '@411b7 DS:3bc2
+    IF NOT (V_19a8$ = "ERRPIL") THEN GOTO L_411db   '@411b7 DS:3bd2
     GOSUB L_489dd   '@411ce
 L_411db:
 L_411e0:
@@ -6668,77 +6667,77 @@ L_411e0:
     RT_CLS 2   '@4120d
     CALL MIXT_07f1_LimpaTeclado   '@4121b
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    L_BP30! = V_1a18!   '@41225
-    RT_LINEINPUT " Nome do Pilar *RETORNO* ", V_199c$   '@41235 DS:3ef2
+    L_BP30! = V_1a24!   '@41225
+    RT_LINEINPUT " Nome do Pilar *RETORNO* ", V_19a8$   '@41235 DS:3f02
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    IF NOT (LEN(V_199c$) = 0) THEN GOTO L_4126c   '@4124f
+    IF NOT (LEN(V_19a8$) = 0) THEN GOTO L_4126c   '@4124f
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_404bd   '@41264
 L_4126c:
-    IF NOT (UCASE$(V_199c$) = "D") THEN GOTO L_4129e   '@4126c DS:3f10
+    IF NOT (UCASE$(V_19a8$) = "D") THEN GOTO L_4129e   '@4126c DS:3f20
     GOSUB L_489dd   '@41289
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_411a5   '@41296
 L_4129e:
-    L_BP32% = (VAL(V_199c$) <> 0.0#)   '@4129e DS:3f16
-    IF NOT ((LEN(V_199c$) > 8 OR L_BP32%) <> 0) THEN GOTO L_412f6   '@412cc
+    L_BP32% = (VAL(V_19a8$) <> 0.0#)   '@4129e DS:3f26
+    IF NOT ((LEN(V_19a8$) > 8 OR L_BP32%) <> 0) THEN GOTO L_412f6   '@412cc
     BEEP   '@412e4
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_411e0   '@412ee
 L_412f6:
-    L_BP34% = (INSTR(V_199c$, "\") > 0)   '@412f6 DS:3f1e
-    L_BP36% = INSTR(V_199c$, ",") > 0 OR L_BP34%   '@4131b DS:3f24
-    IF NOT ((INSTR(V_199c$, "*") > 0 OR L_BP36%) <> 0) THEN GOTO L_4135f   '@41336 DS:3f2a
+    L_BP34% = (INSTR(V_19a8$, "\") > 0)   '@412f6 DS:3f2e
+    L_BP36% = INSTR(V_19a8$, ",") > 0 OR L_BP34%   '@4131b DS:3f34
+    IF NOT ((INSTR(V_19a8$, "*") > 0 OR L_BP36%) <> 0) THEN GOTO L_4135f   '@41336 DS:3f3a
     BEEP   '@4134d
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_411e0   '@41357
 L_4135f:
-    L_BP3a$ = V_199c$   '@4135f
+    L_BP3a$ = V_19a8$   '@4135f
     GOSUB L_49300   '@41371
-    IF NOT (V_199c$ = "ERRO") THEN GOTO L_4139d   '@4137e DS:3cc6
+    IF NOT (V_19a8$ = "ERRO") THEN GOTO L_4139d   '@4137e DS:3cd6
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_411e0   '@41395
 L_4139d:
     RT_VIEWPRINT 6, 25   '@4139d
     GOTO L_49e67   '@413af
 L_413bf:
-    IF NOT (L_BP22$ <> "6") THEN GOTO L_413f5   '@413bf DS:3f30
-    IF NOT (L_BP22$ <> "G") THEN GOTO L_413f5   '@413d1 DS:3dc4
-    IF NOT (L_BP22$ = "g") THEN GOTO L_41798   '@413e3 DS:3f36
+    IF NOT (L_BP22$ <> "6") THEN GOTO L_413f5   '@413bf DS:3f40
+    IF NOT (L_BP22$ <> "G") THEN GOTO L_413f5   '@413d1 DS:3dd4
+    IF NOT (L_BP22$ = "g") THEN GOTO L_41798   '@413e3 DS:3f46
 L_413f5:
 L_413fa:
-    IF NOT (V_1acc% = 0) THEN GOTO L_41416   '@413ff
+    IF NOT (V_1ad8% = 0) THEN GOTO L_41416   '@413ff
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_404bd   '@4140e
 L_41416:
     GOSUB L_488b2   '@41416
-    IF NOT (V_199c$ = "ERRPIL") THEN GOTO L_41447   '@41423 DS:3bc2
+    IF NOT (V_19a8$ = "ERRPIL") THEN GOTO L_41447   '@41423 DS:3bd2
     GOSUB L_489dd   '@4143a
 L_41447:
 L_4144c:
     RT_VIEWPRINT 6, 10   '@41451
     COLOR 7   '@41463
     RT_CLS 2   '@41479
-    PRINT " Arquivadas em Memoria"; V_1acc%; "Secoes de Pilares"   '@41487 DS:3f3c,3f56
+    PRINT " Arquivadas em Memoria"; V_1ad8%; "Secoes de Pilares"   '@41487 DS:3f4c,3f66
     RT_VIEWPRINT 8, 10   '@414a7
     CALL MIXT_07f1_LimpaTeclado   '@414b9
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    RT_LINEINPUT " Numero da posicao a ser gravada *CANCELA* ", V_199c$   '@414c3 DS:3f6c
+    RT_LINEINPUT " Numero da posicao a ser gravada *CANCELA* ", V_19a8$   '@414c3 DS:3f7c
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    IF NOT (LEN(V_199c$) = 0) THEN GOTO L_41543   '@414dd
+    IF NOT (LEN(V_19a8$) = 0) THEN GOTO L_41543   '@414dd
     RT_VIEWPRINT 6, 25   '@414f2
     RT_CLS 2   '@41504
-    PRINT " ( POSICAO"; V_1a18!; ")"   '@41512 DS:3f9c,3faa
+    PRINT " ( POSICAO"; V_1a24!; ")"   '@41512 DS:3fac,3fba
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_404bd   '@41536
 L_41543:
-    IF NOT (UCASE$(V_199c$) = "D") THEN GOTO L_41575   '@41543 DS:3f10
+    IF NOT (UCASE$(V_19a8$) = "D") THEN GOTO L_41575   '@41543 DS:3f20
     GOSUB L_489dd   '@41560
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_413fa   '@4156d
 L_41575:
-    L_BP1e! = VAL(V_199c$)   '@41575
-    IF NOT (V_1acc% < L_BP1e! OR L_BP1e! <= 0.0) THEN GOTO L_415df   '@4158e DS:3ee2
+    L_BP1e! = VAL(V_19a8$)   '@41575
+    IF NOT (V_1ad8% < L_BP1e! OR L_BP1e! <= 0.0) THEN GOTO L_415df   '@4158e DS:3ef2
     BEEP   '@415cd
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_4144c   '@415d7
@@ -6747,68 +6746,68 @@ L_415e4:
     LOCATE 9, 1   '@415e9
     CALL MIXT_07f1_LimpaTeclado   '@41604
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    RT_LINEINPUT " Nome do Pilar *RETORNO* ", V_199c$   '@4160e DS:3ef2
+    RT_LINEINPUT " Nome do Pilar *RETORNO* ", V_19a8$   '@4160e DS:3f02
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    IF NOT (LEN(V_199c$) = 0) THEN GOTO L_41645   '@41628
+    IF NOT (LEN(V_19a8$) = 0) THEN GOTO L_41645   '@41628
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_4144c   '@4163d
 L_41645:
-    IF NOT (UCASE$(V_199c$) = "D") THEN GOTO L_41677   '@41645 DS:3f10
+    IF NOT (UCASE$(V_19a8$) = "D") THEN GOTO L_41677   '@41645 DS:3f20
     GOSUB L_489dd   '@41662
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_413fa   '@4166f
 L_41677:
-    L_BP3c% = (VAL(V_199c$) <> 0.0#)   '@41677 DS:3f16
-    IF NOT ((LEN(V_199c$) > 8 OR L_BP3c%) <> 0) THEN GOTO L_416cf   '@416a5
+    L_BP3c% = (VAL(V_19a8$) <> 0.0#)   '@41677 DS:3f26
+    IF NOT ((LEN(V_19a8$) > 8 OR L_BP3c%) <> 0) THEN GOTO L_416cf   '@416a5
     BEEP   '@416bd
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_415e4   '@416c7
 L_416cf:
-    L_BP3e% = (INSTR(V_199c$, "\") > 0)   '@416cf DS:3f1e
-    L_BP40% = INSTR(V_199c$, ",") > 0 OR L_BP3e%   '@416f4 DS:3f24
-    IF NOT ((INSTR(V_199c$, "*") > 0 OR L_BP40%) <> 0) THEN GOTO L_41738   '@4170f DS:3f2a
+    L_BP3e% = (INSTR(V_19a8$, "\") > 0)   '@416cf DS:3f2e
+    L_BP40% = INSTR(V_19a8$, ",") > 0 OR L_BP3e%   '@416f4 DS:3f34
+    IF NOT ((INSTR(V_19a8$, "*") > 0 OR L_BP40%) <> 0) THEN GOTO L_41738   '@4170f DS:3f3a
     BEEP   '@41726
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_415e4   '@41730
 L_41738:
-    L_BP3a$ = V_199c$   '@41738
+    L_BP3a$ = V_19a8$   '@41738
     GOSUB L_48ced   '@4174a
-    IF NOT (V_199c$ = "ERRO") THEN GOTO L_41776   '@41757 DS:3cc6
+    IF NOT (V_19a8$ = "ERRO") THEN GOTO L_41776   '@41757 DS:3cd6
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_4144c   '@4176e
 L_41776:
-    V_199c$ = "FIM"   '@41776 DS:3e78
+    V_19a8$ = "FIM"   '@41776 DS:3e88
     GOTO L_49e67   '@41788
 L_41798:
-    IF NOT (L_BP22$ <> "7") THEN GOTO L_417ce   '@41798 DS:3fb0
-    IF NOT (L_BP22$ <> "A") THEN GOTO L_417ce   '@417aa DS:3df8
-    IF NOT (L_BP22$ = "a") THEN GOTO L_417eb   '@417bc DS:3fb6
+    IF NOT (L_BP22$ <> "7") THEN GOTO L_417ce   '@41798 DS:3fc0
+    IF NOT (L_BP22$ <> "A") THEN GOTO L_417ce   '@417aa DS:3e08
+    IF NOT (L_BP22$ = "a") THEN GOTO L_417eb   '@417bc DS:3fc6
 L_417ce:
     GOSUB L_489dd   '@417ce
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_404bd   '@417db
 L_417eb:
-    V_199c$ = "FIM"   '@417eb DS:3e78
+    V_19a8$ = "FIM"   '@417eb DS:3e88
     GOTO L_49e67   '@417fd
 L_4180a:
 L_4180f:   ' entrada vinda de 0486e8_F_486e8
     RT_VIEWPRINT 6, 25   '@41814
     COLOR 7   '@41826
     LOCATE 8, 1   '@4183c
-    IF NOT (V_19e8! = 1.0) THEN GOTO L_41e67   '@41857 DS:3d7c
-    PRINT " B(cm) , H(cm) , c'(cm) *RETORNO* ";   '@41872 DS:3fbc
+    IF NOT (V_19f4! = 1.0) THEN GOTO L_41e67   '@41857 DS:3d8c
+    PRINT " B(cm) , H(cm) , c'(cm) *RETORNO* ";   '@41872 DS:3fcc
     CALL MIXT_07f1_LimpaTeclado   '@41880
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    CALL MIXT_00ff_Le3Campos(V_199c$, V_19a0$, V_19a4$)   '@4188a
+    CALL MIXT_00ff_Le3Campos(V_19a8$, V_19ac$, V_19b0$)   '@4188a
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    V_1a50! = VAL(V_199c$)   '@418a0
-    V_1a54! = VAL(V_19a0$)   '@418ba
-    V_19f8! = VAL(V_19a4$)   '@418d4
-    IF NOT (LEN(V_199c$) = 0) THEN GOTO L_4190b   '@418ee
+    V_1a5c! = VAL(V_19a8$)   '@418a0
+    V_1a60! = VAL(V_19ac$)   '@418ba
+    V_1a04! = VAL(V_19b0$)   '@418d4
+    IF NOT (LEN(V_19a8$) = 0) THEN GOTO L_4190b   '@418ee
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_404bd   '@41903
 L_4190b:
-    IF NOT (V_19f8! < 1.0 OR (2.0 * FX##(V_19f8!) >= FX##(V_1a54!) OR (2.0 * FX##(V_19f8!) >= FX##(V_1a50!) OR V_1a50! < 1.0))) THEN GOTO L_4199b   '@4190b DS:3cda,3d7c
+    IF NOT (V_1a04! < 1.0 OR (2.0 * FX##(V_1a04!) >= FX##(V_1a60!) OR (2.0 * FX##(V_1a04!) >= FX##(V_1a5c!) OR V_1a5c! < 1.0))) THEN GOTO L_4199b   '@4190b DS:3cea,3d8c
     BEEP   '@41989
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_4180f   '@41993
@@ -6817,85 +6816,85 @@ L_419a0:
     LOCATE 10, 1   '@419a5
     CALL MIXT_07f1_LimpaTeclado   '@419c0
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    RT_LINEINPUT " Numero de barras na borda superior ", V_199c$   '@419ca DS:3fe2
+    RT_LINEINPUT " Numero de barras na borda superior ", V_19a8$   '@419ca DS:3ff2
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    V_1a74! = VAL(V_199c$)   '@419e4
+    V_1a80! = VAL(V_19a8$)   '@419e4
     LOCATE 11, 1   '@419fe
     CALL MIXT_07f1_LimpaTeclado   '@41a19
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    RT_LINEINPUT " Numero de barras na borda inferior ", V_199c$   '@41a23 DS:400a
+    RT_LINEINPUT " Numero de barras na borda inferior ", V_19a8$   '@41a23 DS:401a
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    V_1a78! = VAL(V_199c$)   '@41a3d
+    V_1a84! = VAL(V_19a8$)   '@41a3d
     LOCATE 12, 1   '@41a57
     CALL MIXT_07f1_LimpaTeclado   '@41a72
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    RT_LINEINPUT " Numero de barras nas bordas laterais (por lado) *0* ", V_199c$   '@41a7c DS:4032
+    RT_LINEINPUT " Numero de barras nas bordas laterais (por lado) *0* ", V_19a8$   '@41a7c DS:4042
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    V_1a7c! = VAL(V_199c$)   '@41a96
-    IF NOT (V_1a7c! < 0.0 OR (V_1a78! < 0.0 OR V_1a74! < 0.0)) THEN GOTO L_41b1b   '@41ab0 DS:3ee2
+    V_1a88! = VAL(V_19a8$)   '@41a96
+    IF NOT (V_1a88! < 0.0 OR (V_1a84! < 0.0 OR V_1a80! < 0.0)) THEN GOTO L_41b1b   '@41ab0 DS:3ef2
     BEEP   '@41b09
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_419a0   '@41b13
 L_41b1b:
-    A_1774!(0, 0) = FX##(V_1a74!) + V_1a78! + 2.0 * FX##(V_1a7c!)   '@41b1b DS:3cda
-    IF NOT (V_1a7c! = 0.0) THEN GOTO L_41b92   '@41b4d DS:3ee2
-    V_1a8c! = 0.0   '@41b68 DS:3ee2
-    V_1a90! = 0.0   '@41b79 DS:3ee2
+    A_1780!(0, 0) = FX##(V_1a80!) + V_1a84! + 2.0 * FX##(V_1a88!)   '@41b1b DS:3cea
+    IF NOT (V_1a88! = 0.0) THEN GOTO L_41b92   '@41b4d DS:3ef2
+    V_1a98! = 0.0   '@41b68 DS:3ef2
+    V_1a9c! = 0.0   '@41b79 DS:3ef2
     GOTO L_47742   '@41b8a
 L_41b92:
 L_41b97:
-    V_1a8c! = (V_1a54! - 2.0 * FX##(V_19f8!)) / (FX##(V_1a7c!) + 1.0) + V_19f8!   '@41b9c DS:3cda,3d7c
-    V_1a90! = (V_1a54! - 2.0 * FX##(V_19f8!)) / (FX##(V_1a7c!) + 1.0) * V_1a7c! + V_19f8!   '@41bcc DS:3cda,3d7c
-    V_1a8c! = INT(FX##(V_1a8c!) * 100.0) / 100.0   '@41c01 DS:406c
-    V_1a90! = INT(FX##(V_1a90!) * 100.0) / 100.0   '@41c23 DS:406c
+    V_1a98! = (V_1a60! - 2.0 * FX##(V_1a04!)) / (FX##(V_1a88!) + 1.0) + V_1a04!   '@41b9c DS:3cea,3d8c
+    V_1a9c! = (V_1a60! - 2.0 * FX##(V_1a04!)) / (FX##(V_1a88!) + 1.0) * V_1a88! + V_1a04!   '@41bcc DS:3cea,3d8c
+    V_1a98! = INT(FX##(V_1a98!) * 100.0) / 100.0   '@41c01 DS:407c
+    V_1a9c! = INT(FX##(V_1a9c!) * 100.0) / 100.0   '@41c23 DS:407c
     LOCATE 14, 1   '@41c45
     COLOR 3   '@41c60
-    PRINT " As barras laterais serao posicionadas internamente as das extremidades."   '@41c76 DS:4070
-    PRINT " O valor mostrado entre * fara com que as barras fiquem centradas."   '@41c84 DS:40bc
+    PRINT " As barras laterais serao posicionadas internamente as das extremidades."   '@41c76 DS:4080
+    PRINT " O valor mostrado entre * fara com que as barras fiquem centradas."   '@41c84 DS:40cc
     COLOR 7   '@41c92
-    PRINT " Distancia da borda superior ate a primeira e ate a ultima barra lateral"   '@41ca8 DS:4102
-    PRINT " Di,Df (cm)  *";   '@41cb6 DS:414e
+    PRINT " Distancia da borda superior ate a primeira e ate a ultima barra lateral"   '@41ca8 DS:4112
+    PRINT " Di,Df (cm)  *";   '@41cb6 DS:415e
     COLOR RT_CINT%(FX##(V_0dc0!))   '@41cc4
-    PRINT LTRIM$(STR$(V_1a8c!));   '@41ce1
+    PRINT LTRIM$(STR$(V_1a98!));   '@41ce1
     COLOR 7   '@41cff
-    PRINT ",";   '@41d15 DS:3f24
+    PRINT ",";   '@41d15 DS:3f34
     COLOR RT_CINT%(FX##(V_0dc0!))   '@41d23
-    PRINT LTRIM$(STR$(V_1a90!));   '@41d40
+    PRINT LTRIM$(STR$(V_1a9c!));   '@41d40
     COLOR 7   '@41d5e
-    PRINT "* ";   '@41d74 DS:4160
+    PRINT "* ";   '@41d74 DS:4170
     CALL MIXT_07f1_LimpaTeclado   '@41d82
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    CALL MIXT_0049_Le2Campos(V_199c$, V_19a0$)   '@41d8c
+    CALL MIXT_0049_Le2Campos(V_19a8$, V_19ac$)   '@41d8c
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    IF NOT (LEN(V_199c$) > 0) THEN GOTO L_41dcd   '@41d9e
-    V_1a8c! = VAL(V_199c$)   '@41db3
+    IF NOT (LEN(V_19a8$) > 0) THEN GOTO L_41dcd   '@41d9e
+    V_1a98! = VAL(V_19a8$)   '@41db3
 L_41dcd:
-    IF NOT (LEN(V_19a0$) > 0) THEN GOTO L_41dfc   '@41dcd
-    V_1a90! = VAL(V_19a0$)   '@41de2
+    IF NOT (LEN(V_19ac$) > 0) THEN GOTO L_41dfc   '@41dcd
+    V_1a9c! = VAL(V_19ac$)   '@41de2
 L_41dfc:
-    IF NOT (FX##(V_1a54!) - V_19f8! < FX##(V_1a90!) OR (V_1a8c! > V_1a90! OR V_1a8c! < V_19f8!)) THEN GOTO L_41e62   '@41dfc
+    IF NOT (FX##(V_1a60!) - V_1a04! < FX##(V_1a9c!) OR (V_1a98! > V_1a9c! OR V_1a98! < V_1a04!)) THEN GOTO L_41e62   '@41dfc
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_41b97   '@41e5a
 L_41e62:
 L_41e67:
-    IF NOT (V_19e8! = 2.0) THEN GOTO L_43170   '@41e67 DS:3cda
+    IF NOT (V_19f4! = 2.0) THEN GOTO L_43170   '@41e67 DS:3cea
     COLOR 7   '@41e82
-    PRINT " Diametro(cm) , c'(cm) , [ Dinterno(cm) ]  *RETORNO* ";   '@41e98 DS:4166
+    PRINT " Diametro(cm) , c'(cm) , [ Dinterno(cm) ]  *RETORNO* ";   '@41e98 DS:4176
     CALL MIXT_07f1_LimpaTeclado   '@41ea6
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    CALL MIXT_00ff_Le3Campos(V_199c$, V_19a0$, V_19a4$)   '@41eb0
+    CALL MIXT_00ff_Le3Campos(V_19a8$, V_19ac$, V_19b0$)   '@41eb0
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    V_1a50! = VAL(V_199c$)   '@41ec6
-    V_1a54! = V_1a50!   '@41ee0
-    V_19f8! = VAL(V_19a0$)   '@41ef1
-    V_1a58! = VAL(V_19a4$)   '@41f0b
-    A_1746!(0, 0) = 0.0   '@41f25 DS:3ee2
-    A_1774!(0, 0) = 0.0   '@41f45 DS:3ee2
-    IF NOT (LEN(V_199c$) = 0) THEN GOTO L_41f82   '@41f65
+    V_1a5c! = VAL(V_19a8$)   '@41ec6
+    V_1a60! = V_1a5c!   '@41ee0
+    V_1a04! = VAL(V_19ac$)   '@41ef1
+    V_1a64! = VAL(V_19b0$)   '@41f0b
+    A_1752!(0, 0) = 0.0   '@41f25 DS:3ef2
+    A_1780!(0, 0) = 0.0   '@41f45 DS:3ef2
+    IF NOT (LEN(V_19a8$) = 0) THEN GOTO L_41f82   '@41f65
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_404bd   '@41f7a
 L_41f82:
-    IF NOT (V_1a50! - 4.0 * FX##(V_19f8!) < FX##(V_1a58!) OR (V_1a58! < 0.0 OR (V_19f8! < 1.0 OR (2.0 * FX##(V_19f8!) >= FX##(V_1a50!) OR V_1a50! < 1.0)))) THEN GOTO L_42035   '@41f82 DS:3cda,3d7c,3ee2,41a0
+    IF NOT (V_1a5c! - 4.0 * FX##(V_1a04!) < FX##(V_1a64!) OR (V_1a64! < 0.0 OR (V_1a04! < 1.0 OR (2.0 * FX##(V_1a04!) >= FX##(V_1a5c!) OR V_1a5c! < 1.0)))) THEN GOTO L_42035   '@41f82 DS:3cea,3d8c,3ef2,41b0
     BEEP   '@42023
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_4180f   '@4202d
@@ -6904,62 +6903,62 @@ L_4203a:
     LOCATE 10, 1   '@4203f
     CALL MIXT_07f1_LimpaTeclado   '@4205a
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    RT_LINEINPUT " Deseja criar Barras igualmente distribuidas ao longo do perimetro N/*S* ", V_199c$   '@42064 DS:41a4
+    RT_LINEINPUT " Deseja criar Barras igualmente distribuidas ao longo do perimetro N/*S* ", V_19a8$   '@42064 DS:41b4
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    IF NOT (UCASE$(V_199c$) <> "N") THEN GOTO L_42732   '@4207e DS:41f2
+    IF NOT (UCASE$(V_19a8$) <> "N") THEN GOTO L_42732   '@4207e DS:4202
     CALL MIXT_07f1_LimpaTeclado   '@4209b
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    RT_LINEINPUT " Numero de barras no perimetro EXTERNO  *RETORNO* ", V_199c$   '@420a5 DS:41f8
+    RT_LINEINPUT " Numero de barras no perimetro EXTERNO  *RETORNO* ", V_19a8$   '@420a5 DS:4208
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    V_1a74! = VAL(V_199c$)   '@420bf
-    IF NOT (V_1a74! <= 1.0) THEN GOTO L_420fc   '@420d9 DS:3d7c
+    V_1a80! = VAL(V_19a8$)   '@420bf
+    IF NOT (V_1a80! <= 1.0) THEN GOTO L_420fc   '@420d9 DS:3d8c
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_4203a   '@420f4
 L_420fc:
-    A_1774!(0, 0) = V_1a74!   '@420fc
-    L_BP44! = V_1a74!   '@4211c
-    FOR V_1a0c! = 1.0 TO L_BP44!   '@4212d DS:3d7c
-    A_1774!(RT_CINT%(FX##(V_1a0c!)), 0) = FX##(V_1a50!) / 2.0 + FX##(RT_CINT%(RT_COS##((FX##(V_1a0c!) * 2.0 - 2.0) * V_0e5a! / V_1a74!) * (FX##(V_1a50!) / 2.0 - V_19f8!) * 10.0)) / 10.0   '@42134 DS:3cda,422e,4232
-    A_1774!(RT_CINT%(FX##(V_1a0c!)), 1) = FX##(V_1a50!) / 2.0 + FX##(RT_CINT%(RT_SIN##((FX##(V_1a0c!) * 2.0 - 2.0) * V_0e5a! / V_1a74!) * (FX##(V_1a50!) / 2.0 - V_19f8!) * 10.0)) / 10.0   '@421ac DS:3cda,422e,4232
+    A_1780!(0, 0) = V_1a80!   '@420fc
+    L_BP44! = V_1a80!   '@4211c
+    FOR V_1a18! = 1.0 TO L_BP44!   '@4212d DS:3d8c
+    A_1780!(RT_CINT%(FX##(V_1a18!)), 0) = FX##(V_1a5c!) / 2.0 + FX##(RT_CINT%(RT_COS##((FX##(V_1a18!) * 2.0 - 2.0) * V_0e5a! / V_1a80!) * (FX##(V_1a5c!) / 2.0 - V_1a04!) * 10.0)) / 10.0   '@42134 DS:3cea,423e,4242
+    A_1780!(RT_CINT%(FX##(V_1a18!)), 1) = FX##(V_1a5c!) / 2.0 + FX##(RT_CINT%(RT_SIN##((FX##(V_1a18!) * 2.0 - 2.0) * V_0e5a! / V_1a80!) * (FX##(V_1a5c!) / 2.0 - V_1a04!) * 10.0)) / 10.0   '@421ac DS:3cea,423e,4242
     COLOR RT_CINT%(FX##(V_0dc0!))   '@42225
     RT_VIEWPRINT 25, 25   '@42242
     LOCATE 25, 1   '@42251
-    PRINT " Barra"; V_1a0c!; RT_TAB$(25); ""; "X="; A_1774!(RT_CINT%(FX##(V_1a0c!)), 0); "cm"; RT_TAB$(50); ""; "Y="; A_1774!(RT_CINT%(FX##(V_1a0c!)), 1); "cm"; RT_TAB$(78); "";   '@4226c DS:3bbe,4236,4240,4246,424c
+    PRINT " Barra"; V_1a18!; RT_TAB$(25); ""; "X="; A_1780!(RT_CINT%(FX##(V_1a18!)), 0); "cm"; RT_TAB$(50); ""; "Y="; A_1780!(RT_CINT%(FX##(V_1a18!)), 1); "cm"; RT_TAB$(78); "";   '@4226c DS:3bce,4246,4250,4256,425c
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a0c!   '@4232e DS:3d7c
-    IF NOT (V_1a58! > 0.0) THEN GOTO L_4269c   '@42359 DS:3ee2
+    NEXT V_1a18!   '@4232e DS:3d8c
+    IF NOT (V_1a64! > 0.0) THEN GOTO L_4269c   '@42359 DS:3ef2
     RT_VIEWPRINT 12, 25   '@42374
     COLOR 7   '@42386
     CALL MIXT_07f1_LimpaTeclado   '@4239c
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    RT_LINEINPUT " Numero de barras no perimetro INTERNO  *0* ", V_199c$   '@423a6 DS:4252
+    RT_LINEINPUT " Numero de barras no perimetro INTERNO  *0* ", V_19a8$   '@423a6 DS:4262
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    V_1a74! = VAL(V_199c$)   '@423c0
-    IF NOT (V_1a74! < 0.0) THEN GOTO L_423fd   '@423da DS:3ee2
+    V_1a80! = VAL(V_19a8$)   '@423c0
+    IF NOT (V_1a80! < 0.0) THEN GOTO L_423fd   '@423da DS:3ef2
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_4203a   '@423f5
 L_423fd:
-    L_BP48! = FX##(A_1774!(0, 0)) + V_1a74!   '@423fd
-    FOR V_1a0c! = FX##(A_1774!(0, 0)) + 1.0 TO L_BP48!   '@42421 DS:3d7c
-    A_1774!(RT_CINT%(FX##(V_1a0c!)), 0) = FX##(V_1a50!) / 2.0 + FX##(RT_CINT%(RT_COS##((FX##(V_1a0c!) * 2.0 - 2.0) * V_0e5a! / V_1a74!) * (FX##(V_1a58!) / 2.0 + V_19f8!) * 10.0)) / 10.0   '@4243e DS:3cda,422e,4232
-    A_1774!(RT_CINT%(FX##(V_1a0c!)), 1) = FX##(V_1a50!) / 2.0 + FX##(RT_CINT%(RT_SIN##((FX##(V_1a0c!) * 2.0 - 2.0) * V_0e5a! / V_1a74!) * (FX##(V_1a58!) / 2.0 + V_19f8!) * 10.0)) / 10.0   '@424b6 DS:3cda,422e,4232
+    L_BP48! = FX##(A_1780!(0, 0)) + V_1a80!   '@423fd
+    FOR V_1a18! = FX##(A_1780!(0, 0)) + 1.0 TO L_BP48!   '@42421 DS:3d8c
+    A_1780!(RT_CINT%(FX##(V_1a18!)), 0) = FX##(V_1a5c!) / 2.0 + FX##(RT_CINT%(RT_COS##((FX##(V_1a18!) * 2.0 - 2.0) * V_0e5a! / V_1a80!) * (FX##(V_1a64!) / 2.0 + V_1a04!) * 10.0)) / 10.0   '@4243e DS:3cea,423e,4242
+    A_1780!(RT_CINT%(FX##(V_1a18!)), 1) = FX##(V_1a5c!) / 2.0 + FX##(RT_CINT%(RT_SIN##((FX##(V_1a18!) * 2.0 - 2.0) * V_0e5a! / V_1a80!) * (FX##(V_1a64!) / 2.0 + V_1a04!) * 10.0)) / 10.0   '@424b6 DS:3cea,423e,4242
     COLOR RT_CINT%(FX##(V_0dc0!))   '@4252f
     RT_VIEWPRINT 25, 25   '@4254c
     LOCATE 25, 1   '@4255b
-    PRINT " Barra"; V_1a0c!; RT_TAB$(25); ""; "X="; A_1774!(RT_CINT%(FX##(V_1a0c!)), 0); "cm"; RT_TAB$(50); ""; "Y="; A_1774!(RT_CINT%(FX##(V_1a0c!)), 1); "cm"; RT_TAB$(78); "";   '@42576 DS:3bbe,4236,4240,4246,424c
+    PRINT " Barra"; V_1a18!; RT_TAB$(25); ""; "X="; A_1780!(RT_CINT%(FX##(V_1a18!)), 0); "cm"; RT_TAB$(50); ""; "Y="; A_1780!(RT_CINT%(FX##(V_1a18!)), 1); "cm"; RT_TAB$(78); "";   '@42576 DS:3bce,4246,4250,4256,425c
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a0c!   '@42638 DS:3d7c
-    A_1774!(0, 0) = FX##(A_1774!(0, 0)) + V_1a74!   '@42663
+    NEXT V_1a18!   '@42638 DS:3d8c
+    A_1780!(0, 0) = FX##(A_1780!(0, 0)) + V_1a80!   '@42663
 L_4269c:
     RT_VIEWPRINT 13, 24   '@4269c
     COLOR 7   '@426ae
     RT_CLS 2   '@426c4
     CALL MIXT_07f1_LimpaTeclado   '@426d2
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    RT_LINEINPUT " Deseja acrescentar novas barras na secao S/*N* ", V_199c$   '@426dc DS:4282
+    RT_LINEINPUT " Deseja acrescentar novas barras na secao S/*N* ", V_19a8$   '@426dc DS:4292
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
     RT_VIEWPRINT 6, 25   '@426f6
-    IF NOT (UCASE$(V_199c$) <> "S") THEN GOTO L_4272d   '@42708 DS:3c2a
+    IF NOT (UCASE$(V_19a8$) <> "S") THEN GOTO L_4272d   '@42708 DS:3c3a
     GOTO L_430f0   '@42725
 L_4272d:
 L_42732:
@@ -6968,41 +6967,41 @@ L_42737:
     RT_CLS 2   '@4274e
     CALL MIXT_07f1_LimpaTeclado   '@4275c
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    RT_LINEINPUT " Numero TOTAL de Barras na secao ", V_199c$   '@42766 DS:42b6
+    RT_LINEINPUT " Numero TOTAL de Barras na secao ", V_19a8$   '@42766 DS:42c6
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    L_BP4a% = (VAL(V_199c$) < 0.0#)   '@42780 DS:3f16
-    IF NOT ((FX##(VAL(V_199c$)) < FX##(A_1774!(0, 0)) OR L_BP4a%) <> 0) THEN GOTO L_427f7   '@427c4
+    L_BP4a% = (VAL(V_19a8$) < 0.0#)   '@42780 DS:3f26
+    IF NOT ((FX##(VAL(V_19a8$)) < FX##(A_1780!(0, 0)) OR L_BP4a%) <> 0) THEN GOTO L_427f7   '@427c4
     BEEP   '@427e5
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_42737   '@427ef
 L_427f7:
-    V_1a74! = A_1774!(0, 0)   '@427f7
-    A_1774!(0, 0) = VAL(V_199c$)   '@42817
-    L_BP4e! = A_1774!(0, 0)   '@42840
-    FOR V_1a0c! = FX##(V_1a74!) + 1.0 TO L_BP4e!   '@42860 DS:3d7c
+    V_1a80! = A_1780!(0, 0)   '@427f7
+    A_1780!(0, 0) = VAL(V_19a8$)   '@42817
+    L_BP4e! = A_1780!(0, 0)   '@42840
+    FOR V_1a18! = FX##(V_1a80!) + 1.0 TO L_BP4e!   '@42860 DS:3d8c
 L_42871:
     RT_VIEWPRINT 14, 24   '@42876
     RT_CLS 2   '@42888
     COLOR 3   '@42896
-    PRINT "  A x,y             para Acrescentar na ultima coordenada dada"   '@428ac DS:42dc
-    PRINT "  P ang,comp        para acrescentar em coordenadas Polares (ang=GRAUS)"   '@428ba DS:431e
-    PRINT "  * n               para pular para a barra n"   '@428c8 DS:436a
-    PRINT ""   '@428d6 DS:3bbe
+    PRINT "  A x,y             para Acrescentar na ultima coordenada dada"   '@428ac DS:42ec
+    PRINT "  P ang,comp        para acrescentar em coordenadas Polares (ang=GRAUS)"   '@428ba DS:432e
+    PRINT "  * n               para pular para a barra n"   '@428c8 DS:437a
+    PRINT ""   '@428d6 DS:3bce
     COLOR 7   '@428e4
-    PRINT " Coordenadas das Barras - barra";   '@428fa DS:439c
+    PRINT " Coordenadas das Barras - barra";   '@428fa DS:43ac
     COLOR RT_CINT%(FX##(V_0dc0!))   '@42908
-    PRINT V_1a0c!   '@42925
+    PRINT V_1a18!   '@42925
     COLOR 7   '@42937
-    PRINT " X , Y (cm) ";   '@4294d DS:43c0
+    PRINT " X , Y (cm) ";   '@4294d DS:43d0
     CALL MIXT_07f1_LimpaTeclado   '@4295b
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    CALL MIXT_0049_Le2Campos(V_199c$, V_19a0$)   '@42965
+    CALL MIXT_0049_Le2Campos(V_19a8$, V_19ac$)   '@42965
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    IF NOT (RT_MID$((LTRIM$(UCASE$(V_199c$))), (1), (1)) = "*") THEN GOTO L_42a65   '@42977 DS:3f2a
-    V_1a04! = VAL(RT_MID2$((LTRIM$(V_199c$)), (2)))   '@429a5
-    L_BP50% = (V_1a04! > V_1a74! AND V_1a04! <= V_1a0c!)   '@429d3
-    IF NOT ((INT(FX##(V_1a04!)) = FX##(V_1a04!) AND L_BP50%) <> 0) THEN GOTO L_42a4e   '@42a19
-    V_1a0c! = V_1a04!   '@42a35
+    IF NOT (RT_MID$((LTRIM$(UCASE$(V_19a8$))), (1), (1)) = "*") THEN GOTO L_42a65   '@42977 DS:3f3a
+    V_1a10! = VAL(RT_MID2$((LTRIM$(V_19a8$)), (2)))   '@429a5
+    L_BP50% = (V_1a10! > V_1a80! AND V_1a10! <= V_1a18!)   '@429d3
+    IF NOT ((INT(FX##(V_1a10!)) = FX##(V_1a10!) AND L_BP50%) <> 0) THEN GOTO L_42a4e   '@42a19
+    V_1a18! = V_1a10!   '@42a35
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_42871   '@42a46
 L_42a4e:
@@ -7010,40 +7009,40 @@ L_42a4e:
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_42871   '@42a58
 L_42a65:
-    L_BP52% = (FX##(V_1a74!) + 1.0 = FX##(V_1a0c!))   '@42a65 DS:3d7c
-    IF NOT ((RT_MID$((LTRIM$(UCASE$(V_199c$))), (1), (1)) = "A" AND L_BP52%) <> 0) THEN GOTO L_42ad1   '@42a8f DS:3df8
+    L_BP52% = (FX##(V_1a80!) + 1.0 = FX##(V_1a18!))   '@42a65 DS:3d8c
+    IF NOT ((RT_MID$((LTRIM$(UCASE$(V_19a8$))), (1), (1)) = "A" AND L_BP52%) <> 0) THEN GOTO L_42ad1   '@42a8f DS:3e08
     BEEP   '@42abf
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_42871   '@42ac9
 L_42ad1:
-    L_BP54% = (FX##(V_1a74!) + 1.0 = FX##(V_1a0c!))   '@42ad1 DS:3d7c
-    IF NOT ((RT_MID$((LTRIM$(UCASE$(V_199c$))), (1), (1)) = "P" AND L_BP54%) <> 0) THEN GOTO L_42b3d   '@42afb DS:3d34
+    L_BP54% = (FX##(V_1a80!) + 1.0 = FX##(V_1a18!))   '@42ad1 DS:3d8c
+    IF NOT ((RT_MID$((LTRIM$(UCASE$(V_19a8$))), (1), (1)) = "P" AND L_BP54%) <> 0) THEN GOTO L_42b3d   '@42afb DS:3d44
     BEEP   '@42b2b
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_42871   '@42b35
 L_42b3d:
-    L_BP58$ = RT_MID$((LTRIM$(UCASE$(V_199c$))), (1), (1))   '@42b3d
-    IF NOT (L_BP58$ = "A") THEN GOTO L_42c47   '@42b66 DS:3df8
-    A_1774!(RT_CINT%(FX##(V_1a0c!)), 0) = FX##(A_1774!(RT_CINT%(FX##(V_1a0c!) - 1.0), 0)) + VAL(RT_MID2$((LTRIM$(V_199c$)), (2)))   '@42b7d DS:43d0
-    A_1774!(RT_CINT%(FX##(V_1a0c!)), 1) = FX##(A_1774!(RT_CINT%(FX##(V_1a0c!) - 1.0), 1)) + VAL(V_19a0$)   '@42be7 DS:43d0
+    L_BP58$ = RT_MID$((LTRIM$(UCASE$(V_19a8$))), (1), (1))   '@42b3d
+    IF NOT (L_BP58$ = "A") THEN GOTO L_42c47   '@42b66 DS:3e08
+    A_1780!(RT_CINT%(FX##(V_1a18!)), 0) = FX##(A_1780!(RT_CINT%(FX##(V_1a18!) - 1.0), 0)) + VAL(RT_MID2$((LTRIM$(V_19a8$)), (2)))   '@42b7d DS:43e0
+    A_1780!(RT_CINT%(FX##(V_1a18!)), 1) = FX##(A_1780!(RT_CINT%(FX##(V_1a18!) - 1.0), 1)) + VAL(V_19ac$)   '@42be7 DS:43e0
     GOTO L_42e0f   '@42c3f
 L_42c47:
-    IF NOT (L_BP58$ = "P") THEN GOTO L_42da3   '@42c47 DS:3d34
-    A_1774!(RT_CINT%(FX##(V_1a0c!)), 0) = FX##(RT_CINT%(VAL(V_19a0$) * RT_COS##(FX##(V_0e5a!) * VAL(RT_MID2$((LTRIM$(V_199c$)), (2))) / 180.0#) * 10.0#)) / 10.0 + A_1774!(RT_CINT%(FX##(V_1a0c!) - 1.0), 0)   '@42c59 DS:4232,43d0,43d4,43dc
-    A_1774!(RT_CINT%(FX##(V_1a0c!)), 1) = FX##(RT_CINT%(VAL(V_19a0$) * RT_SIN##(FX##(V_0e5a!) * VAL(RT_MID2$((LTRIM$(V_199c$)), (2))) / 180.0#) * 10.0#)) / 10.0 + A_1774!(RT_CINT%(FX##(V_1a0c!) - 1.0), 1)   '@42cf9 DS:4232,43d0,43d4,43dc
+    IF NOT (L_BP58$ = "P") THEN GOTO L_42da3   '@42c47 DS:3d44
+    A_1780!(RT_CINT%(FX##(V_1a18!)), 0) = FX##(RT_CINT%(VAL(V_19ac$) * RT_COS##(FX##(V_0e5a!) * VAL(RT_MID2$((LTRIM$(V_19a8$)), (2))) / 180.0#) * 10.0#)) / 10.0 + A_1780!(RT_CINT%(FX##(V_1a18!) - 1.0), 0)   '@42c59 DS:4242,43e0,43e4,43ec
+    A_1780!(RT_CINT%(FX##(V_1a18!)), 1) = FX##(RT_CINT%(VAL(V_19ac$) * RT_SIN##(FX##(V_0e5a!) * VAL(RT_MID2$((LTRIM$(V_19a8$)), (2))) / 180.0#) * 10.0#)) / 10.0 + A_1780!(RT_CINT%(FX##(V_1a18!) - 1.0), 1)   '@42cf9 DS:4242,43e0,43e4,43ec
     GOTO L_42e0f   '@42d9b
 L_42da3:
-    A_1774!(RT_CINT%(FX##(V_1a0c!)), 0) = VAL(V_199c$)   '@42da3
-    A_1774!(RT_CINT%(FX##(V_1a0c!)), 1) = VAL(V_19a0$)   '@42dd6
+    A_1780!(RT_CINT%(FX##(V_1a18!)), 0) = VAL(V_19a8$)   '@42da3
+    A_1780!(RT_CINT%(FX##(V_1a18!)), 1) = VAL(V_19ac$)   '@42dd6
 L_42e0f:
-    L_BP5a% = (RT_SQR##(RT_POT##((A_1774!(RT_CINT%(FX##(V_1a0c!)), 0) - FX##(V_1a50!) / 2.0), (2.0)) + RT_POT##((A_1774!(RT_CINT%(FX##(V_1a0c!)), 1) - FX##(V_1a50!) / 2.0), (2.0))) > FX##(V_1a50!) / 2.0 - V_19f8! - 0.00999999977648258209228515625##)   '@42e0f DS:3cda,43e4,43e8
-    IF NOT ((RT_SQR##(RT_POT##((A_1774!(RT_CINT%(FX##(V_1a0c!)), 0) - FX##(V_1a50!) / 2.0), (2.0)) + RT_POT##((A_1774!(RT_CINT%(FX##(V_1a0c!)), 1) - FX##(V_1a50!) / 2.0), (2.0))) < FX##(V_1a58!) / 2.0 + V_19f8! + 0.00999999977648258209228515625## OR L_BP5a%) <> 0) THEN GOTO L_42fb7   '@42ef7 DS:3cda
+    L_BP5a% = (RT_SQR##(RT_POT##((A_1780!(RT_CINT%(FX##(V_1a18!)), 0) - FX##(V_1a5c!) / 2.0), (2.0)) + RT_POT##((A_1780!(RT_CINT%(FX##(V_1a18!)), 1) - FX##(V_1a5c!) / 2.0), (2.0))) > FX##(V_1a5c!) / 2.0 - V_1a04! - 0.00999999977648258209228515625##)   '@42e0f DS:3cea,43f4,43f8
+    IF NOT ((RT_SQR##(RT_POT##((A_1780!(RT_CINT%(FX##(V_1a18!)), 0) - FX##(V_1a5c!) / 2.0), (2.0)) + RT_POT##((A_1780!(RT_CINT%(FX##(V_1a18!)), 1) - FX##(V_1a5c!) / 2.0), (2.0))) < FX##(V_1a64!) / 2.0 + V_1a04! + 0.00999999977648258209228515625## OR L_BP5a%) <> 0) THEN GOTO L_42fb7   '@42ef7 DS:3cea
     BEEP   '@42f51
     LOCATE 19, 1   '@42f5b
-    PRINT " Posicao da Barra externa a secao ";   '@42f76 DS:43ec
+    PRINT " Posicao da Barra externa a secao ";   '@42f76 DS:43fc
     CALL MIXT_07f1_LimpaTeclado   '@42f84
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    V_199c$ = RT_INPUT$(1)   '@42f8e
+    V_19a8$ = RT_INPUT$(1)   '@42f8e
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_42871   '@42faa
@@ -7051,166 +7050,166 @@ L_42fb7:
     COLOR RT_CINT%(FX##(V_0dc0!))   '@42fb7
     RT_VIEWPRINT 25, 25   '@42fd4
     LOCATE 25, 1   '@42fe3
-    PRINT " Barra"; V_1a0c!; RT_TAB$(25); ""; "X="; A_1774!(RT_CINT%(FX##(V_1a0c!)), 0); "cm"; RT_TAB$(50); ""; "Y="; A_1774!(RT_CINT%(FX##(V_1a0c!)), 1); "cm"; RT_TAB$(78); "";   '@42ffe DS:3bbe,4236,4240,4246,424c
+    PRINT " Barra"; V_1a18!; RT_TAB$(25); ""; "X="; A_1780!(RT_CINT%(FX##(V_1a18!)), 0); "cm"; RT_TAB$(50); ""; "Y="; A_1780!(RT_CINT%(FX##(V_1a18!)), 1); "cm"; RT_TAB$(78); "";   '@42ffe DS:3bce,4246,4250,4256,425c
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a0c!   '@430c0 DS:3d7c
+    NEXT V_1a18!   '@430c0 DS:3d8c
 L_430f0:
     RT_VIEWPRINT 14, 24   '@430f5
     RT_CLS 2   '@43107
     RT_VIEWPRINT 6, 25   '@43115
-    V_1a78! = 0.0   '@43127 DS:3ee2
-    V_1a7c! = 0.0   '@43138 DS:3ee2
-    V_1a8c! = 0.0   '@43149 DS:3ee2
-    V_1a90! = 0.0   '@4315a DS:3ee2
+    V_1a84! = 0.0   '@43127 DS:3ef2
+    V_1a88! = 0.0   '@43138 DS:3ef2
+    V_1a98! = 0.0   '@43149 DS:3ef2
+    V_1a9c! = 0.0   '@4315a DS:3ef2
 L_43170:
-    IF NOT (V_19e8! = 3.0) THEN GOTO L_4771e   '@43170 DS:3e68
+    IF NOT (V_19f4! = 3.0) THEN GOTO L_4771e   '@43170 DS:3e78
     CALL MIXT_07f1_LimpaTeclado   '@4318b
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    RT_LINEINPUT " Numero de Vertices da poligonal *RETORNO* ", V_199c$   '@43195 DS:4412
+    RT_LINEINPUT " Numero de Vertices da poligonal *RETORNO* ", V_19a8$   '@43195 DS:4422
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    IF NOT (LEN(V_199c$) = 0) THEN GOTO L_431cc   '@431af
+    IF NOT (LEN(V_19a8$) = 0) THEN GOTO L_431cc   '@431af
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_404bd   '@431c4
 L_431cc:
-    L_BP5c% = (FX##(VAL(V_199c$)) > FX##(V_0e2c!))   '@431cc DS:4442
-    IF NOT ((VAL(V_199c$) < 3.0# OR L_BP5c%) <> 0) THEN GOTO L_43232   '@431ff
+    L_BP5c% = (FX##(VAL(V_19a8$)) > FX##(V_0e2c!))   '@431cc DS:4452
+    IF NOT ((VAL(V_19a8$) < 3.0# OR L_BP5c%) <> 0) THEN GOTO L_43232   '@431ff
     BEEP   '@43220
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_4180f   '@4322a
 L_43232:
-    A_1746!(0, 0) = VAL(V_199c$)   '@43232
+    A_1752!(0, 0) = VAL(V_19a8$)   '@43232
     CALL MIXT_07f1_LimpaTeclado   '@4325b
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
     RT_VIEWPRINT 10, 25   '@43265
     RT_CLS 2   '@43277
-    L_BP60! = A_1746!(0, 0)   '@43285
-    FOR V_1a0c! = 1.0 TO L_BP60!   '@432a5 DS:3d7c
+    L_BP60! = A_1752!(0, 0)   '@43285
+    FOR V_1a18! = 1.0 TO L_BP60!   '@432a5 DS:3d8c
 L_432b1:
     RT_VIEWPRINT 11, 24   '@432b6
     RT_CLS 2   '@432c8
     COLOR 3   '@432d6
-    PRINT " Faca a Poligonal no sentido horario, sempre com coordenadas positivas."   '@432ec DS:444a
-    PRINT " entre com as coordenadas da poligonal X,Y ou use os codigos auxiliares:"   '@432fa DS:4496
-    PRINT "  A x,y             para Acrescentar na ultima coordenada dada"   '@43308 DS:42dc
-    PRINT "  P ang,comp        para acrescentar em coordenadas Polares (ang=GRAUS)"   '@43316 DS:431e
-    PRINT "  C Xcentro,Ycentro para criar vertices sobre um Circulo/semi-Circulo"   '@43324 DS:44e2
-    PRINT "  * n               para pular para o Vertice n"   '@43332 DS:452c
-    PRINT ""   '@43340 DS:3bbe
+    PRINT " Faca a Poligonal no sentido horario, sempre com coordenadas positivas."   '@432ec DS:445a
+    PRINT " entre com as coordenadas da poligonal X,Y ou use os codigos auxiliares:"   '@432fa DS:44a6
+    PRINT "  A x,y             para Acrescentar na ultima coordenada dada"   '@43308 DS:42ec
+    PRINT "  P ang,comp        para acrescentar em coordenadas Polares (ang=GRAUS)"   '@43316 DS:432e
+    PRINT "  C Xcentro,Ycentro para criar vertices sobre um Circulo/semi-Circulo"   '@43324 DS:44f2
+    PRINT "  * n               para pular para o Vertice n"   '@43332 DS:453c
+    PRINT ""   '@43340 DS:3bce
     COLOR 7   '@4334e
-    PRINT " Coordenadas da Poligonal - Vertice";   '@43364 DS:4560
+    PRINT " Coordenadas da Poligonal - Vertice";   '@43364 DS:4570
     COLOR RT_CINT%(FX##(V_0dc0!))   '@43372
-    PRINT V_1a0c!   '@4338f
+    PRINT V_1a18!   '@4338f
     COLOR 7   '@433a1
-    PRINT " X , Y (cm) ";   '@433b7 DS:43c0
+    PRINT " X , Y (cm) ";   '@433b7 DS:43d0
     CALL MIXT_07f1_LimpaTeclado   '@433c5
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    CALL MIXT_0049_Le2Campos(V_199c$, V_19a0$)   '@433cf
+    CALL MIXT_0049_Le2Campos(V_19a8$, V_19ac$)   '@433cf
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    IF NOT (RT_MID$((LTRIM$(V_199c$)), (1), (1)) = "*") THEN GOTO L_43507   '@433e1 DS:3f2a
-    V_1a04! = VAL(RT_MID2$((LTRIM$(V_199c$)), (2)))   '@43409
-    L_BP62% = (V_1a04! > 0.0 AND V_1a04! <= V_1a0c!)   '@43437 DS:3ee2
-    IF NOT ((INT(FX##(V_1a04!)) = FX##(V_1a04!) AND L_BP62%) <> 0) THEN GOTO L_434f0   '@4347d
-    IF NOT (V_1a04! = 1.0) THEN GOTO L_434cd   '@43499 DS:3d7c
-    V_1a0c! = V_1a04!   '@434b4
+    IF NOT (RT_MID$((LTRIM$(V_19a8$)), (1), (1)) = "*") THEN GOTO L_43507   '@433e1 DS:3f3a
+    V_1a10! = VAL(RT_MID2$((LTRIM$(V_19a8$)), (2)))   '@43409
+    L_BP62% = (V_1a10! > 0.0 AND V_1a10! <= V_1a18!)   '@43437 DS:3ef2
+    IF NOT ((INT(FX##(V_1a10!)) = FX##(V_1a10!) AND L_BP62%) <> 0) THEN GOTO L_434f0   '@4347d
+    IF NOT (V_1a10! = 1.0) THEN GOTO L_434cd   '@43499 DS:3d8c
+    V_1a18! = V_1a10!   '@434b4
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_432b1   '@434c5
 L_434cd:
-    V_1a0c! = FX##(V_1a04!) - 1.0   '@434cd DS:43d0
+    V_1a18! = FX##(V_1a10!) - 1.0   '@434cd DS:43e0
     GOTO L_441a3   '@434e3
 L_434f0:
     BEEP   '@434f0
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_432b1   '@434fa
 L_43507:
-    L_BP64% = (V_1a0c! = 1.0)   '@43507 DS:3d7c
-    IF NOT ((RT_MID$((LTRIM$(UCASE$(V_199c$))), (1), (1)) = "A" AND L_BP64%) <> 0) THEN GOTO L_4356e   '@4352c DS:3df8
+    L_BP64% = (V_1a18! = 1.0)   '@43507 DS:3d8c
+    IF NOT ((RT_MID$((LTRIM$(UCASE$(V_19a8$))), (1), (1)) = "A" AND L_BP64%) <> 0) THEN GOTO L_4356e   '@4352c DS:3e08
     BEEP   '@4355c
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_432b1   '@43566
 L_4356e:
-    L_BP66% = (V_1a0c! = 1.0)   '@4356e DS:3d7c
-    IF NOT ((RT_MID$((LTRIM$(UCASE$(V_199c$))), (1), (1)) = "P" AND L_BP66%) <> 0) THEN GOTO L_435d5   '@43593 DS:3d34
+    L_BP66% = (V_1a18! = 1.0)   '@4356e DS:3d8c
+    IF NOT ((RT_MID$((LTRIM$(UCASE$(V_19a8$))), (1), (1)) = "P" AND L_BP66%) <> 0) THEN GOTO L_435d5   '@43593 DS:3d44
     BEEP   '@435c3
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_432b1   '@435cd
 L_435d5:
-    L_BP68% = (V_1a0c! = 1.0)   '@435d5 DS:3d7c
-    IF NOT ((RT_MID$((LTRIM$(UCASE$(V_199c$))), (1), (1)) = "C" AND L_BP68%) <> 0) THEN GOTO L_4363c   '@435fa DS:3d12
+    L_BP68% = (V_1a18! = 1.0)   '@435d5 DS:3d8c
+    IF NOT ((RT_MID$((LTRIM$(UCASE$(V_19a8$))), (1), (1)) = "C" AND L_BP68%) <> 0) THEN GOTO L_4363c   '@435fa DS:3d22
     BEEP   '@4362a
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_432b1   '@43634
 L_4363c:
-    L_BP1a! = 0.0   '@4363c DS:3ee2
-    L_BP6c$ = RT_MID$((LTRIM$(UCASE$(V_199c$))), (1), (1))   '@4364c
-    IF NOT (L_BP6c$ = "A") THEN GOTO L_43756   '@43675 DS:3df8
-    A_1746!(RT_CINT%(FX##(V_1a0c!)), 0) = FX##(A_1746!(RT_CINT%(FX##(V_1a0c!) - 1.0), 0)) + VAL(RT_MID2$((LTRIM$(V_199c$)), (2)))   '@4368c DS:43d0
-    A_1746!(RT_CINT%(FX##(V_1a0c!)), 1) = FX##(A_1746!(RT_CINT%(FX##(V_1a0c!) - 1.0), 1)) + VAL(V_19a0$)   '@436f6 DS:43d0
+    L_BP1a! = 0.0   '@4363c DS:3ef2
+    L_BP6c$ = RT_MID$((LTRIM$(UCASE$(V_19a8$))), (1), (1))   '@4364c
+    IF NOT (L_BP6c$ = "A") THEN GOTO L_43756   '@43675 DS:3e08
+    A_1752!(RT_CINT%(FX##(V_1a18!)), 0) = FX##(A_1752!(RT_CINT%(FX##(V_1a18!) - 1.0), 0)) + VAL(RT_MID2$((LTRIM$(V_19a8$)), (2)))   '@4368c DS:43e0
+    A_1752!(RT_CINT%(FX##(V_1a18!)), 1) = FX##(A_1752!(RT_CINT%(FX##(V_1a18!) - 1.0), 1)) + VAL(V_19ac$)   '@436f6 DS:43e0
     GOTO L_43da3   '@4374e
 L_43756:
-    IF NOT (L_BP6c$ = "P") THEN GOTO L_438b2   '@43756 DS:3d34
-    A_1746!(RT_CINT%(FX##(V_1a0c!)), 0) = FX##(RT_CINT%(VAL(V_19a0$) * RT_COS##(FX##(V_0e5a!) * VAL(RT_MID2$((LTRIM$(V_199c$)), (2))) / 180.0#) * 10.0#)) / 10.0 + A_1746!(RT_CINT%(FX##(V_1a0c!) - 1.0), 0)   '@43768 DS:4232,43d0,43d4,43dc
-    A_1746!(RT_CINT%(FX##(V_1a0c!)), 1) = FX##(RT_CINT%(VAL(V_19a0$) * RT_SIN##(FX##(V_0e5a!) * VAL(RT_MID2$((LTRIM$(V_199c$)), (2))) / 180.0#) * 10.0#)) / 10.0 + A_1746!(RT_CINT%(FX##(V_1a0c!) - 1.0), 1)   '@43808 DS:4232,43d0,43d4,43dc
+    IF NOT (L_BP6c$ = "P") THEN GOTO L_438b2   '@43756 DS:3d44
+    A_1752!(RT_CINT%(FX##(V_1a18!)), 0) = FX##(RT_CINT%(VAL(V_19ac$) * RT_COS##(FX##(V_0e5a!) * VAL(RT_MID2$((LTRIM$(V_19a8$)), (2))) / 180.0#) * 10.0#)) / 10.0 + A_1752!(RT_CINT%(FX##(V_1a18!) - 1.0), 0)   '@43768 DS:4242,43e0,43e4,43ec
+    A_1752!(RT_CINT%(FX##(V_1a18!)), 1) = FX##(RT_CINT%(VAL(V_19ac$) * RT_SIN##(FX##(V_0e5a!) * VAL(RT_MID2$((LTRIM$(V_19a8$)), (2))) / 180.0#) * 10.0#)) / 10.0 + A_1752!(RT_CINT%(FX##(V_1a18!) - 1.0), 1)   '@43808 DS:4242,43e0,43e4,43ec
     GOTO L_43da3   '@438aa
 L_438b2:
-    IF NOT (L_BP6c$ = "C") THEN GOTO L_43d37   '@438b2 DS:3d12
-    L_BP0e! = VAL(RT_MID2$((V_199c$), (2)))   '@438c4
-    L_BP12! = VAL(V_19a0$)   '@438eb
+    IF NOT (L_BP6c$ = "C") THEN GOTO L_43d37   '@438b2 DS:3d22
+    L_BP0e! = VAL(RT_MID2$((V_19a8$), (2)))   '@438c4
+    L_BP12! = VAL(V_19ac$)   '@438eb
     LOCATE 21, 1   '@43904
-    PRINT " Numero de Vertices INTERNOS ao Circulo , Angulo (GRAUS) ";   '@4391f DS:4588
+    PRINT " Numero de Vertices INTERNOS ao Circulo , Angulo (GRAUS) ";   '@4391f DS:4598
     CALL MIXT_07f1_LimpaTeclado   '@4392d
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    CALL MIXT_0049_Le2Campos(V_199c$, V_19a0$)   '@43937
+    CALL MIXT_0049_Le2Campos(V_19a8$, V_19ac$)   '@43937
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    L_BP16! = VAL(V_199c$)   '@43949
-    L_BP1a! = VAL(V_19a0$)   '@43962
-    IF NOT (FX##(L_BP16!) + V_1a0c! > FX##(A_1746!(0, 0)) OR (L_BP16! < 1.0 OR L_BP1a! = 0.0)) THEN GOTO L_439f9   '@4397b DS:3d7c,3ee2
+    L_BP16! = VAL(V_19a8$)   '@43949
+    L_BP1a! = VAL(V_19ac$)   '@43962
+    IF NOT (FX##(L_BP16!) + V_1a18! > FX##(A_1752!(0, 0)) OR (L_BP16! < 1.0 OR L_BP1a! = 0.0)) THEN GOTO L_439f9   '@4397b DS:3d8c,3ef2
     BEEP   '@439e7
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_432b1   '@439f1
 L_439f9:
-    L_BP70! = 0.0   '@439f9 DS:3ee2
+    L_BP70! = 0.0   '@439f9 DS:3ef2
 L_43a0e:
-    IF NOT (A_1746!(RT_CINT%(FX##(V_1a0c!) - 1.0), 0) = L_BP0e!) THEN GOTO L_43ad2   '@43a13 DS:43d0
-    L_BP74! = FX##(V_0e5a!) / 2.0 + L_BP1a! / (FX##(L_BP16!) * 180.0 + 180.0) * V_0e5a!   '@43a4b DS:3cda,45c6
-    IF NOT (A_1746!(RT_CINT%(FX##(V_1a0c!) - 1.0), 1) < L_BP12!) THEN GOTO L_43aca   '@43a7d DS:43d0
+    IF NOT (A_1752!(RT_CINT%(FX##(V_1a18!) - 1.0), 0) = L_BP0e!) THEN GOTO L_43ad2   '@43a13 DS:43e0
+    L_BP74! = FX##(V_0e5a!) / 2.0 + L_BP1a! / (FX##(L_BP16!) * 180.0 + 180.0) * V_0e5a!   '@43a4b DS:3cea,45d6
+    IF NOT (A_1752!(RT_CINT%(FX##(V_1a18!) - 1.0), 1) < L_BP12!) THEN GOTO L_43aca   '@43a7d DS:43e0
     L_BP74! = FX##(L_BP74!) + V_0e5a!   '@43ab6
 L_43aca:
     GOTO L_43ba4   '@43aca
 L_43ad2:
-    L_BP74! = ATN((FX##(A_1746!(RT_CINT%(FX##(V_1a0c!) - 1.0), 1)) - L_BP12!) / (FX##(A_1746!(RT_CINT%(FX##(V_1a0c!) - 1.0), 0)) - L_BP0e!)) + L_BP1a! / (FX##(L_BP16!) * 180.0 + 180.0) * V_0e5a!   '@43ad2 DS:43d0,45c6
-    IF NOT (A_1746!(RT_CINT%(FX##(V_1a0c!) - 1.0), 0) < L_BP0e!) THEN GOTO L_43b9f   '@43b53 DS:43d0
+    L_BP74! = ATN((FX##(A_1752!(RT_CINT%(FX##(V_1a18!) - 1.0), 1)) - L_BP12!) / (FX##(A_1752!(RT_CINT%(FX##(V_1a18!) - 1.0), 0)) - L_BP0e!)) + L_BP1a! / (FX##(L_BP16!) * 180.0 + 180.0) * V_0e5a!   '@43ad2 DS:43e0,45d6
+    IF NOT (A_1752!(RT_CINT%(FX##(V_1a18!) - 1.0), 0) < L_BP0e!) THEN GOTO L_43b9f   '@43b53 DS:43e0
     L_BP74! = FX##(L_BP74!) + V_0e5a!   '@43b8b
 L_43b9f:
 L_43ba4:
-    A_1746!(RT_CINT%(FX##(V_1a0c!)), 0) = RT_COS##(FX##(L_BP74!)) * RT_SQR##(RT_POT##((FX##(A_1746!(RT_CINT%(FX##(V_1a0c!) - 1.0), 1)) - L_BP12!), (2.0)) + RT_POT##((FX##(A_1746!(RT_CINT%(FX##(V_1a0c!) - 1.0), 0)) - L_BP0e!), (2.0))) + L_BP0e!   '@43ba4 DS:3cda,43d0
-    A_1746!(RT_CINT%(FX##(V_1a0c!)), 1) = RT_SIN##(FX##(L_BP74!)) * RT_SQR##(RT_POT##((FX##(A_1746!(RT_CINT%(FX##(V_1a0c!) - 1.0), 1)) - L_BP12!), (2.0)) + RT_POT##((FX##(A_1746!(RT_CINT%(FX##(V_1a0c!) - 1.0), 0)) - L_BP0e!), (2.0))) + L_BP12!   '@43c48 DS:3cda,43d0
-    L_BP70! = FX##(L_BP70!) + 1.0   '@43ced DS:3d7c
-    IF NOT (FX##(L_BP16!) + 1.0 = FX##(L_BP70!)) THEN GOTO L_43d2f   '@43d01 DS:3d7c
-    L_BP1a! = 0.0   '@43d1f DS:3ee2
+    A_1752!(RT_CINT%(FX##(V_1a18!)), 0) = RT_COS##(FX##(L_BP74!)) * RT_SQR##(RT_POT##((FX##(A_1752!(RT_CINT%(FX##(V_1a18!) - 1.0), 1)) - L_BP12!), (2.0)) + RT_POT##((FX##(A_1752!(RT_CINT%(FX##(V_1a18!) - 1.0), 0)) - L_BP0e!), (2.0))) + L_BP0e!   '@43ba4 DS:3cea,43e0
+    A_1752!(RT_CINT%(FX##(V_1a18!)), 1) = RT_SIN##(FX##(L_BP74!)) * RT_SQR##(RT_POT##((FX##(A_1752!(RT_CINT%(FX##(V_1a18!) - 1.0), 1)) - L_BP12!), (2.0)) + RT_POT##((FX##(A_1752!(RT_CINT%(FX##(V_1a18!) - 1.0), 0)) - L_BP0e!), (2.0))) + L_BP12!   '@43c48 DS:3cea,43e0
+    L_BP70! = FX##(L_BP70!) + 1.0   '@43ced DS:3d8c
+    IF NOT (FX##(L_BP16!) + 1.0 = FX##(L_BP70!)) THEN GOTO L_43d2f   '@43d01 DS:3d8c
+    L_BP1a! = 0.0   '@43d1f DS:3ef2
 L_43d2f:
     GOTO L_43da3   '@43d2f
 L_43d37:
-    A_1746!(RT_CINT%(FX##(V_1a0c!)), 0) = VAL(V_199c$)   '@43d37
-    A_1746!(RT_CINT%(FX##(V_1a0c!)), 1) = VAL(V_19a0$)   '@43d6a
+    A_1752!(RT_CINT%(FX##(V_1a18!)), 0) = VAL(V_19a8$)   '@43d37
+    A_1752!(RT_CINT%(FX##(V_1a18!)), 1) = VAL(V_19ac$)   '@43d6a
 L_43da3:
-    IF NOT (V_1a0c! > 2.0) THEN GOTO L_4419e   '@43da3 DS:3cda
-    IF NOT (FX##(A_1746!(RT_CINT%(FX##(V_1a0c!) - 1.0), 0)) - A_1746!(RT_CINT%(FX##(V_1a0c!) - 2.0), 0) = FX##(0.0) AND FX##(A_1746!(RT_CINT%(FX##(V_1a0c!)), 0)) - A_1746!(RT_CINT%(FX##(V_1a0c!) - 1.0), 0) = FX##(0.0)) THEN GOTO L_43e83   '@43dbe DS:3ee2,422e,43d0
+    IF NOT (V_1a18! > 2.0) THEN GOTO L_4419e   '@43da3 DS:3cea
+    IF NOT (FX##(A_1752!(RT_CINT%(FX##(V_1a18!) - 1.0), 0)) - A_1752!(RT_CINT%(FX##(V_1a18!) - 2.0), 0) = FX##(0.0) AND FX##(A_1752!(RT_CINT%(FX##(V_1a18!)), 0)) - A_1752!(RT_CINT%(FX##(V_1a18!) - 1.0), 0) = FX##(0.0)) THEN GOTO L_43e83   '@43dbe DS:3ef2,423e,43e0
     GOTO L_4412e   '@43e7b
 L_43e83:
-    IF NOT (A_1746!(RT_CINT%(FX##(V_1a0c!)), 1) = A_1746!(RT_CINT%(FX##(V_1a0c!) - 2.0), 1) AND A_1746!(RT_CINT%(FX##(V_1a0c!)), 0) = A_1746!(RT_CINT%(FX##(V_1a0c!) - 2.0), 0)) THEN GOTO L_43f3b   '@43e83 DS:422e
+    IF NOT (A_1752!(RT_CINT%(FX##(V_1a18!)), 1) = A_1752!(RT_CINT%(FX##(V_1a18!) - 2.0), 1) AND A_1752!(RT_CINT%(FX##(V_1a18!)), 0) = A_1752!(RT_CINT%(FX##(V_1a18!) - 2.0), 0)) THEN GOTO L_43f3b   '@43e83 DS:423e
     GOTO L_4412e   '@43f33
 L_43f3b:
-    IF NOT (FX##(A_1746!(RT_CINT%(FX##(V_1a0c!) - 1.0), 0)) - A_1746!(RT_CINT%(FX##(V_1a0c!) - 2.0), 0) = FX##(0.0) OR FX##(A_1746!(RT_CINT%(FX##(V_1a0c!)), 0)) - A_1746!(RT_CINT%(FX##(V_1a0c!) - 1.0), 0) = FX##(0.0)) THEN GOTO L_44000   '@43f3b DS:3ee2,422e,43d0
+    IF NOT (FX##(A_1752!(RT_CINT%(FX##(V_1a18!) - 1.0), 0)) - A_1752!(RT_CINT%(FX##(V_1a18!) - 2.0), 0) = FX##(0.0) OR FX##(A_1752!(RT_CINT%(FX##(V_1a18!)), 0)) - A_1752!(RT_CINT%(FX##(V_1a18!) - 1.0), 0) = FX##(0.0)) THEN GOTO L_44000   '@43f3b DS:3ef2,423e,43e0
     GOTO L_441a3   '@43ff8
 L_44000:
-    IF NOT ((FX##(A_1746!(RT_CINT%(FX##(V_1a0c!)), 1)) - A_1746!(RT_CINT%(FX##(V_1a0c!) - 1.0), 1)) / (FX##(A_1746!(RT_CINT%(FX##(V_1a0c!)), 0)) - A_1746!(RT_CINT%(FX##(V_1a0c!) - 1.0), 0)) = (FX##(A_1746!(RT_CINT%(FX##(V_1a0c!) - 1.0), 1)) - A_1746!(RT_CINT%(FX##(V_1a0c!) - 2.0), 1)) / (FX##(A_1746!(RT_CINT%(FX##(V_1a0c!) - 1.0), 0)) - A_1746!(RT_CINT%(FX##(V_1a0c!) - 2.0), 0))) THEN GOTO L_44199   '@44000 DS:422e,43d0
+    IF NOT ((FX##(A_1752!(RT_CINT%(FX##(V_1a18!)), 1)) - A_1752!(RT_CINT%(FX##(V_1a18!) - 1.0), 1)) / (FX##(A_1752!(RT_CINT%(FX##(V_1a18!)), 0)) - A_1752!(RT_CINT%(FX##(V_1a18!) - 1.0), 0)) = (FX##(A_1752!(RT_CINT%(FX##(V_1a18!) - 1.0), 1)) - A_1752!(RT_CINT%(FX##(V_1a18!) - 2.0), 1)) / (FX##(A_1752!(RT_CINT%(FX##(V_1a18!) - 1.0), 0)) - A_1752!(RT_CINT%(FX##(V_1a18!) - 2.0), 0))) THEN GOTO L_44199   '@44000 DS:423e,43e0
 L_4412e:
     BEEP   '@44133
     LOCATE 18, 1   '@4413d
-    PRINT " Faces da Poligonal com mesmo alinhamento";   '@44158 DS:45ca
+    PRINT " Faces da Poligonal com mesmo alinhamento";   '@44158 DS:45da
     CALL MIXT_07f1_LimpaTeclado   '@44166
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    V_199c$ = RT_INPUT$(1)   '@44170
+    V_19a8$ = RT_INPUT$(1)   '@44170
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_432b1   '@4418c
@@ -7220,359 +7219,359 @@ L_441a3:
     COLOR RT_CINT%(FX##(V_0dc0!))   '@441a8
     RT_VIEWPRINT 25, 25   '@441c5
     LOCATE 25, 1   '@441d4
-    PRINT " Vertice"; V_1a0c!; RT_TAB$(25); ""; "X="; A_1746!(RT_CINT%(FX##(V_1a0c!)), 0); "cm"; RT_TAB$(50); ""; "Y="; A_1746!(RT_CINT%(FX##(V_1a0c!)), 1); "cm"; RT_TAB$(78); "";   '@441ef DS:3bbe,4240,4246,424c,45f8
-    IF NOT (L_BP1a! <> 0.0) THEN GOTO L_442e9   '@442b1 DS:3ee2
-    V_1a0c! = FX##(V_1a0c!) + 1.0   '@442cb DS:3d7c
+    PRINT " Vertice"; V_1a18!; RT_TAB$(25); ""; "X="; A_1752!(RT_CINT%(FX##(V_1a18!)), 0); "cm"; RT_TAB$(50); ""; "Y="; A_1752!(RT_CINT%(FX##(V_1a18!)), 1); "cm"; RT_TAB$(78); "";   '@441ef DS:3bce,4250,4256,425c,4608
+    IF NOT (L_BP1a! <> 0.0) THEN GOTO L_442e9   '@442b1 DS:3ef2
+    V_1a18! = FX##(V_1a18!) + 1.0   '@442cb DS:3d8c
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_43a0e   '@442e1
 L_442e9:
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a0c!   '@442e9 DS:3d7c
+    NEXT V_1a18!   '@442e9 DS:3d8c
     RT_VIEWPRINT 9, 24   '@44314
-    A_1746!(RT_CINT%(FX##(A_1746!(0, 0)) + 1.0), 0) = A_1746!(1, 0)   '@44326 DS:3d7c
-    A_1746!(RT_CINT%(FX##(A_1746!(0, 0)) + 1.0), 1) = A_1746!(1, 1)   '@44376 DS:3d7c
-    L_BP78! = FX##(A_1746!(0, 0)) - 2.0   '@443c5 DS:422e
-    FOR V_1a1c! = 1.0 TO L_BP78!   '@443ea DS:3d7c
-    L_BP7c! = FX##(V_1a1c! = 1.0) + A_1746!(0, 0)   '@443f2 DS:3d7c
-    FOR V_1a0c! = FX##(V_1a1c!) + 2.0 TO L_BP7c!   '@4442e DS:3cda,3d7c
-    IF NOT (A_1746!(RT_CINT%(FX##(V_1a1c!)), 0) = A_1746!(RT_CINT%(FX##(V_1a1c!) + 1.0), 0)) THEN GOTO L_44a40   '@4443a DS:3d7c
-    IF NOT (A_1746!(RT_CINT%(FX##(V_1a0c!)), 0) = A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 0)) THEN GOTO L_444e6   '@4448c DS:3d7c
+    A_1752!(RT_CINT%(FX##(A_1752!(0, 0)) + 1.0), 0) = A_1752!(1, 0)   '@44326 DS:3d8c
+    A_1752!(RT_CINT%(FX##(A_1752!(0, 0)) + 1.0), 1) = A_1752!(1, 1)   '@44376 DS:3d8c
+    L_BP78! = FX##(A_1752!(0, 0)) - 2.0   '@443c5 DS:423e
+    FOR V_1a28! = 1.0 TO L_BP78!   '@443ea DS:3d8c
+    L_BP7c! = FX##(V_1a28! = 1.0) + A_1752!(0, 0)   '@443f2 DS:3d8c
+    FOR V_1a18! = FX##(V_1a28!) + 2.0 TO L_BP7c!   '@4442e DS:3cea,3d8c
+    IF NOT (A_1752!(RT_CINT%(FX##(V_1a28!)), 0) = A_1752!(RT_CINT%(FX##(V_1a28!) + 1.0), 0)) THEN GOTO L_44a40   '@4443a DS:3d8c
+    IF NOT (A_1752!(RT_CINT%(FX##(V_1a18!)), 0) = A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 0)) THEN GOTO L_444e6   '@4448c DS:3d8c
     GOTO L_45f62   '@444de
 L_444e6:
-    L_BP80! = A_1746!(RT_CINT%(FX##(V_1a0c!)), 0)   '@444e6
-    L_BP84! = A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 0)   '@44510 DS:3d7c
+    L_BP80! = A_1752!(RT_CINT%(FX##(V_1a18!)), 0)   '@444e6
+    L_BP84! = A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 0)   '@44510 DS:3d8c
     CALL MIXT_0877_Menor(L_BP80!, L_BP84!, L_BP88!)   '@44539
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 0) = L_BP84!   '@4454d DS:3d7c
-    A_1746!(RT_CINT%(FX##(V_1a0c!)), 0) = L_BP80!   '@44577
-    L_BP8c! = A_1746!(RT_CINT%(FX##(V_1a0c!)), 0)   '@4459b
-    L_BP90! = A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 0)   '@445c0 DS:3d7c
+    A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 0) = L_BP84!   '@4454d DS:3d8c
+    A_1752!(RT_CINT%(FX##(V_1a18!)), 0) = L_BP80!   '@44577
+    L_BP8c! = A_1752!(RT_CINT%(FX##(V_1a18!)), 0)   '@4459b
+    L_BP90! = A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 0)   '@445c0 DS:3d8c
     CALL MIXT_082a_Maior(L_BP8c!, L_BP90!, L_BP94!)   '@445e9
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 0) = L_BP90!   '@445fe DS:3d7c
-    A_1746!(RT_CINT%(FX##(V_1a0c!)), 0) = L_BP8c!   '@44628
-    IF NOT (A_1746!(RT_CINT%(FX##(V_1a1c!)), 0) > L_BP94! OR A_1746!(RT_CINT%(FX##(V_1a1c!)), 0) < L_BP88!) THEN GOTO L_446c1   '@4464d
+    A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 0) = L_BP90!   '@445fe DS:3d8c
+    A_1752!(RT_CINT%(FX##(V_1a18!)), 0) = L_BP8c!   '@44628
+    IF NOT (A_1752!(RT_CINT%(FX##(V_1a28!)), 0) > L_BP94! OR A_1752!(RT_CINT%(FX##(V_1a28!)), 0) < L_BP88!) THEN GOTO L_446c1   '@4464d
     GOTO L_45f62   '@446b9
 L_446c1:
-    L_BP98! = A_1746!(RT_CINT%(FX##(V_1a1c!)), 1)   '@446c1
-    L_BP9c! = A_1746!(RT_CINT%(FX##(V_1a1c!) + 1.0), 1)   '@446ed DS:3d7c
+    L_BP98! = A_1752!(RT_CINT%(FX##(V_1a28!)), 1)   '@446c1
+    L_BP9c! = A_1752!(RT_CINT%(FX##(V_1a28!) + 1.0), 1)   '@446ed DS:3d8c
     CALL MIXT_082a_Maior(L_BP98!, L_BP9c!, L_BPa0!)   '@44717
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    A_1746!(RT_CINT%(FX##(V_1a1c!) + 1.0), 1) = L_BP9c!   '@4472c DS:3d7c
-    A_1746!(RT_CINT%(FX##(V_1a1c!)), 1) = L_BP98!   '@44757
-    IF NOT ((FX##(A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 1)) - A_1746!(RT_CINT%(FX##(V_1a0c!)), 1)) * (FX##(A_1746!(RT_CINT%(FX##(V_1a1c!)), 0)) - A_1746!(RT_CINT%(FX##(V_1a0c!)), 0)) / (FX##(A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 0)) - A_1746!(RT_CINT%(FX##(V_1a0c!)), 0)) + A_1746!(RT_CINT%(FX##(V_1a0c!)), 1) > FX##(L_BPa0!)) THEN GOTO L_4487a   '@4477d DS:3d7c
+    A_1752!(RT_CINT%(FX##(V_1a28!) + 1.0), 1) = L_BP9c!   '@4472c DS:3d8c
+    A_1752!(RT_CINT%(FX##(V_1a28!)), 1) = L_BP98!   '@44757
+    IF NOT ((FX##(A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 1)) - A_1752!(RT_CINT%(FX##(V_1a18!)), 1)) * (FX##(A_1752!(RT_CINT%(FX##(V_1a28!)), 0)) - A_1752!(RT_CINT%(FX##(V_1a18!)), 0)) / (FX##(A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 0)) - A_1752!(RT_CINT%(FX##(V_1a18!)), 0)) + A_1752!(RT_CINT%(FX##(V_1a18!)), 1) > FX##(L_BPa0!)) THEN GOTO L_4487a   '@4477d DS:3d8c
     GOTO L_45f62   '@44872
 L_4487a:
-    L_BPa4! = A_1746!(RT_CINT%(FX##(V_1a1c!)), 1)   '@4487a
-    L_BPa8! = A_1746!(RT_CINT%(FX##(V_1a1c!) + 1.0), 1)   '@448a6 DS:3d7c
+    L_BPa4! = A_1752!(RT_CINT%(FX##(V_1a28!)), 1)   '@4487a
+    L_BPa8! = A_1752!(RT_CINT%(FX##(V_1a28!) + 1.0), 1)   '@448a6 DS:3d8c
     CALL MIXT_0877_Menor(L_BPa4!, L_BPa8!, L_BPac!)   '@448d0
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    A_1746!(RT_CINT%(FX##(V_1a1c!) + 1.0), 1) = L_BPa8!   '@448e5 DS:3d7c
-    A_1746!(RT_CINT%(FX##(V_1a1c!)), 1) = L_BPa4!   '@44910
-    IF NOT ((FX##(A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 1)) - A_1746!(RT_CINT%(FX##(V_1a0c!)), 1)) * (FX##(A_1746!(RT_CINT%(FX##(V_1a1c!)), 0)) - A_1746!(RT_CINT%(FX##(V_1a0c!)), 0)) / (FX##(A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 0)) - A_1746!(RT_CINT%(FX##(V_1a0c!)), 0)) + A_1746!(RT_CINT%(FX##(V_1a0c!)), 1) < FX##(L_BPac!)) THEN GOTO L_44a33   '@44936 DS:3d7c
+    A_1752!(RT_CINT%(FX##(V_1a28!) + 1.0), 1) = L_BPa8!   '@448e5 DS:3d8c
+    A_1752!(RT_CINT%(FX##(V_1a28!)), 1) = L_BPa4!   '@44910
+    IF NOT ((FX##(A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 1)) - A_1752!(RT_CINT%(FX##(V_1a18!)), 1)) * (FX##(A_1752!(RT_CINT%(FX##(V_1a28!)), 0)) - A_1752!(RT_CINT%(FX##(V_1a18!)), 0)) / (FX##(A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 0)) - A_1752!(RT_CINT%(FX##(V_1a18!)), 0)) + A_1752!(RT_CINT%(FX##(V_1a18!)), 1) < FX##(L_BPac!)) THEN GOTO L_44a33   '@44936 DS:3d8c
     GOTO L_45f62   '@44a2b
 L_44a33:
     GOTO L_48808   '@44a33
 L_44a40:
-    IF NOT (A_1746!(RT_CINT%(FX##(V_1a0c!)), 0) = A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 0)) THEN GOTO L_44fef   '@44a40 DS:3d7c
-    L_BPb0! = A_1746!(RT_CINT%(FX##(V_1a1c!)), 0)   '@44a92
-    L_BPb4! = A_1746!(RT_CINT%(FX##(V_1a1c!) + 1.0), 0)   '@44abd DS:3d7c
+    IF NOT (A_1752!(RT_CINT%(FX##(V_1a18!)), 0) = A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 0)) THEN GOTO L_44fef   '@44a40 DS:3d8c
+    L_BPb0! = A_1752!(RT_CINT%(FX##(V_1a28!)), 0)   '@44a92
+    L_BPb4! = A_1752!(RT_CINT%(FX##(V_1a28!) + 1.0), 0)   '@44abd DS:3d8c
     CALL MIXT_0877_Menor(L_BPb0!, L_BPb4!, L_BPb8!)   '@44ae6
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    A_1746!(RT_CINT%(FX##(V_1a1c!) + 1.0), 0) = L_BPb4!   '@44afb DS:3d7c
-    A_1746!(RT_CINT%(FX##(V_1a1c!)), 0) = L_BPb0!   '@44b25
-    L_BPbc! = A_1746!(RT_CINT%(FX##(V_1a1c!)), 0)   '@44b4a
-    L_BPc0! = A_1746!(RT_CINT%(FX##(V_1a1c!) + 1.0), 0)   '@44b6f DS:3d7c
+    A_1752!(RT_CINT%(FX##(V_1a28!) + 1.0), 0) = L_BPb4!   '@44afb DS:3d8c
+    A_1752!(RT_CINT%(FX##(V_1a28!)), 0) = L_BPb0!   '@44b25
+    L_BPbc! = A_1752!(RT_CINT%(FX##(V_1a28!)), 0)   '@44b4a
+    L_BPc0! = A_1752!(RT_CINT%(FX##(V_1a28!) + 1.0), 0)   '@44b6f DS:3d8c
     CALL MIXT_082a_Maior(L_BPbc!, L_BPc0!, L_BPc4!)   '@44b98
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    A_1746!(RT_CINT%(FX##(V_1a1c!) + 1.0), 0) = L_BPc0!   '@44bad DS:3d7c
-    A_1746!(RT_CINT%(FX##(V_1a1c!)), 0) = L_BPbc!   '@44bd7
-    IF NOT (A_1746!(RT_CINT%(FX##(V_1a0c!)), 0) > L_BPc4! OR A_1746!(RT_CINT%(FX##(V_1a0c!)), 0) < L_BPb8!) THEN GOTO L_44c70   '@44bfc
+    A_1752!(RT_CINT%(FX##(V_1a28!) + 1.0), 0) = L_BPc0!   '@44bad DS:3d8c
+    A_1752!(RT_CINT%(FX##(V_1a28!)), 0) = L_BPbc!   '@44bd7
+    IF NOT (A_1752!(RT_CINT%(FX##(V_1a18!)), 0) > L_BPc4! OR A_1752!(RT_CINT%(FX##(V_1a18!)), 0) < L_BPb8!) THEN GOTO L_44c70   '@44bfc
     GOTO L_45f62   '@44c68
 L_44c70:
-    L_BPc8! = A_1746!(RT_CINT%(FX##(V_1a0c!)), 1)   '@44c70
-    L_BPcc! = A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 1)   '@44c9c DS:3d7c
+    L_BPc8! = A_1752!(RT_CINT%(FX##(V_1a18!)), 1)   '@44c70
+    L_BPcc! = A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 1)   '@44c9c DS:3d8c
     CALL MIXT_082a_Maior(L_BPc8!, L_BPcc!, L_BPd0!)   '@44cc6
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 1) = L_BPcc!   '@44cdb DS:3d7c
-    A_1746!(RT_CINT%(FX##(V_1a0c!)), 1) = L_BPc8!   '@44d06
-    IF NOT ((FX##(A_1746!(RT_CINT%(FX##(V_1a1c!) + 1.0), 1)) - A_1746!(RT_CINT%(FX##(V_1a1c!)), 1)) * (FX##(A_1746!(RT_CINT%(FX##(V_1a0c!)), 0)) - A_1746!(RT_CINT%(FX##(V_1a1c!)), 0)) / (FX##(A_1746!(RT_CINT%(FX##(V_1a1c!) + 1.0), 0)) - A_1746!(RT_CINT%(FX##(V_1a1c!)), 0)) + A_1746!(RT_CINT%(FX##(V_1a1c!)), 1) > FX##(L_BPd0!)) THEN GOTO L_44e29   '@44d2c DS:3d7c
+    A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 1) = L_BPcc!   '@44cdb DS:3d8c
+    A_1752!(RT_CINT%(FX##(V_1a18!)), 1) = L_BPc8!   '@44d06
+    IF NOT ((FX##(A_1752!(RT_CINT%(FX##(V_1a28!) + 1.0), 1)) - A_1752!(RT_CINT%(FX##(V_1a28!)), 1)) * (FX##(A_1752!(RT_CINT%(FX##(V_1a18!)), 0)) - A_1752!(RT_CINT%(FX##(V_1a28!)), 0)) / (FX##(A_1752!(RT_CINT%(FX##(V_1a28!) + 1.0), 0)) - A_1752!(RT_CINT%(FX##(V_1a28!)), 0)) + A_1752!(RT_CINT%(FX##(V_1a28!)), 1) > FX##(L_BPd0!)) THEN GOTO L_44e29   '@44d2c DS:3d8c
     GOTO L_45f62   '@44e21
 L_44e29:
-    L_BPd4! = A_1746!(RT_CINT%(FX##(V_1a0c!)), 1)   '@44e29
-    L_BPd8! = A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 1)   '@44e55 DS:3d7c
+    L_BPd4! = A_1752!(RT_CINT%(FX##(V_1a18!)), 1)   '@44e29
+    L_BPd8! = A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 1)   '@44e55 DS:3d8c
     CALL MIXT_0877_Menor(L_BPd4!, L_BPd8!, L_BPdc!)   '@44e7f
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 1) = L_BPd8!   '@44e94 DS:3d7c
-    A_1746!(RT_CINT%(FX##(V_1a0c!)), 1) = L_BPd4!   '@44ebf
-    IF NOT ((FX##(A_1746!(RT_CINT%(FX##(V_1a1c!) + 1.0), 1)) - A_1746!(RT_CINT%(FX##(V_1a1c!)), 1)) * (FX##(A_1746!(RT_CINT%(FX##(V_1a0c!)), 0)) - A_1746!(RT_CINT%(FX##(V_1a1c!)), 0)) / (FX##(A_1746!(RT_CINT%(FX##(V_1a1c!) + 1.0), 0)) - A_1746!(RT_CINT%(FX##(V_1a1c!)), 0)) + A_1746!(RT_CINT%(FX##(V_1a1c!)), 1) < FX##(L_BPdc!)) THEN GOTO L_44fe2   '@44ee5 DS:3d7c
+    A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 1) = L_BPd8!   '@44e94 DS:3d8c
+    A_1752!(RT_CINT%(FX##(V_1a18!)), 1) = L_BPd4!   '@44ebf
+    IF NOT ((FX##(A_1752!(RT_CINT%(FX##(V_1a28!) + 1.0), 1)) - A_1752!(RT_CINT%(FX##(V_1a28!)), 1)) * (FX##(A_1752!(RT_CINT%(FX##(V_1a18!)), 0)) - A_1752!(RT_CINT%(FX##(V_1a28!)), 0)) / (FX##(A_1752!(RT_CINT%(FX##(V_1a28!) + 1.0), 0)) - A_1752!(RT_CINT%(FX##(V_1a28!)), 0)) + A_1752!(RT_CINT%(FX##(V_1a28!)), 1) < FX##(L_BPdc!)) THEN GOTO L_44fe2   '@44ee5 DS:3d8c
     GOTO L_45f62   '@44fda
 L_44fe2:
     GOTO L_48808   '@44fe2
 L_44fef:
-    IF NOT ((FX##(A_1746!(RT_CINT%(FX##(V_1a1c!) + 1.0), 1)) - A_1746!(RT_CINT%(FX##(V_1a1c!)), 1)) / (FX##(A_1746!(RT_CINT%(FX##(V_1a1c!) + 1.0), 0)) - A_1746!(RT_CINT%(FX##(V_1a1c!)), 0)) = (FX##(A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 1)) - A_1746!(RT_CINT%(FX##(V_1a0c!)), 1)) / (FX##(A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 0)) - A_1746!(RT_CINT%(FX##(V_1a0c!)), 0))) THEN GOTO L_4594d   '@44fef DS:3d7c
-    L_BPe0! = A_1746!(RT_CINT%(FX##(V_1a1c!)), 0)   '@4510e
-    L_BPe4! = A_1746!(RT_CINT%(FX##(V_1a1c!) + 1.0), 0)   '@45139 DS:3d7c
+    IF NOT ((FX##(A_1752!(RT_CINT%(FX##(V_1a28!) + 1.0), 1)) - A_1752!(RT_CINT%(FX##(V_1a28!)), 1)) / (FX##(A_1752!(RT_CINT%(FX##(V_1a28!) + 1.0), 0)) - A_1752!(RT_CINT%(FX##(V_1a28!)), 0)) = (FX##(A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 1)) - A_1752!(RT_CINT%(FX##(V_1a18!)), 1)) / (FX##(A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 0)) - A_1752!(RT_CINT%(FX##(V_1a18!)), 0))) THEN GOTO L_4594d   '@44fef DS:3d8c
+    L_BPe0! = A_1752!(RT_CINT%(FX##(V_1a28!)), 0)   '@4510e
+    L_BPe4! = A_1752!(RT_CINT%(FX##(V_1a28!) + 1.0), 0)   '@45139 DS:3d8c
     CALL MIXT_082a_Maior(L_BPe0!, L_BPe4!, L_BPe8!)   '@45162
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    A_1746!(RT_CINT%(FX##(V_1a1c!) + 1.0), 0) = L_BPe4!   '@45177 DS:3d7c
-    A_1746!(RT_CINT%(FX##(V_1a1c!)), 0) = L_BPe0!   '@451a1
-    L_BPec! = A_1746!(RT_CINT%(FX##(V_1a0c!)), 0)   '@451c6
-    L_BPf0! = A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 0)   '@451eb DS:3d7c
+    A_1752!(RT_CINT%(FX##(V_1a28!) + 1.0), 0) = L_BPe4!   '@45177 DS:3d8c
+    A_1752!(RT_CINT%(FX##(V_1a28!)), 0) = L_BPe0!   '@451a1
+    L_BPec! = A_1752!(RT_CINT%(FX##(V_1a18!)), 0)   '@451c6
+    L_BPf0! = A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 0)   '@451eb DS:3d8c
     CALL MIXT_0877_Menor(L_BPec!, L_BPf0!, L_BPf4!)   '@45214
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 0) = L_BPf0!   '@45229 DS:3d7c
-    A_1746!(RT_CINT%(FX##(V_1a0c!)), 0) = L_BPec!   '@45253
+    A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 0) = L_BPf0!   '@45229 DS:3d8c
+    A_1752!(RT_CINT%(FX##(V_1a18!)), 0) = L_BPec!   '@45253
     IF NOT (L_BPe8! < L_BPf4!) THEN GOTO L_45295   '@45278
     GOTO L_45f62   '@4528d
 L_45295:
-    L_BPf8! = A_1746!(RT_CINT%(FX##(V_1a0c!)), 0)   '@45295
-    L_BPfc! = A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 0)   '@452c0 DS:3d7c
+    L_BPf8! = A_1752!(RT_CINT%(FX##(V_1a18!)), 0)   '@45295
+    L_BPfc! = A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 0)   '@452c0 DS:3d8c
     CALL MIXT_082a_Maior(L_BPf8!, L_BPfc!, L_BP100!)   '@452e9
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 0) = L_BPfc!   '@452fe DS:3d7c
-    A_1746!(RT_CINT%(FX##(V_1a0c!)), 0) = L_BPf8!   '@45328
-    L_BP104! = A_1746!(RT_CINT%(FX##(V_1a1c!)), 0)   '@4534d
-    L_BP108! = A_1746!(RT_CINT%(FX##(V_1a1c!) + 1.0), 0)   '@45372 DS:3d7c
+    A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 0) = L_BPfc!   '@452fe DS:3d8c
+    A_1752!(RT_CINT%(FX##(V_1a18!)), 0) = L_BPf8!   '@45328
+    L_BP104! = A_1752!(RT_CINT%(FX##(V_1a28!)), 0)   '@4534d
+    L_BP108! = A_1752!(RT_CINT%(FX##(V_1a28!) + 1.0), 0)   '@45372 DS:3d8c
     CALL MIXT_0877_Menor(L_BP104!, L_BP108!, L_BP10c!)   '@4539b
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    A_1746!(RT_CINT%(FX##(V_1a1c!) + 1.0), 0) = L_BP108!   '@453b0 DS:3d7c
-    A_1746!(RT_CINT%(FX##(V_1a1c!)), 0) = L_BP104!   '@453da
+    A_1752!(RT_CINT%(FX##(V_1a28!) + 1.0), 0) = L_BP108!   '@453b0 DS:3d8c
+    A_1752!(RT_CINT%(FX##(V_1a28!)), 0) = L_BP104!   '@453da
     IF NOT (L_BP100! < L_BP10c!) THEN GOTO L_4541c   '@453ff
     GOTO L_45f62   '@45414
 L_4541c:
-    IF NOT (A_1746!(RT_CINT%(FX##(V_1a1c!)), 0) = A_1746!(RT_CINT%(FX##(V_1a1c!) + 1.0), 0)) THEN GOTO L_45794   '@4541c DS:3d7c
-    L_BP110! = A_1746!(RT_CINT%(FX##(V_1a1c!)), 1)   '@4546e
-    L_BP114! = A_1746!(RT_CINT%(FX##(V_1a1c!) + 1.0), 1)   '@4549a DS:3d7c
+    IF NOT (A_1752!(RT_CINT%(FX##(V_1a28!)), 0) = A_1752!(RT_CINT%(FX##(V_1a28!) + 1.0), 0)) THEN GOTO L_45794   '@4541c DS:3d8c
+    L_BP110! = A_1752!(RT_CINT%(FX##(V_1a28!)), 1)   '@4546e
+    L_BP114! = A_1752!(RT_CINT%(FX##(V_1a28!) + 1.0), 1)   '@4549a DS:3d8c
     CALL MIXT_0877_Menor(L_BP110!, L_BP114!, L_BP118!)   '@454c4
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    A_1746!(RT_CINT%(FX##(V_1a1c!) + 1.0), 1) = L_BP114!   '@454d9 DS:3d7c
-    A_1746!(RT_CINT%(FX##(V_1a1c!)), 1) = L_BP110!   '@45504
-    L_BP11c! = A_1746!(RT_CINT%(FX##(V_1a0c!)), 1)   '@4552a
-    L_BP120! = A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 1)   '@45550 DS:3d7c
+    A_1752!(RT_CINT%(FX##(V_1a28!) + 1.0), 1) = L_BP114!   '@454d9 DS:3d8c
+    A_1752!(RT_CINT%(FX##(V_1a28!)), 1) = L_BP110!   '@45504
+    L_BP11c! = A_1752!(RT_CINT%(FX##(V_1a18!)), 1)   '@4552a
+    L_BP120! = A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 1)   '@45550 DS:3d8c
     CALL MIXT_082a_Maior(L_BP11c!, L_BP120!, L_BP124!)   '@4557a
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 1) = L_BP120!   '@4558f DS:3d7c
-    A_1746!(RT_CINT%(FX##(V_1a0c!)), 1) = L_BP11c!   '@455ba
-    L_BP128! = A_1746!(RT_CINT%(FX##(V_1a1c!)), 1)   '@455e0
-    L_BP12c! = A_1746!(RT_CINT%(FX##(V_1a1c!) + 1.0), 1)   '@45606 DS:3d7c
+    A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 1) = L_BP120!   '@4558f DS:3d8c
+    A_1752!(RT_CINT%(FX##(V_1a18!)), 1) = L_BP11c!   '@455ba
+    L_BP128! = A_1752!(RT_CINT%(FX##(V_1a28!)), 1)   '@455e0
+    L_BP12c! = A_1752!(RT_CINT%(FX##(V_1a28!) + 1.0), 1)   '@45606 DS:3d8c
     CALL MIXT_082a_Maior(L_BP128!, L_BP12c!, L_BP130!)   '@45630
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    A_1746!(RT_CINT%(FX##(V_1a1c!) + 1.0), 1) = L_BP12c!   '@45645 DS:3d7c
-    A_1746!(RT_CINT%(FX##(V_1a1c!)), 1) = L_BP128!   '@45670
-    L_BP134! = A_1746!(RT_CINT%(FX##(V_1a0c!)), 1)   '@45696
-    L_BP138! = A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 1)   '@456bc DS:3d7c
+    A_1752!(RT_CINT%(FX##(V_1a28!) + 1.0), 1) = L_BP12c!   '@45645 DS:3d8c
+    A_1752!(RT_CINT%(FX##(V_1a28!)), 1) = L_BP128!   '@45670
+    L_BP134! = A_1752!(RT_CINT%(FX##(V_1a18!)), 1)   '@45696
+    L_BP138! = A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 1)   '@456bc DS:3d8c
     CALL MIXT_0877_Menor(L_BP134!, L_BP138!, L_BP13c!)   '@456e6
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 1) = L_BP138!   '@456fb DS:3d7c
-    A_1746!(RT_CINT%(FX##(V_1a0c!)), 1) = L_BP134!   '@45726
+    A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 1) = L_BP138!   '@456fb DS:3d8c
+    A_1752!(RT_CINT%(FX##(V_1a18!)), 1) = L_BP134!   '@45726
     IF NOT (L_BP130! < L_BP13c! OR L_BP118! > L_BP124!) THEN GOTO L_4578c   '@4574c
     GOTO L_45f62   '@45784
 L_4578c:
     GOTO L_45940   '@4578c
 L_45794:
-    IF NOT (A_1746!(RT_CINT%(FX##(V_1a1c!)), 1) - (FX##(A_1746!(RT_CINT%(FX##(V_1a1c!) + 1.0), 1)) - A_1746!(RT_CINT%(FX##(V_1a1c!)), 1)) * A_1746!(RT_CINT%(FX##(V_1a1c!)), 0) / (FX##(A_1746!(RT_CINT%(FX##(V_1a1c!) + 1.0), 0)) - A_1746!(RT_CINT%(FX##(V_1a1c!)), 0)) <> A_1746!(RT_CINT%(FX##(V_1a0c!)), 1) - (FX##(A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 1)) - A_1746!(RT_CINT%(FX##(V_1a0c!)), 1)) * A_1746!(RT_CINT%(FX##(V_1a0c!)), 0) / (FX##(A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 0)) - A_1746!(RT_CINT%(FX##(V_1a0c!)), 0))) THEN GOTO L_4593b   '@45794 DS:3d7c
+    IF NOT (A_1752!(RT_CINT%(FX##(V_1a28!)), 1) - (FX##(A_1752!(RT_CINT%(FX##(V_1a28!) + 1.0), 1)) - A_1752!(RT_CINT%(FX##(V_1a28!)), 1)) * A_1752!(RT_CINT%(FX##(V_1a28!)), 0) / (FX##(A_1752!(RT_CINT%(FX##(V_1a28!) + 1.0), 0)) - A_1752!(RT_CINT%(FX##(V_1a28!)), 0)) <> A_1752!(RT_CINT%(FX##(V_1a18!)), 1) - (FX##(A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 1)) - A_1752!(RT_CINT%(FX##(V_1a18!)), 1)) * A_1752!(RT_CINT%(FX##(V_1a18!)), 0) / (FX##(A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 0)) - A_1752!(RT_CINT%(FX##(V_1a18!)), 0))) THEN GOTO L_4593b   '@45794 DS:3d8c
     GOTO L_45f62   '@45933
 L_4593b:
 L_45940:
     GOTO L_48808   '@45940
 L_4594d:
-    V_19f0! = FX##(A_1746!(RT_CINT%(FX##(V_1a1c!)), 1)) - A_1746!(RT_CINT%(FX##(V_1a0c!)), 1) + (FX##(A_1746!(RT_CINT%(FX##(V_1a1c!) + 1.0), 1)) - A_1746!(RT_CINT%(FX##(V_1a1c!)), 1)) * (FX##(A_1746!(RT_CINT%(FX##(V_1a0c!)), 0)) - A_1746!(RT_CINT%(FX##(V_1a1c!)), 0)) / (FX##(A_1746!(RT_CINT%(FX##(V_1a1c!) + 1.0), 0)) - A_1746!(RT_CINT%(FX##(V_1a1c!)), 0))   '@4594d DS:3d7c
-    V_19f0! = V_19f0! / ((FX##(A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 1)) - A_1746!(RT_CINT%(FX##(V_1a0c!)), 1)) / (FX##(A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 0)) - A_1746!(RT_CINT%(FX##(V_1a0c!)), 0)) - (FX##(A_1746!(RT_CINT%(FX##(V_1a1c!) + 1.0), 1)) - A_1746!(RT_CINT%(FX##(V_1a1c!)), 1)) / (FX##(A_1746!(RT_CINT%(FX##(V_1a1c!) + 1.0), 0)) - A_1746!(RT_CINT%(FX##(V_1a1c!)), 0)))   '@45a60 DS:3d7c
-    L_BP140! = A_1746!(RT_CINT%(FX##(V_1a0c!)), 0)   '@45b85
-    L_BP144! = A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 0)   '@45bb0 DS:3d7c
+    V_19fc! = FX##(A_1752!(RT_CINT%(FX##(V_1a28!)), 1)) - A_1752!(RT_CINT%(FX##(V_1a18!)), 1) + (FX##(A_1752!(RT_CINT%(FX##(V_1a28!) + 1.0), 1)) - A_1752!(RT_CINT%(FX##(V_1a28!)), 1)) * (FX##(A_1752!(RT_CINT%(FX##(V_1a18!)), 0)) - A_1752!(RT_CINT%(FX##(V_1a28!)), 0)) / (FX##(A_1752!(RT_CINT%(FX##(V_1a28!) + 1.0), 0)) - A_1752!(RT_CINT%(FX##(V_1a28!)), 0))   '@4594d DS:3d8c
+    V_19fc! = V_19fc! / ((FX##(A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 1)) - A_1752!(RT_CINT%(FX##(V_1a18!)), 1)) / (FX##(A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 0)) - A_1752!(RT_CINT%(FX##(V_1a18!)), 0)) - (FX##(A_1752!(RT_CINT%(FX##(V_1a28!) + 1.0), 1)) - A_1752!(RT_CINT%(FX##(V_1a28!)), 1)) / (FX##(A_1752!(RT_CINT%(FX##(V_1a28!) + 1.0), 0)) - A_1752!(RT_CINT%(FX##(V_1a28!)), 0)))   '@45a60 DS:3d8c
+    L_BP140! = A_1752!(RT_CINT%(FX##(V_1a18!)), 0)   '@45b85
+    L_BP144! = A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 0)   '@45bb0 DS:3d8c
     CALL MIXT_0877_Menor(L_BP140!, L_BP144!, L_BP148!)   '@45bd9
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 0) = L_BP144!   '@45bee DS:3d7c
-    A_1746!(RT_CINT%(FX##(V_1a0c!)), 0) = L_BP140!   '@45c18
-    L_BP14c! = A_1746!(RT_CINT%(FX##(V_1a0c!)), 0)   '@45c3d
-    L_BP150! = A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 0)   '@45c62 DS:3d7c
+    A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 0) = L_BP144!   '@45bee DS:3d8c
+    A_1752!(RT_CINT%(FX##(V_1a18!)), 0) = L_BP140!   '@45c18
+    L_BP14c! = A_1752!(RT_CINT%(FX##(V_1a18!)), 0)   '@45c3d
+    L_BP150! = A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 0)   '@45c62 DS:3d8c
     CALL MIXT_082a_Maior(L_BP14c!, L_BP150!, L_BP154!)   '@45c8b
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 0) = L_BP150!   '@45ca0 DS:3d7c
-    A_1746!(RT_CINT%(FX##(V_1a0c!)), 0) = L_BP14c!   '@45cca
-    IF NOT (FX##(A_1746!(RT_CINT%(FX##(V_1a0c!)), 0)) + V_19f0! > FX##(L_BP154!) OR FX##(A_1746!(RT_CINT%(FX##(V_1a0c!)), 0)) + V_19f0! < FX##(L_BP148!)) THEN GOTO L_45d6d   '@45cef
+    A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 0) = L_BP150!   '@45ca0 DS:3d8c
+    A_1752!(RT_CINT%(FX##(V_1a18!)), 0) = L_BP14c!   '@45cca
+    IF NOT (FX##(A_1752!(RT_CINT%(FX##(V_1a18!)), 0)) + V_19fc! > FX##(L_BP154!) OR FX##(A_1752!(RT_CINT%(FX##(V_1a18!)), 0)) + V_19fc! < FX##(L_BP148!)) THEN GOTO L_45d6d   '@45cef
     GOTO L_45f62   '@45d65
 L_45d6d:
-    L_BP158! = A_1746!(RT_CINT%(FX##(V_1a1c!)), 0)   '@45d6d
-    L_BP15c! = A_1746!(RT_CINT%(FX##(V_1a1c!) + 1.0), 0)   '@45d98 DS:3d7c
+    L_BP158! = A_1752!(RT_CINT%(FX##(V_1a28!)), 0)   '@45d6d
+    L_BP15c! = A_1752!(RT_CINT%(FX##(V_1a28!) + 1.0), 0)   '@45d98 DS:3d8c
     CALL MIXT_0877_Menor(L_BP158!, L_BP15c!, L_BP160!)   '@45dc1
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    A_1746!(RT_CINT%(FX##(V_1a1c!) + 1.0), 0) = L_BP15c!   '@45dd6 DS:3d7c
-    A_1746!(RT_CINT%(FX##(V_1a1c!)), 0) = L_BP158!   '@45e00
-    L_BP164! = A_1746!(RT_CINT%(FX##(V_1a1c!)), 0)   '@45e25
-    L_BP168! = A_1746!(RT_CINT%(FX##(V_1a1c!) + 1.0), 0)   '@45e4a DS:3d7c
+    A_1752!(RT_CINT%(FX##(V_1a28!) + 1.0), 0) = L_BP15c!   '@45dd6 DS:3d8c
+    A_1752!(RT_CINT%(FX##(V_1a28!)), 0) = L_BP158!   '@45e00
+    L_BP164! = A_1752!(RT_CINT%(FX##(V_1a28!)), 0)   '@45e25
+    L_BP168! = A_1752!(RT_CINT%(FX##(V_1a28!) + 1.0), 0)   '@45e4a DS:3d8c
     CALL MIXT_082a_Maior(L_BP164!, L_BP168!, L_BP16c!)   '@45e73
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    A_1746!(RT_CINT%(FX##(V_1a1c!) + 1.0), 0) = L_BP168!   '@45e88 DS:3d7c
-    A_1746!(RT_CINT%(FX##(V_1a1c!)), 0) = L_BP164!   '@45eb2
-    IF NOT (FX##(A_1746!(RT_CINT%(FX##(V_1a0c!)), 0)) + V_19f0! > FX##(L_BP16c!) OR FX##(A_1746!(RT_CINT%(FX##(V_1a0c!)), 0)) + V_19f0! < FX##(L_BP160!)) THEN GOTO L_45f55   '@45ed7
+    A_1752!(RT_CINT%(FX##(V_1a28!) + 1.0), 0) = L_BP168!   '@45e88 DS:3d8c
+    A_1752!(RT_CINT%(FX##(V_1a28!)), 0) = L_BP164!   '@45eb2
+    IF NOT (FX##(A_1752!(RT_CINT%(FX##(V_1a18!)), 0)) + V_19fc! > FX##(L_BP16c!) OR FX##(A_1752!(RT_CINT%(FX##(V_1a18!)), 0)) + V_19fc! < FX##(L_BP160!)) THEN GOTO L_45f55   '@45ed7
     GOTO L_45f62   '@45f4d
 L_45f55:
     GOTO L_48808   '@45f55
 L_45f62:
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a0c!   '@45f67 DS:3d7c
+    NEXT V_1a18!   '@45f67 DS:3d8c
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a1c!   '@45f92 DS:3d7c
+    NEXT V_1a28!   '@45f92 DS:3d8c
     RT_CLS 2   '@45fbd
 L_45fd0:
     COLOR 7   '@45fd5
     LOCATE 9, 1   '@45feb
     CALL MIXT_07f1_LimpaTeclado   '@46006
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    RT_LINEINPUT " Distancia do centro da armadura a face da Secao (cm) ", V_199c$   '@46010 DS:4604
+    RT_LINEINPUT " Distancia do centro da armadura a face da Secao (cm) ", V_19a8$   '@46010 DS:4614
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    IF NOT (VAL(V_199c$) <= 1.0#) THEN GOTO L_46060   '@4602a DS:463e
+    IF NOT (VAL(V_19a8$) <= 1.0#) THEN GOTO L_46060   '@4602a DS:464e
     BEEP   '@4604e
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_45fd0   '@46058
 L_46060:
-    V_19f8! = VAL(V_199c$)   '@46060
+    V_1a04! = VAL(V_19a8$)   '@46060
 L_4607f:
-    A_1774!(0, 0) = 0.0   '@46084 DS:3ee2
+    A_1780!(0, 0) = 0.0   '@46084 DS:3ef2
     LOCATE 11, 1   '@460a4
     CALL MIXT_07f1_LimpaTeclado   '@460bf
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    RT_LINEINPUT " Crio uma Barra nos Vertices internos da Poligonal N/*S* ", V_199c$   '@460c9 DS:4646
+    RT_LINEINPUT " Crio uma Barra nos Vertices internos da Poligonal N/*S* ", V_19a8$   '@460c9 DS:4656
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    IF NOT (UCASE$(V_199c$) <> "N") THEN GOTO L_46118   '@460e3 DS:41f2
-    L_BP0e! = 0.0   '@46100 DS:3ee2
+    IF NOT (UCASE$(V_19a8$) <> "N") THEN GOTO L_46118   '@460e3 DS:4202
+    L_BP0e! = 0.0   '@46100 DS:3ef2
     GOTO L_46137   '@46110
 L_46118:
-    L_BP0e! = A_1746!(0, 0)   '@46118
+    L_BP0e! = A_1752!(0, 0)   '@46118
 L_46137:
-    A_1774!(0, 0) = A_1746!(0, 0)   '@46137
-    V_1a88! = A_1746!(RT_CINT%(FX##(A_1746!(0, 0))), 0)   '@46166
-    L_BP170! = A_1746!(RT_CINT%(FX##(A_1746!(0, 0))), 1)   '@4619f
-    L_BP174! = A_1746!(0, 0)   '@461d9
-    FOR V_1a0c! = 1.0 TO L_BP174!   '@461fa DS:3d7c
-    L_BP178! = A_1746!(RT_CINT%(FX##(V_1a0c!)), 0)   '@46202
-    L_BP17c! = A_1746!(RT_CINT%(FX##(V_1a0c!)), 1)   '@4622d
-    L_BP180! = A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 0)   '@46253 DS:3d7c
-    L_BP184! = A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 1)   '@4627d DS:3d7c
-    CALL S_26731(V_1a88!, L_BP170!, L_BP178!, L_BP17c!, L_BP180!, L_BP184!, V_19f8!)   '@462a7
+    A_1780!(0, 0) = A_1752!(0, 0)   '@46137
+    V_1a94! = A_1752!(RT_CINT%(FX##(A_1752!(0, 0))), 0)   '@46166
+    L_BP170! = A_1752!(RT_CINT%(FX##(A_1752!(0, 0))), 1)   '@4619f
+    L_BP174! = A_1752!(0, 0)   '@461d9
+    FOR V_1a18! = 1.0 TO L_BP174!   '@461fa DS:3d8c
+    L_BP178! = A_1752!(RT_CINT%(FX##(V_1a18!)), 0)   '@46202
+    L_BP17c! = A_1752!(RT_CINT%(FX##(V_1a18!)), 1)   '@4622d
+    L_BP180! = A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 0)   '@46253 DS:3d8c
+    L_BP184! = A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 1)   '@4627d DS:3d8c
+    CALL S_26731(V_1a94!, L_BP170!, L_BP178!, L_BP17c!, L_BP180!, L_BP184!, V_1a04!)   '@462a7
     IF RT_EVENTO THEN EXIT SUB   ' ON KEY que sai da SUB
-    A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 1) = L_BP184!   '@462ce DS:3d7c
-    A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 0) = L_BP180!   '@462f9 DS:3d7c
-    A_1746!(RT_CINT%(FX##(V_1a0c!)), 1) = L_BP17c!   '@46323
-    A_1746!(RT_CINT%(FX##(V_1a0c!)), 0) = L_BP178!   '@46349
-    A_1774!(RT_CINT%(FX##(V_1a0c!)), 0) = FX##(RT_CINT%(10.0 * FX##(V_1a04!))) / 10.0   '@4636d DS:4232
-    A_1774!(RT_CINT%(FX##(V_1a0c!)), 1) = FX##(RT_CINT%(10.0 * FX##(V_1a08!))) / 10.0   '@463ab DS:4232
-    V_1a88! = A_1746!(RT_CINT%(FX##(V_1a0c!)), 0)   '@463ea
-    L_BP170! = A_1746!(RT_CINT%(FX##(V_1a0c!)), 1)   '@46414
-    IF NOT (L_BP0e! = 0.0) THEN GOTO L_46567   '@4643f DS:3ee2
+    A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 1) = L_BP184!   '@462ce DS:3d8c
+    A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 0) = L_BP180!   '@462f9 DS:3d8c
+    A_1752!(RT_CINT%(FX##(V_1a18!)), 1) = L_BP17c!   '@46323
+    A_1752!(RT_CINT%(FX##(V_1a18!)), 0) = L_BP178!   '@46349
+    A_1780!(RT_CINT%(FX##(V_1a18!)), 0) = FX##(RT_CINT%(10.0 * FX##(V_1a10!))) / 10.0   '@4636d DS:4242
+    A_1780!(RT_CINT%(FX##(V_1a18!)), 1) = FX##(RT_CINT%(10.0 * FX##(V_1a14!))) / 10.0   '@463ab DS:4242
+    V_1a94! = A_1752!(RT_CINT%(FX##(V_1a18!)), 0)   '@463ea
+    L_BP170! = A_1752!(RT_CINT%(FX##(V_1a18!)), 1)   '@46414
+    IF NOT (L_BP0e! = 0.0) THEN GOTO L_46567   '@4643f DS:3ef2
     COLOR RT_CINT%(FX##(V_0dc0!))   '@46459
     RT_VIEWPRINT 25, 25   '@46476
     LOCATE 25, 1   '@46485
-    PRINT " Barra"; V_1a0c!; RT_TAB$(25); ""; "X="; A_1774!(RT_CINT%(FX##(V_1a0c!)), 0); "cm"; RT_TAB$(50); ""; "Y="; A_1774!(RT_CINT%(FX##(V_1a0c!)), 1); "cm"; RT_TAB$(78); "";   '@464a0 DS:3bbe,4236,4240,4246,424c
+    PRINT " Barra"; V_1a18!; RT_TAB$(25); ""; "X="; A_1780!(RT_CINT%(FX##(V_1a18!)), 0); "cm"; RT_TAB$(50); ""; "Y="; A_1780!(RT_CINT%(FX##(V_1a18!)), 1); "cm"; RT_TAB$(78); "";   '@464a0 DS:3bce,4246,4250,4256,425c
 L_46567:
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a0c!   '@46567 DS:3d7c
+    NEXT V_1a18!   '@46567 DS:3d8c
     RT_VIEWPRINT 12, 24   '@46593
     COLOR 7   '@465a5
     RT_CLS 2   '@465bb
-    RT_LINEINPUT " Crio barras nas faces laterais, intermediarias as de canto S/*N* ", V_199c$   '@465c9 DS:4684
+    RT_LINEINPUT " Crio barras nas faces laterais, intermediarias as de canto S/*N* ", V_19a8$   '@465c9 DS:4694
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    IF NOT (UCASE$(V_199c$) = "S") THEN GOTO L_46ef6   '@465e3 DS:3c2a
-    L_BP188! = A_1746!(0, 0)   '@46600
-    FOR V_1a0c! = 1.0 TO L_BP188!   '@46621 DS:3d7c
+    IF NOT (UCASE$(V_19a8$) = "S") THEN GOTO L_46ef6   '@465e3 DS:3c3a
+    L_BP188! = A_1752!(0, 0)   '@46600
+    FOR V_1a18! = 1.0 TO L_BP188!   '@46621 DS:3d8c
     RT_VIEWPRINT 14, 24   '@46628
     RT_CLS 2   '@4663a
     COLOR 14   '@46648
-    PRINT USING " face ###  ente os Vertices (####.##,####.##)  e  (####.##,####.##)"; RT_PU#(V_1a0c!, " face ###  ente os Vertices (####.##,####.##)  e  (####.##,####.##)", 1); RT_PU#(A_1746!(RT_CINT%(FX##(V_1a0c!)), 0), " face ###  ente os Vertices (####.##,####.##)  e  (####.##,####.##)", 2); RT_PU#(A_1746!(RT_CINT%(FX##(V_1a0c!)), 1), " face ###  ente os Vertices (####.##,####.##)  e  (####.##,####.##)", 3); RT_PU#(A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 0), " face ###  ente os Vertices (####.##,####.##)  e  (####.##,####.##)", 4); RT_PU#(A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 1), " face ###  ente os Vertices (####.##,####.##)  e  (####.##,####.##)", 5);   '@4665e DS:3d7c,46ca
+    PRINT USING " face ###  ente os Vertices (####.##,####.##)  e  (####.##,####.##)"; RT_PU#(V_1a18!, " face ###  ente os Vertices (####.##,####.##)  e  (####.##,####.##)", 1); RT_PU#(A_1752!(RT_CINT%(FX##(V_1a18!)), 0), " face ###  ente os Vertices (####.##,####.##)  e  (####.##,####.##)", 2); RT_PU#(A_1752!(RT_CINT%(FX##(V_1a18!)), 1), " face ###  ente os Vertices (####.##,####.##)  e  (####.##,####.##)", 3); RT_PU#(A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 0), " face ###  ente os Vertices (####.##,####.##)  e  (####.##,####.##)", 4); RT_PU#(A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 1), " face ###  ente os Vertices (####.##,####.##)  e  (####.##,####.##)", 5);   '@4665e DS:3d8c,46da
     COLOR 3   '@46722
-    PRINT "  c ="; RT_CINT%(RT_SQR##(RT_POT##((FX##(A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 0)) - A_1746!(RT_CINT%(FX##(V_1a0c!)), 0)), (2.0)) + RT_POT##((FX##(A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 1)) - A_1746!(RT_CINT%(FX##(V_1a0c!)), 1)), (2.0)))); "cm"   '@46738 DS:3cda,3d7c,4246,4712
-    PRINT " use   Cn   para obter a Cada n   exemplo:C20"   '@467fc DS:471c
-    PRINT ""   '@4680a DS:3bbe
+    PRINT "  c ="; RT_CINT%(RT_SQR##(RT_POT##((FX##(A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 0)) - A_1752!(RT_CINT%(FX##(V_1a18!)), 0)), (2.0)) + RT_POT##((FX##(A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 1)) - A_1752!(RT_CINT%(FX##(V_1a18!)), 1)), (2.0)))); "cm"   '@46738 DS:3cea,3d8c,4256,4722
+    PRINT " use   Cn   para obter a Cada n   exemplo:C20"   '@467fc DS:472c
+    PRINT ""   '@4680a DS:3bce
     COLOR 7   '@46818
     CALL MIXT_07f1_LimpaTeclado   '@4682e
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    RT_LINEINPUT " Numero de barras *0* ", V_199c$   '@46838 DS:474e
+    RT_LINEINPUT " Numero de barras *0* ", V_19a8$   '@46838 DS:475e
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    IF NOT (UCASE$(RT_MID$((V_199c$), (1), (1))) = "C") THEN GOTO L_46a45   '@46852 DS:3d12
-    IF NOT (RT_SQR##(RT_POT##((FX##(A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 0)) - A_1746!(RT_CINT%(FX##(V_1a0c!)), 0)), (2.0)) + RT_POT##((FX##(A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 1)) - A_1746!(RT_CINT%(FX##(V_1a0c!)), 1)), (2.0))) <= FX##(VAL(RT_MID2$((V_199c$), (2))))) THEN GOTO L_46963   '@4687a DS:3cda,3d7c
-    V_199c$ = ""   '@46949 DS:3bbe
+    IF NOT (UCASE$(RT_MID$((V_19a8$), (1), (1))) = "C") THEN GOTO L_46a45   '@46852 DS:3d22
+    IF NOT (RT_SQR##(RT_POT##((FX##(A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 0)) - A_1752!(RT_CINT%(FX##(V_1a18!)), 0)), (2.0)) + RT_POT##((FX##(A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 1)) - A_1752!(RT_CINT%(FX##(V_1a18!)), 1)), (2.0))) <= FX##(VAL(RT_MID2$((V_19a8$), (2))))) THEN GOTO L_46963   '@4687a DS:3cea,3d8c
+    V_19a8$ = ""   '@46949 DS:3bce
     GOTO L_46a40   '@4695b
 L_46963:
-    V_199c$ = STR$(RT_CINT%(RT_SQR##(RT_POT##((FX##(A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 0)) - A_1746!(RT_CINT%(FX##(V_1a0c!)), 0)), (2.0)) + RT_POT##((FX##(A_1746!(RT_CINT%(FX##(V_1a0c!) + 1.0), 1)) - A_1746!(RT_CINT%(FX##(V_1a0c!)), 1)), (2.0))) / VAL(RT_MID2$((V_199c$), (2)))))   '@46963 DS:3cda,3d7c
+    V_19a8$ = STR$(RT_CINT%(RT_SQR##(RT_POT##((FX##(A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 0)) - A_1752!(RT_CINT%(FX##(V_1a18!)), 0)), (2.0)) + RT_POT##((FX##(A_1752!(RT_CINT%(FX##(V_1a18!) + 1.0), 1)) - A_1752!(RT_CINT%(FX##(V_1a18!)), 1)), (2.0))) / VAL(RT_MID2$((V_19a8$), (2)))))   '@46963 DS:3cea,3d8c
 L_46a40:
 L_46a45:
-    IF NOT (VAL(V_199c$) > 0.0#) THEN GOTO L_46ec5   '@46a45 DS:3f16
-    V_19f0! = INT(FX##(VAL(V_199c$)))   '@46a69
-    V_1a04! = (FX##(A_1774!(RT_CINT%(FX##(V_1a0c!) + 1.0), 0)) - A_1774!(RT_CINT%(FX##(V_1a0c!)), 0)) / (FX##(V_19f0!) + 1.0)   '@46a8a DS:3d7c
-    V_1a08! = (FX##(A_1774!(RT_CINT%(FX##(V_1a0c!) + 1.0), 1)) - A_1774!(RT_CINT%(FX##(V_1a0c!)), 1)) / (FX##(V_19f0!) + 1.0)   '@46ae4 DS:3d7c
-    IF NOT (A_1746!(0, 0) = V_1a0c!) THEN GOTO L_46c0a   '@46b40
-    V_1a04! = (FX##(A_1774!(1, 0)) - A_1774!(RT_CINT%(FX##(V_1a0c!)), 0)) / (FX##(V_19f0!) + 1.0)   '@46b6a DS:3d7c
-    V_1a08! = (FX##(A_1774!(1, 1)) - A_1774!(RT_CINT%(FX##(V_1a0c!)), 1)) / (FX##(V_19f0!) + 1.0)   '@46bb8 DS:3d7c
+    IF NOT (VAL(V_19a8$) > 0.0#) THEN GOTO L_46ec5   '@46a45 DS:3f26
+    V_19fc! = INT(FX##(VAL(V_19a8$)))   '@46a69
+    V_1a10! = (FX##(A_1780!(RT_CINT%(FX##(V_1a18!) + 1.0), 0)) - A_1780!(RT_CINT%(FX##(V_1a18!)), 0)) / (FX##(V_19fc!) + 1.0)   '@46a8a DS:3d8c
+    V_1a14! = (FX##(A_1780!(RT_CINT%(FX##(V_1a18!) + 1.0), 1)) - A_1780!(RT_CINT%(FX##(V_1a18!)), 1)) / (FX##(V_19fc!) + 1.0)   '@46ae4 DS:3d8c
+    IF NOT (A_1752!(0, 0) = V_1a18!) THEN GOTO L_46c0a   '@46b40
+    V_1a10! = (FX##(A_1780!(1, 0)) - A_1780!(RT_CINT%(FX##(V_1a18!)), 0)) / (FX##(V_19fc!) + 1.0)   '@46b6a DS:3d8c
+    V_1a14! = (FX##(A_1780!(1, 1)) - A_1780!(RT_CINT%(FX##(V_1a18!)), 1)) / (FX##(V_19fc!) + 1.0)   '@46bb8 DS:3d8c
 L_46c0a:
-    L_BP18c! = V_19f0!   '@46c0a
-    FOR V_1a1c! = 1.0 TO L_BP18c!   '@46c1c DS:3d7c
-    A_1774!(RT_CINT%(FX##(A_1774!(0, 0)) + V_1a1c!), 0) = FX##(RT_CINT%(10.0 * FX##(V_1a1c!) * V_1a04!)) / 10.0 + A_1774!(RT_CINT%(FX##(V_1a0c!)), 0)   '@46c24 DS:4232
-    A_1774!(RT_CINT%(FX##(A_1774!(0, 0)) + V_1a1c!), 1) = FX##(RT_CINT%(10.0 * FX##(V_1a1c!) * V_1a08!)) / 10.0 + A_1774!(RT_CINT%(FX##(V_1a0c!)), 1)   '@46c99 DS:4232
+    L_BP18c! = V_19fc!   '@46c0a
+    FOR V_1a28! = 1.0 TO L_BP18c!   '@46c1c DS:3d8c
+    A_1780!(RT_CINT%(FX##(A_1780!(0, 0)) + V_1a28!), 0) = FX##(RT_CINT%(10.0 * FX##(V_1a28!) * V_1a10!)) / 10.0 + A_1780!(RT_CINT%(FX##(V_1a18!)), 0)   '@46c24 DS:4242
+    A_1780!(RT_CINT%(FX##(A_1780!(0, 0)) + V_1a28!), 1) = FX##(RT_CINT%(10.0 * FX##(V_1a28!) * V_1a14!)) / 10.0 + A_1780!(RT_CINT%(FX##(V_1a18!)), 1)   '@46c99 DS:4242
     COLOR RT_CINT%(FX##(V_0dc0!))   '@46d10
     RT_VIEWPRINT 25, 25   '@46d2d
     LOCATE 25, 1   '@46d3c
-    PRINT " Barra"; RT_SNG!(FX##(V_1a1c!) - L_BP0e! + A_1774!(0, 0)); RT_TAB$(25); ""; "X="; A_1774!(RT_CINT%(FX##(A_1774!(0, 0)) + V_1a1c!), 0); "cm"; RT_TAB$(50); ""; "Y="; A_1774!(RT_CINT%(FX##(A_1774!(0, 0)) + V_1a1c!), 1); "cm"; RT_TAB$(78); "";   '@46d57 DS:3bbe,4236,4240,4246,424c
+    PRINT " Barra"; RT_SNG!(FX##(V_1a28!) - L_BP0e! + A_1780!(0, 0)); RT_TAB$(25); ""; "X="; A_1780!(RT_CINT%(FX##(A_1780!(0, 0)) + V_1a28!), 0); "cm"; RT_TAB$(50); ""; "Y="; A_1780!(RT_CINT%(FX##(A_1780!(0, 0)) + V_1a28!), 1); "cm"; RT_TAB$(78); "";   '@46d57 DS:3bce,4246,4250,4256,425c
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a1c!   '@46e60 DS:3d7c
-    A_1774!(0, 0) = FX##(A_1774!(0, 0)) + V_19f0!   '@46e8c
+    NEXT V_1a28!   '@46e60 DS:3d8c
+    A_1780!(0, 0) = FX##(A_1780!(0, 0)) + V_19fc!   '@46e8c
 L_46ec5:
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a0c!   '@46ec5 DS:3d7c
+    NEXT V_1a18!   '@46ec5 DS:3d8c
 L_46ef6:
-    IF NOT (L_BP0e! > 0.0) THEN GOTO L_47030   '@46ef6 DS:3ee2
-    L_BP190! = A_1774!(0, 0)   '@46f10
-    FOR V_1a0c! = FX##(L_BP0e!) + 1.0 TO L_BP190!   '@46f31 DS:3d7c
-    A_1774!(RT_CINT%(FX##(V_1a0c!) - L_BP0e!), 0) = A_1774!(RT_CINT%(FX##(V_1a0c!)), 0)   '@46f3c
-    A_1774!(RT_CINT%(FX##(V_1a0c!) - L_BP0e!), 1) = A_1774!(RT_CINT%(FX##(V_1a0c!)), 1)   '@46f83
+    IF NOT (L_BP0e! > 0.0) THEN GOTO L_47030   '@46ef6 DS:3ef2
+    L_BP190! = A_1780!(0, 0)   '@46f10
+    FOR V_1a18! = FX##(L_BP0e!) + 1.0 TO L_BP190!   '@46f31 DS:3d8c
+    A_1780!(RT_CINT%(FX##(V_1a18!) - L_BP0e!), 0) = A_1780!(RT_CINT%(FX##(V_1a18!)), 0)   '@46f3c
+    A_1780!(RT_CINT%(FX##(V_1a18!) - L_BP0e!), 1) = A_1780!(RT_CINT%(FX##(V_1a18!)), 1)   '@46f83
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a0c!   '@46fcc DS:3d7c
-    A_1774!(0, 0) = FX##(A_1774!(0, 0)) - L_BP0e!   '@46ff8
+    NEXT V_1a18!   '@46fcc DS:3d8c
+    A_1780!(0, 0) = FX##(A_1780!(0, 0)) - L_BP0e!   '@46ff8
 L_47030:
     RT_VIEWPRINT 17, 24   '@47030
     RT_CLS 2   '@47042
     COLOR 7   '@47050
-    RT_LINEINPUT " Deseja acrescentar novas barras na secao S/*N* ", V_199c$   '@47066 DS:4282
+    RT_LINEINPUT " Deseja acrescentar novas barras na secao S/*N* ", V_19a8$   '@47066 DS:4292
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    IF NOT (UCASE$(V_199c$) <> "S") THEN GOTO L_470a5   '@47080 DS:3c2a
+    IF NOT (UCASE$(V_19a8$) <> "S") THEN GOTO L_470a5   '@47080 DS:3c3a
     GOTO L_4769e   '@4709d
 L_470a5:
 L_470aa:
     LOCATE 18, 1   '@470af
-    RT_LINEINPUT " Numero TOTAL de Barras na Secao ", V_199c$   '@470ca DS:4768
+    RT_LINEINPUT " Numero TOTAL de Barras na Secao ", V_19a8$   '@470ca DS:4778
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    L_BP192% = (LEN(V_199c$) = 0)   '@470e4
-    IF NOT ((FX##(VAL(V_199c$)) < FX##(A_1774!(0, 0)) OR L_BP192%) <> 0) THEN GOTO L_47140   '@47116
+    L_BP192% = (LEN(V_19a8$) = 0)   '@470e4
+    IF NOT ((FX##(VAL(V_19a8$)) < FX##(A_1780!(0, 0)) OR L_BP192%) <> 0) THEN GOTO L_47140   '@47116
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_470aa   '@47138
 L_47140:
-    V_1a74! = A_1774!(0, 0)   '@47140
-    A_1774!(0, 0) = VAL(V_199c$)   '@47160
-    L_BP196! = A_1774!(0, 0)   '@47189
-    FOR V_1a0c! = FX##(V_1a74!) + 1.0 TO L_BP196!   '@471aa DS:3d7c
+    V_1a80! = A_1780!(0, 0)   '@47140
+    A_1780!(0, 0) = VAL(V_19a8$)   '@47160
+    L_BP196! = A_1780!(0, 0)   '@47189
+    FOR V_1a18! = FX##(V_1a80!) + 1.0 TO L_BP196!   '@471aa DS:3d8c
 L_471bb:
     RT_VIEWPRINT 14, 24   '@471c0
     RT_CLS 2   '@471d2
     COLOR 3   '@471e0
-    PRINT " use   A x,y     para Acrescentar na ultima coordenada dada."   '@471f6 DS:478e
-    PRINT "       * n       para Pular para a barra n."   '@47204 DS:47ce
-    PRINT ""   '@47212 DS:3bbe
+    PRINT " use   A x,y     para Acrescentar na ultima coordenada dada."   '@471f6 DS:479e
+    PRINT "       * n       para Pular para a barra n."   '@47204 DS:47de
+    PRINT ""   '@47212 DS:3bce
     COLOR 7   '@47220
-    PRINT " Coordenadas das Barras - barra";   '@47236 DS:439c
+    PRINT " Coordenadas das Barras - barra";   '@47236 DS:43ac
     COLOR RT_CINT%(FX##(V_0dc0!))   '@47244
-    PRINT V_1a0c!   '@47261
+    PRINT V_1a18!   '@47261
     COLOR 7   '@47273
-    PRINT " X , Y (cm) ";   '@47289 DS:43c0
+    PRINT " X , Y (cm) ";   '@47289 DS:43d0
     CALL MIXT_07f1_LimpaTeclado   '@47297
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    CALL MIXT_0049_Le2Campos(V_199c$, V_19a0$)   '@472a1
+    CALL MIXT_0049_Le2Campos(V_19a8$, V_19ac$)   '@472a1
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    IF NOT (RT_MID$((LTRIM$(UCASE$(V_199c$))), (1), (1)) = "*") THEN GOTO L_473a3   '@472b3 DS:3f2a
-    V_1a04! = VAL(RT_MID2$((LTRIM$(V_199c$)), (2)))   '@472e1
-    L_BP198% = (V_1a04! > 0.0 AND V_1a04! <= V_1a0c!)   '@4730f DS:3ee2
-    IF NOT ((INT(FX##(V_1a04!)) = FX##(V_1a04!) AND L_BP198%) <> 0) THEN GOTO L_4738c   '@47356
-    V_1a0c! = V_1a04!   '@47373
+    IF NOT (RT_MID$((LTRIM$(UCASE$(V_19a8$))), (1), (1)) = "*") THEN GOTO L_473a3   '@472b3 DS:3f3a
+    V_1a10! = VAL(RT_MID2$((LTRIM$(V_19a8$)), (2)))   '@472e1
+    L_BP198% = (V_1a10! > 0.0 AND V_1a10! <= V_1a18!)   '@4730f DS:3ef2
+    IF NOT ((INT(FX##(V_1a10!)) = FX##(V_1a10!) AND L_BP198%) <> 0) THEN GOTO L_4738c   '@47356
+    V_1a18! = V_1a10!   '@47373
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_471bb   '@47384
 L_4738c:
@@ -7580,115 +7579,115 @@ L_4738c:
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_471bb   '@47396
 L_473a3:
-    L_BP19a% = (V_1a0c! = 1.0)   '@473a3 DS:3d7c
-    IF NOT ((RT_MID$((LTRIM$(V_199c$)), (1), (1)) = "A" AND L_BP19a%) <> 0) THEN GOTO L_47406   '@473c9 DS:3df8
+    L_BP19a% = (V_1a18! = 1.0)   '@473a3 DS:3d8c
+    IF NOT ((RT_MID$((LTRIM$(V_19a8$)), (1), (1)) = "A" AND L_BP19a%) <> 0) THEN GOTO L_47406   '@473c9 DS:3e08
     BEEP   '@473f4
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_471bb   '@473fe
 L_47406:
-    IF NOT (RT_MID$((LTRIM$(V_199c$)), (1), (1)) = "A") THEN GOTO L_474f8   '@47406 DS:3df8
-    A_1774!(RT_CINT%(FX##(V_1a0c!)), 0) = FX##(A_1774!(RT_CINT%(FX##(V_1a0c!) - 1.0), 0)) + VAL(RT_MID2$((LTRIM$(V_199c$)), (2)))   '@4742e DS:43d0
-    A_1774!(RT_CINT%(FX##(V_1a0c!)), 1) = FX##(A_1774!(RT_CINT%(FX##(V_1a0c!) - 1.0), 1)) + VAL(V_19a0$)   '@47498 DS:43d0
+    IF NOT (RT_MID$((LTRIM$(V_19a8$)), (1), (1)) = "A") THEN GOTO L_474f8   '@47406 DS:3e08
+    A_1780!(RT_CINT%(FX##(V_1a18!)), 0) = FX##(A_1780!(RT_CINT%(FX##(V_1a18!) - 1.0), 0)) + VAL(RT_MID2$((LTRIM$(V_19a8$)), (2)))   '@4742e DS:43e0
+    A_1780!(RT_CINT%(FX##(V_1a18!)), 1) = FX##(A_1780!(RT_CINT%(FX##(V_1a18!) - 1.0), 1)) + VAL(V_19ac$)   '@47498 DS:43e0
     GOTO L_47564   '@474f0
 L_474f8:
-    A_1774!(RT_CINT%(FX##(V_1a0c!)), 0) = VAL(V_199c$)   '@474f8
-    A_1774!(RT_CINT%(FX##(V_1a0c!)), 1) = VAL(V_19a0$)   '@4752b
+    A_1780!(RT_CINT%(FX##(V_1a18!)), 0) = VAL(V_19a8$)   '@474f8
+    A_1780!(RT_CINT%(FX##(V_1a18!)), 1) = VAL(V_19ac$)   '@4752b
 L_47564:
     COLOR RT_CINT%(FX##(V_0dc0!))   '@47564
     RT_VIEWPRINT 25, 25   '@47581
     LOCATE 25, 1   '@47590
-    PRINT " Barra"; V_1a0c!; RT_TAB$(25); ""; "X="; A_1774!(RT_CINT%(FX##(V_1a0c!)), 0); "cm"; RT_TAB$(50); ""; "Y="; A_1774!(RT_CINT%(FX##(V_1a0c!)), 1); "cm"; RT_TAB$(78); "";   '@475ab DS:3bbe,4236,4240,4246,424c
+    PRINT " Barra"; V_1a18!; RT_TAB$(25); ""; "X="; A_1780!(RT_CINT%(FX##(V_1a18!)), 0); "cm"; RT_TAB$(50); ""; "Y="; A_1780!(RT_CINT%(FX##(V_1a18!)), 1); "cm"; RT_TAB$(78); "";   '@475ab DS:3bce,4246,4250,4256,425c
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a0c!   '@4766d DS:3d7c
+    NEXT V_1a18!   '@4766d DS:3d8c
 L_4769e:
     RT_VIEWPRINT 14, 24   '@476a3
     RT_CLS 2   '@476b5
     RT_VIEWPRINT 6, 25   '@476c3
-    V_1a78! = 0.0   '@476d5 DS:3ee2
-    V_1a7c! = 0.0   '@476e6 DS:3ee2
-    V_1a8c! = 0.0   '@476f7 DS:3ee2
-    V_1a90! = 0.0   '@47708 DS:3ee2
+    V_1a84! = 0.0   '@476d5 DS:3ef2
+    V_1a88! = 0.0   '@476e6 DS:3ef2
+    V_1a98! = 0.0   '@476f7 DS:3ef2
+    V_1a9c! = 0.0   '@47708 DS:3ef2
 L_4771e:
-    IF NOT (V_19a8$ = "CORRECAO") THEN GOTO L_4773d   '@4771e DS:3cce
+    IF NOT (V_19b4$ = "CORRECAO") THEN GOTO L_4773d   '@4771e DS:3cde
     GOTO L_49e67   '@47735
 L_4773d:
 L_47742:
     RT_VIEWPRINT 19, 25   '@47747
     RT_CLS 2   '@47759
     COLOR 3   '@47767
-    IF NOT (V_19ec! = 1.0) THEN GOTO L_477ae   '@4777d DS:3d7c
-    PRINT " Dentre as Bitolas mostradas abaixo, escolha tres (3)"   '@47798 DS:47fe
+    IF NOT (V_19f8! = 1.0) THEN GOTO L_477ae   '@4777d DS:3d8c
+    PRINT " Dentre as Bitolas mostradas abaixo, escolha tres (3)"   '@47798 DS:480e
     GOTO L_477c1   '@477a6
 L_477ae:
-    PRINT " Dentre as Bitolas mostradas abaixo, escolha uma (1) predominante"   '@477ae DS:4838
+    PRINT " Dentre as Bitolas mostradas abaixo, escolha uma (1) predominante"   '@477ae DS:4848
 L_477c1:
-    PRINT " para utilizacao no calculo de esforcos resistentes da secao ."   '@477c1 DS:487e
-    FOR V_1a14! = 0.0 TO 12.0   '@477cf DS:3d7c,3ee2,48c6
+    PRINT " para utilizacao no calculo de esforcos resistentes da secao ."   '@477c1 DS:488e
+    FOR V_1a20! = 0.0 TO 12.0   '@477cf DS:3d8c,3ef2,48d6
     COLOR 7   '@477dc
-    PRINT A_0ecc!(RT_CINT%(FX##(V_1a14!)));   '@477f2
+    PRINT A_0ecc!(RT_CINT%(FX##(V_1a20!)));   '@477f2
     COLOR 3   '@4781a
-    PRINT "/";   '@47830 DS:48c0
+    PRINT "/";   '@47830 DS:48d0
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a14!   '@4783e DS:3d7c,48c6
+    NEXT V_1a20!   '@4783e DS:3d8c,48d6
     COLOR 7   '@4786a
-    IF NOT (V_19ec! = 1.0) THEN GOTO L_478ce   '@47880 DS:3d7c
-    PRINT " Bitolas(mm) b1,b2,b3 ";   '@4789b DS:48ca
+    IF NOT (V_19f8! = 1.0) THEN GOTO L_478ce   '@47880 DS:3d8c
+    PRINT " Bitolas(mm) b1,b2,b3 ";   '@4789b DS:48da
     COLOR RT_CINT%(FX##(V_0dc0!))   '@478a9
     GOTO L_478fe   '@478c6
 L_478ce:
-    PRINT " Bitola (mm) ";   '@478ce DS:48e4
+    PRINT " Bitola (mm) ";   '@478ce DS:48f4
     COLOR RT_CINT%(FX##(V_0dc0!))   '@478dc
 L_478fe:
     CALL MIXT_07f1_LimpaTeclado   '@478fe
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    CALL MIXT_00ff_Le3Campos(V_199c$, V_19a0$, V_19a4$)   '@47908
+    CALL MIXT_00ff_Le3Campos(V_19a8$, V_19ac$, V_19b0$)   '@47908
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    A_182c!(0) = VAL(V_199c$)   '@4791e
-    IF NOT (V_19ec! = 1.0) THEN GOTO L_479b8   '@47946 DS:3d7c
-    A_182c!(1) = VAL(V_19a0$)   '@47961
-    A_182c!(2) = VAL(V_19a4$)   '@47987
+    A_1838!(0) = VAL(V_19a8$)   '@4791e
+    IF NOT (V_19f8! = 1.0) THEN GOTO L_479b8   '@47946 DS:3d8c
+    A_1838!(1) = VAL(V_19ac$)   '@47961
+    A_1838!(2) = VAL(V_19b0$)   '@47987
     GOTO L_47d74   '@479b0
 L_479b8:
-    A_182c!(1) = A_182c!(0)   '@479b8
-    A_182c!(2) = A_182c!(0)   '@479e0
-    L_BP19e! = A_1774!(0, 0)   '@47a0e
-    FOR V_1a14! = 1.0 TO L_BP19e!   '@47a2f DS:3d7c
-    A_1774!(RT_CINT%(FX##(V_1a14!)), 2) = A_182c!(0)   '@47a36
+    A_1838!(1) = A_1838!(0)   '@479b8
+    A_1838!(2) = A_1838!(0)   '@479e0
+    L_BP19e! = A_1780!(0, 0)   '@47a0e
+    FOR V_1a20! = 1.0 TO L_BP19e!   '@47a2f DS:3d8c
+    A_1780!(RT_CINT%(FX##(V_1a20!)), 2) = A_1838!(0)   '@47a36
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a14!   '@47a6c DS:3d7c
+    NEXT V_1a20!   '@47a6c DS:3d8c
     LOCATE 22, 25   '@47a95
     COLOR 7   '@47ab3
-    PRINT "Outra Bitola (mm) diferente  *NAO* ";   '@47ac9 DS:48f6
+    PRINT "Outra Bitola (mm) diferente  *NAO* ";   '@47ac9 DS:4906
     CALL MIXT_07f1_LimpaTeclado   '@47ad7
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    RT_LINEINPUT "", V_199c$   '@47ae1 DS:3bbe
+    RT_LINEINPUT "", V_19a8$   '@47ae1 DS:3bce
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    IF NOT (LEN(V_199c$) > 0) THEN GOTO L_47d6f   '@47afb
-    A_182c!(1) = VAL(V_199c$)   '@47b10
-    IF NOT (A_182c!(1) = A_182c!(0)) THEN GOTO L_47b7a   '@47b36
+    IF NOT (LEN(V_19a8$) > 0) THEN GOTO L_47d6f   '@47afb
+    A_1838!(1) = VAL(V_19a8$)   '@47b10
+    IF NOT (A_1838!(1) = A_1838!(0)) THEN GOTO L_47b7a   '@47b36
     BEEP   '@47b68
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_47742   '@47b72
 L_47b7a:
-    IF NOT (V_19e8! = 1.0) THEN GOTO L_47b9f   '@47b7a DS:3d7c
+    IF NOT (V_19f4! = 1.0) THEN GOTO L_47b9f   '@47b7a DS:3d8c
     CALL S_2218a   '@47b95
     IF RT_EVENTO THEN EXIT SUB   ' ON KEY que sai da SUB
 L_47b9f:
     GOSUB L_49a1f   '@47b9f
     LOCATE 22, 25   '@47bac
-    PRINT RT_TAB$(79); ""; ""   '@47bca DS:3bbe
-    PRINT RT_TAB$(79); ""; ""   '@47bea DS:3bbe
-    PRINT RT_TAB$(79); ""; ""   '@47c0a DS:3bbe
+    PRINT RT_TAB$(79); ""; ""   '@47bca DS:3bce
+    PRINT RT_TAB$(79); ""; ""   '@47bea DS:3bce
+    PRINT RT_TAB$(79); ""; ""   '@47c0a DS:3bce
     LOCATE 22, 25   '@47c2a
     COLOR 7   '@47c48
-    PRINT "Outra Bitola (mm) diferente  *NAO* ";   '@47c5e DS:48f6
+    PRINT "Outra Bitola (mm) diferente  *NAO* ";   '@47c5e DS:4906
     CALL MIXT_07f1_LimpaTeclado   '@47c6c
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    RT_LINEINPUT "", V_199c$   '@47c76 DS:3bbe
+    RT_LINEINPUT "", V_19a8$   '@47c76 DS:3bce
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    IF NOT (LEN(V_199c$) > 0) THEN GOTO L_47d6a   '@47c90
-    A_182c!(2) = VAL(V_199c$)   '@47ca5
-    IF NOT (A_182c!(2) = A_182c!(1) OR A_182c!(2) = A_182c!(0)) THEN GOTO L_47d58   '@47cce
+    IF NOT (LEN(V_19a8$) > 0) THEN GOTO L_47d6a   '@47c90
+    A_1838!(2) = VAL(V_19a8$)   '@47ca5
+    IF NOT (A_1838!(2) = A_1838!(1) OR A_1838!(2) = A_1838!(0)) THEN GOTO L_47d58   '@47cce
     BEEP   '@47d46
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_47742   '@47d50
@@ -7698,126 +7697,126 @@ L_47d6a:
 L_47d6f:
 L_47d74:
     GOSUB L_486ed   '@47d74
-    IF NOT (V_199c$ = "*") THEN GOTO L_47e26   '@47d81 DS:3f2a
+    IF NOT (V_19a8$ = "*") THEN GOTO L_47e26   '@47d81 DS:3f3a
     LOCATE 24, 1   '@47d98
     BEEP   '@47db3
     COLOR 14   '@47dbd
-    PRINT " BITOLA NAO PADRONIZADA     Favor Repetir "; RT_TAB$(79); "";   '@47dd3 DS:3bbe,491e
+    PRINT " BITOLA NAO PADRONIZADA     Favor Repetir "; RT_TAB$(79); "";   '@47dd3 DS:3bce,492e
     CALL MIXT_07f1_LimpaTeclado   '@47df3
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    V_199c$ = RT_INPUT$(1)   '@47dfd
+    V_19a8$ = RT_INPUT$(1)   '@47dfd
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_47742   '@47e19
 L_47e26:
     RT_CLS 2   '@47e26
-    IF NOT (V_19ec! = 1.0) THEN GOTO L_47eb5   '@47e34 DS:3d7c
-    PRINT " Bitolas Utilizadas "; A_182c!(0); A_182c!(1); A_182c!(2)   '@47e4f DS:494c
+    IF NOT (V_19f8! = 1.0) THEN GOTO L_47eb5   '@47e34 DS:3d8c
+    PRINT " Bitolas Utilizadas "; A_1838!(0); A_1838!(1); A_1838!(2)   '@47e4f DS:495c
     GOTO L_47f9a   '@47ead
 L_47eb5:
-    PRINT " Bitola Utilizada "; A_182c!(0);   '@47eb5 DS:4964
-    IF NOT (A_182c!(1) <> A_182c!(0)) THEN GOTO L_47f2e   '@47ede
-    PRINT A_182c!(1);   '@47f10
+    PRINT " Bitola Utilizada "; A_1838!(0);   '@47eb5 DS:4974
+    IF NOT (A_1838!(1) <> A_1838!(0)) THEN GOTO L_47f2e   '@47ede
+    PRINT A_1838!(1);   '@47f10
 L_47f2e:
-    IF NOT (A_182c!(2) <> A_182c!(0)) THEN GOTO L_47f87   '@47f2e
-    PRINT A_182c!(2);   '@47f66
+    IF NOT (A_1838!(2) <> A_1838!(0)) THEN GOTO L_47f87   '@47f2e
+    PRINT A_1838!(2);   '@47f66
 L_47f87:
-    PRINT ""   '@47f87 DS:3bbe
+    PRINT ""   '@47f87 DS:3bce
 L_47f9a:
-    IF NOT (V_19ec! = 2.0) THEN GOTO L_47fbd   '@47f9a DS:3cda
+    IF NOT (V_19f8! = 2.0) THEN GOTO L_47fbd   '@47f9a DS:3cea
     GOTO L_486bf   '@47fb5
 L_47fbd:
 L_47fc2:
     RT_VIEWPRINT 21, 25   '@47fc7
     RT_CLS 2   '@47fd9
     COLOR 7   '@47fe7
-    PRINT " Inclinacoes desejadas para Varredura da Linha Neutra"   '@47ffd DS:497a
+    PRINT " Inclinacoes desejadas para Varredura da Linha Neutra"   '@47ffd DS:498a
     COLOR 3   '@4800b
-    PRINT " angulo de inclinacao no sentido anti-horario a partir da horizontal"   '@48021 DS:49b4
-    PRINT ""   '@4802f DS:3bbe
+    PRINT " angulo de inclinacao no sentido anti-horario a partir da horizontal"   '@48021 DS:49c4
+    PRINT ""   '@4802f DS:3bce
     COLOR RT_CINT%(FX##(V_0dc0!))   '@4803d
-    PRINT " <1> 0   <2> 0 90   <3> 0 90 180   <4> 0 45 90 135 180  <5> Definir";   '@4805a DS:49fc
+    PRINT " <1> 0   <2> 0 90   <3> 0 90 180   <4> 0 45 90 135 180  <5> Definir";   '@4805a DS:4a0c
     CALL MIXT_07f1_LimpaTeclado   '@48068
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    V_199c$ = RT_INPUT$(1)   '@48072
+    V_19a8$ = RT_INPUT$(1)   '@48072
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    L_BP1a6# = VAL(V_199c$)   '@4808e
-    IF NOT (L_BP1a6# = 1.0#) THEN GOTO L_48107   '@480a8 DS:463e
-    A_16bc!(0) = 1.0   '@480c3 DS:3d7c
-    A_16bc!(1) = 0.0   '@480e2 DS:3ee2
+    L_BP1a6# = VAL(V_19a8$)   '@4808e
+    IF NOT (L_BP1a6# = 1.0#) THEN GOTO L_48107   '@480a8 DS:464e
+    A_16c8!(0) = 1.0   '@480c3 DS:3d8c
+    A_16c8!(1) = 0.0   '@480e2 DS:3ef2
     GOTO L_486ba   '@480ff
 L_48107:
-    IF NOT (L_BP1a6# = 2.0#) THEN GOTO L_48181   '@48108 DS:4a44
-    A_16bc!(0) = 2.0   '@4811d DS:3cda
-    A_16bc!(1) = 0.0   '@4813c DS:3ee2
-    A_16bc!(2) = 90.0   '@48159 DS:4a4c
+    IF NOT (L_BP1a6# = 2.0#) THEN GOTO L_48181   '@48108 DS:4a54
+    A_16c8!(0) = 2.0   '@4811d DS:3cea
+    A_16c8!(1) = 0.0   '@4813c DS:3ef2
+    A_16c8!(2) = 90.0   '@48159 DS:4a5c
     GOTO L_486ba   '@48179
 L_48181:
-    IF NOT (L_BP1a6# = 3.0#) THEN GOTO L_4821b   '@48182 DS:4442
-    A_16bc!(0) = 3.0   '@48197 DS:3e68
-    A_16bc!(1) = 0.0   '@481b6 DS:3ee2
-    A_16bc!(2) = 90.0   '@481d3 DS:4a4c
-    A_16bc!(3) = 180.0   '@481f3 DS:45c6
+    IF NOT (L_BP1a6# = 3.0#) THEN GOTO L_4821b   '@48182 DS:4452
+    A_16c8!(0) = 3.0   '@48197 DS:3e78
+    A_16c8!(1) = 0.0   '@481b6 DS:3ef2
+    A_16c8!(2) = 90.0   '@481d3 DS:4a5c
+    A_16c8!(3) = 180.0   '@481f3 DS:45d6
     GOTO L_486ba   '@48213
 L_4821b:
-    IF NOT (L_BP1a6# = 4.0#) THEN GOTO L_482f5   '@4821c DS:4a50
-    A_16bc!(0) = 5.0   '@48231 DS:4a58
-    A_16bc!(1) = 0.0   '@48250 DS:3ee2
-    A_16bc!(2) = 45.0   '@4826d DS:4a5c
-    A_16bc!(3) = 90.0   '@4828d DS:4a4c
-    A_16bc!(4) = 135.0   '@482ad DS:4a60
-    A_16bc!(5) = 180.0   '@482cd DS:45c6
+    IF NOT (L_BP1a6# = 4.0#) THEN GOTO L_482f5   '@4821c DS:4a60
+    A_16c8!(0) = 5.0   '@48231 DS:4a68
+    A_16c8!(1) = 0.0   '@48250 DS:3ef2
+    A_16c8!(2) = 45.0   '@4826d DS:4a6c
+    A_16c8!(3) = 90.0   '@4828d DS:4a5c
+    A_16c8!(4) = 135.0   '@482ad DS:4a70
+    A_16c8!(5) = 180.0   '@482cd DS:45d6
     GOTO L_486ba   '@482ed
 L_482f5:
-    IF NOT (L_BP1a6# = 5.0#) THEN GOTO L_486a3   '@482f6 DS:4a64
+    IF NOT (L_BP1a6# = 5.0#) THEN GOTO L_486a3   '@482f6 DS:4a74
 L_48310:
     LOCATE 24, 1   '@48315
-    PRINT RT_TAB$(79); "";   '@48330 DS:3bbe
+    PRINT RT_TAB$(79); "";   '@48330 DS:3bce
     LOCATE 23, 1   '@48347
-    PRINT RT_TAB$(79); "";   '@48362 DS:3bbe
+    PRINT RT_TAB$(79); "";   '@48362 DS:3bce
     LOCATE 23, 1   '@48379
     COLOR 7   '@48394
-    RT_LINEINPUTPV " Numero de inclinacoes desejadas (maximo 5) *RETORNO* ", V_199c$   '@483aa DS:4a6c (LINE INPUT ; (B$LNIN 3))
+    RT_LINEINPUTPV " Numero de inclinacoes desejadas (maximo 5) *RETORNO* ", V_19a8$   '@483aa DS:4a7c (LINE INPUT ; (B$LNIN 3))
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    IF NOT (LEN(V_199c$) = 0) THEN GOTO L_483e1   '@483c4
+    IF NOT (LEN(V_19a8$) = 0) THEN GOTO L_483e1   '@483c4
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_47fc2   '@483d9
 L_483e1:
-    L_BP1a8% = (VAL(V_199c$) <= 0.0#)   '@483e1 DS:3f16,4a64
-    L_BP1aa% = VAL(V_199c$) > 5.0# OR L_BP1a8%   '@48415
-    IF NOT ((FX##(VAL(V_199c$)) <> INT(FX##(VAL(V_199c$))) OR L_BP1aa%) <> 0) THEN GOTO L_48483   '@4843a
+    L_BP1a8% = (VAL(V_19a8$) <= 0.0#)   '@483e1 DS:3f26,4a74
+    L_BP1aa% = VAL(V_19a8$) > 5.0# OR L_BP1a8%   '@48415
+    IF NOT ((FX##(VAL(V_19a8$)) <> INT(FX##(VAL(V_19a8$))) OR L_BP1aa%) <> 0) THEN GOTO L_48483   '@4843a
     BEEP   '@48471
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_48310   '@4847b
 L_48483:
-    A_16bc!(0) = VAL(V_199c$)   '@48483
+    A_16c8!(0) = VAL(V_19a8$)   '@48483
     COLOR 3   '@484b5
     LOCATE 25, 1   '@484cb
-    PRINT " Entre com a inclinacao em Graus (0 a 360)";   '@484e6 DS:4aa6
+    PRINT " Entre com a inclinacao em Graus (0 a 360)";   '@484e6 DS:4ab6
     COLOR 7   '@484f4
-    L_BP1ae! = A_16bc!(0)   '@4850a
-    FOR V_1a14! = 1.0 TO L_BP1ae!   '@4852a DS:3d7c
+    L_BP1ae! = A_16c8!(0)   '@4850a
+    FOR V_1a20! = 1.0 TO L_BP1ae!   '@4852a DS:3d8c
 L_48537:
-    LOCATE 24, RT_CINT%(FX##(V_1a14!) * 13.0 - 12.0)   '@4853c DS:4ad4,4ad8
-    PRINT STR$(V_1a14!); ") ";   '@4856b DS:4adc
+    LOCATE 24, RT_CINT%(FX##(V_1a20!) * 13.0 - 12.0)   '@4853c DS:4ae4,4ae8
+    PRINT STR$(V_1a20!); ") ";   '@4856b DS:4aec
     CALL MIXT_07f1_LimpaTeclado   '@4858c
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    RT_LINEINPUT "", V_199c$   '@48596 DS:3bbe
+    RT_LINEINPUT "", V_19a8$   '@48596 DS:3bce
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    IF NOT (LEN(V_199c$) = 0) THEN GOTO L_485d7   '@485b0
+    IF NOT (LEN(V_19a8$) = 0) THEN GOTO L_485d7   '@485b0
     BEEP   '@485c5
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_48537   '@485cf
 L_485d7:
-    L_BP1b0% = (VAL(V_199c$) < 0.0#)   '@485d7 DS:3f16,4ae2
-    IF NOT ((VAL(V_199c$) > 360.0# OR L_BP1b0%) <> 0) THEN GOTO L_4863f   '@4860b
+    L_BP1b0% = (VAL(V_19a8$) < 0.0#)   '@485d7 DS:3f26,4af2
+    IF NOT ((VAL(V_19a8$) > 360.0# OR L_BP1b0%) <> 0) THEN GOTO L_4863f   '@4860b
     BEEP   '@4862d
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_48537   '@48637
 L_4863f:
-    A_16bc!(RT_CINT%(FX##(V_1a14!))) = VAL(V_199c$)   '@4863f
+    A_16c8!(RT_CINT%(FX##(V_1a20!))) = VAL(V_19a8$)   '@4863f
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a14!   '@4866f DS:3d7c
+    NEXT V_1a20!   '@4866f DS:3d8c
     GOTO L_486ba   '@4869b
 L_486a3:
     BEEP   '@486a3
@@ -7829,50 +7828,50 @@ L_486bf:
     CALL S_2218a   '@486d6
     IF RT_EVENTO THEN EXIT SUB   ' ON KEY que sai da SUB
     GOTO L_49e67   '@486e0
-    ' ---- F_486e8 @0x486e8  (0486e8_F_486e8.lift.txt; evidence_id (assembly): ev_cb9f31e5463f2087e33ae6621b263d9fb5d3be59087dcb62449171faae5c68fa)
+    ' ---- F_486e8 @0x486e8  (0486e8_F_486e8.lift.txt; evidence_id (assembly): ev_581abc09256f8cdef75d8dc82c01c9fe0a01cdb309bf68d96376cbec6b903c60)
 L_486ed:   ' sub-rotina (alvo de GOSUB); entrada vinda de 04045f_FUN_4000_045f
-    V_199c$ = " "   '@486f2 DS:4aea
-    FOR V_1a14! = 0.0 TO 2.0   '@48704 DS:3cda,3d7c,3ee2
-    FOR V_1a1c! = 0.0 TO 12.0   '@48712 DS:3d7c,3ee2,48c6
-    IF NOT (A_182c!(RT_CINT%(FX##(V_1a14!))) = A_0ecc!(RT_CINT%(FX##(V_1a1c!)))) THEN GOTO L_4876f   '@48720
+    V_19a8$ = " "   '@486f2 DS:4afa
+    FOR V_1a20! = 0.0 TO 2.0   '@48704 DS:3cea,3d8c,3ef2
+    FOR V_1a28! = 0.0 TO 12.0   '@48712 DS:3d8c,3ef2,48d6
+    IF NOT (A_1838!(RT_CINT%(FX##(V_1a20!))) = A_0ecc!(RT_CINT%(FX##(V_1a28!)))) THEN GOTO L_4876f   '@48720
     GOTO L_48798   '@48767
 L_4876f:
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a1c!   '@4876f DS:3d7c,48c6
+    NEXT V_1a28!   '@4876f DS:3d8c,48d6
 L_48798:
-    IF NOT (V_1a1c! >= 13.0) THEN GOTO L_487cd   '@48798 DS:4ad4
-    V_199c$ = "*"   '@487b3 DS:3f2a
+    IF NOT (V_1a28! >= 13.0) THEN GOTO L_487cd   '@48798 DS:4ae4
+    V_19a8$ = "*"   '@487b3 DS:3f3a
     GOTO L_487f9   '@487c5
 L_487cd:
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a14!   '@487cd DS:3cda,3d7c
+    NEXT V_1a20!   '@487cd DS:3cea,3d8c
 L_487f9:
     RETURN   '@487f9
 L_48808:   ' entrada vinda de 04045f_FUN_4000_045f
     LOCATE 21, 1   '@4880d
     BEEP   '@48828
-    PRINT " Definicao impropria da Poligonal."   '@48832 DS:4af0
-    PRINT " Face"; V_1a1c!; "cruzando com face"; V_1a0c!;   '@48840 DS:4b16,4b20
+    PRINT " Definicao impropria da Poligonal."   '@48832 DS:4b00
+    PRINT " Face"; V_1a28!; "cruzando com face"; V_1a18!;   '@48840 DS:4b26,4b30
     CALL MIXT_07f1_LimpaTeclado   '@48871
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    V_199c$ = RT_INPUT$(1)   '@4887b
+    V_19a8$ = RT_INPUT$(1)   '@4887b
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
     RT_CLS 2   '@48897
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_4180f   '@488a5
-    ' ---- F_488ad @0x488ad  (0488ad_F_488ad.lift.txt; evidence_id (assembly): ev_ab4bd0d136ef62e55b158e331093d6f924db013da00bad5843b0aa2ed7040af3)
+    ' ---- F_488ad @0x488ad  (0488ad_F_488ad.lift.txt; evidence_id (assembly): ev_01985ad03ff6221d7f60fb3360db553fd39cca6e3ec5d3c6febcbedcf523f77c)
 L_488b2:   ' sub-rotina (alvo de GOSUB); entrada vinda de 04045f_FUN_4000_045f
     RT_VIEWPRINT 11, 25   '@488b7
     RT_CLS 2   '@488c9
     COLOR 3   '@488d7
-    PRINT RT_TAB$(30); ""; "Acione  D <Enter>  para alterar Drive e Diretorio"   '@488ed DS:3bbe,4b36
+    PRINT RT_TAB$(30); ""; "Acione  D <Enter>  para alterar Drive e Diretorio"   '@488ed DS:3bce,4b46
     COLOR 14   '@4890d
     RT_VIEWPRINT 12, 25   '@48923
     ON ERROR GOTO L_40166
     RT_ONERR = &H40166   '@48935
-    L_BP1b2% = (LEN(V_0dfc$) > 1)   '@48944 DS:3c16
+    L_BP1b2% = (LEN(V_0dfc$) > 1)   '@48944 DS:3c26
     CHDIR RT_ARQ$(RT_LEFT$((V_0df8$ + ":" + V_0dfc$), (LEN(V_0dfc$) + L_BP1b2% + 2)))   '@4897b
-    RT_FILES V_0df8$ + ":" + V_0dfc$ + "*.PIL"   '@48993 DS:3c16,4b6c (FILES: cabecalho em forma DOS (RT45))
+    RT_FILES V_0df8$ + ":" + V_0dfc$ + "*.PIL"   '@48993 DS:3c26,4b7c (FILES: cabecalho em forma DOS (RT45))
     ON ERROR GOTO L_40125
     RT_ONERR = &H40125   '@489bf
     RETURN   '@489ce
@@ -7880,43 +7879,43 @@ L_489dd:   ' sub-rotina (alvo de GOSUB); entrada vinda de 04045f_FUN_4000_045f
     RT_VIEWPRINT 22, 25   '@489e2
     RT_CLS 2   '@489f4
     COLOR 7   '@48a02
-    PRINT " Drive que contem o Disco de Dados ";   '@48a18 DS:4b76
+    PRINT " Drive que contem o Disco de Dados ";   '@48a18 DS:4b86
     COLOR RT_CINT%(FX##(V_0dc0!))   '@48a26
-    PRINT "*"; RT_MID$((V_0df8$), (1), (1)); "*";   '@48a43 DS:3f2a
+    PRINT "*"; RT_MID$((V_0df8$), (1), (1)); "*";   '@48a43 DS:3f3a
     CALL MIXT_07f1_LimpaTeclado   '@48a6e
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    RT_LINEINPUT " ", V_199c$   '@48a78 DS:4aea
+    RT_LINEINPUT " ", V_19a8$   '@48a78 DS:4afa
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    IF NOT (LEN(V_199c$) > 0) THEN GOTO L_48abf   '@48a92
-    V_0df8$ = UCASE$(V_199c$)   '@48aa7
+    IF NOT (LEN(V_19a8$) > 0) THEN GOTO L_48abf   '@48a92
+    V_0df8$ = UCASE$(V_19a8$)   '@48aa7
 L_48abf:
     COLOR 3   '@48abf
-    PRINT " [";   '@48ad5 DS:4b9e
+    PRINT " [";   '@48ad5 DS:4bae
     COLOR 7   '@48ae3
-    PRINT "\Diretorio\Subdiretorio\...\";   '@48af9 DS:4ba4
+    PRINT "\Diretorio\Subdiretorio\...\";   '@48af9 DS:4bb4
     COLOR 3   '@48b07
-    PRINT "]";   '@48b1d DS:4bc4
+    PRINT "]";   '@48b1d DS:4bd4
     COLOR 7   '@48b2b
-    PRINT "Subdiretorio ";   '@48b41 DS:4bca
+    PRINT "Subdiretorio ";   '@48b41 DS:4bda
     COLOR RT_CINT%(FX##(V_0dc0!))   '@48b4f
-    PRINT "*"; V_0dfc$; "*";   '@48b6c DS:3f2a
+    PRINT "*"; V_0dfc$; "*";   '@48b6c DS:3f3a
     COLOR 7   '@48b8c
-    RT_LINEINPUT " ", V_199c$   '@48ba2 DS:4aea
+    RT_LINEINPUT " ", V_19a8$   '@48ba2 DS:4afa
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    IF NOT (LEN(V_199c$) > 0) THEN GOTO L_48c3a   '@48bbc
-    IF NOT (RT_MID$((V_199c$), (1), (1)) <> "\") THEN GOTO L_48c1d   '@48bd1 DS:3f1e
-    V_0dfc$ = V_0dfc$ + UCASE$(V_199c$)   '@48bf3
+    IF NOT (LEN(V_19a8$) > 0) THEN GOTO L_48c3a   '@48bbc
+    IF NOT (RT_MID$((V_19a8$), (1), (1)) <> "\") THEN GOTO L_48c1d   '@48bd1 DS:3f2e
+    V_0dfc$ = V_0dfc$ + UCASE$(V_19a8$)   '@48bf3
     GOTO L_48c35   '@48c15
 L_48c1d:
-    V_0dfc$ = UCASE$(V_199c$)   '@48c1d
+    V_0dfc$ = UCASE$(V_19a8$)   '@48c1d
 L_48c35:
 L_48c3a:
-    IF NOT (RT_RIGHT$((V_0dfc$), (1)) <> "\") THEN GOTO L_48c77   '@48c3a DS:3f1e
-    V_0dfc$ = V_0dfc$ + "\"   '@48c5b DS:3f1e
+    IF NOT (RT_RIGHT$((V_0dfc$), (1)) <> "\") THEN GOTO L_48c77   '@48c3a DS:3f2e
+    V_0dfc$ = V_0dfc$ + "\"   '@48c5b DS:3f2e
 L_48c77:
     ON ERROR GOTO L_401cd
     RT_ONERR = &H401cd   '@48c77
-    L_BP1b4% = (LEN(V_0dfc$) > 1)   '@48c86 DS:3c16
+    L_BP1b4% = (LEN(V_0dfc$) > 1)   '@48c86 DS:3c26
     CHDIR RT_ARQ$(V_0df8$ + ":" + RT_LEFT$((V_0dfc$), (LEN(V_0dfc$) + L_BP1b4%)))   '@48cb4
     ON ERROR GOTO L_40125
     RT_ONERR = &H40125   '@48ccf
@@ -7924,70 +7923,70 @@ L_48c77:
 L_48ced:   ' sub-rotina (alvo de GOSUB); entrada vinda de 04045f_FUN_4000_045f
     ON ERROR GOTO L_4033e
     RT_ONERR = &H4033e   '@48cf2
-    IF RT_DISP%(V_0df8$ + ":" + V_0dfc$ + L_BP3a$ + ".PIL") THEN OPEN RT_ARQ$(V_0df8$ + ":" + V_0dfc$ + L_BP3a$ + ".PIL") FOR APPEND AS #1 ELSE OPEN RT_ARQ$(V_0df8$ + ":" + V_0dfc$ + L_BP3a$ + ".PIL") FOR OUTPUT AS #1   '@48d01 DS:3c16,4bdc,4be2
-    IF NOT (V_199c$ = "ERRO") THEN GOTO L_48d64   '@48d43 DS:3cc6
+    IF RT_DISP%(V_0df8$ + ":" + V_0dfc$ + L_BP3a$ + ".PIL") THEN OPEN RT_ARQ$(V_0df8$ + ":" + V_0dfc$ + L_BP3a$ + ".PIL") FOR APPEND AS #1 ELSE OPEN RT_ARQ$(V_0df8$ + ":" + V_0dfc$ + L_BP3a$ + ".PIL") FOR OUTPUT AS #1   '@48d01 DS:3c26,4bec,4bf2
+    IF NOT (V_19a8$ = "ERRO") THEN GOTO L_48d64   '@48d43 DS:3cd6
     RETURN   '@48d5a
 L_48d64:
-    FOR V_1a0c! = 0.0 TO 8.0   '@48d64 DS:3d7c,3ee2,4bea
-    PRINT #1, A_185a!(RT_CINT%(FX##(L_BP1e!)), RT_CINT%(FX##(V_1a0c!)))   '@48d72
-    IF NOT (V_199c$ = "ERRO") THEN GOTO L_48dce   '@48dad DS:3cc6
+    FOR V_1a18! = 0.0 TO 8.0   '@48d64 DS:3d8c,3ef2,4bfa
+    PRINT #1, A_1866!(RT_CINT%(FX##(L_BP1e!)), RT_CINT%(FX##(V_1a18!)))   '@48d72
+    IF NOT (V_19a8$ = "ERRO") THEN GOTO L_48dce   '@48dad DS:3cd6
     RETURN   '@48dc4
 L_48dce:
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a0c!   '@48dce DS:3d7c,4bea
-    PRINT #1, A_16ea!(RT_CINT%(FX##(L_BP1e!)), 0, 0)   '@48dfa
-    IF NOT (V_199c$ = "ERRO") THEN GOTO L_48e4f   '@48e2e DS:3cc6
+    NEXT V_1a18!   '@48dce DS:3d8c,4bfa
+    PRINT #1, A_16f6!(RT_CINT%(FX##(L_BP1e!)), 0, 0)   '@48dfa
+    IF NOT (V_19a8$ = "ERRO") THEN GOTO L_48e4f   '@48e2e DS:3cd6
     RETURN   '@48e45
 L_48e4f:
-    L_BP1b8! = FX##(A_16ea!(RT_CINT%(FX##(L_BP1e!)), 0, 0)) + 2.0   '@48e4f DS:3cda
-    FOR V_1a0c! = 0.0 TO L_BP1b8!   '@48e7f DS:3d7c,3ee2
-    PRINT #1, A_16ea!(RT_CINT%(FX##(L_BP1e!)), RT_CINT%(FX##(V_1a0c!)), 0)   '@48e86
-    IF NOT (V_199c$ = "ERRO") THEN GOTO L_48ee5   '@48ec4 DS:3cc6
+    L_BP1b8! = FX##(A_16f6!(RT_CINT%(FX##(L_BP1e!)), 0, 0)) + 2.0   '@48e4f DS:3cea
+    FOR V_1a18! = 0.0 TO L_BP1b8!   '@48e7f DS:3d8c,3ef2
+    PRINT #1, A_16f6!(RT_CINT%(FX##(L_BP1e!)), RT_CINT%(FX##(V_1a18!)), 0)   '@48e86
+    IF NOT (V_19a8$ = "ERRO") THEN GOTO L_48ee5   '@48ec4 DS:3cd6
     RETURN   '@48edb
 L_48ee5:
-    PRINT #1, A_16ea!(RT_CINT%(FX##(L_BP1e!)), RT_CINT%(FX##(V_1a0c!)), 1)   '@48ee5
-    IF NOT (V_199c$ = "ERRO") THEN GOTO L_48f45   '@48f24 DS:3cc6
+    PRINT #1, A_16f6!(RT_CINT%(FX##(L_BP1e!)), RT_CINT%(FX##(V_1a18!)), 1)   '@48ee5
+    IF NOT (V_19a8$ = "ERRO") THEN GOTO L_48f45   '@48f24 DS:3cd6
     RETURN   '@48f3b
 L_48f45:
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a0c!   '@48f45 DS:3d7c
-    PRINT #1, A_1718!(RT_CINT%(FX##(L_BP1e!)), 0, 0)   '@48f71
-    IF NOT (V_199c$ = "ERRO") THEN GOTO L_48fc6   '@48fa5 DS:3cc6
+    NEXT V_1a18!   '@48f45 DS:3d8c
+    PRINT #1, A_1724!(RT_CINT%(FX##(L_BP1e!)), 0, 0)   '@48f71
+    IF NOT (V_19a8$ = "ERRO") THEN GOTO L_48fc6   '@48fa5 DS:3cd6
     RETURN   '@48fbc
 L_48fc6:
-    L_BP1bc! = A_1718!(RT_CINT%(FX##(L_BP1e!)), 0, 0)   '@48fc6
-    FOR V_1a0c! = 0.0 TO L_BP1bc!   '@48ff1 DS:3d7c,3ee2
-    PRINT #1, A_1718!(RT_CINT%(FX##(L_BP1e!)), RT_CINT%(FX##(V_1a0c!)), 0)   '@48ff8
-    IF NOT (V_199c$ = "ERRO") THEN GOTO L_49057   '@49036 DS:3cc6
+    L_BP1bc! = A_1724!(RT_CINT%(FX##(L_BP1e!)), 0, 0)   '@48fc6
+    FOR V_1a18! = 0.0 TO L_BP1bc!   '@48ff1 DS:3d8c,3ef2
+    PRINT #1, A_1724!(RT_CINT%(FX##(L_BP1e!)), RT_CINT%(FX##(V_1a18!)), 0)   '@48ff8
+    IF NOT (V_19a8$ = "ERRO") THEN GOTO L_49057   '@49036 DS:3cd6
     RETURN   '@4904d
 L_49057:
-    PRINT #1, A_1718!(RT_CINT%(FX##(L_BP1e!)), RT_CINT%(FX##(V_1a0c!)), 1)   '@49057
-    IF NOT (V_199c$ = "ERRO") THEN GOTO L_490b7   '@49096 DS:3cc6
+    PRINT #1, A_1724!(RT_CINT%(FX##(L_BP1e!)), RT_CINT%(FX##(V_1a18!)), 1)   '@49057
+    IF NOT (V_19a8$ = "ERRO") THEN GOTO L_490b7   '@49096 DS:3cd6
     RETURN   '@490ad
 L_490b7:
-    PRINT #1, A_1718!(RT_CINT%(FX##(L_BP1e!)), RT_CINT%(FX##(V_1a0c!)), 2)   '@490b7
-    IF NOT (V_199c$ = "ERRO") THEN GOTO L_49117   '@490f6 DS:3cc6
+    PRINT #1, A_1724!(RT_CINT%(FX##(L_BP1e!)), RT_CINT%(FX##(V_1a18!)), 2)   '@490b7
+    IF NOT (V_19a8$ = "ERRO") THEN GOTO L_49117   '@490f6 DS:3cd6
     RETURN   '@4910d
 L_49117:
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a0c!   '@49117 DS:3d7c
-    FOR V_1a0c! = 0.0 TO 5.0   '@49143 DS:3d7c,3ee2,4a58
-    PRINT #1, A_168e!(RT_CINT%(FX##(L_BP1e!)), RT_CINT%(FX##(V_1a0c!)))   '@49150
-    IF NOT (V_199c$ = "ERRO") THEN GOTO L_491ac   '@4918b DS:3cc6
+    NEXT V_1a18!   '@49117 DS:3d8c
+    FOR V_1a18! = 0.0 TO 5.0   '@49143 DS:3d8c,3ef2,4a68
+    PRINT #1, A_169a!(RT_CINT%(FX##(L_BP1e!)), RT_CINT%(FX##(V_1a18!)))   '@49150
+    IF NOT (V_19a8$ = "ERRO") THEN GOTO L_491ac   '@4918b DS:3cd6
     RETURN   '@491a2
 L_491ac:
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a0c!   '@491ac DS:3d7c,4a58
-    PRINT #1, A_1888!(RT_CINT%(FX##(L_BP1e!)), 0)   '@491d8
-    IF NOT (V_199c$ = "ERRO") THEN GOTO L_4922c   '@4920b DS:3cc6
+    NEXT V_1a18!   '@491ac DS:3d8c,4a68
+    PRINT #1, A_1894!(RT_CINT%(FX##(L_BP1e!)), 0)   '@491d8
+    IF NOT (V_19a8$ = "ERRO") THEN GOTO L_4922c   '@4920b DS:3cd6
     RETURN   '@49222
 L_4922c:
-    PRINT #1, A_1888!(RT_CINT%(FX##(L_BP1e!)), 1)   '@4922c
-    IF NOT (V_199c$ = "ERRO") THEN GOTO L_49281   '@49260 DS:3cc6
+    PRINT #1, A_1894!(RT_CINT%(FX##(L_BP1e!)), 1)   '@4922c
+    IF NOT (V_19a8$ = "ERRO") THEN GOTO L_49281   '@49260 DS:3cd6
     RETURN   '@49277
 L_49281:
-    PRINT #1, A_1888!(RT_CINT%(FX##(L_BP1e!)), 2)   '@49281
-    IF NOT (V_199c$ = "ERRO") THEN GOTO L_492d3   '@492b2 DS:3cc6
+    PRINT #1, A_1894!(RT_CINT%(FX##(L_BP1e!)), 2)   '@49281
+    IF NOT (V_19a8$ = "ERRO") THEN GOTO L_492d3   '@492b2 DS:3cd6
     RETURN   '@492c9
 L_492d3:
     CLOSE #1   '@492d3
@@ -7997,66 +7996,66 @@ L_492d3:
 L_49300:   ' sub-rotina (alvo de GOSUB); entrada vinda de 04045f_FUN_4000_045f
     ON ERROR GOTO L_4033e
     RT_ONERR = &H4033e   '@49305
-    OPEN RT_ARQ$(V_0df8$ + ":" + V_0dfc$ + L_BP3a$ + ".PIL") FOR INPUT AS #1   '@49314 DS:3c16,4be2,4bee
-    IF NOT (V_199c$ = "ERRO") THEN GOTO L_49377   '@49356 DS:3cc6
+    OPEN RT_ARQ$(V_0df8$ + ":" + V_0dfc$ + L_BP3a$ + ".PIL") FOR INPUT AS #1   '@49314 DS:3c26,4bf2,4bfe
+    IF NOT (V_19a8$ = "ERRO") THEN GOTO L_49377   '@49356 DS:3cd6
     RETURN   '@4936d
 L_49377:
-    INPUT #1, V_19e8!   '@49377
-    IF NOT (V_199c$ = "ERRO") THEN GOTO L_493b7   '@49396 DS:3cc6
+    INPUT #1, V_19f4!   '@49377
+    IF NOT (V_19a8$ = "ERRO") THEN GOTO L_493b7   '@49396 DS:3cd6
     RETURN   '@493ad
 L_493b7:
-    IF NOT (V_19e8! = 1.0) THEN GOTO L_494cf   '@493b7 DS:3d7c
-    INPUT #1, V_1a50!   '@493d2
-    INPUT #1, V_1a54!   '@493f1
-    INPUT #1, V_19f8!   '@49410
-    INPUT #1, V_1a74!   '@4942f
-    INPUT #1, V_1a78!   '@4944e
-    INPUT #1, V_1a7c!   '@4946d
-    INPUT #1, V_1a8c!   '@4948c
-    INPUT #1, V_1a90!   '@494ab
+    IF NOT (V_19f4! = 1.0) THEN GOTO L_494cf   '@493b7 DS:3d8c
+    INPUT #1, V_1a5c!   '@493d2
+    INPUT #1, V_1a60!   '@493f1
+    INPUT #1, V_1a04!   '@49410
+    INPUT #1, V_1a80!   '@4942f
+    INPUT #1, V_1a84!   '@4944e
+    INPUT #1, V_1a88!   '@4946d
+    INPUT #1, V_1a98!   '@4948c
+    INPUT #1, V_1a9c!   '@494ab
 L_494cf:
-    IF NOT (V_19e8! = 2.0) THEN GOTO L_495eb   '@494cf DS:3cda
-    INPUT #1, V_1a50!   '@494ea
-    INPUT #1, V_1a58!   '@49509
-    INPUT #1, V_19f8!   '@49528
-    INPUT #1, V_1a74!   '@49547
-    INPUT #1, V_199c$   '@49566
-    INPUT #1, V_199c$   '@49586
-    INPUT #1, V_199c$   '@495a6
-    INPUT #1, V_199c$   '@495c6
+    IF NOT (V_19f4! = 2.0) THEN GOTO L_495eb   '@494cf DS:3cea
+    INPUT #1, V_1a5c!   '@494ea
+    INPUT #1, V_1a64!   '@49509
+    INPUT #1, V_1a04!   '@49528
+    INPUT #1, V_1a80!   '@49547
+    INPUT #1, V_19a8$   '@49566
+    INPUT #1, V_19a8$   '@49586
+    INPUT #1, V_19a8$   '@495a6
+    INPUT #1, V_19a8$   '@495c6
 L_495eb:
-    IF NOT (V_19e8! = 3.0) THEN GOTO L_4970a   '@495eb DS:3e68
-    INPUT #1, V_199c$   '@49606
-    INPUT #1, V_199c$   '@49626
-    INPUT #1, V_19f8!   '@49646
-    INPUT #1, V_199c$   '@49665
-    INPUT #1, V_199c$   '@49685
-    INPUT #1, V_199c$   '@496a5
-    INPUT #1, V_199c$   '@496c5
-    INPUT #1, V_199c$   '@496e5
+    IF NOT (V_19f4! = 3.0) THEN GOTO L_4970a   '@495eb DS:3e78
+    INPUT #1, V_19a8$   '@49606
+    INPUT #1, V_19a8$   '@49626
+    INPUT #1, V_1a04!   '@49646
+    INPUT #1, V_19a8$   '@49665
+    INPUT #1, V_19a8$   '@49685
+    INPUT #1, V_19a8$   '@496a5
+    INPUT #1, V_19a8$   '@496c5
+    INPUT #1, V_19a8$   '@496e5
 L_4970a:
-    INPUT #1, A_1746!(0, 0)   '@4970a
-    L_BP1c0! = FX##(A_1746!(0, 0)) + 2.0   '@49734 DS:3cda
-    FOR V_1a0c! = 0.0 TO L_BP1c0!   '@4975a DS:3d7c,3ee2
-    INPUT #1, A_1746!(RT_CINT%(FX##(V_1a0c!)), 0)   '@49762
-    INPUT #1, A_1746!(RT_CINT%(FX##(V_1a0c!)), 1)   '@49796
+    INPUT #1, A_1752!(0, 0)   '@4970a
+    L_BP1c0! = FX##(A_1752!(0, 0)) + 2.0   '@49734 DS:3cea
+    FOR V_1a18! = 0.0 TO L_BP1c0!   '@4975a DS:3d8c,3ef2
+    INPUT #1, A_1752!(RT_CINT%(FX##(V_1a18!)), 0)   '@49762
+    INPUT #1, A_1752!(RT_CINT%(FX##(V_1a18!)), 1)   '@49796
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a0c!   '@497cb DS:3d7c
-    INPUT #1, A_1774!(0, 0)   '@497f7
-    L_BP1c4! = A_1774!(0, 0)   '@49821
-    FOR V_1a0c! = 0.0 TO L_BP1c4!   '@49842 DS:3d7c,3ee2
-    INPUT #1, A_1774!(RT_CINT%(FX##(V_1a0c!)), 0)   '@4984a
-    INPUT #1, A_1774!(RT_CINT%(FX##(V_1a0c!)), 1)   '@4987e
-    INPUT #1, A_1774!(RT_CINT%(FX##(V_1a0c!)), 2)   '@498b3
+    NEXT V_1a18!   '@497cb DS:3d8c
+    INPUT #1, A_1780!(0, 0)   '@497f7
+    L_BP1c4! = A_1780!(0, 0)   '@49821
+    FOR V_1a18! = 0.0 TO L_BP1c4!   '@49842 DS:3d8c,3ef2
+    INPUT #1, A_1780!(RT_CINT%(FX##(V_1a18!)), 0)   '@4984a
+    INPUT #1, A_1780!(RT_CINT%(FX##(V_1a18!)), 1)   '@4987e
+    INPUT #1, A_1780!(RT_CINT%(FX##(V_1a18!)), 2)   '@498b3
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a0c!   '@498e5 DS:3d7c
-    FOR V_1a0c! = 0.0 TO 5.0   '@49911 DS:3d7c,3ee2,4a58
-    INPUT #1, A_16bc!(RT_CINT%(FX##(V_1a0c!)))   '@4991e
+    NEXT V_1a18!   '@498e5 DS:3d8c
+    FOR V_1a18! = 0.0 TO 5.0   '@49911 DS:3d8c,3ef2,4a68
+    INPUT #1, A_16c8!(RT_CINT%(FX##(V_1a18!)))   '@4991e
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
-    NEXT V_1a0c!   '@4994f DS:3d7c,4a58
-    INPUT #1, A_182c!(0)   '@49978
-    INPUT #1, A_182c!(1)   '@499a1
-    INPUT #1, A_182c!(2)   '@499c8
+    NEXT V_1a18!   '@4994f DS:3d8c,4a68
+    INPUT #1, A_1838!(0)   '@49978
+    INPUT #1, A_1838!(1)   '@499a1
+    INPUT #1, A_1838!(2)   '@499c8
     CLOSE #1   '@499f2
     ON ERROR GOTO L_40125
     RT_ONERR = &H40125   '@49a01
@@ -8064,43 +8063,43 @@ L_4970a:
 L_49a1f:   ' sub-rotina (alvo de GOSUB); entrada vinda de 04045f_FUN_4000_045f
     COLOR 3   '@49a24
     LOCATE 24, 1   '@49a3a
-    PRINT " use  *n  para Pular para barra n   ou   *<Enter> para Terminar"   '@49a55 DS:4bf4
-    V_1a14! = 1.0   '@49a63 DS:3d7c
+    PRINT " use  *n  para Pular para barra n   ou   *<Enter> para Terminar"   '@49a55 DS:4c04
+    V_1a20! = 1.0   '@49a63 DS:3d8c
 L_49a79:
     COLOR RT_CINT%(FX##(V_0dc0!))   '@49a7e
     LOCATE 23, 1   '@49a9b
-    PRINT " Barra"; V_1a14!; "de"; A_1774!(0, 0); "  ("; RT_STR8$(RT_DBL#(FX##(RT_CLNG&(FX##(A_1774!(RT_CINT%(FX##(V_1a14!)), 0)) * 100.0) \ 1&) / 100.0#)) + " "; ","; RT_STR8$(RT_DBL#(FX##(RT_CLNG&(FX##(A_1774!(RT_CINT%(FX##(V_1a14!)), 1)) * 100.0) \ 1&) / 100.0#)) + " "; ")"; RT_TAB$(79); "";   '@49ab6 DS:3bbe,3f24,3faa,406c,4236,4c38,4c3e,4c46
+    PRINT " Barra"; V_1a20!; "de"; A_1780!(0, 0); "  ("; RT_STR8$(RT_DBL#(FX##(RT_CLNG&(FX##(A_1780!(RT_CINT%(FX##(V_1a20!)), 0)) * 100.0) \ 1&) / 100.0#)) + " "; ","; RT_STR8$(RT_DBL#(FX##(RT_CLNG&(FX##(A_1780!(RT_CINT%(FX##(V_1a20!)), 1)) * 100.0) \ 1&) / 100.0#)) + " "; ")"; RT_TAB$(79); "";   '@49ab6 DS:3bce,3f34,3fba,407c,4246,4c48,4c4e,4c56
     COLOR 14   '@49bc0
     LOCATE , 45   '@49bd6
-    PRINT "atual"; A_1774!(RT_CINT%(FX##(V_1a14!)), 2); "mm";   '@49bef DS:4c4e,4c58
+    PRINT "atual"; A_1780!(RT_CINT%(FX##(V_1a20!)), 2); "mm";   '@49bef DS:4c5e,4c68
     COLOR 7   '@49c2a
     CALL MIXT_07f1_LimpaTeclado   '@49c40
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    RT_LINEINPUT "  Altera S/*N* ", V_19a0$   '@49c4a DS:4c5e
+    RT_LINEINPUT "  Altera S/*N* ", V_19ac$   '@49c4a DS:4c6e
     IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY dentro da SUB
-    L_BP1c8$ = V_19a0$   '@49c64
-    IF NOT (L_BP1c8$ = "*") THEN GOTO L_49cbc   '@49c77 DS:3f2a
-    V_1a14! = FX##(A_1774!(0, 0)) + 1.0   '@49c8f DS:3d7c
+    L_BP1c8$ = V_19ac$   '@49c64
+    IF NOT (L_BP1c8$ = "*") THEN GOTO L_49cbc   '@49c77 DS:3f3a
+    V_1a20! = FX##(A_1780!(0, 0)) + 1.0   '@49c8f DS:3d8c
     GOTO L_49e26   '@49cb4
 L_49cbc:
-    IF NOT (L_BP1c8$ <> "S") THEN GOTO L_49ce2   '@49cbc DS:3c2a
-    IF NOT (L_BP1c8$ = "s") THEN GOTO L_49d31   '@49ccf DS:3e72
+    IF NOT (L_BP1c8$ <> "S") THEN GOTO L_49ce2   '@49cbc DS:3c3a
+    IF NOT (L_BP1c8$ = "s") THEN GOTO L_49d31   '@49ccf DS:3e82
 L_49ce2:
-    A_1774!(RT_CINT%(FX##(V_1a14!)), 2) = VAL(V_199c$)   '@49ce2
-    V_1a14! = FX##(V_1a14!) + 1.0   '@49d13 DS:3d7c
+    A_1780!(RT_CINT%(FX##(V_1a20!)), 2) = VAL(V_19a8$)   '@49ce2
+    V_1a20! = FX##(V_1a20!) + 1.0   '@49d13 DS:3d8c
     GOTO L_49e26   '@49d29
 L_49d31:
-    IF NOT (RT_MID$((V_19a0$), (1), (1)) = "*") THEN GOTO L_49e06   '@49d31 DS:3f2a
-    L_BP1ca% = (VAL(RT_MID2$((V_19a0$), (2))) > 0.0#)   '@49d53 DS:3f16
-    IF NOT ((FX##(VAL(RT_MID2$((V_19a0$), (2)))) <= FX##(A_1774!(0, 0)) AND L_BP1ca%) <> 0) THEN GOTO L_49dfe   '@49dae
-    V_1a14! = VAL(RT_MID2$((V_19a0$), (2)))   '@49dd6
+    IF NOT (RT_MID$((V_19ac$), (1), (1)) = "*") THEN GOTO L_49e06   '@49d31 DS:3f3a
+    L_BP1ca% = (VAL(RT_MID2$((V_19ac$), (2))) > 0.0#)   '@49d53 DS:3f26
+    IF NOT ((FX##(VAL(RT_MID2$((V_19ac$), (2)))) <= FX##(A_1780!(0, 0)) AND L_BP1ca%) <> 0) THEN GOTO L_49dfe   '@49dae
+    V_1a20! = VAL(RT_MID2$((V_19ac$), (2)))   '@49dd6
 L_49dfe:
     GOTO L_49e21   '@49dfe
 L_49e06:
-    V_1a14! = FX##(V_1a14!) + 1.0   '@49e06 DS:3d7c
+    V_1a20! = FX##(V_1a20!) + 1.0   '@49e06 DS:3d8c
 L_49e21:
 L_49e26:
-    IF NOT (A_1774!(0, 0) >= V_1a14!) THEN GOTO L_49e58   '@49e26
+    IF NOT (A_1780!(0, 0) >= V_1a20!) THEN GOTO L_49e58   '@49e26
     IF RT_ROT_ATIVO THEN RT_EVCK: IF RT_EVENTO THEN IF RT_ONKEY_FICA%(RT_EVENTO) THEN RT_EVENTO = 0 ELSE EXIT SUB   ' ON KEY no laco (B$EVCK)
     GOTO L_49a79   '@49e50
 L_49e58:
@@ -8116,9 +8115,9 @@ END SUB
 
 SUB S_50042   ' entrada de SUB/FUNCTION (B$ENRA, locais 6 bytes) (0x50042)
     DIM L_BP0e$
-    ' ---- FUN_5000_0042 @0x50042  (050042_FUN_5000_0042.lift.txt; evidence_id (assembly): ev_97d2fcd3f314bcb43fa7018c04e43a7d9b0d85647b3ae9094fe6f97bbbefea76)
-    V_168a$ = "OpenStrut (eng. reversa)"   '@5004f DS:4c80
-    L_BP0e$ = ""   '@50061 DS:4c9c
+    ' ---- FUN_5000_0042 @0x50042  (050042_FUN_5000_0042.lift.txt; evidence_id (assembly): ev_8b9f221451d72ee58ef0c5e7f53e09e63f0870855655a53c1b5229e9ce82d428)
+    V_1696$ = "OpenStrut (eng. reversa)"   '@5004f DS:4c90
+    L_BP0e$ = ""   '@50061 DS:4cac
     ' PROTECAO (removido)
     ' PROTECAO (removido)
     ' PROTECAO (removido)

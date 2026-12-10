@@ -4,6 +4,49 @@ O OpenStrut é uma engenharia reversa independente do SISTRUT 4.0 (1991). A V1 �
 
 Este documento traz as convenções que todos os tradutores seguem. Cada uma cita o teste que a sustenta. "TESTADO" quer dizer que um programa rodou e a saída foi conferida; "COMPILADO" quer dizer que o QB64 PE 4.7.0 aceitou, sem conferência de comportamento; "NÃO TESTADO" fica para a família que usar o recurso.
 
+## De que EXE vem cada programa
+
+Os programas vêm dos EXE dos disquetes oficiais (`install_source/`), com uma exceção: o PILAR vem do `PILAR.EXE` de 19/12/1995 da instalação de um cliente, e não do `PILAR.EXE` de 27/10/1999 dos disquetes.
+
+| | 1995 (base da V1) | 1999 (disquetes) |
+|---|---|---|
+| sha256 do EXE empacotado | `9d2c9c02eb88a4ec7a9686c7dca0508168cb4e8b45d3a144edd70a941e2e4961` | `36f59578bca47a9006a3b0ac6400362c6a81755eb0f0c2d44188a27793682863` |
+| sha256 desempacotado (cabeçalho do `.BAS`) | `352f823280770d384f96b10965feee81ec7808c99ad88b4e4b81a4fcb73c47aa` | `3c05487700e3df9591481a13118689c3b78636c8d9561c2eeb0a4ce6af435f62` |
+
+**Por quê.** As duas versões têm o mesmo código nos módulos PILAR, PILAUX, PILDADOS, NOM e MIXT (só os endereços DS mudam). Elas diferem só no módulo PILVERIF, que faz a opção 6 (verificação NB-1/78), em 7 trechos:
+
+- **Busca do momento resistente.** A de 1999 para a varredura de 1/r no primeiro ponto em que M1 − M2 passa do momento solicitante e imprime esse ponto em "Esforcos resistentes do Pilar". O valor sai 50 a 63% abaixo da capacidade da seção. A de 1995 começa a varredura em 0,0035/(13·h), limita a faixa de x/h pela curvatura (2‰ e 10‰) e para perto do máximo.
+- **"ok/NAO".** A de 1999 exige que cada eixo passe, além do momento total; a de 1995 olha só o total.
+- **"M(Atuante)".** A de 1999 divide pelos coeficientes de unidade do PILAR.INI (1 na configuração padrão); a de 1995 não divide.
+
+Na conta independente pela NB-1/78, a de 1995 é a que acerta o resistente:
+
+| caso | 1999 | 1995 | conta |
+|---|---|---|---|
+| P5 da obra E2E | 0,52 tm | 1,01 tm | 1,03 tm |
+| P3 da Alpha1, Mx | 0,42 tm | 0,84 tm | 0,81 tm |
+| P3 da Alpha1, My | 0,78 tm | 2,11 tm | 2,09 tm |
+
+Nos casos rodados, o "ok/NAO" saiu igual nas duas versões.
+
+**Conferência.** Fiz 8 casos da opção 6 no oráculo com o PILAR.EXE de 1995:
+
+- P5 da obra E2E, com a configuração do cliente e com a de fábrica;
+- P3 da Alpha1;
+- 5 seções com Mk, flexão oblíqua, barras laterais, um caso que passa e três que não passam.
+
+A V1 sai igual em todos. As telas são iguais, fora o texto de marca. A impressora é igual byte a byte, fora a linha do licenciado.
+
+**Regenerar.** O `.BAS` sai do dump desse EXE. O `regenera.sh` com o dump `$REA_WORK/dump/PILAR` do EXE de 1999 volta o PILAR para a versão de 1999. Para regenerar o de 1995:
+
+```sh
+python -I tools/unexepack.py <PILAR.EXE de 1995> unpacked/PILAR95.EXE
+python -I $REA_WORK/tools/preparar.py unpacked/PILAR95.EXE $REA_WORK/prep
+bash $REA_WORK/tools/pipeline.sh PILAR95 && python -I $REA_WORK/tools/lift.py PILAR95
+# pasta <W> com dump/PILAR = cópia de $REA_WORK/dump/PILAR95 e prep/PILAR.{EXE,prep.json,seeds} = cópias de prep/PILAR95.*
+python -I tools/retraduz.py PILAR --familia pilar --dump <W>/dump --common src-original/pilar/COMUM_PILAR.json --comum-nome PILAR
+```
+
 ## Resultado do piloto (LAJEPROC)
 
 - `src-original/laje/LAJEPROC.BAS` (2.143 linhas) sai inteiro do tradutor, com uma correção manual (SWAP em 0x1919a) e os trechos de verificação de licença do original desativados. Compila no QB64 PE 4.7.0 sem erro.

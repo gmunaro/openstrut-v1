@@ -86,7 +86,7 @@ A impressora vai para `IMPRESSORA.PRN` na pasta corrente (ESC/P da Epson, como o
 
 ## Regenerar os fontes
 
-Os `.BAS` de `src-original/` não são editados à mão: saem do tradutor, e regenerar reproduz os arquivos do repositório byte a byte. O tradutor lê o pseudo-BASIC recuperado dos EXE originais (`dump/<EXE>/*.lift.txt`), que não está no repositório; a pasta vem de `--dump` ou da variável `REA_WORK` (dump em `$REA_WORK/dump`).
+Os `.BAS` de `src-original/` não são editados à mão: saem do tradutor, e regenerar reproduz os arquivos do repositório byte a byte. O tradutor lê o pseudo-BASIC recuperado dos EXE originais (`dump/<EXE>/*.lift.txt`), que não está no repositório; a pasta vem de `--dump` ou da variável `REA_WORK` (dump em `$REA_WORK/dump`). O PILAR vem do `PILAR.EXE` de 1995 e precisa do dump desse EXE (`docs/RETRADUCAO.md`, "De que EXE vem cada programa").
 
 ```sh
 REA_WORK=<pasta> bash tools/regenera.sh src-original                         # OpenStrut (padrão)
