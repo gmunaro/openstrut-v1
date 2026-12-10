@@ -2,7 +2,18 @@
 
 EXE: PILAR (livros U47-U50), PILAREDI (U51-U55), PILGEEDI (U56-U57), PIPROEDI (U58), PIGRAEDI (U46).
 
+O `PILAR.BAS` vem do PILAR.EXE de 19/12/1995 e não mais do de 27/10/1999 dos disquetes. O motivo está em `docs/RETRADUCAO.md`, seção "De que EXE vem cada programa". Os oráculos `retrad_pil_*` e os `*.resultado.md` foram feitos com o EXE de 1999.
+
+- Nos casos sem a opção 6, a V1 segue igual a eles.
+- Nos casos com a opção 6, os resistentes impressos agora são os do EXE de 1995. É o caso de `verif`, `verif2`, `trava`, `v2par_pilar_mk`, `v2par_pilar_lambda` e `v2par_pilar_trava`.
+
+A conferência desses casos foi contra o EXE de 1995, rodado no oráculo com o PILAR.EXE trocado na pasta da obra.
+
+As tabelas e notas abaixo comparam a V1 com os oráculos de 1999. O laço sem fim do caso `trava` é da versão de 1999. Com o EXE de 1995 o caso 2/2 termina em "SITUACAO DE INSTABILIDADE", e a V1 atual também: as 4 telas saem iguais às do EXE de 1995, e a impressora também (1912 bytes, fora a linha do licenciado).
+
 ## Como regenerar, compilar e conferir
+
+O `gera.sh` e o `tools/regenera.sh` leem `dump/PILAR`. Com o dump do EXE de 1999 eles devolvem o `PILAR.BAS` de 1999. Para o de 1995, siga `docs/RETRADUCAO.md`, seção "De que EXE vem cada programa".
 
 ```sh
 bash tests/retraducao/pilar/gera.sh                      # COMMON (dois blocos) + os 5 .BAS
@@ -209,6 +220,6 @@ As divergências dos livros comparam a V1 antiga (`src-reconstructed`) com o ori
 ## Defeitos do original que a V1 reproduz
 
 - Poligonal no sentido anti-horário: área negativa e índices de esbeltez com SQR de negativo (NaN, sem erro) e "ESTA SECAO NAO SUPORTA" (poliinv, igual).
-- Verificação NB1 em flexão oblíqua (caso `trava`): laço sem fim na busca do equilíbrio do caso 2/2 (U49-009, sem teto de iterações). A V1 fica no mesmo laço.
+- Verificação NB1 em flexão oblíqua (caso `trava`): laço sem fim na busca do equilíbrio do caso 2/2 (U49-009, sem teto de iterações), só no EXE de 1999. A V1 vem do EXE de 1995 e, como ele, termina.
 - Diagramas de interação do PILAR desenhados com as cores 11, 12 e 14 no modo CGA (o BRUN45 acende qualquer cor diferente de 0; a V1 também, desde o RT45GFX).
 - `FILES ... + V_149e$` (PILAREDI 0x1296a): variável nunca gravada (string vazia), o padrão sai `C:*`.
