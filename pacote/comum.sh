@@ -1,8 +1,8 @@
 # shellcheck shell=bash
 # Parte comum dos scripts windows/, linux/ e macos/empacotar.sh (carregada com `source`).
 # Lê as opções abaixo (ou as variáveis de ambiente entre parênteses):
-#   --v1 PASTA      build/ da V1 (tools/build.sh): os 28 programas e o lançador
-#                   OPENSTRUT, todos <NOME>.exe, e sistrut-game/ (V1_DIR)
+#   --v1 PASTA      build/ da V1 (tools/build.sh): os 28 programas, o lançador
+#                   OPENSTRUT e os 8 tampões, todos <NOME>.exe, e sistrut-game/ (V1_DIR)
 #   --versao X      versão do pacote; padrão: data de hoje, AAAA.MM.DD (VERSAO)
 #   --saida PASTA   onde ficam a árvore e o pacote; padrão: pacote/saida (SAIDA)
 #   --etapa E       arvore (só monta a árvore), pacote (só gera o pacote de uma
@@ -38,12 +38,14 @@ erro() {
     exit 1
 }
 
-# os 28 programas da V1 (um por EXE do original) e o lançador
+# os 28 programas da V1 (um por EXE do original), o lançador e os tampões dos módulos do
+# menu que não fazem parte do 4.0 (pacote/tampao/TAMPAO.BAS; TAMPOES do tools/build.sh)
 PROGRAMAS_V1="SISTRUT SISEDIT LAJE LAJEGEOM LAJECALC LAJEMONT LAJEGRAV LAJEPROC VIGA VPLOTA
 ARMADURA PILAR PILAREDI PILGEEDI PIPROEDI PIGRAEDI FORMA FORMEDCA FORMIMP FORMINIT FORMPLOT
-DESENHO DESDIM DESEDCAO DESEDITA DESGRAF DESIMP DESINIT OPENSTRUT"
+DESENHO DESDIM DESEDCAO DESEDITA DESGRAF DESIMP DESINIT OPENSTRUT
+PORTICO GRELHA TRELICA DIAGRAMA LDESENHO LPLOTA PDESENHO PPLOTA"
 
-# confere a entrada da etapa "arvore": os 29 executáveis e a instalação do original
+# confere a entrada da etapa "arvore": os 37 executáveis e a instalação do original
 conferir_entradas() {
     local p
     [ -n "$V1_DIR" ] || erro "informe a pasta da V1 (--v1 ou V1_DIR)"

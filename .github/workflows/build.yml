@@ -1,4 +1,4 @@
-# Compila a OpenStrut V1 (os 28 programas de src-original e o lancador) com o QB64 PE
+# Compila a OpenStrut V1 (os 28 programas de src-original, o lancador e os tampoes) com o QB64 PE
 # e roda os testes que nao dependem do original, em Windows, Linux e macOS (x64).
 # Tambem e chamado pelo release.yml (workflow_call) para gerar os executaveis que vao
 # nos pacotes. Detalhes em .github/CI.md.
@@ -126,7 +126,7 @@ jobs:
           path: ${{ steps.plat.outputs.cache }}
           key: ${{ steps.cache-qb64.outputs.cache-primary-key }}
 
-      - name: Compilar a V1 (28 programas e o lancador)
+      - name: Compilar a V1 (28 programas, o lancador e os tampoes)
         run: bash tools/build.sh
 
       # o lancador abre o gerenciador, que faz CHAIN para o LAJE (sem o original)

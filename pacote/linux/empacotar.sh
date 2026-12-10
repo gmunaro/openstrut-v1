@@ -3,7 +3,7 @@
 # Opções em ../comum.sh. Exemplo:
 #   linux/empacotar.sh --v1 build --versao 2026.10.16
 # Etapa "arvore": monta saida/arvore-linux-x64/OpenStrut/
-#   *.exe            os 28 programas e o lançador OPENSTRUT.exe (executáveis ELF;
+#   *.exe            os 28 programas, o lançador OPENSTRUT.exe e os tampões (ELF;
 #                    o .exe é o nome que o CHAIN do RT45 procura)
 #   sistrut-game/    INI e parametrizações da instalação do original
 #   openstrut-v1.png, instalar.sh, desinstalar.sh, LEIA-ME.txt, VERSAO

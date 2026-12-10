@@ -56,7 +56,7 @@ Roteiro único para o original e a V1. Execuções do oráculo usadas (imagem pa
 | caso | cobre | telas iguais |
 |---|---|---|
 | `retrad_sis_menu` | menu: setas e 2/4/6/8 pelas 17 posições, normalizações (11→21, 31→21, 43/53/73→63, 61→60, 82→80), letras P G T L V A F I C E (maiúsculas e minúsculas), tecla inválida, Ins e 0 (EXEC40/EXEC32) | 36 de 36 |
-| `retrad_sis_inexist` | Enter em PORTICO, GRELHA, TRELICA (lista da versão 3.2) e DIAGRAMA, LDESENHO, LPLOTA, PDESENHO, PPLOTA: CHAIN falha, "Erro de Operacao", volta ao menu | 18 de 18 |
+| `retrad_sis_inexist` | Enter em PORTICO, GRELHA, TRELICA (lista da versão 3.2) e DIAGRAMA, LDESENHO, LPLOTA, PDESENHO, PPLOTA: CHAIN falha, "Erro de Operacao", volta ao menu (pasta de EXE sem os tampões de `pacote/tampao`; com eles, cada item mostra a tela do tampão) | 18 de 18 |
 | `retrad_sis_exec32` | Ins + Enter: RUN em `EXEC32` para PORTICO, DESENHO→DETALHA e LAJE (que existe em EXEC40 e na pasta da V1), "Erro de Operacao" nos três, 0 volta | 11 de 11 |
 | `retrad_sis_config` | Configuração completa com entradas recusadas (pasta sem `:\`, monitor 7 e 2 com CGA, impressora 3), LPT2:, SISTRUT.INI regravado, entrada no LAJE com a configuração nova | 13 de 13; INI igual byte a byte |
 | `retrad_sis_laje` | L + Enter até o menu do LAJE | 3 de 3 |

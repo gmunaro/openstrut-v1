@@ -3,7 +3,7 @@
 # Roda no Windows (Git Bash), com o Inno Setup 6. Opções em ../comum.sh. Exemplo:
 #   windows/empacotar.sh --v1 build --versao 2026.10.16
 # Etapa "arvore": monta saida/arvore-windows-x64/OpenStrut/
-#   *.exe            os 28 programas e o lançador OPENSTRUT.exe
+#   *.exe            os 28 programas, o lançador OPENSTRUT.exe e os tampões (PORTICO...)
 #   sistrut-game/    INI e parametrizações da instalação do original
 #   openstrut-v1.ico, LEIA-ME.txt
 # Etapa "pacote": compila windows/openstrut.iss com o Inno Setup sobre essa árvore.

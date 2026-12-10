@@ -1,14 +1,17 @@
 #!/usr/bin/env bash
 # Compila a OpenStrut V1 com o QB64 PE em build/: os 28 programas de
-# src-original/<familia>/*.BAS e o lancador (pacote/lancador/OPENSTRUT.BAS).
+# src-original/<familia>/*.BAS, o lancador (pacote/lancador/OPENSTRUT.BAS) e o tampao dos
+# modulos que nao fazem parte do 4.0 (pacote/tampao/TAMPAO.BAS).
 # Uso: tools/build.sh [filtro]   ex.: tools/build.sh laje/
 # O filtro e uma substring do caminho do fonte (src-original/laje/LAJE.BAS,
-# pacote/lancador/OPENSTRUT.BAS).
+# pacote/lancador/OPENSTRUT.BAS, pacote/tampao/TAMPAO.BAS).
 #
 # build/ sai pronta para instalar (e o que os pacotes de pacote/ copiam):
 #   <PROGRAMA>.exe  os 28 programas e o OPENSTRUT.exe. Com .exe tambem no Linux e no
 #                   macOS: o CHAIN/RUN do RT45 (RT_ACHA_EXE) procura <nome>.exe na
 #                   pasta do executavel.
+#   <TAMPAO>.exe    o TAMPAO.BAS com o nome de cada modulo de TAMPOES: o menu do
+#                   gerenciador oferece esses modulos, mas eles nao fazem parte do 4.0.
 #   sistrut-game/   INI e parametrizacoes da instalacao do original; o lancador os
 #                   copia para a pasta C: do usuario.
 # Compila a partir de uma pasta temporaria (o qb64pe nao aceita espaco no caminho).
@@ -23,10 +26,13 @@ STAGE_WIN="$(cygpath -m "$STAGE" 2>/dev/null || echo "$STAGE")"
 case "$STAGE" in *" "*) echo "pasta temporaria com espaco ($STAGE): defina TMPDIR" >&2; exit 1 ;; esac
 trap 'rm -rf "$STAGE"' EXIT
 FILTER="${1:-}"
+# modulos do menu do gerenciador que nao fazem parte do 4.0 (o mesmo que PROGRAMAS_V1 de
+# pacote/comum.sh e TAMPOES de web/site/v1-nucleo.js)
+TAMPOES="PORTICO GRELHA TRELICA DIAGRAMA LDESENHO LPLOTA PDESENHO PPLOTA"
 
 mkdir -p "$STAGE/out" "$STAGE/pacote" "$DIST/build" || exit 1
 cp -r "$DIST/src-original" "$STAGE/" || exit 1
-cp -r "$DIST/pacote/lancador" "$STAGE/pacote/" || exit 1
+cp -r "$DIST/pacote/lancador" "$DIST/pacote/tampao" "$STAGE/pacote/" || exit 1
 
 ok=0
 fail=0
@@ -46,7 +52,11 @@ while IFS= read -r rel; do
     rc=$?
 
     if [ "$rc" -eq 0 ] && [ -f "$STAGE/out/$mod.exe" ]; then
-        cp "$STAGE/out/$mod.exe" "$DIST/build/$mod.exe" || rc=1
+        if [ "$mod" = TAMPAO ]; then
+            for t in $TAMPOES; do cp "$STAGE/out/$mod.exe" "$DIST/build/$t.exe" || rc=1; done
+        else
+            cp "$STAGE/out/$mod.exe" "$DIST/build/$mod.exe" || rc=1
+        fi
     else
         rc=1
     fi
@@ -61,7 +71,7 @@ while IFS= read -r rel; do
         tail_txt="$(tr '\r' '\n' < "$log" | grep -v '^[[:space:]]*$' | tr -d '\033' | sed -e 's/\[[0-9;]*[mA]//g' | grep -v '^\[[. ]*\]' | tail -n 12)"
         rows="$rows"$'\n'"$(printf '%s\n' "$tail_txt" | sed 's/^/     | /')"
     fi
-done < <(cd "$DIST" && { find src-original -mindepth 2 -maxdepth 2 -type f -iname '*.bas' | sort; echo pacote/lancador/OPENSTRUT.BAS; })
+done < <(cd "$DIST" && { find src-original -mindepth 2 -maxdepth 2 -type f -iname '*.bas' | sort; echo pacote/lancador/OPENSTRUT.BAS; echo pacote/tampao/TAMPAO.BAS; })
 
 printf '%s\n' "$rows"
 echo
