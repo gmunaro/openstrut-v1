@@ -212,6 +212,16 @@ serve(dist).then(async (s) => {
         confere(rodape.includes('Laje') && rodape.includes('OpenStrut V2') && !rodape.includes('Erro de Operacao'), 'rodape informa modulos do 4.0 e link da V2');
         confere(errosConsole.length === 0, 'sem erro do runtime no console' + (errosConsole.length ? ': ' + errosConsole.join(' / ') : ''));
         confere(erros.length === 0, 'sem erro de JavaScript' + (erros.length ? ': ' + erros.join(' / ') : ''));
+
+        // F2 no menu do gerenciador encerra o sistema; uma tecla na tela recomeca
+        await p.reload();
+        await esperaModulo(p, 'SISTRUT', 'cinza');
+        await p.click('#tela');
+        await p.keyboard.press('F2');
+        await p.waitForFunction(() => document.getElementById('estado').textContent.startsWith('programa encerrado'), null, { timeout: 30000 });
+        await p.keyboard.press('x');
+        await esperaModulo(p, 'SISTRUT', 'cinza');
+        confere(true, 'F2 no gerenciador encerra e uma tecla recomeca o sistema');
     } catch (e) {
         confere(false, String(e));
     } finally {

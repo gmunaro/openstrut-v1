@@ -431,6 +431,17 @@
         await gravaObras(persistentes(r.arquivos));
         estado.textContent = 'programa encerrado (' + r.programas.join(' > ') + ')';
         $('recomecar').hidden = false;
+        // F2 no menu do gerenciador encerra o sistema (como no DOS) e a tela fica preta com
+        // "Termino da Utilizacao": uma tecla ou um toque na tela recomeca, para nao parecer travado
+        // (as obras ja foram gravadas acima)
+        estado.textContent += ' - tecle ou toque na tela para recomecar';
+        const recomeca = (e) => {
+            if (e.type === 'keydown' && (e.repeat || ['Shift', 'Control', 'Alt', 'Meta', 'CapsLock', 'NumLock'].includes(e.key))) return;
+            location.reload();
+        };
+        tela.addEventListener('keydown', recomeca);
+        tela.addEventListener('pointerdown', recomeca);
+        $('teclado').addEventListener('pointerdown', (e) => e.target.dataset && e.target.dataset.k && location.reload());
     }
     $('recomecar').addEventListener('click', () => location.reload());
 
